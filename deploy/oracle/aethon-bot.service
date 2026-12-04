@@ -1,0 +1,16 @@
+[Unit]
+Description=Aethon Telegram bot (long polling)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__APP_DIR__
+Environment=PATH=/home/__USER__/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/__USER__/.local/bin/uv run --no-dev python -m src.telegram.bot
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
