@@ -393,7 +393,7 @@ Aldric's growth across the series follows three distinct stages. Each stage corr
 
 ## **Stage 1 — Awakening (Sagas 1–2)**
 
-**Force Manipulation State: **Uncontrolled bursts only. He cannot initiate it deliberately — it activates in moments of extreme emotion or danger. »» NOTE (2026-09-28): Ch. 44 (Saga 1, Arc 6) shows the first crack in "cannot initiate deliberately" — Aldric cannot yet aim or shape the burst, but for the first time he consciously permits it rather than fighting to suppress it. This remains Stage 1 in every formal sense (uncontrolled, unaimed, off the ledger); it is a change in his will, not new technical capability.
+**Force Manipulation State: **Uncontrolled bursts only. He cannot initiate it deliberately — it activates in moments of extreme emotion or danger. »» NOTE (2026-09-28): Ch. 41 (Saga 1, Arc 4; rewrite numbering) shows the first crack in "cannot initiate deliberately" — Aldric cannot yet aim or shape the burst, but for the first time he consciously permits it rather than fighting to suppress it. This remains Stage 1 in every formal sense (uncontrolled, unaimed, off the ledger); it is a change in his will, not new technical capability.
 
 **Sword State: **Natural talent. Basic technique. He fights well for his age but is untrained in any formal style.
 
@@ -403,9 +403,11 @@ Aldric's growth across the series follows three distinct stages. Each stage corr
 
 **Visual: **Silver-white shimmer appears randomly. He cannot sustain or direct it.
 
-Chapter 3 note — first physical expression: During the preliminary mana assessment, Aldric's hand moves involuntarily while the pressure sensation is active — a small, unremarked motion. This is the first externally physical (though unwitnessed) expression of his Phasite ability below the threshold of a full uncontrolled burst. He suppresses awareness of it immediately. The assessor's instrument produces an anomalous reading during his practical assessment — she checks it twice, records it without explanation, and moves on. This record exists in the kingdom's assessment files.
+**Threshold (Saga 1, rewrite 2026-12-05): **When Aldric stops holding the pressure down, the "lid" tends to lift about ten seconds later, give or take one. The number moves (longer in the yard with Crest, shorter with the stone); the threshold does not. He can feel a stir around the seventh or eighth second, can interrupt it (Ch. 39), and can choose to permit it before it lifts on its own (Ch. 41). Still unaimed; still Stage 1.
 
-Chapter 6 note — first full awakening:
+Chapter 1 note (rewrite numbering) — first physical expression: During the preliminary mana assessment, Aldric's hand moves involuntarily while the pressure sensation is active — a small, unremarked motion. This is the first externally physical (though unwitnessed) expression of his Phasite ability below the threshold of a full uncontrolled burst. He suppresses awareness of it immediately. The assessor's instrument produces an anomalous reading during his practical assessment — she checks it twice, records it without explanation, and moves on. This record exists in the kingdom's assessment files.
+
+Chapter 2 note (rewrite numbering) — first full awakening:
 
 During the Greyback attack on Ashford, Aldric's force manipulation activates for the first time at full uncontrolled burst. Trigger: Josse Vane on the ground, Daran cornered, the Greyback turning back toward them. No decision made — the ability arrived without permission. The Greyback is killed outright by the force burst. This is the first externally visible, witnessed expression of his Phasite ability at full output.
 
@@ -415,7 +417,7 @@ Physical cost confirmed on-page: nosebleed arriving without Aldric noticing, dis
 
 Witness: Daran. Distance: inches. His response: silence, one second of stillness, image filed. He does not have language for what he saw. He does not need it yet
 
-Chapter 7 note — post-awakening residual state:
+Chapter 3 note (rewrite numbering) — post-awakening residual state:
 
 In the hours following his first full awakening, Aldric experiences a low background pressure behind the sternum — described internally as circuits that fired hard and are still remembering it. Not painful. Not disorienting. A new baseline sensation, distinct from the pre-awakening pressure sensation. He ignores it successfully. This is consistent with the Stage 1 cost profile and does not constitute a new ability — it is the confirmed aftershock signature of a Stage 1 full-output activation.
 

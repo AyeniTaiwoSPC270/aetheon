@@ -335,3 +335,5 @@ For quick reference — none of these are named Applications, ranked, or repeata
 7. Ch. 51 — Drel's hollow: permits the burst at ten to break the pull on the Greyback, then shuts it.
 
 *Registry note (2026-12-04, Saga 1 rewrite swap-in): all chapter references above now use the rewritten numbering; the rewrite is documented in saga 1 revision/.*
+
+*Threshold rule (rewrite, 2026-12-05): the lid lifts about ten seconds, give or take one, after Aldric stops holding it down; the number moves, the threshold does not. See power-system-bible.md, Stage 1.*

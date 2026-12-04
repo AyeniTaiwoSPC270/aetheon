@@ -2,49 +2,49 @@
 
 Purpose: enforce "never give a character information they do not have yet." Read at /plan; update at /summary. UNSET means the record doesn't say; those need an author decision before a chapter depends on them.
 
-**Rebuilt 2026-12-04 for the rewritten Saga 1 (Ch. 1–60).** Built from the approved arc reviews and chapter text; the old tracker (old numbering) is in git history. Please skim it, as some items may need correction against the text.
+**Rebuilt 2026-12-04 for the rewritten Saga 1; refreshed 2026-12-05 after the continuity fix pass.** Built from the approved arc reviews and chapter text.
 
 ## Aldric
-- **Knows:** the pressure and the Ashford burst (Ch. 2); Daran saw it (Ch. 3). Maren's "Good." and the parents' choice to keep it out of the report (Ch. 3–4). The glass answered twice and the examiner wrote "variance" (Ch. 5–6). Records exists and is closed to first-years (Ch. 8). Both Bureau slips (exam and Ashford) carry the same looped initial (Ch. 19). Ashford's Greyback was pointed, not wandering (Ch. 18). The east-road Feral notice (Ch. 31). His own threshold: the shift at about seven or eight, and the eleven-second count (Ch. 26–27). He can interrupt the shift (Ch. 39), hold to ten and choose to permit it, then shut it (Ch. 41). The attacker's two-finger breastbone gesture (Ch. 44; he lied to Solen about it, told him in Ch. 59). A watcher looks through the Greyback's eyes and was surprised by the burst (Ch. 51). Ashford was sent and the market was a test of him (Ch. 54). Drel Voss's name only from the Crown notice (Ch. 56).
-- **Does not know:** who closed the §41 inquiry (Ch. 46); who the bannerless-seat watcher is (Ch. 55, 58); what Maren and Josse decided in the shed (Ch. 59 ends on it); that he was found in the shed as an infant (the parents know); the word "Phasite" or "Unbound"; the Bureau hand's identity; who took the two slips from his Records folder (Ch. 57).
+- **Knows:** the pressure and the Ashford burst (Ch. 2); Daran saw it and saw his eyes go silver (Ch. 3). Maren's "Good." and the parents' choice to keep it out of the report; Josse's "Let it end" (Ch. 4). The glass answered twice and the examiner wrote "variance" (Ch. 5–6). Records exists and is closed to first-years (Ch. 8). Both Bureau slips (exam and Ashford) carry the same looped initial (Ch. 19). Ashford's Greyback was pointed, not wandering (Ch. 18). The east-road Feral notice (Ch. 31). His threshold: a stir around the seventh or eighth second, the lid lifting about ten seconds (give or take one) after he stops holding it down (Ch. 26–27). He can interrupt it (Ch. 39), and hold to about ten, choose to permit it, then shut it (Ch. 41). A fleeing attacker in a catering apron looked at him as if he knew him (Ch. 44); he lied to Solen about it. Something looked through the camp Greyback's eyes and seemed to flinch at the burst (Ch. 51). He **suspects**, never proves, that Ashford was sent and that the market was a test of him (Ch. 54, 58, 59). Drel Voss's name only from the Crown notice (Ch. 56). Dross's note that both slips are gone (Ch. 57).
+- **Does not know:** who closed the section-41 inquiry (Ch. 46); who the ninth-seat man is (Ch. 55, 58); what Maren and Josse decided in the shed (Ch. 59 ends on it); that he was found in the shed as an infant (the parents know); the words "Phasite" and "Unbound"; the identity of the Bureau hand; who took the slips from his folder. He told Orin nothing (Ch. 51: only a nod).
 
 ## Daran
-- **Knows:** what he saw at the market (the shimmer, "it didn't look like you"); the glass and its line; Forgehall, Ki (word only), the one-year clock; form four and the hips-first lesson (Ch. 32, 60).
+- **Knows:** what he saw in the market (the shimmer, the silver eyes, "it didn't look like you"); the glass and its line; the guild-hall plate passed him but the formal instrument did not (Ch. 5); Forgehall, Ki (word only), the one-year clock; form four and the hips-first lesson (Ch. 32, 60). He has three of his father's five coins left at the start of Ch. 7.
 - **Does not know:** that Aldric's reading was "variance"; anything about the Bureau, Drel or the Greyback sendings; the word "Phasite".
 
 ## Maren / Josse
-- **Know:** the shed secret (the infant), that Aldric's burst was real, that the Crown sent a ward crystal, that Josse's tracks behind the beast show a man in boots (left heel dragging).
+- **Know:** the shed secret (the infant), that Aldric's burst was real, that the Crown sent a ward crystal after the notice, that Josse's tracks behind the Ashford beast show a man in boots (left heel dragging).
 - **Do not know / UNSET:** what Aldric has worked out about Ashford and the test; whether they know who sent the Greyback.
 
 ## Rynn
-- **Knows:** Aldric is hiding something large; the Records night happened; Crest took the story as his own (Ch. 24); the camp at the south gate (Ch. 50–51). Rynn does not know about the pressure, the watcher, or the gesture.
+- **Knows:** Aldric is hiding something large; the Records night happened; Crest took the story as his own (Ch. 24); the south-gate camp (Ch. 50–51). Aldric told him not to check the duty book (Ch. 21). Rynn does not know about the pressure, the attacker's look, or the thing looking through the Greyback.
 - **UNSET:** how much Rynn suspects about the burst.
 
 ## Solen
-- **Knows:** the Records night, the pattern of closures (six and nine days), the east-road notice, the gesture, that Ashford was sent (Ch. 59), the Crown notice details (Ch. 56). Solen does not know the word "Phasite", the shed, or the infant.
+- **Knows:** the Records night, the pattern of closures (six and nine days), the east-road notice, that Aldric lied about the attacker, the Crown notice details (Ch. 56), and — from Ch. 59 — the camp, the man who couldn't speak, the two Greybacks, the Ashford pattern, and Aldric's suspicion that Ashford was sent. Solen does **not** know about the pressure's location, "the door", the attacker's look as Aldric felt it, the shed or the infant. He had taken the addendum to the gate sergeant (Ch. 49).
 
 ## Crest Halvon
-- **Knows:** Aldric is from Ashford, a Greyback was killed there; he took the Records night as his own story (Ch. 24); his father (Lord Berrin Halvon) has told him "mercy is a tax" and asked about "the Ashford one" (Ch. 38).
+- **Knows:** Aldric is from Ashford (Milo asked the transfer clerk, a south-cart porter and a staff member); he took the Records night as his own story (Ch. 24); his father (Lord Berrin Halvon) told him "mercy is a tax" and asked about "the Ashford one" (Ch. 38). He learned of Rynn's missing signature from Seya (Ch. 21).
 - **Does not know:** the burst, the pressure, the Bureau trail.
 
 ## Maret
-- **Knows:** the buried Ashford file (same initial as the exam slip), Aldric's unusual answers, the Crown notice in Ch. 56 (underlined twice). He wrote the Faculty §41 submission anonymously (his authorship is known to the reader only if you choose; Aldric does not learn it in Saga 1).
+- **Knows:** the buried Ashford file (same initial as the exam slip), Aldric's unusual thread (paler, thinner, unfrayed, Ch. 12) and answers, the Crown notice (Ch. 56, underlined twice). Canon (not shown): he wrote the anonymous section-41 submission.
 - **Does not know:** the burst details, Ashford's family.
 
 ## Bavel / Doven / Solm
-- **Bavel:** noticed Aldric's tricks at the drill; sent the warden the message "Vane. Yard. Let him."; saw the sand ring (Ch. 15). **Does not know** the pressure.
-- **Doven:** "chased or pulled" (Ch. 18); lent field texts; knows the ranger tally (Ch. 48). Told no one. **Does not know** about Aldric's burst.
+- **Bavel:** noticed Aldric's tricks at the drill; sent the warden "Vane. Yard. Let him."; saw the sand ring (Ch. 15). Does not know the pressure.
+- **Doven:** "chased or pulled" (Ch. 18); lent field texts; knows the ranger tally and the addendum (Ch. 48); told no one. Received Wyla's pot of oil (Ch. 57).
 - **Solm:** locked an unsent letter in a drawer (Ch. 45); told the group "Bring me the end of it. Not the middle." (Ch. 48). Knows the writ was drafted before the Final ended.
 
 ## Lirien
-- **Knows:** her mother's letter (Ch. 33: win; Ardell is Varen's ward); the frost leak; the shift in Aldric (she diagnosed it, Ch. 26–27); "Ten" (Ch. 41). Her mother sent an empty chair (Ch. 36).
+- **Knows:** her mother's letter (win; Ardell is Varen's ward); the frost leak; the shift in Aldric (Ch. 26–27); the count (Ch. 41). Her mother sent an empty chair (Ch. 36). Aldric knows the letter only from her telling.
 - **UNSET:** how much she suspects about Aldric's source.
 
 ## Dross / Orin Vael / Drel
 - **Dross:** the looped initial on an earlier beast report; Aldric's folder is missing the slips (Ch. 57).
-- **Orin:** the map (Solen's, with margin notes); the dead Greyback with no wound and a flattened ring; has closed the case but doubts it. Does not know about Aldric's burst or the watcher.
+- **Orin:** the map (Solen's, with margin notes, east road first); the dead Greyback with no wound and a flattened ring; has closed the case but doubts it; recalls the boy opening his mouth and shutting it. Does not know about Aldric's burst or the thing in the Greyback.
 - **Drel:** was steered "North" by a voice that shuts his words into stock phrases; freed for ten breaths at Ch. 51; now in Crown custody.
 
 ## Shared / open questions
-- The bannerless-seat watcher and the Bureau initial may be the same hand (not stated on the page).
+- The ninth-seat man and the Bureau initial may be the same hand (not stated on the page).
 - Who took the two slips; who sent the Greybacks; what the shed decision was; who closed the inquiry.

@@ -20,7 +20,7 @@ Reconstructed from a prior planning session's approved chapter-by-chapter outlin
 | 6 | What Came Through the Fence | Aldric | First real on-page monster encounter — Tier 2 (Marked). Moderate danger, handled, but leaves real unease. |
 | 7 | The Official Line | Aldric | Faculty discussion overheard; the incident is downplayed. Doven's behavior around it feels subtly wrong — too insistent on handling it himself. |
 | 8 | What Nessa Won't Say | Aldric | A quieter character beat — Nessa Croft's own unease (carried over from Saga 2) resurfaces, adding to the mounting sense that something institutional isn't right. |
-| 9 | Connecting Nothing | Aldric | Aldric privately starts linking Doven's behavior to the monster timing — no proof, just a feeling he can't shake. |
+| 9 | Connecting Nothing | Aldric | Aldric, already carrying his Saga 1 suspicion, privately links Doven's behavior to the monster timing — no proof, just a feeling he can't shake. (Reworded 2026-12-05 for the Saga 1 rewrite.) |
 | 10 | Again | Aldric | A second, smaller incident reinforces the pattern — timing too consistent to be coincidence. |
 | 11 | Telling Rynn and Solen | Aldric/Rynn/Solen | Aldric confides his suspicion. The three of them decide to actually look into it — sets up Arc 2. |
 | 12 | What Doesn't Add Up | Aldric | Arc close — Aldric glimpses Doven doing something quietly strange (a hidden message, visible distress) he witnesses but doesn't understand yet. |

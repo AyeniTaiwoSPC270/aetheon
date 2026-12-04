@@ -138,7 +138,7 @@
 | 89 | The Marquee Fight | Ensemble | Calder and Beast fight — long, brutal, one of the series' marquee sequences. Calder wins on experience and refinement rather than raw power, sustaining real injuries — the first real dent in his "never genuinely lost" certainty. |
 | 90 | Too Late to Save Him | Ensemble | Orin Vael and the remaining Paladins arrive at Greyveil just after Solm's death — in time to help end the immediate threat, not in time to save him. |
 | 91 | What's Left Standing | Ensemble | The academy is secured. Casualties are counted — Solm the highest-profile, but real losses among students and faculty too, per the locked "some students die" beat. Crest, Doven, Rynn, Solen, Lirien all confirmed alive. |
-| 92 | The Last Wall | Aldric | Saga and Act close. The world believes the monster crisis is over — public narrative controlled, crisis declared contained. Aldric knows someone made it happen. He ends Act 1 broken: blames himself, pulls away from the people he has left. Orin Vael, privately, is the one figure in authority who suspects this wasn't natural — a seed planted since Saga 1, now fully paid off, carried forward into Act 2. |
+| 92 | The Last Wall | Aldric | Saga and Act close. The world believes the monster crisis is over — public narrative controlled, crisis declared contained. Aldric strongly suspects (never proof) that someone made it happen. He ends Act 1 broken: blames himself, pulls away from the people he has left. Orin Vael, privately, is the one figure in authority who suspects this wasn't natural — a seed planted since Saga 1, now fully paid off, carried forward into Act 2. |
 
 ---
 

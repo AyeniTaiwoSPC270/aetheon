@@ -62,7 +62,7 @@ Wyla — A trader and shopkeeper in Ashford. Sells root oil and other goods. Has
 
 Vane Household: A modest working home on the interior of Ashford. Maren Vane operates a herbalist workroom — the smallest room in the house, herbs hanging from the ceiling beams, jars arranged on the lower shelf in a specific non-random order, a shallow drying rack under the south-facing window. The household's layout is simple and well-used. The back fence faces an open field — Aldric and Daran's default position for private conversation throughout their village years.
 
-Travel time to capital: Ashford is approximately four days' travel from Valdris Prime by road, assuming clear conditions. Established by Josse Vane, Chapter 4.
+Travel time to capital: Ashford is approximately four days' travel from Valdris Prime by road, assuming clear conditions. Established in Chapter 4 (Wyla's remark and the road itself). Ashford lies **south** of Valdris Prime: the road to the capital runs north from Ashford and arrives at the capital's south gate.
 
 ASHFORD — Chapter 6 additions
 
@@ -76,7 +76,7 @@ Two village guards present — Josse's occasional colleagues, circling with agri
 
 Grain store wall referenced — a villager was cornered against it.
 
-Ashford confirmed as having no Ethereal Crystal ward — referenced explicitly in background gossip during the aftermath. The ward crystal's absence is noted by villagers as a class-linked failure of protection. This plants the seed for the village acquiring one after the attack.
+Ashford confirmed as having no Ethereal Crystal ward — referenced explicitly in background gossip during the aftermath. The ward crystal's absence is noted by villagers as a class-linked failure of protection. This plants the seed for the village acquiring one after the attack. »» Rewrite (2026-12-05): Ashford has no crystal through Saga 1; the Crown sends one after the Ch. 56 notice, as reported in Maren's letter (Ch. 59).
 
 Village gossip tone established — Chapter 6:
 
@@ -353,3 +353,14 @@ A significant number of Unbound members genuinely believe in the cause and would
 *»» CHANGELOG (2026-09-26): Merged in — full Geography & Atlas (all named continents, regions, settlements, seas, and beyond-Aethon realms), expanded Military Structure (Marshal Rourke, named Sword/Mage Units), Noble Council named seats, elven/demi-human leadership detail, the Ember-Bound Chain and Ember tradition origin (Skarn Emberkin), Forgehall's full institutional detail and new faculty (Kaelin Vosk, Yorin Bracken), the revised Unbound timeline (Saga 4 field test / Saga 5 escalation, not "Saga 4 academy assault"), Solm's death corrected to Saga 5 throughout, Unbound name secrecy corrected to Act 2, and the 4-Act/20-saga structure note. RESOLVED (2026-09-26, author decision): the Unbound's sigil/founding date/physical base/funding model locked in as canon.*
 
 *Master Plan  •  Character Bible  •  Chapter Character Sheet  •  Power System Bible  •  Lore **&** Glossary Bible*
+
+## SAGA 1 REWRITE ADDITIONS (2026-12-05)
+
+- **Valdris Prime south gate (Ch. 49):** a pale grey arch with a tower; a crystal the size of a man's head in the tower's crown; a ring of white stones in the road a bowshot out marks the edge of its reach. The carters' camp lies outside the ring, between the city wall and the Ashford road.
+- **The Liar (Ch. 18):** a staircase of nineteen steps that ends in a wall, used as Doven's classroom spot.
+- **Assessment Bureau:** closes district beast reports and exam slips under a looped initial and stamp; Saga 1 shows the Ashford report closed in six days and the east-road notice in nine, against an ordinary season.
+- **Records (Ch. 17, 19, 30):** closed to first-years; a movement book logs every folder taken.
+- **Crown notices:** bound by season in the Greyveil library. The east-road Feral (forest-dwelling, walking west, killed by a merchant's escort) was posted the winter before Ashford.
+- **Greyveil governance:** Disciplinary Review Board, Academy Conduct Code section 4.2 (a term of conduct duty not fully recorded is not served); the year-end review compares recorded answers; the Statute of Chartered Institutions, section 41, ends Bureau authority at enrolment (Ch. 46).
+- **Ranger's spring tally (Ch. 48):** the Crown's Rangers count Feral Greyback dens each spring; two adults were gone from the northern dens, and a third left the northern den at the ridge.
+- **Forgehall (Ch. 60):** the gate is an arch reading FORGE with an iron bar on a chain; the entrance trial has no glass. (Open question: the bar's ring is an invented aptitude test and awaits author approval.)

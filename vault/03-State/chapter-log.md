@@ -68,7 +68,7 @@ When opening a new Claude session, just type:
 
 # **SAGA 1 — ORIGIN & AWAKENING**
 
-*»» REWRITTEN (2026-12-04): Saga 1 was fully redrafted per saga 1 revision/ (5 arcs, 60 chapters). Entries below describe the new text; the old log is backed up in saga 1 revision/_old_chapters_backup/chapter-log.old.md. Reader ratings not yet given.*
+*»» REWRITTEN (2026-12-04), FIX PASS (2026-12-05): Saga 1 was fully redrafted, then corrected after a continuity review (entries for changed chapters and all word counts refreshed) per saga 1 revision/ (5 arcs, 60 chapters). Entries below describe the new text; the old log is backed up in saga 1 revision/_old_chapters_backup/chapter-log.old.md. Reader ratings not yet given.*
 
 ## **Arc 1 — The Greyback**
 
@@ -100,31 +100,31 @@ When opening a new Claude session, just type:
 
 **Title: **What Daran Saw  |  **Word count (measured): **2039  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Daran works out what the air did before the beast fell: a shimmer, no mechanism he can name. Maren treats Josse and answers Aldric's "I didn't mean to" with "Good." At the back fence Daran tells him: "It didn't look like you."
+**What happened: **Daran works out what the air did before the beast fell: a shimmer, and a flash of silver in Aldric's eyes, with no mechanism he can name. Maren treats Josse's ribs and answers Aldric's "I didn't mean to" with "Good." At the back fence Daran says what he saw: "I saw your eyes… It didn't look like you."
 
 **Character states changed: **Daran — scorekeeping broken. Maren — not surprised.
 
-**New canon introduced: **Maren's "Good." as a tell.
+**New canon introduced: **Daran saw Aldric's eyes go silver; Maren's "Good." as a tell.
 
 **Closing beat / hook: **"It didn't look like you."
 
 **CHAPTER 4**  |  **ARC 1**  |  **SAGA 1**  |  **POV: **Maren / Aldric
 
-**Title: **Too Far South  |  **Word count (measured): **2060  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Too Far South  |  **Word count (measured): **2092  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Maren Vane opens in the dark with Josse at the table. The parents choose, as in the shed, to keep the burst out of the report ("Beast felled"); Aldric is told to offer the examiners nothing extra. The pressure rises when Daran laughs.
+**What happened: **Maren opens in the dark with Josse at the table. The parents choose, as in the shed, to keep the burst out of the report ("Beast felled"). Josse's reason: "A man hit a beast with an axe. That's the story the whole market tells. It ends there, and nobody comes asking for the rest of it. Let it end." On the north road Daran jokes about his father's five coins; the pressure rises when he laughs.
 
 **Character states changed: **Maren and Josse — closing ranks. Aldric — told to suppress.
 
-**New canon introduced: **Tam Orvish as senior guard; Wyla's northern family; the shed.
+**New canon introduced: **Tam Orvish as senior guard; Wyla's northern family; the shed; Daran's five coins.
 
 **Closing beat / hook: **In four days he faces the best instrument in the kingdom and has no idea what it will read.
 
 **CHAPTER 5**  |  **ARC 1**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Instrument  |  **Word count (measured): **2145  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **The Instrument  |  **Word count (measured): **2178  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Valdris Prime. Daran explains the instrument and its single line ("everything depends on which side of it you are"). Aldric locks the pressure down and the glass still answers twice at the midpoint; Daran falls under the line.
+**What happened: **Valdris Prime. Daran explains the instrument and its single line. Aldric locks the pressure down and the glass still answers twice at the midpoint; Daran falls under the line. Aldric remembers that the Ashford guild-hall plate had passed Daran ("Fine") and this instrument, the one that counted, had not.
 
 **Character states changed: **Aldric — held back, read doubled. Daran — under the line.
 
@@ -134,11 +134,11 @@ When opening a new Claude session, just type:
 
 **CHAPTER 6**  |  **ARC 1**  |  **SAGA 1**  |  **POV: **Aldric / Daran
 
-**Title: **The Name Not Called  |  **Word count (measured): **2162  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
+**Title: **The Name Not Called  |  **Word count (measured): **2200  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
 
-**What happened: **A larger, annoyed examiner marks the doubled reading and sends Aldric to the combat stage. Results are read; Daran's name is not called. Aldric walks away from the inn, not knowing where he is going.
+**What happened: **A larger, annoyed examiner marks the doubled reading and sends Aldric to the combat stage. The results are read, nobles first, then the rest in the clerks' order. Daran rises as "Vane" is called and walks out without looking back; his name is never read. Aldric is left in the space where they had both been sitting.
 
-**Character states changed: **Daran — rejected. Aldric — accepted, alone; the promise ("we'll both get in") breaks.
+**Character states changed: **Daran — rejected, and leaves. Aldric — accepted, alone; the promise breaks.
 
 **New canon introduced: **The lead examiner's note.
 
@@ -146,9 +146,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 7**  |  **ARC 1**  |  **SAGA 1**  |  **POV: **Daran
 
-**Title: **Daran, That Night  |  **Word count (measured): **2082  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **Daran, That Night  |  **Word count (measured): **2126  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Daran is refused by a lamplighter, a scribe, a ropewalk and an eel-seller, and lands work at Hask's stable. In an inn a sword-unit captain who went over the line by a hand's width tells him about Forgehall; the glass is not the only measure.
+**What happened: **Daran has three of his father's five coins left (two went on the inn) and is refused by a lamplighter, a scribe, a ropewalk and an eel-seller before landing work at Hask's stable. He puts the silver in Aldric's eyes nowhere and forks harder. In an inn a sword-unit captain who went over the line by a hand's width tells him about Forgehall.
 
 **Character states changed: **Daran — a plan: one year.
 
@@ -158,7 +158,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 8**  |  **ARC 1**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Greyveil  |  **Word count (measured): **2289  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Greyveil  |  **Word count (measured): **2291  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Aldric arrives at Greyveil, room 14, with Rynn singing through the wall. He asks staff where incident reports go (Records: closed to first-years). Tam's "beast felled" hangs over him; he realises someone at the school has decided to go looking for exactly that.
 
@@ -170,21 +170,21 @@ When opening a new Claude session, just type:
 
 **CHAPTER 9**  |  **ARC 1**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The First Move  |  **Word count (measured): **2052  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **The First Move  |  **Word count (measured): **2116  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Crest Halvon's first move in Combat Application staging: "The hair is new, though." Aldric answers about his father and the axe ("with the flat"). Bavel's first lesson is an hour of standing.
+**What happened: **Crest Halvon's first move in Combat Application staging: "The hair is new, though." Crest has had Milo ask the transfer clerk, a south-cart porter and the staff member Aldric questioned about beast reports. Aldric answers about his father and the axe ("with the flat"). Bavel's first lesson is an hour of standing.
 
 **Character states changed: **Crest — publicly checked.
 
-**New canon introduced: **Crest named; Bavel; Rynn.
+**New canon introduced: **Crest's leak: Milo's enquiries; Bavel; Rynn.
 
 **Closing beat / hook: **What was Crest saving?
 
 **CHAPTER 10**  |  **ARC 1**  |  **SAGA 1**  |  **POV: **Aldric / Rynn / Aldric
 
-**Title: **The Punch  |  **Word count (measured): **2082  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **The Punch  |  **Word count (measured): **2060  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Rynn is introduced (sings, apologises to furniture). After Crest insults Josse's family the pressure rises; Rynn's punch breaks the moment. Rynn is marched to the office.
+**What happened: **Aldric has known Rynn two days (he sings through walls). After Crest insults Josse's family the pressure rises; Rynn's punch breaks the moment. In Rynn's POV he is unable to say thanks before being marched to the office.
 
 **Character states changed: **Rynn — friend and casualty. Aldric — saved from a public burst.
 
@@ -209,9 +209,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 12**  |  **ARC 2**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Circuit Fundamentals  |  **Word count (measured): **2015  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **Circuit Fundamentals  |  **Word count (measured): **2075  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Maret's first Mana Theory session: "This diagram is wrong. Find out why." Aldric answers plainly, not in vocabulary. Maret stops, and stands at the window with a hand on his notebook pocket.
+**What happened: **Maret's first Mana Theory session: "This diagram is wrong. Find out why." Aldric answers plainly, not in vocabulary. In the thread exercise his thread stays a hair thinner and a shade paler than any other, and does not fray, which is why Maret stops at his desk. Maret writes in his small notebook.
 
 **Character states changed: **Aldric — rattled. Maret — interest.
 
@@ -233,7 +233,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 14**  |  **ARC 2**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Nessa Croft's Question  |  **Word count (measured): **2551  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **Nessa Croft's Question  |  **Word count (measured): **2555  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Doven's class: Nessa takes the seat beside Aldric. The lot pairs him with Crest; his appeal is denied.
 
@@ -317,25 +317,25 @@ When opening a new Claude session, just type:
 
 **CHAPTER 21**  |  **ARC 2**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Quiet  |  **Word count (measured): **2065  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **The Quiet  |  **Word count (measured): **2190  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Aldric thinks Crest has stopped; Solen has opted out of the tournament and the second-year at the window shows up. He reads the room wrong.
+**What happened: **Aldric believes Crest has given up, tests it at lunch, and tells Rynn to stop bracing. On the stair Solen reminds Rynn to check the duty book; Aldric tells him not to. Next morning he overhears Crest asking the duty clerk to check Rynn's last night, on a friend's tip (Seya's). Aldric understands he read the wrong page, and that he told Rynn not to check the book.
 
-**Character states changed: **Aldric — misread Crest.
+**Character states changed: **Aldric — misread Crest, and it cost Rynn.
 
-**New canon introduced: **The second-year at the window.
+**New canon introduced: **Seya as Crest's source; Solen's alternative track; the second-year at the window.
 
 **Closing beat / hook: **He had been reading the wrong page.
 
 **CHAPTER 22**  |  **ARC 2**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Rynn's Notice  |  **Word count (measured): **2005  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Rynn's Notice  |  **Word count (measured): **2026  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Rynn gets a Disciplinary Review Board notice; Crest passes with the notice's twin.
+**What happened: **The same day, Rynn gets a Disciplinary Review Board notice: his duty log is unsigned for the Records night, and his only defence would expose them all. Solen notes the slot was booked and the notice printed before noon.
 
-**Character states changed: **Rynn — facing a hearing.
+**Character states changed: **Rynn — facing a hearing. Aldric — he had even told Rynn not to check.
 
-**New canon introduced: **Review Board; the Records night.
+**New canon introduced: **Review Board, Conduct Code 4.2; six days.
 
 **Closing beat / hook: **Six days.
 
@@ -344,7 +344,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 23**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Fix  |  **Word count (measured): **2010  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
+**Title: **The Fix  |  **Word count (measured): **2011  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Nessa refuses; Aldric's fix with the steward's chit backfires when a Records stamp turns up on its back.
 
@@ -356,13 +356,13 @@ When opening a new Claude session, just type:
 
 **CHAPTER 24**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Stair  |  **Word count (measured): **2006  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **The Stair  |  **Word count (measured): **2059  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Aldric confronts Crest on the east stair; Crest publicly claims the Records night as his own story.
+**What happened: **Aldric confronts Crest on the east stair, threatening only to confess his own part and ask who requested the sitting and how quickly. Crest publicly claims he sent Rynn to Records to find where a duty chit is filed, and the evening clerk confirms the MISDIRECTED stamp.
 
 **Character states changed: **Crest — owns the lie.
 
-**New canon introduced: **Crest's public cover story.
+**New canon introduced: **Crest's public cover story; the evening clerk.
 
 **Closing beat / hook: **"Now we're both liars."
 
@@ -380,25 +380,25 @@ When opening a new Claude session, just type:
 
 **CHAPTER 26**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Sharp  |  **Word count (measured): **2220  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **Sharp  |  **Word count (measured): **2236  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Crest asks about the ceiling; Aldric works out his number with Lirien's help.
+**What happened: **Crest asks about the ceiling; Aldric works out his number with Lirien's help: the lid lifts about ten seconds, give or take one, after he stops holding it down (the stone went at eleven).
 
 **Character states changed: **Aldric — has a number.
 
-**New canon introduced: **The eleven-second threshold.
+**New canon introduced: **The threshold: about ten seconds, give or take one.
 
 **Closing beat / hook: **A number, and no answer.
 
 **CHAPTER 27**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Eight  |  **Word count (measured): **2015  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **Eight  |  **Word count (measured): **2022  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Night yard with Lirien: she teaches him to feel the shift if he stands in her lattice; he learns to drop the shell at the shift.
+**What happened: **Night yard with Lirien: she teaches him to feel the shift (around seven or eight) if he stands in her lattice; "The number moves, somewhere around ten or eleven. What's underneath it doesn't." He learns to drop the shell at the shift.
 
 **Character states changed: **Aldric — awareness beat.
 
-**New canon introduced: **The trade with Lirien.
+**New canon introduced: **The trade with Lirien; the threshold rule.
 
 **Closing beat / hook: **Lirien isn't sure it will be enough to hit someone.
 
@@ -416,7 +416,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 29**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Varen  |  **Word count (measured): **2024  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Varen  |  **Word count (measured): **2026  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Solen names Varen; Aldric meets him (bored, charming, a bet on him). Sable warns him.
 
@@ -428,7 +428,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 30**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Dross  |  **Word count (measured): **2007  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **Dross  |  **Word count (measured): **2006  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Nessa asks about the review; Dross turns out to have noticed the looped initial on a beast report last year and was held back.
 
@@ -440,9 +440,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 31**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Notice Board  |  **Word count (measured): **2015  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **The Notice Board  |  **Word count (measured): **2046  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **The library's bound Crown notices: an east-road Feral, walking west, ignoring livestock, closed by the Bureau.
+**What happened: **The library's bound Crown notices: an east-road Feral, walking west, ignoring livestock, closed by the Bureau the winter before Ashford. Aldric had told Solen what Dross said, the night before; Solen's count was wrong and Aldric corrects it.
 
 **Character states changed: **Solen — wrong once, corrected.
 
@@ -476,7 +476,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 34**  |  **ARC 3**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Bracket  |  **Word count (measured): **2026  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **The Bracket  |  **Word count (measured): **2025  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
 **What happened: **The bracket goes up and Greyveil crowds it. Aldric realises Corwin Bale has watched him all year.
 
@@ -491,9 +491,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 35**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Bale  |  **Word count (measured): **2311  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **Bale  |  **Word count (measured): **2321  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Corwin Bale bows to Aldric in the arena and is beaten by his own twelve-second rhythm. Bale gives one parting observation.
+**What happened: **Corwin Bale bows to Aldric in the arena and is beaten by his own twelve-second rhythm. Aldric feels the stir early (around the seventh or eighth second) and drops the shell. Bale gives one parting observation.
 
 **Character states changed: **Bale — beaten, and honest.
 
@@ -503,9 +503,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 36**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Lirien's Match  |  **Word count (measured): **2641  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **Lirien's Match  |  **Word count (measured): **2628  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Tavish Ardell raises a wall of water. Lirien's quarter-final against him: she loses to Tideguard and slides out of the ring.
+**What happened: **Tavish Ardell raises a wall of water. Lirien's quarter-final against him: she loses to Tideguard and slides out of the ring. Aldric knows her mother's letter only from Lirien's account.
 
 **Character states changed: **Lirien — loses.
 
@@ -527,7 +527,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 38**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Crest's Match  |  **Word count (measured): **2493  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **Crest's Match  |  **Word count (measured): **2491  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Crest's match; Lord Berrin Halvon tells him "mercy is a tax".
 
@@ -539,9 +539,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 39**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Semifinal  |  **Word count (measured): **2850  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **The Semifinal  |  **Word count (measured): **2853  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Torval's shell "walks"; Aldric points his attention at the shift and holds it in the semifinal.
+**What happened: **Torval's shell "walks"; Aldric points his attention at the shift and holds it in the semifinal. Solen had reported Crest lost to Ardell after nine minutes and one bolt.
 
 **Character states changed: **Aldric — progression beat 2.
 
@@ -551,7 +551,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 40**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Essa  |  **Word count (measured): **2202  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Essa  |  **Word count (measured): **2200  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Visitor tickets; Essa's mother walks three days with a banner. Aldric hasn't said what he did at eight, or what he thinks he might do at ten.
 
@@ -563,9 +563,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 41**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Final  |  **Word count (measured): **2985  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **The Final  |  **Word count (measured): **2982  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **The Final: a woman in a green shawl trying not to wave; Aldric holds, permits at ten, and shuts it.
+**What happened: **The Final: a woman in a green shawl trying not to wave; Aldric holds to about ten, permits, and shuts it. Lirien (in pale blue) mouths the count.
 
 **Character states changed: **Aldric — chooses, for the first time.
 
@@ -575,9 +575,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 42**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Names  |  **Word count (measured): **2187  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **The Names  |  **Word count (measured): **2186  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
-**What happened: **The herald reads the names; the Bureau's writ for a capacity review arrives in five days.
+**What happened: **The herald reads the names; Lirien stands in pale blue at the end of the line; the Bureau's writ for a capacity review arrives, in five days.
 
 **Character states changed: **Aldric — now a named target.
 
@@ -587,7 +587,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 43**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric / Solm
 
-**Title: **The Attack  |  **Word count (measured): **2347  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **The Attack  |  **Word count (measured): **2343  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Five days before the review the courtyard is attacked; Aldric runs to save a man who is unhurt.
 
@@ -599,15 +599,15 @@ When opening a new Claude session, just type:
 
 **CHAPTER 44**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Look  |  **Word count (measured): **2220  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **The Look  |  **Word count (measured): **2118  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **A fleeing attacker presses two fingers to his own breastbone: a greeting.
+**What happened: **A fleeing attacker in a catering apron stops in the open grass and looks straight at Aldric across forty strides, as though he knew him, then walks back into the trees. Aldric lies to Solen.
 
 **Character states changed: **Aldric — first lie to Solen.
 
-**New canon introduced: **The gesture.
+**New canon introduced: **The look.
 
-**Closing beat / hook: **It was a greeting.
+**Closing beat / hook: **It had been recognition.
 
 **CHAPTER 45**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Edrath Solm
 
@@ -650,61 +650,61 @@ When opening a new Claude session, just type:
 
 **CHAPTER 48**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Pattern  |  **Word count (measured): **2583  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **The Pattern  |  **Word count (measured): **2553  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **The group lays out lines on a map; Doven's ranger tally shows three Greybacks missing and a man's boots behind the third. Solm tells them to bring him the end of it.
+**What happened: **The group lays out lines on a map; Doven's ranger tally shows two Greybacks missing, plus a third gone since yesterday, trail south. The east-road Feral came the winter before Ashford. Solm tells them to bring him the end of it.
 
 **Character states changed: **Group — a pattern.
 
-**New canon introduced: **The ranger tally; closures in six and nine days.
+**New canon introduced: **The ranger tally; closures in nine and six days.
 
-**Closing beat / hook: **A third is walking.
+**Closing beat / hook: **A third is walking south.
 
 **CHAPTER 49**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Post from Home  |  **Word count (measured): **2048  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Post from Home  |  **Word count (measured): **2149  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
-**What happened: **At the carters' camp outside the south gate, Wyla delivers Maren's letter and root oil; the animals all face one way and a Greyback walks into the camp.
+**What happened: **At the carters' camp outside the south gate, Wyla delivers Maren's letter and root oil. Solen had already taken the addendum to the gate sergeant, who called it the Crown District's business. The animals all face one way and a Greyback walks into the camp.
 
 **Character states changed: **Aldric — relieved, then dread.
 
-**New canon introduced: **The ward stones; Wyla's parcels.
+**New canon introduced: **The ward stones; the sergeant's refusal; Wyla's parcels.
 
 **Closing beat / hook: **The Greyback walks toward the children.
 
 **CHAPTER 50**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The South Gate  |  **Word count (measured): **2458  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **The South Gate  |  **Word count (measured): **2499  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Aldric holds a shell over three children while keeping the lid shut; Wyla is knocked down; the Greyback is called off mid-kill.
+**What happened: **Aldric holds a shell over three children while keeping the lid shut; the gate sentry looks the other way; Wyla is knocked down; the Greyback is called off mid-kill.
 
 **Character states changed: **Wyla — winded.
 
-**New canon introduced: **The pull on a creature.
+**New canon introduced: **The pull on a creature; the unaware sentry.
 
 **Closing beat / hook: **It was called off; the rope still pulls.
 
 **CHAPTER 51**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Pull  |  **Word count (measured): **2992  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **The Pull  |  **Word count (measured): **2970  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Aldric finds Drel; a watcher looks out through the Greyback's eyes; Aldric permits the burst at ten. Orin takes Drel and sends Aldric home.
+**What happened: **Aldric finds Drel and feels something looking through the Greyback's eyes; he permits the burst at ten and the thing flinches. Forty soldiers arrive; the officer takes Drel and sends Aldric home. Aldric only nods.
 
 **Character states changed: **Drel — freed for ten breaths.
 
-**New canon introduced: **Orin Vael; Captain Aris.
+**New canon introduced: **Captain Aris; the officer's title withheld.
 
 **Closing beat / hook: **Drel taken; Aldric sent away.
 
 **CHAPTER 52**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Orin Vael
 
-**Title: **Orin Vael  |  **Word count (measured): **2259  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **Orin Vael  |  **Word count (measured): **2272  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Orin sees the dead Greyback, the ring of flattened hedge, Solen's map. He signs the case closed and doesn't believe it.
+**What happened: **Orin sees the dead Greyback, the ring of flattened hedge, Solen's map (east road first). He recalls the boy opening his mouth and shutting it. He signs the case closed and doesn't believe it.
 
 **Character states changed: **Orin — suspects the boy.
 
-**New canon introduced: **Solen's map in Orin's coat.
+**New canon introduced: **The road detachment; Solen's map in Orin's coat.
 
 **Closing beat / hook: **Closed, and not believed.
 
@@ -722,11 +722,11 @@ When opening a new Claude session, just type:
 
 **CHAPTER 54**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Two Things  |  **Word count (measured): **2033  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Two Things  |  **Word count (measured): **2026  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Raking the yard, Aldric sees Orin as a permission for Daran and realises Ashford was sent, and that he was the test.
+**What happened: **Raking the yard, Aldric admits a fear he has been avoiding: I think Ashford was sent, and that the market was a test of him.
 
-**Character states changed: **Aldric — knows.
+**Character states changed: **Aldric — suspects, with no proof.
 
 **New canon introduced: **Bavel's rake.
 
@@ -746,21 +746,21 @@ When opening a new Claude session, just type:
 
 **CHAPTER 56**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **What the Kingdom Filed  |  **Word count (measured): **2035  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
+**Title: **What the Kingdom Filed  |  **Word count (measured): **1999  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
 
-**What happened: **The Crown notice names Drel Voss and a stray Feral; "the earliest offence predates the session", which is Ashford. Maret underlines and looks at Aldric.
+**What happened: **The Crown notice is thirty-five words: a stray Feral destroyed near the southern approaches, the handler Drel Voss in custody, the matter closed. Maret underlines a line twice.
 
 **Character states changed: **Aldric — angry.
 
 **New canon introduced: **The notice.
 
-**Closing beat / hook: **Nobody told Ashford.
+**Closing beat / hook: **Nobody told Ashford anything.
 
 **CHAPTER 57**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Last Ordinary Week  |  **Word count (measured): **2098  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **The Last Ordinary Week  |  **Word count (measured): **2131  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **The last ordinary week: the goat speech; Torval's wardrobe. Dross sends word that both Bureau slips have gone from the folder.
+**What happened: **The last ordinary week: Doven gets his oil; the goat speech; Torval's wardrobe. Dross sends word that both Bureau slips have gone from the folder.
 
 **Character states changed: **Group — settled.
 
@@ -770,9 +770,9 @@ When opening a new Claude session, just type:
 
 **CHAPTER 58**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **What the Year Made of Him  |  **Word count (measured): **2066  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **What the Year Made of Him  |  **Word count (measured): **2077  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Aldric makes an honest accounting in the empty arena and feels no fear, then finds the bannerless seat warm.
+**What happened: **Aldric makes an honest accounting in the empty arena, a Greyback that might have been sent, and feels no fear; then finds the ninth seat warm.
 
 **Character states changed: **Aldric — peace broken.
 
@@ -782,21 +782,21 @@ When opening a new Claude session, just type:
 
 **CHAPTER 59**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Ashford  |  **Word count (measured): **2180  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **Ashford  |  **Word count (measured): **2182  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Aldric tells Solen, writes the true letter home, and receives Maren's reply: the Crown sent a ward crystal; Josse found boot tracks behind the beast; "We'll talk in the shed."
+**What happened: **Aldric tells Solen about the camp, the man, the two Greybacks and the pattern: "I think Ashford wasn't an accident. I think it was sent, and I think I was what it was sent for." He writes the true letter. Maren's reply arrives after about nine days: the Crown ward crystal was ordered after the notice; Josse found a man's boots behind the Ashford beast; "We'll talk in the shed."
 
 **Character states changed: **Aldric — ready to go home.
 
-**New canon introduced: **The second lock on the shed.
+**New canon introduced: **The second lock on the shed; the post-chit.
 
 **Closing beat / hook: **What did they decide in the shed?
 
 **CHAPTER 60**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Daran
 
-**Title: **Forgehall  |  **Word count (measured): **2494  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **Forgehall  |  **Word count (measured): **2499  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Hask: "Cousin's cart goes east Thursday." At Forgehall's gate the iron bar rings two tones under Daran's blow.
+**What happened: **Hask: "Cousin's cart goes east Thursday." At Forgehall's gate an unnamed examiner stands by; the iron bar rings two tones under Daran's blow.
 
 **Character states changed: **Daran — admitted to the trial.
 

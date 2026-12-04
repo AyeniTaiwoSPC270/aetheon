@@ -2,7 +2,7 @@
 
 Purpose: settle "have they met yet?" and "has this appeared before?" before planning or writing. Read it at /plan. Update it at /summary with every new name, place and spell.
 
-**Rebuilt 2026-12-04 for the rewritten Saga 1 (new Ch. 1–60).** First/last chapters were computed from the new chapter text; the old ledger (old numbering) is in git history. Spells: "first on page" means first cast; the capitalised name can appear later.
+**Rebuilt 2026-12-04 for the rewritten Saga 1 (new Ch. 1–60); refreshed 2026-12-05 after the fix pass.** First/last chapters were computed from the new chapter text; the old ledger (old numbering) is in git history. Spells: "first on page" means first cast; the capitalised name can appear later.
 
 ## Characters (on-page)
 
@@ -30,7 +30,7 @@ Purpose: settle "have they met yet?" and "has this appeared before?" before plan
 | Solen | Ch. 11 | Ch. 59 | Counts everything; has been watching Aldric since Ch. 10 |
 | Lira Quillane | Ch. 8 (surname) / Ch. 12 | Ch. 25 | Elf first-year; renamed from Voss (2026-12-04) |
 | Nessa Croft | Ch. 12 | Ch. 56 | Takes the seat beside Aldric in Ch. 14 |
-| Lirien | Ch. 13 | Ch. 59 | Three identical marks in Ch. 13; POV Ch. 33 |
+| Lirien | Ch. 13 | Ch. 59 | Three identical marks in Ch. 13; POV Ch. 33; pale blue in Ch. 41–42 (Essa wears a plain grey coat) |
 | Doven | Ch. 14 | Ch. 54 | Elemental Foundations; the Liar stair (Ch. 18) |
 | Essa | Ch. 14 | Ch. 58 | Mother in a green shawl (Ch. 40–41) |
 | Mireth | Ch. 20 | Ch. 34 | Lirien's House rival |
@@ -43,9 +43,12 @@ Purpose: settle "have they met yet?" and "has this appeared before?" before plan
 | Corwin Bale | Ch. 34 | Ch. 42 | Beaten by Aldric in Ch. 35 |
 | Lord Berrin Halvon | Ch. 38 | Ch. 42 | Crest's father; "Mercy is a tax" |
 | Edrath Solm | Ch. 42 | Ch. 54 | POV in Ch. 45 |
+| Bryn Aldous | Ch. 38 | Ch. 38 | Noble; Crest's quarter-final opponent |
+| Records evening clerk (unnamed) | Ch. 19 | Ch. 24 | Stamped Rynn's chit MISDIRECTED; confirms it in Ch. 24 |
+| Seya (role) | Ch. 10 | Ch. 38 | Crest's source for Rynn's missing signature (Ch. 21) |
 | Drel Voss | Ch. 47 | Ch. 59 | POV Ch. 47; never named to Aldric until the Crown notice (Ch. 56) |
-| Captain Aris | Ch. 51 | Ch. 52 | Soldiers' captain |
-| Orin Vael | Ch. 51 | Ch. 52 | Addressed "Paladin"; POV Ch. 52 |
+| Captain Aris | Ch. 51 | Ch. 52 | Leads the road detachment of forty |
+| Orin Vael | Ch. 51 | Ch. 52 | Title withheld on the page (bibles: Paladin III); POV Ch. 52 |
 | Bannerless-seat watcher (unnamed) | Ch. 39 | Ch. 58 | Never connected to Lord Veyra. Looks through the Greyback's eyes in Ch. 51. |
 | Attackers (disguised) | Ch. 43 | Ch. 44 | One presses two fingers to his breastbone |
 | Lord Veyra | Ch. 42 (name only) | Ch. 42 | Read from a list; no connection drawn |
@@ -61,7 +64,7 @@ Purpose: settle "have they met yet?" and "has this appeared before?" before plan
 | The Liar (stair) | Ch. 18 | Staircase ending in a wall |
 | Bureau of Assessment | Ch. 16 (as an office) / Ch. 46 | Looped initial on the Ashford closure slip |
 | Corvane | Ch. 47 | Road/town near the Greyback's route |
-| The south gate carters' camp | Ch. 49 | Outside the ward stones |
+| The south gate carters' camp | Ch. 49 | Outside the ring of white stones; the gate tower holds a crystal; the sentry is unaware (Ch. 50) |
 | Grand Arena | Ch. 35 | Tournament |
 
 ## Spells and techniques (first cast on page)

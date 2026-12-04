@@ -765,3 +765,18 @@ SECTION XI — NOBLE COUNCIL & WRENHOLLOW (2026-09-26)
 *Earlier changelogs (v1.2 through v1.12, covering Chapters 14 through 36) are preserved in the project's version history and are unchanged by this update.*
 
 *Master Plan  •  Power System Bible  •  World Bible  •  Lore & Glossary Bible*
+
+## SAGA 1 REWRITE ADDENDA (2026-12-05)
+
+New or changed minor characters from the rewritten Saga 1 (see vault/03-State/trackers/first-appearances.md):
+- **Captain Aris** (Ch. 51–52): young woman who leads the road detachment of forty; competent, ambitious.
+- **Hask** (Ch. 7, 32, 60): stable-keeper at the south gate; three-finger signs; speaks one full sentence in Ch. 60.
+- **Tam Orvish** (Ch. 4): senior village guard; wrote "Beast felled".
+- **Bryn Aldous** (Ch. 38): noble; Crest's quarter-final opponent.
+- **Unnamed:** the lead examiner (Ch. 6), the sword-unit captain who tells Daran about Forgehall (Ch. 7), the evening Records clerk (Ch. 19, 24), the east-stair steward (Ch. 23), and the Forgehall examiner with the scar (Ch. 60).
+- **Seya:** Crest's source for Rynn's missing signature (Ch. 21).
+- **Lirien:** wears pale blue in the Final (Ch. 41–42); Essa wears a plain grey coat.
+- **Orin Vael:** appears Ch. 51–52 with no title on the page (the bibles give Paladin III, Gold Ki, Mournblade). The title is withheld in Saga 1 at the author's instruction; decide when it is introduced.
+- **Drel Voss:** POV in Ch. 47; every true word he tries to say is rerouted into stock phrases; says "Thank you" in his own voice in Ch. 51; never named to Aldric until the Crown notice (Ch. 56).
+- **Maret:** (canon, not shown in Saga 1) wrote the anonymous Faculty submission under section 41.
+- **Lira Quillane:** renamed from Voss (author, 2026-12-04).

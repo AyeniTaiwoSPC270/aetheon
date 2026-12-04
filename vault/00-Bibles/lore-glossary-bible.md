@@ -335,7 +335,7 @@ The seal they placed on Vherith is anchored by **the Unnamed One** — one of th
 
 **»» Wrenhollow** *(NEW 2026-09-26)* — Central Valdris region and site of the Noble Council's summit mechanics. Cross-reference: World Bible (Central Valdris geography) and Character Bible, Section XI (Noble Council & Wrenhollow).
 
-**GLOSSARY ENTRY — Greyback** — A Feral-class predator native to the northern forests of Valdris. First appeared Chapter 6, Arc 2, Saga 1 — the Ashford attack. Driven toward Ashford deliberately by Drel Voss under Unbound coercion. Killed by Aldric's first uncontrolled Phasite burst.
+**GLOSSARY ENTRY — Greyback** — A Feral-class predator native to the northern forests of Valdris. First appeared Chapter 6, Arc 2, Saga 1 — the Ashford attack. Driven toward Ashford deliberately by Drel Voss under Unbound coercion. Killed by Aldric's first uncontrolled Phasite burst. »» Rewrite note (2026-12-05): Saga 1 leaves the sender unconfirmed on the page; Aldric only suspects.
 
 **END OF LORE & GLOSSARY BIBLE — v1.2 (amended 2026-09-26: full canon merge — Beast, Crystal Echo, corrupted Ethereal Crystal, 7 Great Powers with full character notes, the Founding Myth, First Age societies, the Series Timeline Anchor, Unbound Core members, retired/replaced Phasite roster entries, Solm/Daran/Unbound-reveal timing corrections)**
 
