@@ -1,99 +1,266 @@
 ---
 chapter: 36
-arc: 5
+arc: 4
 saga: 1
-pov: [Lirien]
+pov: [Aldric Vane]
 status: approved
-characters: [Lirien]
+characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2244
+word_count: 2641
 ---
 
-# Chapter 36: Lirien Watching
+# Chapter 36: Lirien's Match
 
-### Saga 1, Arc 5
-
----
-— Lirien —
-
-The problem with most people's control was that they thought of it as a wall. Something you built once, thick enough, and then stood behind.
-
-Lirien had never found a wall that didn't eventually crack somewhere nobody had thought to reinforce. She preferred to think of control as a debt, continuously serviced — paid down to nothing, every single time, so there was never a balance left over for anything to leak out of. It was less comforting than a wall. It was also, empirically, the only version of the idea that had never once failed her.
-
-She proved it again now, in an empty stone courtyard behind the east wing that nobody used at this hour because nobody at this academy was awake at this hour who didn't have a specific reason to be, tracing a slow half-circle with two fingers extended and watching the frost spread outward from the point of contact in threads that interlaced exactly the way she told them to. No gaps. No unevenness where a hurried cast would have left one. The pattern reached its full radius, held, and began, on schedule, to recede — the cold receding from the stone the same unhurried way it had arrived, leaving nothing behind but a faint damp sheen and, for a moment, breath fog she hadn't bothered to suppress because there was no one here to read anything into it.
-
-It was, by any reasonable measure, an unremarkable use of an hour. She had cast this particular pattern several hundred times over several years, in exactly this courtyard, and it had never once surprised her. That was the entire point of it. Surprise, in her experience, was what happened to people who hadn't paid down the debt in full.
-
-She thought, doing the small maintenance work of reviewing the cast the way she reviewed everything — was the spread even, was the recession clean, was there any part of the pattern that had cost more than the plan called for — about Aldric Vane's shell, weeks gone now, leaking at its seams under bolts that shouldn't have troubled it at all. It was, she had decided somewhere around the second time she watched it happen, an unusually clean case study. His control wasn't absent. His attention simply went wherever he stopped actively pointing it, and something arrived in the gap that hadn't been invited. She had told him as much, eventually, when he'd finally asked the actual question instead of only staring at her like a puzzle he hadn't worked out yet he was allowed to ask about.
-
-She had also told him about the eleven seconds. That part, if she was being precise with herself — and she was, on principle, always precise with herself, even where it would have been more comfortable not to be — was not confirmed. It was a pattern she had noticed across three separate incidents and extrapolated forward, the way any competent analyst extrapolated from insufficient data while being honest with themselves about the insufficiency. She believed something changed for him at that mark. She did not know it. The distinction mattered to her more than it seemed to matter to most people, who tended to round a strong suspicion up to a fact the moment it became convenient.
-
-What she had not told him — what she had, in fact, not examined very closely herself, in the specific way she avoided examining anything that didn't resolve into a useful conclusion — was that she had started timing him well before she'd had any technical reason to.
-
-The frost finished its recession. She reset her stance and ran the pattern again, because a thing worth doing once was worth confirming twice, and because it gave her hands something to do while the rest of her worked through an idea she would rather not have been working through this early in the morning.
-
-The bracket went up today. She already knew where his name would sit in it, had known for several days, in the specific way she knew most outcomes before they were officially confirmed — not guessing, calculation, built from watching him drill against opponents whose ceilings she'd already mapped and finding, every time, that his ceiling simply hadn't been located yet. Fourth seed, she'd have said, if anyone had asked her to commit to a number before the board went up. She expected to be right. She was almost always right about numbers like this.
-
-She did not examine, closely, why she had bothered to calculate it at all, three days before anyone posted a schedule that made the calculation relevant to her.
-
-The second casting held as cleanly as the first. She let it recede, dried her hands on her sleeve out of habit rather than need, and turned to find Mireth watching her from the courtyard's far archway, arms folded, in the specific posture of someone who had been standing there for longer than she was willing to admit.
-
-"You practice at an hour nobody civilized is awake for," Mireth said, by way of greeting, "which either means you're better than the rest of us or that you need more repetitions than the rest of us to feel like you are. I've never been able to decide which."
-
-"Both, most days."
-
-"At least you're honest about it." Mireth pushed off the archway and came no closer, which was itself a kind of message between them, two years of an unspoken agreement about the minimum distance a conversation required. "I hear the bolt-shell boy is seeded fourth."
-
-"I hadn't heard."
-
-"You're a very poor liar for someone who never says anything false out loud." Mireth's smile had exactly as much warmth in it as Lirien's usually did, which was to say a precisely calibrated and entirely intentional amount. "You've been watching that yard more than your own drills lately. People notice these things. I notice these things. It's practically my hobby."
-
-"Your hobby is being wrong about people, historically."
-
-"Once. I was wrong about you once, three years ago, and you've never once let me forget it." Mireth's eyes narrowed, not unkindly, in the way a rivalry that had outlasted its original reason sometimes narrowed — more habit than heat. "I'm not wrong about this."
-
-Lirien didn't answer that, which was, she was aware, itself an answer, and one Mireth would file away with the particular relish she reserved for exactly this kind of small, unearned victory. She let her have it. There were battles worth the cost of fighting and battles that cost more to win than to simply let stand unresolved, and she had learned, over a rivalry considerably older than her interest in Aldric Vane, which category most of Mireth's provocations fell into.
-
-"Go look at your board," Lirien said instead. "I'm sure it has something in it for you to be smug about."
-
-"It always does." Mireth was already turning, unbothered, satisfied with the exchange on whatever terms she'd decided to keep score by. "Third seed. Try to look surprised when they read it out."
-
-She left without waiting for a reply, which suited Lirien fine, since she hadn't intended to give one. She stood a moment longer in the emptying courtyard, running the exchange back the way she ran everything, checking it for anything she'd have preferred to leave unsaid, and found, uncomfortably, that the sentence she kept returning to wasn't anything Mireth had said at all.
-
-*You've been watching that yard more than your own drills lately.*
-
-It was, she thought, an inconvenient thing to have confirmed by the one person at Greyveil least inclined to let a fact like that go unmentioned. She filed it, the way she filed most things that didn't yet have a use, and went to see the paper for herself, the way everyone would, because that was the ordinary thing to do and she had no interest in being seen doing anything else.
+### Saga 1, Arc 4
 
 ---
 
-The corridor outside the administrative wing was already a current by the time she reached it — first years mostly, moving in the specific compressed excitement of people who had been waiting for something and finally had permission to have opinions about it out loud. Lirien moved through it at her usual pace, which had never once been mistaken for haste, and found the board exactly where it always stood, framed now in fresher wood, thirty-two names sealed under glass where excitement couldn't reach in and change anything.
+— Aldric Vane —
 
-She found her own name first, out of habit — third seed, a fact she registered and set down again without particular feeling, since her own seeding had never been in question — and then, immediately after, his.
+Tavish Ardell raised a wall of water out of nothing, and four thousand people said *oh*.
 
-Fourth. Exactly where she'd said it would sit, if anyone had asked, which they hadn't, because she hadn't told anyone she'd made the prediction in the first place.
+It rose in front of him in the space of a breath: a curved sheet of the arena's own damp morning air, drawn together and made solid, rippling faintly at its edges and then going glassy-still. Aldric had seen water in a thousand shapes. He had never seen it stand up and wait.
 
-She watched, from the edge of the crowd, at the specific unhurried distance she kept from crowds generally, as the current around the board rearranged itself into its component reactions. Rynn's noise — loud, delighted, entirely unsurprised at his own middling placement, because Rynn's relationship with his own mediocrity had always been more comfortable than most people's relationship with their competence. Solen, arriving a half-step behind him, already converting the bracket into information rather than emotion, the way Solen converted everything. Crest's cluster, tighter than usual, studying a seeding near the top of the sheet with the specific stillness of people recalculating something they'd assumed was settled.
+"Tideguard," said Solen, beside him on the commoner benches, in the voice of a man reading a label off a bottle. "Water ward. Takes the strike *into* itself instead of stopping it. Banks the force. Then gives it back, all at once, whenever he likes."
 
-And Aldric, standing in front of his own name with an expression she had learned, over the course of a great many silent observations he did not know she'd made, to read as *doing arithmetic he does not want anyone to watch him do.* She watched him do it now. She was, if she allowed herself the honesty, rather good at watching him do it, had gotten good at it over a longer stretch of the term than she would have volunteered if anyone had thought to ask.
+"How much can it hold?"
 
-This was, she told herself, purely analytical. He was the most interesting technical problem the yard had produced all year — a control failure with no clean cause, an output that refused to plateau where every measurable factor said it should, a boy whose ceiling nobody, including him, had located yet. Watching him was simply due diligence. A competent analyst kept eyes on an unsolved problem until it solved itself or she solved it for them.
+"I don't have a number. I've counted his casts since the bracket went up, not his ceiling." Solen's hands were folded on his knee, and for once he wasn't folding anything. "I'd guess six bolts. Maybe a seventh. Past that a ward like this doesn't hold, it breaks. Everything it's banked, all at once, in every direction."
 
-She held that thought for exactly as long as it took to notice she was still holding it, three days after she'd first told herself the same sentence, in the same tone, about the same boy, over a stone floor with nobody watching her use it.
+Down on the sand, Lirien stood at the far end of the ring with her hands at her sides, perfectly still, looking at the wall the way she'd once looked at Aldric's shell: as if it might eventually confess.
 
-It wasn't entirely true. She had known that, somewhere underneath the parts of herself she kept in better order than this, for longer than she was prepared to have known it. A purely analytical interest did not require her to have already worked out, unprompted, where his name would land on a bracket before the bracket existed. It did not require the specific, private satisfaction she'd felt seeing the number four sit exactly where she'd placed it three days early — not the satisfaction of a hypothesis confirmed, though she'd dressed it in that shape to herself at the time, but something closer to a want getting what it wanted and not particularly caring what shape she'd disguised the want in to get there.
+The hour was past noon. Aldric had been wrapped in a blanket for most of it, because an unheated stone bench is a poor place to be recovering from a bolt in the stomach, and because Rynn had insisted. Rynn had since left to be ill in private before facing Torval. Aldric's ribs hurt when he breathed, and he found that he didn't mind. It was the good kind of hurt. It told him where the edges of himself were.
 
-She did not enjoy that discovery. She found, examining it further — because she examined everything further, that was simply what she did, whether or not the examination produced a comfortable answer — that she did not entirely know what to do with a want that had apparently been operating for weeks without her supervision.
+He'd given his own bout little thought since morning. He'd given Lirien's a great deal.
 
-Near the board, Aldric said something to Solen she didn't catch, and Solen answered with the particular flatness that meant he'd noticed something and decided, for now, not to press it — a habit she recognized because she practiced a version of it herself, daily, with rather more at stake than Solen ever seemed to think was riding on his own silences.
+---
 
-She did not go closer. There was no reason to, not one she could defend to herself in the same clean, precise terms she defended everything else in, and she had built her entire method on never doing a thing she couldn't defend to herself in clean, precise terms.
+She opened with three bolts.
 
-That, she thought, turning at last to walk back the way she'd come, at the same unhurried pace she'd arrived with, was very likely the actual problem. Not the boy. Not his ceiling, or his leaking control, or the eleven seconds she still couldn't fully account for and refused to call settled fact until she could. The problem was that she had picked his name off a board that didn't exist yet, three days before anyone else could have, and had done it so quietly and so completely that she hadn't noticed she was doing it until it was already finished.
+They went across the ring in the flat, patient rhythm he'd learned to know in the dark, twelve seconds apart, and each of them struck Ardell's ward dead centre, in the same spot, with a small bright crack like a plank snapping. A thumbprint in the chalk. A thumbprint. A thumbprint.
 
-A piece of paper under glass had told the rest of the year something they hadn't known this morning.
+The water took them in.
 
-It had only told her something she'd already known, and simply hadn't been willing, until just now, to look at directly.
+It didn't splash. It swallowed. And where the bolts had gone, a faint cloudiness began to stir inside the ward, like silt rising in a clear pool.
 
-That bothered her considerably more than the bracket did.
+"One," said Solen, very low. "Two. Three."
+
+Lirien stopped.
+
+That was the first thing Aldric noticed. She stopped *at once*, at three, before Ardell had made any sign of anything. She'd seen the cloud, and she'd read it, and she knew what it was: a ledger.
+
+*Every bolt you spend against him is a bolt he's holding for later.*
+
+She lowered her hand. For a moment the whole arena waited, and Ardell, behind his wall, did something that Aldric would think about for a long time afterwards. He bowed his head very slightly. Not to the crowd. To her. The small, formal bow of a man acknowledging a good first move.
+
+Then Lirien knelt and put her palm flat on the sand.
+
+---
+
+The Frost Lattice came up from under her hand like breath on a window.
+
+White threads, fine as hair, ran out across the ring. They branched. The branches crossed. Where they crossed, they bound. A woven floor of ice spread outward in a widening circle, every strand exactly as thick as she told it to be, silver-grey in the noon light, and the temperature dropped so fast that the front rows of the stands drew their cloaks tighter.
+
+It was the most beautiful thing Aldric had ever seen a person do.
+
+He had never stood in it. She'd said she needed someone who could, at full, and he'd spent three weeks imagining the ice and finding his imagination insufficient. Now she was giving it everything, across the whole ring, edge to edge, and on the far side of the sand a boy in House colours was standing perfectly still while the ice raced toward his boots.
+
+*Three seconds,* Aldric thought. *That's all it takes. Three seconds and his feet stop belonging to him.*
+
+The lattice reached the rim of the ring. It slid up the stone, branched, and stopped.
+
+And Aldric saw it.
+
+---
+
+It was nothing. It was the width of a hand.
+
+On the left side of the ring, near the chalk, one strand of ice was a hair too thick. A hair too bright. And two strands further out, where it should have crossed to bind, it didn't cross. It ran alongside, a finger's breadth away, and fell short, and left a gap where a hand could have been pushed through.
+
+A cast made in a hurry never spreads evenly. Doven said it of every spell on the curriculum, with a face like a man mourning a pet. A hurried cast.
+
+He looked at Lirien.
+
+She was still kneeling. Her palm was still on the sand. Her face was as calm as it had ever been, a smooth white mask with grey eyes and nothing behind them. But in the instant before the lattice had spread, in the half-second of the cast — Aldric had seen it, as he'd seen the stone move and the shell go and a half-step off-centre in a Greyback's walk — her eyes had flicked.
+
+Not to Ardell.
+
+Upward and to her left.
+
+To the third box along the noble tier.
+
+Aldric followed the look.
+
+The box was hung with grey and white. A chair stood at the front of it, high-backed, upholstered, with a cushion on the seat and a cup of something warm on the little table beside it. Servants stood behind it in neat livery, waiting.
+
+The chair was empty.
+
+---
+
+Aldric didn't know how long he sat there with his ribs hurting and his blanket slipping off one shoulder.
+
+*I never look like I'm doing anything,* she'd told him once. *That's the whole skill.*
+
+*Your attention goes wherever you stopped pointing it.* He'd heard that in the yard. He'd thought she was describing his flaw.
+
+She'd been describing hers.
+
+The lattice had been perfect. Every thread of it, every crossing, every bind. Right up to the instant, one blink before the cast landed, when Lirien had looked at a chair that wasn't occupied. The stillest person in the building, the one with no cracks in her at all, had spent a fraction of a second wondering whether anyone was there to see.
+
+And a hair's width of ice had gone wrong.
+
+*Tavish Ardell is standing in the gap,* said a very small voice in Aldric's head, and then, a second later, he saw it was true.
+
+---
+
+Ardell hadn't moved. That was what had fooled the crowd. He stood in the exact spot he'd taken, the ward in front of him, patient as a post, and all around him the ice had closed in and bound the sand to a lacework of silver. But on the left side of his boots, where the gap ran, the sand was bare. Just a corridor, three hands wide. Just enough for a boy to stand in who had never been taught to run away.
+
+Lirien rose.
+
+She didn't hurry. She never did. She looked at her own lattice with an expression that would have been invisible to anyone who hadn't spent three weeks learning what it looked like on her. Then she raised one hand and fired.
+
+A bolt. Dead centre, same spot.
+
+*Four,* said Solen, very quietly.
+
+She fired again. Five.
+
+The cloud inside the ward had stopped being silt. It was a storm now, a grey-white churn of held force, pressing at the glass from the inside, and the whole curved sheet of it had begun to hum. Aldric could feel the hum in his teeth from forty strides away.
+
+*One more,* he thought. *If he's got six, one more and it's at the ceiling, and a ward at its ceiling—*
+
+*It breaks,* Solen had said. *Everything it's banked, all at once, in every direction.*
+
+It was a good plan. It was the right plan. Lirien must have been counting since before the bracket went up.
+
+She raised her hand for the sixth.
+
+And Tavish Ardell, who had waited all afternoon for exactly that, raised his own.
+
+---
+
+The ward didn't shatter.
+
+It *opened.*
+
+Like a door, like a hand, like a mouth: the whole curved sheet of it swung forward and out, and the held storm inside it went where Ardell told it. A wave. A single directed wave of water and force, as wide as a cart and as fast as a thrown spear, rolling across the sand at exactly the height of Lirien's chest.
+
+She had a shell up before it arrived. She had always been quick. Aldric saw it rise round her, glassy, seamless, without a flaw in it —
+
+The wave struck.
+
+It didn't break the shell all at once. It cracked it, with a sound like a frozen pond giving way, a long bright line from one side to the other. And then the shell went, and the water took her at the ribs, and she was lifted off her feet.
+
+Her own lattice was under her.
+
+*Oh,* Aldric thought, *no.*
+
+She landed on the ice she had made. It had been cast to bind the footing of a person standing on it. To a person sliding, it was glass. She slid. Straight, fast, across the whole width of the ring, a white blur on a silver floor with the water behind her like a hand at her back, and her heels dug for the chalk and found only ice.
+
+She went out over the rim of the ring in a spray of frost and landed on the stone beyond it.
+
+The judge's staff came down.
+
+For a moment nothing at all moved.
+
+---
+
+Then the arena found its voice, and it wasn't a cheer. It was something lower, more confused, the sound of four thousand people who'd come to watch a good match and had seen a girl defeated by her own best work.
+
+Ardell lowered his hand. He stood very straight, his ward gone back to air, and looked across the sand at the place where Lirien had landed.
+
+He didn't smile. Aldric watched him not smile. He came across the ring, stepping carefully along the bare corridor of sand that was the only place he could have stood, and stopped at the rim.
+
+"That was the cleanest lattice I have ever stood beside," he said, in a voice that carried because the arena had gone so quiet. "I'm sorry I couldn't stand in it."
+
+Lirien was already on her feet. Her sleeve was dark with water and the front of her coat was rimed in frost. She did not look at him.
+
+"Out of the ring," said the judge, rather faintly. "The match to Ardell."
+
+Lirien turned and walked out under the arch at the end of the ring, unhurried, with her back perfectly straight. She did not once look at the third box along the noble tier.
+
+Ardell watched her go. Then he looked, briefly, up toward the high boxes opposite. Aldric followed the look.
+
+Varen was standing in his House's box with his arms folded. He wasn't smiling either. He looked, for the first time since Aldric had known him, like a boy who had been told something he would rather not have heard.
+
+---
+
+Aldric found her in the tunnel, because he'd gone looking.
+
+He told himself it was an accident. The tunnel under the arena stands was long and low and damp, lit by lamps in wall niches, and it smelled of wet stone and old straw. At the far end, where the dark opened into the athletes' yard, she was standing alone with her back to him, one hand flat against the wall.
+
+Frost was creeping outward from under her palm. Thin. White. Branching.
+
+"Say it," said Lirien.
+
+She hadn't turned round. She couldn't have heard him; he'd moved quietly. But she'd always known where he was.
+
+"Say what?"
+
+"That I looked."
+
+Aldric stopped three paces away. "I'm not going to say anything."
+
+"You saw."
+
+"I saw."
+
+"Then say it. It's what I'd do." Her voice was perfectly flat. "*You looked at the box. You looked for a person, and she wasn't there, and your lattice had a gap in it the width of a hand.* Say it."
+
+He thought about what Solen would have said. What Rynn would have said, with a bun in each hand. What a better person than he was might have found to say to a girl with ice on her sleeve and her palm against a wall.
+
+*I wasn't offering comfort,* she'd told him, once, by a yard gate. *I was offering an accurate assessment. You asked for the second, not the first.*
+
+"Your lattice was perfect," Aldric said.
+
+She didn't move.
+
+"Every thread of it. Right up to one strand on the left side. If you hadn't looked, he'd have been on the floor in three seconds. He said so himself."
+
+"He was being polite."
+
+"He was telling the truth. It's worse." He took a breath, and it hurt his ribs, and he welcomed it. "I'm not going to tell you it doesn't matter. I don't know what it was for. But you lost by one gap, Lirien, and it wasn't his, and it wasn't the ward's. It was a chair." He paused. "I know what that costs, because it's mine too. The thing that goes wherever you've stopped pointing it."
+
+For a long time, Lirien didn't say anything at all.
+
+Under her palm, the frost had stopped growing.
+
+"She wrote that she would be in the box," she said at last, in a voice so quiet he almost didn't catch it. "And that I wasn't to look for her." She stopped. "So I didn't. For three weeks I told myself I wouldn't. And then I knelt down and put my hand on the sand, and I looked."
+
+*Win,* her mother had written. He hadn't read it. He didn't have to.
+
+"She didn't come," said Aldric.
+
+"She couldn't be seen to." Lirien took her hand off the wall. A print of her palm remained in the frost, five fingers and a heel, perfect, already beginning to weep. "There are people on the Council she can't afford to be seen frightened in front of. So she sent a chair."
+
+She turned.
+
+Her eyes were grey and perfectly clear and dry. Her hands were folded in front of her. She looked exactly as she had always looked, and Aldric understood that this was the thing she'd learned to do instead of falling over.
+
+"The trade," she said. "It still stands. When this is done, you stand in the lattice at full. All of it. And you keep your feet."
+
+"I'll keep my feet."
+
+"You say that like you're sure."
+
+"I've had a good teacher."
+
+Something moved in her face then, very far down, like a fish under ice. Then it was gone.
+
+"You have," said Lirien. "Go and watch Rynn. He'll want someone there who's not shouting."
+
+She walked past him, up the tunnel, toward the daylight, at the same unhurried pace she used for everything, and left him standing alone with a handprint melting slowly down the wall.
+
+Outside, the noise of the arena rose again, swelling into the first roar of the next match. The sound of a very large boy being told, in front of four thousand people, that the loud one from Doven's class was about to be dismantled.
+
+Aldric stayed where he was a moment longer.
+
+An empty chair, with a cushion on it, and a cup of something warm going cold.
+
+It was, he thought, the loneliest thing he had ever seen.
+
+---
+
+*End of Chapter 36*

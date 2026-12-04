@@ -1,84 +1,198 @@
 ---
 chapter: 49
-arc: 7
+arc: 5
 saga: 1
-pov: [Drel Voss]
+pov: [Aldric Vane]
 status: approved
-characters: [Drel Voss]
+characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2083
+word_count: 2048
 ---
 
-# Chapter 49: Drel Voss Before
+# Chapter 49: Post from Home
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
-— Drel Voss —
+— Aldric Vane —
 
-The goat was the first thing to notice the riders, which meant Drel noticed them roughly four seconds later, which was still — by the standards of the last six weeks — a personal best.
+Wyla Ottery was shouting at a gate guard, and the gate guard was losing.
 
-He was elbow-deep in a lambing pen that wasn't his, on a farm whose owner believed his name was Corran, holding a breech kid the wrong way round and not caring, because the ewe was frightened and Drel's hands had that effect on frightened things whether he asked them to or not. The kid stopped struggling the moment he touched it. It always did. That was the whole trouble with him, distilled into one small, wet, ungrateful animal: things stopped struggling around Drel Voss whether they should or not.
+Aldric heard it from two hundred yards off, across a field of stubble, over the clatter of wagons and the lowing of oxen and the general noise of a hundred carters settling in for a night outside the walls of the capital. A deep, carrying, entirely unhurried voice, saying: "—and I carried a *pole* at a Greyback, young man, with these *hands,* in front of my *neighbours,* and I'll not be told by a boy who's never been further than his own breakfast that a woman of my years may not walk forty yards in a straight line to see a child I have *known since he was a babe in arms*—"
 
-The goat, tethered by the fence line, had gone rigid three fields off, ears forward, and Drel had learned six weeks ago to trust a goat over his own ears every single time.
+She stopped. She had seen him.
 
-He finished the birth. That part, at least, was still entirely his — hands, breath, the particular patience it took to turn a stuck kid without breaking its neck or the ewe's. Nobody had ever needed to make him good at this. He'd been good at it since before he had a word for what he was, back when it was just a boy in a village who could calm a kicking mule with a look, and the village had called it luck, and later a gift, and later still — once the wrong people noticed — an asset.
+"*There* he is," she said, in an altogether different voice. "The Vane boy. Look at him. He's gone thin."
 
-He wiped his hands on straw, told the boy who owned the farm that the ewe would live and the kid would too, collected the two coins he was owed and didn't especially want, and walked, without hurrying, toward the tree line the goat had already told him about.
+---
 
-Not hurrying was its own kind of discipline. Six weeks ago he'd have run. He didn't run anymore, and it had taken him most of those six weeks to understand why, which was the part he genuinely couldn't tell anyone, not because he was being close-mouthed about it, but because he didn't have the words either.
+It had taken most of a morning to get there.
 
-He walked into the trees and kept walking until the farm was gone behind him, and only then let his knees remember they were allowed to shake.
+The note had come by courier two days before, in a hand like a row of fence posts: *Wyla Ottery, trader, arrives south gate Tuesday midday on the Ashford road with parcels. Would see the boy.* No more. It hadn't needed more. Aldric had read it three times at the common room table with his heart doing something odd and uneven, and then had taken it, still folded, to the administrative wing, where a leave slip for personal correspondence was normally a matter of forms and a modest fee and a half-day's wait.
 
-*They're close,* he thought, and felt the thought arrive with its usual companion — a second, colder awareness sliding in half a step behind the first, checking it, weighing it, deciding what to do with it before Drel himself got a vote. He had stopped trying to name that second awareness months ago. Naming it made it sound like a person, and he did not want to spend what might be his last free hour being polite to the thing that had been wearing his hands like a glove.
+Solm had signed it in under a minute.
 
-He kept walking. East, toward denser country, away from the farm and the boy and the goat that had, in its blunt animal way, just saved his life for one more afternoon.
+He'd looked up from his desk with his pen already moving. *Of course. Take the Vane boy's friends if you like. A day out will do the pair of them good.* He hadn't asked what the note said. He'd added a flourish to the seal that Aldric had never seen on a student's pass, and handed it back, and returned to his papers with the warm, careful face of a man carrying something full to the brim.
 
-The trouble with running for six weeks on an ability like his was that the ability didn't stop working just because he needed it to be quiet. He had learned, from a bitter distance, exactly which of the local farms had a sick mule, a colicking horse, a ewe in trouble — learned it the way he learned everything now, as a low, constant hum at the edge of every field he crossed, animals turning their heads to watch him pass whether he wanted them to or not. Trying not to be noticed, with a gift built entirely out of being noticed by every living thing within half a mile, was a joke so thorough he'd stopped finding it funny sometime around week three. Somewhere around week five he'd started finding it funny again, in the specific, brittle way a man finds anything funny once he's run out of other things to feel about it.
+"He doesn't sign things in a minute," Solen had said afterwards, on the stair, in the voice of a man who had timed it.
 
-He crested a low rise and saw the smoke before he saw the village — not fire-smoke, just the ordinary grey thread of a dozen hearths going about a dozen ordinary evenings, and something in his chest did the thing it always did at a sight like that, which was want, with an intensity that had nothing to do with hunger or shelter, to walk down into it and tell someone.
+"He signed it in a minute."
 
-*Don't.*
+"He once spent twenty minutes on a student's request for a second candle." Solen had folded the slip along its crease and handed it back. "It's very kind of him. I find it very strange."
 
-He didn't know if the word came from him or from the other thing, and that not-knowing was, more than the running, more than the six weeks, more than anything else that had happened to him since Ashford, the actual wound. He used to be able to tell. In the beginning — and he made himself think the word *beginning* precisely, because pretending it had always been this way was its own kind of surrender — there had been a clean line between what Drel Voss wanted and what Drel Voss did, the same line every honest man walks around inside every day without noticing it's there. Somewhere in the months after that, the line had stopped being reliable. He would reach for a thought and find it already half-formed by someone else's hand. He would open his mouth to say a true thing and find the true thing rerouted, on its way out, into something smaller and safer and utterly beside the point.
+So here they were, the three of them, at the edge of the carters' camp outside the south gate of Valdris Prime, at noon on a hot and heavy Tuesday, with a woman in a leather apron bearing down on them like a ship.
 
-He stood at the top of the rise, looking down at the smoke, and thought — deliberately, testing it the way a man tests a loose tooth with his tongue — *I should walk down there and tell them a search party is three fields behind me, so they lock their doors and keep their children in tonight, because whatever comes to collect me may not be gentle about how it does it.*
+---
 
-It was a good thought. It was, he was fairly sure, entirely his own — decent, practical, the kind of thing the man he used to be would simply have done without weighing it first.
+The camp lay in a great shallow bowl of stubble between the city wall and the Ashford road, a half-mile outside the south gate. It was the oldest custom in the capital. The gates were shut at dusk, and anyone arriving late slept where they stood. Wagons stood in untidy rings. Oxen grazed on the stubble. Children ran between the wheels with sticks, and somebody was frying onions over a fire of dried dung with the profound contentment of a person who has done this ten thousand times.
 
-His feet did not move toward the village. His mouth did not open. Something in his chest closed instead, smooth and total and entirely without malice, the way a door closes when a draft finds it rather than when a hand pushes it, and the good, decent, practical thought simply stopped being a thing he was doing anything about.
+Aldric had looked back at the gate as they came out. A pale grey arch, a tower on top, and, set into the tower's crown, a crystal the size of a man's head that threw back the sun. It was the first he'd ever seen up close. It didn't look like much. It looked like cut glass.
 
-He stood there a while longer, not moving, testing the door the way he tested it most days now, out of something between curiosity and grief. It held. It always held. He had never once, in six weeks, gotten a warning past it to anyone who might have used it — not the boy with the ewe, not the innkeeper who'd fed him on credit outside Corvane, not, worst of all and longest ago, anyone in a village called Ashford that he had never set foot in and had ruined all the same, from a comfortable distance, with a creature that had never once, in its miserable animal life, wanted to hurt anyone until something reached into it and made it want to.
+*An Ethereal Crystal,* Doven had said. *Feral things won't come within its reach. Anything that walks on four legs and means harm turns round at the edge, as if it had remembered an appointment.*
 
-He had not chosen that either. He wanted, badly, for that to matter to somebody besides himself.
+The edge was marked. A ring of white stones, each the size of a loaf, set into the road in a curve a bowshot from the gate, and stretching away across the stubble in a faint chalk-white arc till it vanished among the wagons. Inside it, the city. Outside it, the camp, the oxen, the carters and their children, the road to the south.
 
-Gallows humor, he'd found, was the only kind that survived the trip. *A monster tamer,* he thought, starting back down the far side of the rise, angling away from the smoke, *who cannot warn a single living soul about anything, including the monster currently wearing him.* He had told that joke to precisely no one, for the excellent reason that there was no one left to tell it to, and it was, he privately thought, wasted on an audience of one goat and a lambing pen, but a man kept the muscle exercised regardless, in case anyone was ever again in a position to laugh at it with him.
+*That's where it stops,* Aldric thought. He didn't know why the thought came, or why it should have the weight it did.
 
-Night found him in a dry culvert half a mile on, chewing the last of the bread he'd been given instead of proper payment, listening to the particular quiet that meant the countryside around him had noticed something and gone still about it. He did not need the goat this time. He could feel it the way he felt everything now — a spreading awareness of two dozen small, wary creatures further out doing exactly what the goat had done that afternoon, ears up, backs to the wind, watching something approach that they didn't have a name for either.
+Then Wyla reached them, and the thought was gone.
 
-He thought, with the flat clarity of a man who has done the arithmetic too many times to flinch from the answer, *tonight, then.*
+---
 
-He did not run.
+She was a broad woman, with forearms like a smith's and a face that had decided long ago to stop wasting expression, and she took hold of him by both shoulders, and looked at him for a considerable time.
 
-He had asked himself why, more than once, in the six weeks it had taken him to arrive at this culvert with soldiers somewhere in the dark beyond it, and the honest answer — the one that belonged entirely to him, untouched by any other hand — was that running had stopped being about escape somewhere around week four and had started being, quietly, unbearably, about how many more villages he would pass through before whatever was inside him decided to use him again. Every day he stayed free was a day closer to some farmer's ewe, some child's pony, some stranger's dog turning traitor in his hands the way the Greyback had, because whoever held the leash had shown, once, exactly what they were willing to spend him on, and Drel Voss did not believe for one instant that it had been a single, isolated expense.
+"Thin," she said. "And pale. And you've a bruise on your jaw that's three weeks old if it's a day." She turned her head. "You, boy. The loud one. What's that?"
 
-He set the bread down. He did not hide, particularly. He sat in the culvert with his back against the cool stone and let his hands go still, for the first time in six weeks, entirely on their own instruction rather than anyone else's.
+"A *wound,*" said Rynn, with enormous pride, lifting his sling an inch, "of the highest standard."
 
-The soldiers found him within the hour — quiet, professional, more of them than the occasion strictly required, which told him something about how the kingdom had come to weigh the danger of one tired man who talked to animals. He did not resist. He did not call anything to his defense, though he could feel, distantly, half a dozen creatures in the surrounding dark straining toward the sound of trouble, ready without being asked, and it took every remaining scrap of will he owned to hold that door shut himself, on purpose, the one time in six weeks he actually wanted it closed.
+"I can see it's a wound. I asked what it was *from.*"
 
-A young officer said something to him that he didn't fully hear, about rights and procedure and a name he no longer used. He looked past her, at the treeline, at the ordinary dark that held two dozen animals he had just spent the last effort of his freedom keeping out of a fight that wasn't theirs, and felt something move through his chest that was not the smooth, total closing-off he'd grown used to, but something else — older, plainer, entirely his own.
+"A man who didn't mean to," said Rynn. "And a stray bolt. And a bad decision."
 
-Relief did not feel the way he'd expected, when it finally arrived. It felt like the first honest thing he'd been allowed to feel in six weeks, sitting quietly beside the much larger, much colder feeling of knowing exactly how little of what came next would be his to choose either.
+"Whose?"
 
-They put him in irons that did nothing at all to the part of him that actually mattered, because the part of him that actually mattered had never once, in six weeks, needed his hands free to be dangerous, and somewhere behind his sternum, patient and total and entirely without a name he could give anyone, the thing that had been wearing him went very quiet, as if it, too, understood that its work here was finished for now.
+"A friend of mine's," said Rynn. "Not *his.* I'm not telling you which."
 
-He did not know who it was. He never had. That was the part he would carry into whatever came next more heavily than the irons — not fear of what they'd do to him, and not even the weight of Ashford, though that would never entirely leave him either, but the specific, grinding indignity of having been used by something he couldn't even properly hate, because hating a thing requires knowing its shape, and this had only ever shown him its hand.
+Wyla looked at Aldric for a moment longer. Something in her broad, tired face did something quite complicated. Then she let go of his shoulders and stepped back, and slapped him once, quite hard, on the arm.
 
-He looked up at the officer, at the torches, at the ordinary tired soldiers doing an ordinary tired job, and said the only true thing he had left that hadn't been touched by anyone else's hand.
+"Well," she said. "You're alive. Your mother will want to hear it from me, so I'll say it twice."
 
-"I'm glad it's over."
+---
 
-She misheard it as confession. He let her.
+She had brought a cart-load of parcels, as it turned out. Wyla was not a woman to travel empty. There was a crate of dried goods for a merchant in the Common Ring, and two sacks of Presswick's cuttings for the guild hall's herbalist, and a basket of something under a cloth that she said was *not for the likes of you, it's for the cart-boy,* which meant it was for Aldric.
+
+"Your mother's," she said, and put a small bundle into his hands. It was wrapped in oiled cloth and tied with the kind of knot you couldn't undo without a knife. "A letter. A pot of the root oil, for that shoulder, which she says you'll have injured and not told her. And another pot, for the man with the mother's knees."
+
+"Doven."
+
+"If that's his name. She says you wrote about him. She says a man who thanks an Ashford oil deserves a better pot." She sniffed. "She's right."
+
+He found, to his surprise, that he couldn't speak. He stood with the bundle in both hands, and the parcel smelled, very faintly, of a small room with herbs on the ceiling beams, and he could see the knot.
+
+"There's a message from your father," said Wyla.
+
+"Josse?"
+
+"He doesn't send messages. He sends facts." She cleared her throat. "He says: *keep them dry.*"
+
+Rynn made a small sound and clapped his good hand over his mouth.
+
+"The boots," said Aldric.
+
+"I assumed so. I didn't ask." She folded her arms. "His ribs are mended, if you want to know. He tells everyone he got them from a bear. He's told Tam Orvish it was an *enormous* bear."
+
+"He hit a Greyback in the face with an axe."
+
+"With the flat. I know. I was there." Something like a smile moved across her face and was stamped on. "He'll never be the same. The whole village stands him a drink."
+
+---
+
+They sat on the tail of her cart while the carters' noon fires burned down, and Aldric read his mother's letter.
+
+It was very short. It was in the small, upright, economical hand she used for the labels on her jars.
+
+*Aldric. We are well. Josse's ribs have healed, whatever he says. Wyla will tell you that there is talk of a ward crystal again. There is always talk. I have said I will believe it when I see it. Eat when you stop. Not after. You know what I mean. I am proud of you in a way I am not able to put on paper, so I won't try. M.*
+
+He read it twice. He folded it carefully along its creases and put it in the pocket over his heart.
+
+*Eat when you stop. Not after.*
+
+He ate the bread from the basket. It was round, not flat.
+
+---
+
+It was Solen who noticed.
+
+He'd been very quiet through the last quarter of an hour, sitting on an upturned crate, with the folded page in his lap and nothing written on it. He had a way of going still that Aldric had learned to read, like a dog at a window who has heard a step that nobody else has.
+
+"The oxen," said Solen.
+
+"What about them?"
+
+"They've stopped grazing."
+
+Aldric looked.
+
+They had. All of them. Across the whole wide bowl of stubble, in a hundred small knots of wagons, the animals had lifted their heads. The great patient oxen had stopped chewing. The mules, which had been stamping and flicking their ears at flies, stood absolutely still. A pair of carters' dogs, which had been quarrelling over a bone, had left it where it lay, and sat down side by side, noses forward, quivering.
+
+They weren't looking at the camp.
+
+They were looking, every one of them, in the same direction.
+
+North-east. Toward a long low ridge of scrub and old hedgerow beyond the last wagons, a quarter-mile off, a ragged green line against the sky.
+
+"Perhaps there's a pie," said Rynn, uncertainly.
+
+Nobody laughed.
+
+"I've driven that road thirty years," said Wyla, very slowly. She had stood up. "I've never seen mules do that."
+
+"Do what?"
+
+"Stand like they're at *church.*"
+
+The birds had gone. Aldric noticed it now. The sparrows, which had been squabbling in the stubble when he arrived, were not there. The air had the thick, brassy, held quality of a room just before someone speaks.
+
+And in his chest, very faintly, something stirred.
+
+It wasn't the lid. He knew the lid. He knew its habits as he knew his own hands. This was something else, further off and quite outside him, a faint thin tug, like a thread tied to a rib and drawn, very gently, from far away.
+
+*Pulled,* thought Aldric.
+
+He didn't say it aloud.
+
+---
+
+"Boy," said somebody, a long way off, high and thin and carrying.
+
+It was a carters' child, a small boy in a patched smock, standing on the shaft of a wagon at the edge of the camp with one hand shading his eyes. He wasn't frightened. He was only interested. He pointed with his whole arm.
+
+"There's a *dog,*" he called, to nobody, to the camp, to the oxen. "A big one. Walking."
+
+The whole camp turned.
+
+It came out of the scrub at the ridge's foot, quite slowly, at an even, unhurried walk, across the broken ground between the hedgerow and the road. A low, broad shape, grey-black, with all its weight in its chest and shoulders and a back like a ploughed field. It didn't run. It didn't look about. It didn't look at the oxen or the mules or the hundred carters standing like statues among their wagons.
+
+It looked at nothing at all. It walked as though the world were a corridor it had been told to cross.
+
+Aldric knew that walk.
+
+He had seen it once before, on a summer morning in a village market, going past chickens.
+
+Aldric looked back, once. The ward stones lay a long way behind them now, a pale arc across the stubble between the camp and the gate, and the crystal winked on its tower, a half-mile off, quite useless. It reached exactly as far as the white line, and not one yard further. The camp was on the wrong side of it. They all were. Nothing between the Greyback and a hundred carters' children but open ground, and three boys, and a woman with a cart pole.
+
+"It doesn't even look at the line," said Solen, very softly. "It doesn't need to."
+
+"It's on this side."
+
+"I know."
+
+The boy on the wagon shaft had stopped pointing. He stood quite still, with his arm still half-raised, and the first thin sound of fear went round the camp like a wind.
+
+The Greyback walked on across the stubble toward the carters' children.
+
+---
+
+*End of Chapter 49*

@@ -1,6 +1,6 @@
 ---
 chapter: 31
-arc: 5
+arc: 3
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,136 +8,213 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2293
+word_count: 2015
 ---
 
-# Chapter 31: Varen
+# Chapter 31: The Notice Board
 
-### Saga 1, Arc 5
+### Saga 1, Arc 3
 
 ---
+
 — Aldric Vane —
 
-"You're doing the face," Rynn said, not looking up from the bread he was systematically dismantling. "The one where you're thinking about the window."
+"The Crown's notices," said the librarian, "are bound by season, shelved by year, and not to be eaten near."
 
-"I don't think about the window."
+She was looking at Rynn when she said the last part. Rynn, who had a heel of bread halfway to his mouth, lowered it slowly with the face of a man who has been personally misjudged and is choosing to rise above it. He put the bread in his pocket. He took it out again, looked at the librarian, and put it back, and sat down at the reading table with his hands folded like a boy at a funeral.
 
-"You think about the window constantly. You've got a whole private relationship with that window. I'm frankly a little jealous of the window."
+Solen watched this with the faint interest he kept for natural phenomena.
 
-It had been eighteen days since the courtyard, since Solen had timed a stranger's attention down to the minute and told him, flatly, that seven of those eleven minutes had been spent on Aldric specifically. Eighteen days, and the window itself had gone dark most nights since, unremarkable, ordinary, exactly the kind of window that belonged to exactly the kind of second-year Aldric had no business thinking about at all. He'd told himself, several times, that he'd stopped.
+"Don't say it," said Rynn.
 
-He had not stopped.
+"I wasn't going to."
 
-"I'm working on it," Solen said, from across the table, without being asked, which was how Aldric had learned Solen answered most of the questions people were too careful to voice aloud. "The name. I told you I'd have one by the week's end. That was optimistic. Second-years don't advertise themselves to first-years who haven't earned the introduction, and asking directly would tell him I'd noticed him noticing you, which is a conversation I'd rather not start on his terms."
+"You were *thinking* it. I can hear you think. It's like a tiny abacus."
 
-"How close are you?"
+"How far back?" Aldric asked.
 
-"Closer than I was. Further than I'd like." Solen folded a corner of his page, considered it, unfolded it again. "I know his year, his general standing — the sort of second-year other second-years defer to without quite being able to say why — and I know he isn't part of Halvon's circle, or any circle that overlaps with it. That's the part that's been slowing me down. I'd assumed, when I started asking, that whoever this was would trace back to Crest eventually. A friend of a friend. An older cousin doing reconnaissance on his behalf."
+"Back to before any of you were born." She pointed down a long aisle with her pen. "Far wall. Grey bindings. If you tear one, I'll know, and I'll find you, and you will regret the shape of your life." She went back to her ledger. "Enjoy. Quietly."
 
-"And it doesn't."
+The far wall was grey bindings from floor to ceiling, with a rolling ladder that squealed like a pig whenever anyone so much as looked at it. Each volume was as thick as a forearm, stamped on the spine with a year and a season. Every notice the Crown had posted on the public boards of Valdris Prime — tax rates, bridge closures, pardons, wanted men, a lost prize hound with a reward that seemed excessive — copied by some patient clerk and sewn into books for the academy to keep.
 
-"It doesn't. Not anywhere I've found, and I've looked in the places that sort of thing usually hides." Solen's flat register didn't change, but something in the pause before he continued told Aldric the absence of an answer bothered him more than an answer would have. "I don't like that. A watcher connected to Crest, I could file under *known problem, manageable shape*. This is someone operating entirely on his own account, for his own reasons, with no thread back to anything I already understand. That's a worse kind of not-knowing."
+Somewhere in there was a beast.
 
-"You're saying it would be better if it were Crest."
+"Right," said Rynn, looking up at the wall with the expression of a man about to climb a mountain in slippers. "Where do we start?"
 
-"I'm saying Crest is a shape I've already measured. This isn't." Solen looked at him, level, the grey eyes doing the thing they did when he'd decided a point mattered enough to make without softening it. "You should sit with that, not with the window."
+"Spring," said Solen. "Last year."
 
-Rynn, who had abandoned the bread entirely somewhere in the last exchange, looked between the two of them with the specific discomfort of a man who had wandered into a conversation heavier than the one he'd signed up for.
+He said it the way he said everything: flat, final, already arranged. He'd worked it out on the way over, on the back of a folded page.
 
-"Is this still about the watching thing," he said. "Because I thought we'd decided it was probably nothing."
+"Dross was held back at the year-end review. He said they took him off the shelves the week after he asked, and failed him three months after that. Count back three months, then a week. He saw the report in late spring." Solen pulled a volume from the shelf and set it on the reading table with a soft, heavy thump. "Last spring's notices. Three volumes. Perhaps four hundred pages. We'll be done by curfew."
 
-"We decided no such thing," Solen said. "You decided it, out loud, twice, in the hope that saying it would make it true. I never agreed."
+It was so tidy that Aldric didn't question it. Nobody ever questioned Solen's arithmetic. That was the whole point of Solen.
 
-"You could have said something."
-
-"I did. You weren't listening. You were eating."
-
-"I'm always eating. That's not a valid excuse for you to withhold information."
-
-"It's the only excuse I need," Solen said, and went back to his page, and Aldric understood, watching the two of them, that this particular argument had already happened once before, somewhere he hadn't been present for, and had simply been waiting for a fresh audience to run again.
+They sat down and began to read.
 
 ---
 
-He'd tried, in his own limited and considerably less methodical way, to shortcut Solen's patience the week before, and the attempt had gone exactly as badly as he should have predicted.
+It was not, as it turned out, done by curfew.
 
-Nessa had been the obvious first door — she seemed to know every collar colour in the year above her the way Solen knew lamp-bracket counts, an inherited fluency rather than a studied one — and he'd asked her, as lightly as he could manage, whether she recognised a second-year who kept to the dormitory windows at odd hours.
+The Crown posted a great deal of notices in spring. Spring, apparently, was when the kingdom remembered everything it had meant to say all winter and said it at once. They read about roads. They read about tolls. They read three separate notices about the same lost prize hound, each one offering a larger reward, until Rynn became deeply and loudly invested in the hound and had to be told firmly to stop hoping.
 
-"That describes at least six people," she'd said, not unkindly, over the top of a book she had no intention of putting down for the question. "Half the second year keeps odd hours. It's the year they start actually worrying about their futures. Be specific or don't ask."
+"Hazards," said Solen. "Beasts get posted under hazards. Skip the rest."
 
-He hadn't been able to be specific without explaining the window, the eleven minutes, the whole uncomfortable shape of it, and explaining that to Nessa felt like handing a Croft a piece of information she would file, correctly and immediately, as gossip worth trading. He'd let the question die there, unspecific, unanswered, and told himself it hadn't cost him anything.
+So they skipped to hazards. There were wolves in the western hills. A bear on a farm road that turned out, in a later notice, to be a large dog. A flood. Something called a *bog-lamp* that Aldric was fairly sure was a rumour with a name.
 
-It had cost him something. Not much. Enough to notice.
+No Feral out of range. No Bureau stamp. Nothing walking anywhere it shouldn't.
 
-Pell had been the second attempt, and had gone worse, in its own quiet way — a single raised eyebrow, a long pause, and the observation, delivered without any particular heat, that "asking a demi-human to name every noble you're curious about is an interesting choice, Vane, and I'm choosing not to be insulted by it today." Aldric had apologised, meant it, and abandoned the whole approach by the end of the week, having learned mostly that he was worse at this than Solen was, and that the badness itself was its own kind of tell — a first-year commoner asking pointed questions about a specific, unnamed second-year was exactly the sort of thing that got noticed, filed, and eventually traced back to the person it was meant to protect.
+They went back the next night. And the next. By the second evening the librarian had stopped saying *shh* and begun, with the air of a woman conceding a siege, to bring them a lamp, and once, without a word, a plate of dry biscuits, which Rynn received like a crown.
 
-Solen hadn't made either mistake. Solen, as far as Aldric could tell, hadn't asked a single direct question of anyone.
+He was late to the yard on the second night.
+
+Lirien was at post seven when he came through the gate at a run, with ink on his fingers and the dust of four hundred pages of Crown notices in his throat. She didn't turn round.
+
+"You're late."
+
+"I was reading."
+
+"Reading what?"
+
+"Bridge closures," said Aldric. "Tolls. A prize hound that's been lost for a year. Rynn's very upset about the hound."
+
+She looked at him then. "Shell."
+
+He raised a shell. He let the count start. She fired.
+
+He'd been coming down to the yard for nine nights now, between the library and his bed, and his shoulder had gone from purple to yellow to a colour he didn't have a name for. But he could feel it now — not always, not cleanly, but more often than not. The weight shifting in the dark at the back of him. The thing in the back room moving from one foot to the other.
+
+Tonight he felt it at the very start of the shift. A hair before it moved. As if he'd heard it take a breath.
+
+He dropped the shell. Her bolt hit him in the stomach. The door stayed shut.
+
+"Seven," he gasped.
+
+"Earlier than last night," said Lirien.
+
+"You're keeping count?"
+
+"Someone has to. You've got a library to read." She lowered her hand. "Again. And if you come late tomorrow, bring the hound. At least it would be interesting."
+
+It was, Aldric thought, bent double in the sand, very nearly a joke. He decided not to point that out. He had a feeling she'd make him pay for it in bolts.
 
 ---
 
-The tournament notice hadn't gone up yet, but the corridor talk had started carrying its shape anyway — brackets, seeding, whose family would be watching from where, the specific electric restlessness of an academy that knew something was coming before anyone had confirmed the date. Aldric had caught himself, twice this week, doing arithmetic he hadn't consciously started: how much longer before whatever this was stopped being a shape at a window and became something with an actual name attached, something he could no longer pretend was simply weather.
+By the third night Rynn had his head down on the table, his cheek on a notice about grain levies, mumbling that he'd seen the inside of his eyelids so often he could draw them. Solen was turning pages with the same mechanical care he'd begun with, but his jaw had a set to it Aldric hadn't seen before.
 
-He didn't like the arithmetic. It kept coming out the same way — not much longer, and not on his own timeline.
+"It's here," Solen said. "It has to be here."
 
-He found Solen alone two days later, in the library corner nobody used for studying, hunched over a stack of papers that had nothing to do with any module Aldric recognised, and something in the particular stillness of his posture told Aldric this was not, this time, a conversation he was walking into by accident.
+"Maybe it wasn't posted," said Rynn into the grain levy. "Maybe Dross made it up. Maybe it was a very large dog."
 
-"You look like you're building a case," Aldric said.
+"It was posted. Dross said a district report with a closure slip. District beast reports get copied to the capital, and the capital posts them. That's procedure." Solen turned a page, very carefully, as if it might bite. "It's here. We've just missed it."
 
-"I'm building several. It's efficient to build them at the same table." Solen didn't look up, but he shifted the topmost page a fraction, the small deliberate gesture Aldric had learned meant *come closer if you're going to hover*. "How did the direct approach go? I assume, since you're here instead of triumphant, that it went the way I told you it would."
+He turned back to the start of the volume to read it again.
 
-"You didn't tell me anything. You told me you'd rather I not."
+Aldric watched him do it, and something itched at the back of his mind.
 
-"That was the telling. You simply declined to hear it as one." Solen set down his pen. "Croft, or Pell?"
+Not about the notices. About the *count*.
 
-"Both. In that order."
+---
 
-"Croft would have wanted specifics you couldn't give her without paying for them, and Pell would have heard an accusation you didn't mean to make." Solen said this without any particular satisfaction, the way he delivered most conclusions he'd already reached well before the conversation that confirmed them. "You're not built for this part. You're built for reading a room once you're already in it. This required staying out of rooms entirely, which is a skill you don't currently have and I'd rather you not practise on people who matter."
+He was thinking, without meaning to, about a narrow passage behind the Records shelves, and a thin tired boy saying, in a flat voice: *District reports get copied up to the capital and posted for a season, then taken down.*
 
-"That's a very roundabout way of saying I made it worse."
+*Then they come home.*
 
-"You made it marginally worse. I've made it very slightly better. On balance, the week is a wash." A flicker of something that wasn't quite a smile. "I'd call that progress, by this term's standards."
+He sat up.
 
-"For the tournament?" Aldric asked, nodding at the stack of papers. "Is that what all this is."
+"Solen," he said. "What did Dross see?"
 
-"For several things. The tournament is the least interesting of them." Solen set one page atop another, squared the corners with the same automatic precision he brought to everything, and finally looked up. "I did want to tell you — Nessa's mother has confirmed the noble bloc's viewing arrangements for the first round. Front terraces, house by seniority, which means House Croft will be seated closer to the arena floor than House Halvon this year, and Nessa is already composing the letter home about it. She's very pleased. It's the pettiest thing I've seen her care about, and I mean that as a genuine compliment to her range."
+Solen didn't look up. "A district report. With a closure slip."
 
-"That's — good for her."
+"In Records. At the shelves." Aldric leaned across the table. "Not in the notices. The report. The paper that went to the capital and *came back.* He said they're copied up and posted for a season, and *then* taken down." He found he was talking very fast. "When did it come back to the shelves? After the season was over. After it was posted."
 
-"It is. It's also going to make Crest insufferable for exactly as long as it takes him to find a worse grievance to replace it with, which, knowing him, will not be long." Solen returned to his papers, sorting them with the same unhurried care, and added, almost as an afterthought, in precisely the tone he used for lamp-bracket counts and eleven-second intervals, "Varen, by the way. That's the name. Second-year, House unremarkable enough that I hadn't bothered learning it until this week, which was apparently the point."
+Solen's hand stopped on the page.
 
-Aldric went very still.
+"You counted from the day Dross *saw* the report," said Aldric. "But the notice was on the public board a season before that. The paper didn't come home until the posting was done. So you don't want spring. You want—"
 
-"Say that again."
+"Winter," said Solen.
 
-"Varen," Solen said, and kept sorting, kept talking, already three sentences further into an entirely different subject — something about the terrace seating chart, the precise angle at which House Croft's bench would catch the morning sun, a complaint half-formed about whether that counted as an advantage worth Nessa mentioning in her letter — as though he hadn't just handed over, in the middle of a sentence about somebody else's seating arrangement, the single answer Aldric had spent eighteen days waiting for.
+He said it very quietly.
 
-"Solen."
+Then he took the folded page from his pocket, the one he'd done his arithmetic on three nights ago on the way to the library, and unfolded it, and looked at the figures. Aldric saw his eyes find the place where it had gone wrong, and stop there.
 
-"Mm."
+"I was wrong," said Solen.
 
-"You just — " Aldric stopped, started again, aware even as he said it that the sentence wasn't going to come out sounding as calm as he wanted it to. "That's the name. That's it. You just said it like it was the seating chart."
+He said it in exactly the voice he used for everything. Flat. Exact. A measurement, read off. And yet Rynn's head came up off the grain levy as if someone had dropped a pan.
 
-"It is, in a sense, part of the same list." Solen finally looked up again, and something in his expression suggested he'd known exactly what he was doing, had simply chosen to do it this way on purpose — dropped flatly, mid-sentence, robbed of the ceremony Aldric's whole body had apparently been braced to give it. "I could have made an occasion of it. Sat you down, said *I have news*, let you brace for something. I decided against it. You've spent eighteen days building this up into something with weight. I thought it might do you good to have it arrive weighing considerably less than you expected."
+"Say that again," said Rynn, delighted.
 
-"It doesn't feel like less."
+"I was wrong. I built three nights of reading on a count from the wrong day." Solen refolded the page along a new crease. "Dross told me himself, in his own words, that the notice was posted first. I heard it. I didn't hold it against my own number." A pause. "That's careless."
 
-"No," Solen agreed. "I didn't think it would. But it's still just a name, Vane. A name is not an approach. A name is not a threat. It's a fact, the same as any other fact, and you're better at handling facts than you are at handling the shape of not having one." He tapped the page in front of him once, precise, final. "Varen. Second-year. Watches you specifically, for reasons neither of us has found yet, and does not appear to answer to Crest, to anyone in Crest's circle, or — as far as I can currently determine — to anyone at all."
+"It's *human*," said Rynn. "It's the most human thing you've ever done. I want to frame it."
 
-Aldric sat with it — the name, small and unremarkable and entirely unhelpful on its own, exactly as Solen had said, and yet somehow larger for having a shape at last than it had ever been as a lit window and an eleven-minute count.
+"Please don't."
 
-"Thank you," he said, eventually. "For finding it."
+"I'm going to tell *everyone*."
 
-"Don't thank me yet," Solen said, already turning back to his papers, already three-quarters gone into whatever came next on his private list. "A name is a beginning, not an answer. I intend to keep looking until I have both."
+"Please," said Solen, "don't," and for the first time since Aldric had known him, there was something in his face that might, on anyone else, have been embarrassment. He stood, and went to the shelf, and took down a different volume, *last year, deep winter,* and set it on the table between them with the same soft thump as the first.
 
-He found Rynn later, in the common room, and said the name out loud once more, quietly, just to hear how it sounded outside Solen's flat delivery.
+"Hazards," he said. "Winter."
 
-"Varen," Rynn repeated, testing it the way he tested everything, out loud and at volume, drawing a look from the card game by the window that he ignored entirely. "Doesn't sound like anything. Doesn't sound like a threat. Sounds like a name you'd give a horse."
+---
 
-"That's not comforting."
+It took twelve minutes.
 
-"It wasn't meant to be comforting, it was meant to be true. Also I don't think horses are named Varen, actually, now that I say it out loud. Maybe a minor river." Rynn considered this with real, misplaced seriousness. "A river's not nothing, though. Rivers flood."
+Aldric found it, in the end, because he wasn't reading for a Greyback. He was reading for the shape Doven had drawn on a dead-end stair: a straight line where there shouldn't be one.
 
-"That's the least reassuring thing anyone's said to me all week, and I had a conversation about a Croft's seating arrangements earlier."
+It was a short notice. Barely a paragraph, in the cramped hand of a copying clerk who had copied a thousand of them.
 
-"I have many thoughts and most of them are useless," Rynn said, with real pride, and went back to his bread, satisfied, apparently, that the matter had been sufficiently addressed.
+*CROWN NOTICE — HAZARD (RESOLVED). Feral beast, forest-dwelling type, of the northern range, sighted on the east road at the second waystone west of the Ironmark fork, walking westward. Ignored livestock in adjacent fields. Killed by the escort of a merchant's carts with the loss of two horses. Determined: stray, out of range. Reviewed by the Assessment Bureau; no further action. Posted by order.*
 
-Aldric let him have the last word. He turned the name over once more instead, alone in the noise of the common room, and found that Solen had been right about one thing at least: it weighed less than eighteen days of watching a dark window had led him to expect. It weighed considerably more than nothing at all.
+And in the bottom corner of the copy, where the clerk had reproduced the original's marks with dutiful care:
+
+A stamp. And a looped initial.
+
+Nobody said anything.
+
+Rynn had stopped being delighted. He read it twice over Aldric's shoulder, his lips moving, and then he said, very quietly for Rynn:
+
+"*Ignored livestock.*"
+
+"Yes."
+
+"Like yours. Walking past the chickens."
+
+"Yes."
+
+"*Walking westward*," said Solen. He had his finger on the line. "On the east road. Toward the capital."
+
+The forest Feral, a northern animal, had come south out of its trees and onto an open road and walked west along it, past sheep and cattle and every easy meal in the eastern farmlands, until a merchant's escort killed it.
+
+Then an office that measured children had read the report, and closed it, and written *stray*.
+
+The winter before Ashford.
+
+"It's the same," said Rynn. "It's the same *thing*."
+
+"It's the same shape," said Solen carefully. He had gone a little pale, which on Solen looked like someone else going white. "A shape is a pattern. Two points make a line, Rynn. They don't make a reason. I'd like a third point before I say the word *same* out loud."
+
+"Solen, you were *wrong* an hour ago, you don't get to be careful at me *now*—"
+
+"I'm being careful *because* I was wrong an hour ago."
+
+Aldric wasn't listening.
+
+He was looking at the words *walking westward* and thinking about a straight chalk line on a stone step, tree line to cross, four days long. A Greyback walking south to Ashford. A Feral walking west toward the capital. Two animals, out of their forests, on open roads, ignoring every meal between them and wherever they were going.
+
+As if both of them had somewhere to be.
+
+Doven's voice: *Chased things run. Yours walked.*
+
+And the Bureau's looped initial at the bottom of both, written by a hand that had made sure nobody ever put the two of them side by side.
+
+Until now.
+
+He sat in the library with the grey binding open on the table and the lamp burning down, and the question was so large and so simple that he could barely look straight at it.
+
+Months apart. Two roads. Two animals that walked.
+
+Walking *toward* what?
+
+---
+
+*End of Chapter 31*

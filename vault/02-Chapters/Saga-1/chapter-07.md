@@ -1,240 +1,190 @@
 ---
 chapter: 7
-arc: 2
+arc: 1
 saga: 1
-pov: [Maren Vane, Aldric Vane, Daran]
+pov: [Daran]
 status: approved
-characters: [Maren Vane, Aldric Vane, Daran]
+characters: [Daran]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2547
+word_count: 2082
 ---
 
-# Chapter 7 — The Morning Register
-### Saga 1, Arc 2
+# Chapter 7: Daran, That Night
 
----
-
-— Maren Vane —
-
-The kitchen was dark when she came downstairs.
-
-She did not light the lamp immediately. She stood at the bottom of the stairs for a moment with her hand on the post and let her eyes adjust, the way she had learned to do years ago when the children in the village needed her at odd hours and she had trained herself not to waste time stumbling. The kitchen resolved around her in gradients of grey. The table. The chairs. The shelf with its jars in their non-random order.
-
-Josse was already at the table.
-
-He should not have been at the table. He had two cracked ribs and a side dressing that she had checked twice before sleeping, and he was at his own table in the dark, sitting upright, both hands flat on the wood in front of him the way he sat when he was thinking through something he had not yet finished thinking through.
-
-Maren looked at him for a moment. Then she went and lit the lamp.
-
-The light came up slow and warm. Josse did not look up. She set the lamp on the hook above the table and sat down across from him, and for a while neither of them said anything. This was not unusual. They had been doing this long enough that silence between them was not empty.
-
-"Ribs," she said.
-
-"Manageable."
-
-She looked at his face. He was not lying, which did not mean she was satisfied. She would check the dressing again before Aldric came down.
-
-The lamp swayed slightly in a draft from the window gap she kept meaning to seal. The shadows moved. Josse's hands were still flat on the table.
-
-"He's leaving today," she said.
-
-"Yes."
-
-Outside, the village was beginning its earliest sounds — the ones that happened before anyone was officially awake. A door somewhere. The sound of water. Maren listened to them and did not speak for another moment, and Josse did not either, and between them on the table the lamp held its small steady light.
-
-"He didn't know it was coming," she said. Not a question. She had been a healer long enough to know the difference between intention and reflex — she had seen both in people's faces when something moved through them they had not called. She had seen it in Aldric's face last night before he sat down and stopped showing her his face.
-
-Josse was quiet. Then: "No."
-
-She nodded once. That was the thing she had needed to confirm, though she had already known it. She folded her hands on the table.
-
-"He'll figure out what it is," she said.
-
-"Yes."
-
-"He'll do that on his own if we let him."
-
-Josse looked up then. One look, full and steady, the kind that took stock of everything in it and gave back only what was needed. "Yes," he said again, and that was the whole conversation, the entirety of what needed to be said between two people who had made a thirty-second decision in a cold storage shed and had not revisited it once in all the years since.
-
-Maren got up. She checked his dressing. She started the water for the morning.
-
-When Aldric came downstairs, the kitchen was already running.
-
----
-
-— Aldric Vane —
-
-He smelled the water heating before he reached the bottom step.
-
-The kitchen was lit and in motion — Maren at the far end doing something with dried stems that did not require his input, the table clear and set with the efficiency of someone who had been up for at least an hour. Josse was at the table.
-
-Aldric looked at him for a half-second longer than he meant to.
-
-Josse caught it. He lifted his chin slightly — not quite a nod, not quite a shrug — the gesture that meant *I'm aware of my own ribs, thank you* — and reached for his cup. Two cracked ribs and he was at his own table with his cup in his hand as if yesterday had been a long day and not a Greyback in the middle of the village square. Aldric filed this under *Josse*, which was its own category, and sat down.
-
-"There's food," Maren said, without turning around.
-
-"I can see the food."
-
-"Then why are you just sitting there."
-
-He ate. The kitchen ran around him — Maren's stems, the water, the particular sounds of the Vane household in the early morning — and Aldric sat in the middle of it and let it run. Something in him that had been braced since last night loosened slightly, the way a shoulder drops when you have been holding it up without knowing it.
-
-He did not think about why.
-
-There was a pressure behind his sternum — low, background, new. Not painful. It had been there since last night and he had been not-thinking about it with some success. It felt like the moment after you set something down that you have been carrying a long way: the absence of weight becoming its own sensation. He noticed it. He filed it. He reached for his bread.
-
-"Someone dealt with the—" he started.
-
-"Pell's boys," Maren said. "Last night. Wyla organized it." A brief pause. "She organizes everything eventually."
-
-Aldric nodded. He had a thought about this that was almost a joke — something about Wyla's organizational radius expanding to include supernatural threats — and then did not say it, because it was not quite the right moment for it and he knew the difference.
-
-"The horse?" he said instead.
-
-"Cart's lame. Bren took it to the post road farrier this morning."
-
-So they were walking. He had expected this. He picked up his cup and drank and across the table Josse set his own cup down and said, without particular weight, "Road food's by the door."
-
-Aldric looked. His bag was already packed, sitting upright by the door with two parcels of road food wedged against the side of it — Maren's doing, clearly, because his bag had been in his room last night and he had not touched it.
-
-He looked at the bag for a moment.
-
-"When did you—"
-
-"Eat," Maren said.
-
-He ate.
-
----
-
-The village was doing what it did.
-
-Aldric moved through it once before leaving — he needed to return the herb bundle Maren had borrowed from old Presswick three days ago, a task that had been waiting since before any of this happened and which he completed now because it needed completing and because moving through Ashford was better than sitting still with the pressure in his chest and the bag by the door.
-
-The village looked back at him.
-
-Not all of it. Most of it was doing what it always did — the mill wheel, the smith's first ring of the morning, the two cats that lived near the baker's who did not care about anything that had happened or would happen. But some of it looked. Some of it looked and then looked away. Some of it looked and then greeted him exactly the same way it always had, which he recognized as a kindness and filed as such.
-
-He was passing the post-house when Wyla came out of it.
-
-She was a broad woman, Wyla, efficient in movement and in speech, and she did not waste time on preamble. She looked at him the way she looked at the weather — assessing, not particularly surprised by what it was doing.
-
-"Vane boy," she said.
-
-"Morning, Wyla."
-
-She studied him for a moment. He waited. There was something she was deciding whether to say, which meant she had already decided.
-
-"What you did yesterday," she said. She stopped. Started again differently. "The Greyback was three yards from the Cossel family." A pause. "Their youngest is four."
-
-Aldric did not say anything.
-
-"The district post went out this morning," she said. "Incident report. They'll send acknowledgment in a fortnight, maybe three weeks. Maybe longer." The way she said it made clear what she thought of fortnight acknowledgments. "There'll be talk about the ward crystal. There's always talk about the ward crystal." She looked at him directly. "The talk's been going on since before your parents moved here. Nothing's happened yet."
-
-"I know," Aldric said.
-
-She nodded once, as if this confirmed something. Then: "You're leaving today."
-
-"Yes."
-
-"Good," she said, and it was not unkind. "The exam's the exam. Go pass it." She turned back toward the post-house. "Tell your mother I'll look in on Josse."
-
-She went inside. The door closed.
-
-Aldric stood on the post-house step for a moment. Around him Ashford continued its morning — the mill, the smith, the two cats — and two village guards were visible down the lane near where the Greyback had been, doing the kind of standing-near-something that meant official presence had been established even if nothing official was currently happening. One of them glanced at him. Looked away.
-
-He turned and went back to the house.
-
----
-
-Daran was at the road's edge when he got there — dark-haired, bag over one shoulder, looking down the south road with the expression of someone who has already mentally departed and is waiting for the physical departure to catch up. He turned when he heard Aldric's step.
-
-"Ready?" he said.
-
-"Nearly."
-
-Inside for the last time. Maren was drying her hands on the work cloth — the herbs done, the morning tasks run through, and she was at the part of her morning that included this. She looked at him. He stood in the doorway with his bag and said nothing because nothing needed to be said.
-
-She crossed to him and pressed two fingers below the dried blood on his upper lip — the nosebleed, long dried, that he had not thought she had noticed. She checked it the way she checked everything: efficiently, without sentiment, her fingers reading for information. She stepped back.
-
-"Eat when you stop," she said. "Not after."
-
-"I know."
-
-"You always say that."
-
-"I always know it."
-
-She looked at him for one moment more — not long, not searching, just a look that was the fullest thing she knew how to do and which he understood completely. Then she turned back to the workroom.
-
-He went to the door.
-
-Josse was standing in it.
-
-He had moved from the table to the doorway — ribs and all, side dressing and all, the slow careful movement of a man who had decided where he needed to be and had gotten there. He was not leaning on the frame. He was standing in it the way he stood when he had decided something was worth standing for.
-
-He looked at Aldric.
-
-Aldric looked back.
-
-There was nothing that needed to be said. There was nothing Josse would have said even if there were. He put one hand on Aldric's shoulder — brief, deliberate, the weight of it exact — and then he moved aside and let him through the door.
-
-Aldric stepped out into the morning.
-
----
-
-They walked.
-
-The south road unrolled ahead of them pale and long in the early light, the treeline on either side holding the shadow of the night before, the village sounds falling away behind them as they went. Daran was half a step ahead the way he always was — he had always walked slightly faster than Aldric without appearing to hurry, a habit so old neither of them had ever commented on it.
-
-They did not speak.
-
-This was different from the silence of Chapter 5 — Aldric registered this without examining it. That silence had been easy. Full. The silence of two people who had so much to say they were saving it for later. This silence had edges. Not hostile — nothing between him and Daran had ever been hostile, not really — but deliberate. Both of them were choosing it, and the choice was visible, and neither of them addressed it.
-
-The road curved slightly northeast. The treeline thickened. Behind them Ashford was beginning to disappear — not yet, not fully, but the first buildings were rounding out of the direct sightline, the way it happened when you left on this road, the gradual erasure.
-
-Aldric watched the road ahead.
-
-The pressure behind his sternum was still there — low and constant, the sensation of circuits that had fired hard and were still remembering it. He breathed through it. Filed it. The road was long and pale and the exam was at the end of it and he was good at moving toward things without looking at what they cost him.
-
-Beside him — half a step ahead, always — Daran said:
-
-*"It didn't look like you."*
-
-No weight in it. Factual. The tone of a person reading something aloud from a page they had been studying since last night, delivering the final annotation before closing the book. Not accusation. Not wonder. Something between observation and verdict, spoken into the road ahead of them, not turned toward him.
-
-Aldric did not respond.
-
-He did not know what he would have said. He filed this too — the not-knowing, the half-beat where something in him surfaced and then did not make it to the surface, the drawer full and then closed again. He kept walking.
-
-Daran said nothing else.
+### Saga 1, Arc 1
 
 ---
 
 — Daran —
 
-He had been thinking about it since the moment it happened.
+By sunset he had been turned down by a lamplighter, a scribe, a ropewalk and a man who sold eels.
 
-Not obsessively — he was not built for obsession, he was built for filing and forward motion and the conversion of difficult things into usable energy. But the image had not left. The shimmer. The contact. The way Aldric's eyes had gone somewhere else for three seconds and come back. He had been standing close enough to feel the displacement of air and he had stood there and watched something move through his oldest friend that had nothing to do with the boy he had kept score against for nine years.
+The eel man had been the most polite about it.
 
-He had said what he needed to say. He had not said it for Aldric's benefit — Aldric would do what Aldric always did, which was file it and continue. He had said it because it was true and he needed to say one true thing out loud before he put it away.
+"You're not built for eels, son," he'd said, which Daran had decided not to take personally, because he didn't know what being built for eels involved and didn't want to.
+
+He walked. The Common Ring got louder as the light went, the way a hive gets louder at dusk. He had three coins from his father, the clothes he stood up in, a pack, a pamphlet on foundational positioning that had cost a week of lunches and was now worth precisely nothing, and a wooden tile with the number six burnt into it that he had not managed to make himself put down.
+
+Going home was the obvious answer. Four days south. His father's coin had been meant for the road back, if it came to that; his father had said so, in so many words, *in case*, and Daran had thought at the time that it was the most insulting thing anyone had ever handed him.
+
+He didn't go home.
+
+Home meant four days of walking to arrive in a village where every person who saw him would already know, and would be kind about it, and the kindness would go on for the rest of his life. Maren would make him soup. Wyla would give him firestone candy and not charge. People would stop talking when he came into the bakery, then start again too brightly, about the weather.
+
+He'd rather sell eels.
+
+He'd rather be *built* for eels.
+
+So the obvious answer was out, and he needed another one, and the thing about Daran was that he had never once in his life been without a plan for more than an hour. It had now been about five. He could feel the absence of it like a missing tooth.
+
+*Something that doesn't need the glass.*
+
+That was the requirement. Everything else could be worked out.
+
+---
+
+The hiring boards were no use.
+
+There was one on every third corner of the Common Ring, nailed-up sheets fluttering in the evening air, and Daran read all of them with the attention he'd once given the pamphlet's appendix. They wanted sponsors. They wanted a guild mark. They wanted *references from a household of standing*, which was a polite way of saying a name, and his name had only ever meant anything in a village of two hundred people, most of whom had watched him fall off a roof when he was nine.
+
+One sheet wanted a lamp-tender for the Mage Quarter. *Must be able to relight a ward-lamp by hand.* Which meant mana. Which meant the glass.
+
+He read that one twice, in the same way you press a bruise.
+
+Then he went looking for straw.
+
+The south gate had stables. Of course it did; every cart that came into Valdris Prime had a horse, and every horse had to sleep somewhere. He walked along the inside of the wall until he smelled them, and asked at the first yard, and the second, and was told no by a woman with a pitchfork and no by a boy younger than him with an air of enormous authority.
+
+The third yard belonged to a man called Hask.
+
+Daran knew he was called Hask because it was painted on a board over the gate, in letters that had been put up a long time ago by somebody who wasn't Hask and possibly didn't like him. The man himself was in the yard, forking dung into a barrow. He was short and broad and grey, with forearms like hawsers and a face that had settled, a long time ago, into an expression of having heard everything once and not needing to hear it again.
+
+"I need work," Daran said. "And a place to sleep. I'm strong, I'm early, and I don't talk much."
+
+That last part was a lie. But he thought he could make it true if he had to.
+
+Hask looked at him. He looked at the pack. He looked, very briefly, at the tile in Daran's hand, and Daran saw him see it — the burnt number, the Greyveil mark on the back — and saw him decide something.
+
+He didn't ask about it.
+
+Hask raised two fingers. Then he pointed with the pitchfork at the hayloft over the end stall, and then at the barrow, and then went back to his dung.
+
+Daran stood there, working it out.
+
+*Two.* Two what? Two meals? Two weeks' trial? Two coins a week? Two things he must never touch?
+
+He decided it didn't matter. He put his pack in the loft and came down and picked up the second pitchfork, and Hask didn't look at him, which Daran took to mean the interview had gone well.
+
+---
+
+He finished the stalls by dark. His hands, which were already rough from summers of drilling, found a new and more personal way to hurt.
+
+He didn't stop. Stopping meant thinking, and thinking had only one direction tonight.
+
+It went there anyway, between one forkful and the next. The waiting hall. The thumb going down the sheet. Aldric standing up at *Vane*, and turning, and looking down at the bench with his face doing the thing it did when he'd been handed something heavy and didn't know where to set it.
+
+He'd be at Greyveil by now. Same-day transfer; it had been in the correspondence, in the paragraph Daran had read a dozen times. A carriage up the mountain road. A room. A bed with his name on a card beside the door.
+
+Daran forked dung.
+
+He was not going to be angry at Aldric. He'd decided that on the steps. Aldric hadn't taken anything. The glass had simply looked at two boys and liked one of them better.
 
 *It didn't look like you.*
 
-It had looked like something else entirely. Something that had been in there a long time, waiting, and had simply decided the moment had arrived.
+He forked dung harder, and that helped about as much as you'd expect.
 
-He walked ahead.
+There was an inn across the lane from Hask's yard, the kind of inn that existed mostly so men from the south barracks could drink near their beds. Daran had one of his father's coins left after a bowl of something brown, and he took it in there, because a room full of noise was easier to sit in than a loft full of quiet.
 
-The road was long. The exam was at the end of it. Whatever he had seen yesterday, whatever it meant, whatever it would eventually become — it was filed. He was already thinking about the assessment format, the circuit efficiency drills he had run that morning while Aldric was still asleep, the positioning of the evaluation hall and whether they would test mana output before or after technical form.
+He found a corner. He made the brown thing last.
 
-He was always forward-facing.
+At the long table under the window there were six soldiers in plain tabards with a stitched blade over the heart. Sword unit. Daran knew the sign from a woodcut in the pamphlet's back pages, in the bit about *alternative careers for unsuccessful candidates*, which he had read, as he read everything, and had never for one second believed was about him.
 
-He walked ahead, and behind him the road curved, and Ashford rounded the bend and was gone.
+They were loud. One of them, the youngest, was being toasted.
+
+"—walked out the gate at Ironmark with both arms still on," one of the others was saying, "which is more than *I* did my first try—"
+
+"You walked out with both arms."
+
+"I walked out with both arms *attached*. I didn't say they worked."
+
+Laughter. Mugs on wood.
+
+Daran was very still in his corner.
+
+"Forgehall," said the youngest, red in the face, grinning. "I still can't believe it. I thought I was dead on the third day."
+
+"Everyone thinks they're dead on the third day. That's what the third day's *for*."
+
+Daran put his spoon down.
+
+He'd heard the word before. Ironmark: a city out on the eastern border, in the pamphlet's appendix, in a list of places *of regional note*. He had no idea there was a *Forgehall*. The pamphlet hadn't thought it worth mentioning, presumably because the pamphlet was written by people who'd passed the glass.
+
+He listened.
+
+He listened like he'd never listened to anything — not to the exam rules, not to his father, not to the travelling mage's lecture at the harvest market that he and Aldric had sneaked into at nine and been thrown out of at ten past. He listened while the soldiers argued about Forgehall's yard and its masters and its trial, which they held once a year at summer's end, open to anyone who walked in the gate. He listened while they agreed that most who walked in walked straight back out again. He listened while one of them said, with feeling, that the instructors at Forgehall had never once asked anyone their family name, because they didn't care, because all they wanted to know was what you could take, and how long you could keep taking it.
+
+Nobody said *mana*.
+
+Nobody said *glass*.
+
+Daran got up.
+
+He crossed the room before the part of him that did arithmetic could finish working out how this would go, and stood at the end of their table, and six soldiers looked up at a boy of fifteen with straw on his trousers and a wooden tile in his fist.
+
+"Forgehall," he said. "Does it test with an instrument?"
+
+There was a silence. Then the soldier who had walked out with both arms laughed — not unkindly, just surprised — and the youngest grinned at him, and somebody said, "Look at this, lads, a *recruit*."
+
+But the oldest of them didn't laugh.
+
+He was sitting at the head of the table, a lean, grey-stubbled man with a scar that ran from his left ear into his collar, and he had been quiet all evening. Now he looked at Daran. He looked at the tile in Daran's hand, at the Greyveil mark on it, and his mouth went flat.
+
+"No," he said. "They don't own one."
+
+"Then what do they test?"
+
+"The body. What's in it." He turned his mug a quarter-turn on the table. "Ki, the masters call it. Some have a lot. Most have a little. Nobody can see it in a glass. You find out in the yard, or you don't find out at all."
+
+"How do I get in?"
+
+"You walk to Ironmark. You turn up at the end of summer. You survive the trial." The scarred man's eyes didn't leave his. "And you don't turn up next week, because you've never held a blade in your life and they'd have you on your back before you'd finished saying your name. You turn up when you're ready. And you don't get to be ready by wanting it."
+
+The table had gone quiet. Even the youngest had stopped grinning.
+
+"How long," Daran said, "to be ready?"
+
+"For you?" The man looked him up and down. Hands. Shoulders. Something in the way he stood. "A year. If you work like your life's on it. Which it is."
+
+A year.
+
+Summer's end. Summer was ending now, this week, out there past the wall. That made it, more or less exactly, a year.
+
+Daran stood at the end of the table and felt the plan arrive in him like a meal after a long fast. Not all of it. The bones. A year at Hask's for bed and food. Coin put by for the road east. Every hour that wasn't dung, spent on his feet and his hands, the field drills and the forty lengths and anything else he could find. And at the end of it a gate in Ironmark, and a yard, and masters who didn't care what his name was or how far a column of light climbed in a glass.
+
+A year. One. He would give himself one, and not a day over.
+
+"Thank you," he said.
+
+He turned to go.
+
+"Lad."
+
+He turned back. The scarred man was looking at the tile again.
+
+"What did the glass say?" he asked. "Over? Or under?"
+
+Daran said nothing. His face did it for him.
+
+The scarred man nodded slowly, as though he'd known. Then he reached up and tapped the stitched blade on his own tabard, over his heart, twice.
+
+"Under," he said. "Greyveil. Twenty-two autumns ago. Same hall. Same glass." He picked up his mug. "I'm a captain of the King's sword now. The lad who stood next to me in that queue went over the line by a hand's width." He drank. "He's been dead nine years. Ward-mage on a border post. Froze the first time a blade came at him for real. Stood there with a head full of spells and never got one out."
+
+He set the mug down.
+
+"The glass measures one thing, lad," the captain said. "It's never once measured the right one."
 
 ---
 
 *End of Chapter 7*
-*End of Arc 2 — The Incident*

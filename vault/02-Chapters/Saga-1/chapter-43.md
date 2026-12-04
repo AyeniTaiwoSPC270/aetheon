@@ -1,100 +1,228 @@
 ---
 chapter: 43
-arc: 6
+arc: 4
 saga: 1
-pov: [Aldric Vane]
+pov: [Aldric Vane, Edrath Solm]
 status: approved
-characters: [Aldric Vane]
+characters: [Aldric Vane, Edrath Solm]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1693
+word_count: 2347
 ---
 
-# Chapter 43: Essa
+# Chapter 43: The Attack
 
-### Saga 1, Arc 6
+### Saga 1, Arc 4
 
 ---
+
 — Aldric Vane —
 
+"Five days," said Rynn, through a mouthful of honey cake. "It's a *long* time, five days. You can do a great deal in five days. I once learned an entire song in five days."
 
-The problem with winning your semifinal in front of the entire kingdom, Aldric had discovered within about an hour of it happening, was that everyone considered this an invitation to talk to you.
+"You know forty verses of that song."
 
-"You're entitled to four," a boy he'd never met told him gravely, outside the dormitory, holding a wax-sealed form like it might combust. "Visitor tickets. For the final. I need to know now, because the seating chart closes at noon, and if you don't use all four, they go to the waiting list, and the waiting list is — Vane, the waiting list is *considerable.*"
+"I learned it in *three* verses a day. It's called *pacing.*"
 
-"I don't have any family coming."
+The gathering after the ceremony was held in the long courtyard between the arena and the east cloister, under strings of paper lanterns that had been lit too early and were making a thin pale show against the late sun. Long tables stood under awnings. Families in good coats drifted between them with cups. The commoner parents, a good number of whom had walked or ridden a long way, stood a little apart in knots, holding their children's medals and trying very hard not to be impressed.
 
-"None? Not even a—" The boy consulted the form again, as though it might contain an answer Aldric himself didn't have. "There's a line here for 'guardian or sponsoring household.' Do you have one of those?"
+For the first hour in four days, nobody had told Aldric where to stand.
 
-"Give the tickets to the waiting list."
+He didn't know what to do with it.
 
-"That feels like it should require more paperwork than it apparently does," the boy said, faintly betrayed, and left him alone at last.
+His legs hadn't come back. The healer had said they wouldn't until morning, and had pressed a cup of something sweet into his hand and told him to sit, and he had said he'd sit in a minute. He stood against a pillar with the cup, and watched the lanterns, and felt as though somebody had scooped out the inside of him with a spoon.
 
-He'd tried the common room next, which had emptied the moment he walked in — a courtesy, he understood, and one that felt, in practice, exactly like being watched by an empty room. He ended up, finally, in the one place at Greyveil that had never once in two years contained another living person when he wanted it to: the narrow gap behind the library's east wall, the cut-through nobody used for studying. Someone else had apparently had the same idea first.
+Not pain: emptiness. The thing in the back of him had gone behind its door and not come out. He'd reached for it once, out of habit, like reaching for a pocket you've just emptied, and found only a quiet dark room and nobody home. For the first time since a market in a village, he was entirely *ordinary.* A tired boy with a medal in his pocket and a cup of syrup.
 
-Essa didn't look up when he arrived. She was sitting on the low wall with a book she wasn't reading, the specific stillness of someone who'd chosen this spot for the same reason he had and had simply gotten there first.
+He had a lopsided Mana Bolt. He had a thin, crooked shell that would last, if he was lucky, three seconds. That was all he had.
 
-"Sorry," Aldric said. "I'll find somewhere else."
+He found, to his considerable surprise, that he didn't mind it at all.
 
-"You don't have to." She said it the way she said most things — quiet enough that he had to actually attend to catch it, not looking at him, a door held slightly open rather than an invitation through it. "There's room."
+"You're smiling," said Solen, appearing at his elbow.
 
-He hadn't spoken to her properly since Doven's class in his first term — six words exchanged, and Rynn had spent a week afterward speculating about what she'd meant by them, before losing interest the way Rynn lost interest in most mysteries that didn't resolve within a reasonable window. Aldric had never lost interest, exactly. He'd just filed it, the way he filed everything he couldn't do anything about.
+"I'm not."
 
-He sat, keeping a careful distance he suspected she'd have found strange if he'd sat any closer.
+"It's very faint. I'd have missed it if I weren't a professional." He held a folded page against his chest with both hands, and didn't look at it. "The Bureau's clerk has gone. Solm went into the cloister with the envoy's people. I'd like to know what's being said. I'd like it very much."
 
-"You won," Essa said, after a silence long enough that he'd stopped expecting her to say anything at all.
+"You can't be everywhere."
 
-"I did."
+"I have always found that I can, if I'm sufficiently *quiet.*" But something in Solen's face eased by a hair, and he looked, for a moment, almost like a boy who'd been up three nights over a footnote and had decided to let it go until morning.
 
-"Everyone's talking about it. The whole year. Some of the second-years too." A pause, her eyes still on the unread page. "I don't think anyone's talked about a first-year match this much since—" She stopped herself, the sentence trailing into something she'd apparently decided not to finish.
+A scream cut across the courtyard.
 
-"Since what?"
+---
 
-"Since you arrived." She turned a page she hadn't actually been reading. "Your first week. Everyone talked about that too. Differently. But a lot."
+Not a scream of terror but of confusion: the sound a crowd makes when it has noticed something wrong and hasn't yet worked out what. It came from the refreshment tables, and a table went over, and glassware broke.
 
-Aldric didn't need her to elaborate on what, specifically, everyone had talked about. He'd lived inside the specific quality of that attention since his second day at Greyveil — the white hair, the red eyes, the unplaceable bloodline that gave every noble student a puzzle to work at and no commoner student anything they could ask him about directly. He'd gotten good at not noticing it. He hadn't gotten good at it ever actually stopping.
+Aldric was moving before he'd finished hearing it.
 
-"I remember what you said to me," he said. "That first term. Doven's class. 'Nobody here forgets a first mistake.' I've thought about it more than I probably should have, given it was six words and you wouldn't explain any of them."
+The old Ashford instinct got there ahead of thought, the same one that had put his hand between Josse and a Greyback without asking. He dropped the cup and was three steps away across the flagstones before he remembered that his legs weren't working, and they worked anyway.
 
-"I know you have." Something in her voice shifted — not warmer, exactly, just more present, the way a person sounds when they've decided a conversation is finally worth actually having. "I watched you turn it over for weeks afterward. You're not subtle about thinking, even when you think you are."
+"Stay with Rynn!" he called back. "*Solen — stay with him!*"
 
-"That's alarming information to receive this late."
+"I was about to say the same to *you*—"
 
-"It's not a criticism. I do the same thing. I just do it quieter, because nobody's watching me do it." She closed the book, finally, without marking her place, which told him more clearly than anything she'd said so far that she hadn't actually been reading it at all. "I meant myself, that day. My first mistake. I answered a question in my first week here — an easy one, an obvious one — and got it wrong, out loud, in front of the entire room, and two years later people I've never spoken to still bring it up like it happened yesterday. That's what I meant. Nobody here forgets. Not really. Not ever."
+He didn't hear the rest.
 
-"I'm sorry that happened to you."
+The courtyard beyond the tables had gone wrong in a way that took him a full second to read. It didn't look like an attack at first. It looked like staff: the tournament's own catering and grounds crew, in the familiar green-and-grey uniforms he'd passed a dozen times that day without a second glance. They were moving with a coordination no ordinary staff had ever moved with, fanning out through the thinning crowd in a pattern that had nothing to do with clearing tables.
 
-"I didn't tell you so you'd be sorry." She looked at him directly for the first time since he'd arrived — the first time, he realized, she'd ever looked at him directly at all, in two years of overlapping the same rooms. "I told you because I don't think you understand yet that it happened to you too. On your first day. Before you'd said a single word wrong, before you'd done anything at all except exist in a room with that hair and those eyes and no story anyone could attach to either one. That was the mistake, as far as this place is concerned. Just showing up looking like a question nobody could answer."
+*Disguised.* It arrived all at once. *The one uniform no one in a crowd this size would ever think to question.*
 
-Aldric sat with that longer than he meant to, the noise of the arena crowd two courtyards away arriving faint and indistinct, like weather happening to someone else.
+Five of them. Aprons, sleeves rolled, quiet shoes. Not one of them was looking at the crowd. They moved through the people as if the people weren't there, past them, around them, never once colliding.
 
-"That's not a mistake," he said, finally. "That's just — how I look."
+They were moving toward the faculty dais.
 
-"It doesn't matter what it actually is. It matters what people decided it was, the first week, before you'd earned anything of your own to be known for. I got mine wrong on a diagram. You got yours wrong just by being born looking the way you do, in a room that had never had to make room for it before." She stood, unhurried, tucking the unread book under one arm. "I've watched them fail to stop wondering about it for two years now. I don't think winning tomorrow makes that go away. I think it just gives them a second thing to wonder about, on top of the first."
+Toward Principal Solm.
 
-"That's not encouraging."
+---
 
-"I didn't come here to encourage you. I came here because it's quiet, and you found it too, and I thought — since we're apparently the only two people at this academy who understand what it's like to be defined by something that happened before we had any say in it — that you should hear it from someone who actually knows, instead of guessing at it alone for another two years."
+— Edrath Solm —
 
-She was already moving, unhurried, toward the gap in the wall that led back out into the noise, and Aldric found himself standing before he'd decided to, some old instinct insisting the conversation wasn't finished even though every signal from her said it was.
+Edrath had spent more than two decades learning to read a room the way other men read a book, and the instant the first table went over he understood two things at once.
 
-"Essa."
+The first was that this was not chaos. Chaos did not move in formation. Chaos did not wear five identically tailored uniforms and cut through a panicking crowd without touching anyone in it.
 
-She paused, half-turned, the closest to fully facing him she'd allowed herself all conversation.
+The second was that they were coming for him, and that the reason was not one he could share with a single soul in this courtyard without making things worse for all of them.
 
-"I wanted to ask—"
+He had perhaps four seconds. He spent every one on the only thing his office equipped him for, which was buying time for people who could fight.
 
-"Nobody forgot yours," she said, before he'd finished the sentence, in the specific tone of someone who'd already known exactly what he was going to ask and had decided to answer it before he could waste breath asking it. "Whatever you're about to say. I already know the question. Nobody forgot yours. Neither did I."
+"Faculty to the dais," he said, pitched to carry without being shouted: the voice he used for assemblies and evacuations. "Students, clear the courtyard. Not toward the gates. The east cloister. *Move.*"
 
-And then she was gone, through the gap and back into the ordinary noise of an ordinary afternoon before an extraordinary final, leaving Aldric alone with a version of himself he hadn't examined this closely in two years, and a book she hadn't read a single page of.
+It was a remarkably good crowd for this. A year of curfew drills had taught the first-years to obey an order given with real authority behind it, and the courtyard began, raggedly but truly, to empty in the direction he'd pointed.
 
-He stayed a while longer, turning it over the way he turned everything over eventually, whether he wanted to or not. Two years of assuming the hair and the eyes were simply weather he had to walk through — background noise other people made about him that had nothing to do with anything he actually did — and it had apparently never once occurred to him that the noise itself was the story, as far as Greyveil was concerned, whether he ever gave it a better one or not.
+The five in staff uniforms did not chase the crowd. They had never been interested in the crowd.
 
-It was a strange thing to be handed, an hour before the biggest match of his life, by someone who'd never once tried to be his friend and clearly hadn't started today either. Not comfort. Not a warning, the way Sable's had been, or a threat dressed as an observation, the way half of Crest's first year had been. Just a fact, delivered flatly by someone who'd apparently been carrying it, unshared, for exactly as long as he'd been carrying his own — two years of watching people build a story around him out of nothing but hair and eyes and silence, and never once mentioning that she recognized the shape of it, because recognizing it out loud would have cost her something she hadn't been willing to spend on a stranger.
+*Not the faction proper,* he thought. *Not their pattern. Someone smaller. Someone working alone, spending what they've no right to spend.*
 
-She'd spent it today. He didn't know why now, specifically, out of all the days she could have chosen, and suspected — with the same instinct that had never once failed to notice the wrong thing at the right moment — that the timing wasn't an accident either. Tomorrow he'd stand in front of the entire kingdom again, and whatever he did there, win or lose, would only ever be the second thing people remembered about him. The first thing had already happened, two years ago, before he'd said a word.
+He had no time to wonder who. He barely raised his ward before the first of them was on him.
 
-He didn't have an answer for that. He filed it, the way he filed everything, and told himself there'd be time to look at it properly once the final was behind him.
+---
 
-There wasn't, in the end. There wasn't time for a great many things he'd told himself he'd get to eventually.
+— Aldric Vane —
+
+Aldric reached the foot of the dais as Solm's ward went up: precise, shining, a good deal more refined than anything in Bavel's yard. He watched an A-rank mage meet a stranger's opening strike and hold it without visible effort.
+
+It wasn't enough. There were five of them, and Solm was one man.
+
+*There's a gap,* thought Aldric. He didn't think anything else. *The second one's line. Solm's flank. It needs to not be a gap.*
+
+He did what he had always done. He moved.
+
+There was nothing behind it. No door opening, no shimmer in the air. No wave. He reached for the thing in the back of him, once, in the instant before he jumped, and the room was quiet and the door was shut. *Not now,* it seemed to say, politely, from the other side. *We're resting.*
+
+He went anyway. He put himself into the space between a man in a green apron and Solm's unguarded shoulder, with nothing in his hands at all.
+
+The man hesitated. A fraction of a second: the pause of someone whose plan hadn't accounted for a child with a medal in his pocket choosing to stand in the way. Aldric threw a Mana Bolt as low as he could, at the man's leading foot. It was a poor, lopsided thing, no thumbprint in chalk, a bruise of light on a boot. But the man stumbled, and Aldric raised a shell.
+
+It lasted three seconds. A bubble thin as a soap film. A knife went through it like a thumb through paper and Aldric felt it pass his ribs and slice his coat open. He sat down on the dais steps, hard, without having meant to.
+
+Bavel arrived from somewhere on his left.
+
+He had none of his usual dry economy about him. His face was bare. He put the knife man down with a spell Aldric didn't recognise and didn't have the breath to admire, and then there were two more faculty, converging from the other side, and the fight, such as it had been, was over in less time than it had taken to begin.
+
+Three of them fled, over the outer wall, in the direction of the trees. Two lay restrained among the tangle of gowns and aprons.
+
+Solm was unhurt. Aldric confirmed it the only way that mattered: a glance across the wreckage, the Principal's eyes finding his and holding a beat too long.
+
+---
+
+— Edrath Solm —
+
+"You shouldn't have been here," Edrath said.
+
+Not unkindly. Almost gently, in a voice that had none of the authority it had carried thirty seconds before. The boy was sitting on the dais steps with his coat slashed and his hands shaking. He looked fifteen.
+
+"I wasn't planning to be," said the boy. "It happened faster than planning."
+
+"That's usually how it happens."
+
+His eyes went, without his permission, to the treeline beyond the courtyard wall, where the fleeing three had gone, and where, an hour ago, he had caught a small movement during the closing remarks and told himself it was a bird.
+
+He didn't let his face stay where it was. He'd had a great deal of practice.
+
+"Go and find your friends," said Edrath. "Make sure they're safe. That matters more, now, than anything you could ask me."
+
+"I wasn't going to ask you anything."
+
+"You were about to. I've had considerable practice with that look." And for a moment something warmer than he'd intended got into his voice, under the weariness. "Later, Vane. Not tonight."
+
+---
+
+— Aldric Vane —
+
+He found them where he'd left them.
+
+It took him a long time to get there, because his legs had stopped, finally, with the fight over, and he went across the courtyard in the pale lantern-light with a hand on every pillar. Students were coming out of the east cloister in twos and threes. A girl was crying quietly into her mother's shoulder. Somewhere a man was explaining to a steward, at length, that he had *not* knocked over the cakes.
+
+Solen was on his knees on the flagstones.
+
+His folded page lay beside him, trodden on. His hands, which had never in the whole of the year been anything but exact, were pressed flat on someone's arm, and his face was the colour of the paper.
+
+"He followed you," said Solen.
+
+He said it very flatly. He didn't look up.
+
+"I told him to stay. I told him *twice.*" His voice cracked straight across the middle and he stopped, and swallowed, and tried again. "He didn't hear me. He said, *he'll need someone to be loud.*"
+
+Rynn lay on his side among the broken glass, with his bandaged arm tucked beneath him, grey to the lips.
+
+Aldric knelt.
+
+He saw it at once, because there was nothing else to see. When the three had run, one had thrown a bolt behind him, wildly, without aiming, simply to put something between himself and pursuit. And a boy of fifteen with one burned hand and a bad habit of running toward noise, who had crossed the courtyard faster than Solen could shout, had thrown himself into the line of it.
+
+It had hit the bandaged forearm. The linen was dark, and the arm lay at an angle that arms don't lie at.
+
+"Rynn."
+
+Rynn opened his eyes.
+
+For a moment they didn't find him. Then they did, and a strange crooked grin came up through all the grey, and he said, in a voice that was almost his own, and a long way from his usual volume:
+
+"Did he — is Solm all right?"
+
+"He's all right."
+
+"Good. That's good." He shut his eyes again. "I'd like it noted, for the record, that I did *not* stay with Solen."
+
+"It's noted."
+
+"I'd like it on *page one.*" His breath caught and he went white and quiet for a long moment, with Solen's hands pressed to his arm. Then, very faintly: "That's twice. Twice this *year.* I swore I'd stopped doing this."
+
+"You didn't have to."
+
+"Somebody did." A shadow of the old impatience crossed his face. "You were *busy,* you idiot. You can't be in two places. I thought — I thought, he's gone off to be a hero, he'll want someone to be loud for him." He opened his eyes. "Was I loud?"
+
+Aldric looked at his friend's arm and couldn't answer.
+
+---
+
+The healers came. A heavy woman in a grey tabard, with quick hands, and two orderlies and a stretcher. She cut the linen, and looked, and said a single short word under her breath, and began to strap the arm to a board.
+
+"Clean break," she said, to Solen, since Solen was the one who could still be addressed. "The old burn's opened up under it too. It'll mend. It'll want a month bound, and no casting for twice that."
+
+"A month," said Solen.
+
+"A month." She looked at Aldric, briefly, and at the slashed coat, and said nothing at all.
+
+They lifted Rynn onto the stretcher. As they carried him off he called something over his shoulder, hoarse and cheerful and fading, about *the honey cakes, don't let them take the cakes,* and then the grey tabard bent over him and he was gone into the lantern-light.
+
+Solen didn't get up.
+
+He knelt where he was among the glass with his trodden page in his hands, looking at the stain on the stones where Rynn had lain. "I told him twice," he said again, quietly. "I'm exact. It's the only thing I'm for."
+
+"It wasn't you."
+
+"No." Solen picked up the page and began, very carefully, to smooth it flat. "I'm aware whose it was."
+
+He didn't say it unkindly. He never said anything unkindly. He simply laid it on the flagstones between them and left it there, as plainly as he'd said any number, and went on smoothing the page.
+
+Aldric sat in the broken courtyard under the lanterns, in a coat with a knife-slit in it, with a medal in the pocket.
+
+He'd gone to save a man who was, in the end, entirely unhurt.
+
+And he'd looked at the wrong friend.
+
+---
+
+*End of Chapter 43*

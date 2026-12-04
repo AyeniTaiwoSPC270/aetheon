@@ -1,6 +1,6 @@
 ---
 chapter: 30
-arc: 5
+arc: 3
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,144 +8,205 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2048
+word_count: 2007
 ---
 
-# Chapter 30: Davan's Incident
+# Chapter 30: Dross
 
-### Saga 1, Arc 5
+### Saga 1, Arc 3
 
 ---
+
 — Aldric Vane —
 
-"I could hit that post from here with my eyes closed," Rynn said, which was the exact sentence Aldric had been dreading since the drill began, because Rynn only ever said it right before proving he couldn't.
+"What happens," said Nessa, "if you fail it? The review. Not the rumour version."
 
-"You couldn't hit that post from here with your eyes *open*," said Davan, from two posts down, grinning in the specific way of a boy who had decided, for no reason anyone could name, that today was the day to find out.
+The room's attention, which had been everywhere a moment before, found a single point and stayed there.
 
-Davan was new to Aldric's immediate orbit — a commoner, lightning-affiliated, with the particular restless energy of someone whose output had always run faster than his patience for aiming it — and Aldric had exchanged perhaps a dozen words with him across the whole term, most of them about whose turn it was to use a post. He seemed, on the strength of that dozen words, entirely good-natured and entirely capable of talking Rynn into something neither of them would enjoy explaining afterward.
+Maret's pen paused. One count, not two. Aldric noticed only because he'd spent a term learning exactly what to notice about that pen.
 
-"You could just ask Bavel who's faster," Aldric offered. "He watches everything. He'd know."
+"You repeat the modules you failed," said Maret, as if reading it off a card. "The record notes it. Nothing else happens."
 
-"Bavel doesn't rank people," Rynn said. "He ranks *posts*. It's very depressing, actually, when you think about it. I've spent a whole term being outperformed by furniture."
+"That's the official version," said Crest. Not a challenge; Crest didn't challenge anyone in this room any more. An observation, in the new, plain voice he'd had since the stair. "Is there another one?"
 
-"The furniture has better follow-through," Davan said.
+"There's a version students tell each other in corridors," said Maret. "I don't correct rumours. I correct diagrams." He tapped the board. "Continue."
 
-"The furniture," Rynn said with great dignity, "has never once had to hold a job down while also being on fire."
+The room began to close over the gap, the way rooms do.
 
-"Don't," Aldric said, to both of them, preemptively, on general principle.
+Then somebody spoke from the back row.
 
-"Don't what?" Rynn said. "I haven't done anything yet."
+"That's not true."
 
-"You're about to. I can see it forming."
+Every head turned. Not toward Maret. Toward the voice, because nobody in that room had heard it all term.
 
-It had been eleven days since the notice with Rynn's name on it, six since Crest's very public, very gracious resolution of a crisis only two people in the academy knew the real shape of, and Aldric had spent every one of those days with a low, persistent watchfulness he hadn't quite managed to switch off — the specific vigilance of someone who has just fixed a broken thing and does not entirely trust it to stay fixed. Rynn's record was clean again. Aldric intended for it to remain that way through simple, boring effort, the kind that involved standing next to Rynn at inconvenient moments and saying *don't* until Rynn either listened or found a way around him.
+The back row of Maret's half-bowl belonged to the repeaters. Four second-years sitting through the first-year modules a second time, alongside a cohort that had already passed them once. Nobody discussed it. You didn't ask why someone was in your class for the second time; you noted it and moved on, and so did the review.
 
-"It's a friendly contest," Davan said. "Furthest hit from the same post, same distance, no cheating. Loser buys the winner's next lamp-oil ration."
+The one who'd spoken was thin and dark-haired, with a jaw set permanently against something that had nothing to do with the lecture. Dross. Aldric had known his face since the first week and had never once heard his voice. Not a laugh, not a cough, not a muttered curse over a spilled inkwell, not so much as *here* at the roll.
 
-"You don't even use lamp oil," Rynn said.
+He hadn't raised a hand. He hadn't stood. He'd simply said it, flat and quiet, into a silence that had already been closing, and it landed louder than a shout.
 
-"I'll find a use for it. That's not the point. The point is I'm faster than you and I'd like it documented."
+Maret looked at him for a long moment.
 
-"You are not faster than me."
+"Go on, then," said Maret.
 
-"I am *extremely* faster than you."
+Dross didn't look at Maret when he answered. He looked at Aldric.
 
-Bavel, twenty feet off, did not look up from his slate, which everyone in the yard had learned did not mean he wasn't listening. Bavel's attention worked the way a lot of things worked in this yard — invisibly, until it didn't.
+Not long. Long enough. A look that wasn't asking anything — only confirming something its owner had already decided — and Aldric felt it land somewhere just under his ribs.
 
-"He can hear you," Aldric said.
+"They fail the ones who notice," said Dross. "I noticed."
 
-"He can hear everyone," Rynn said. "That's not a deterrent, that's just Tuesday."
+Then he looked down at his desk and was finished with the room.
 
----
-
-Solen arrived at Aldric's shoulder in the unhurried way he arrived everywhere, having apparently tracked the shape of the disagreement from across the yard the way he tracked everything, and delivered his assessment without being asked for it.
-
-"He's going to overcast," Solen said, watching Davan roll his shoulders in the specific way of someone about to do more than the drill called for. "He's trying to beat a range mark he's already decided in his head, and he hasn't accounted for the fact that Mana Bolt doesn't reward more effort past a certain point. It rewards precision. He's about to give it effort instead."
-
-"Should we say something?"
-
-"I already tried. He informed me that arithmetic was, and I quote, 'not the point today.'" Solen's mouth did the small, flat thing that on him passed for despair. "I've decided to let arithmetic prove its own point instead. It's more efficient."
-
-Davan raised his hand with the wide, theatrical flourish of a man who had an audience and intended to use it, and Rynn — unable, apparently, to let the theatrics go unanswered — raised his own hand at the same moment, and for one absurd second the two of them stood shoulder to shoulder, both aiming at the same distant post, both entirely convinced they were about to win a contest neither of them had agreed on the actual rules to.
-
-"Same post?" Rynn said, suddenly uncertain. "Wait, are we — "
-
-"Fire," said Davan.
-
-They fired at the same time, which turned out to be the first mistake, because two bolts converging on the same target at the same instant did something neither of them had accounted for and Bavel, watching from twenty feet with the weary patience of a man who had clearly seen this exact miscalculation before under different names, did nothing at all to stop it.
-
-Rynn's bolt went where Rynn's bolts always went — wide, honest, entirely unremarkable, the same scattered print he'd been producing since the first week.
-
-Davan's did not.
-
-He had put more into it than the post required, more than his own hand could comfortably steer, the specific overreach of someone trying to win an argument with his own output rather than his aim, and the bolt left his fingers with a crack louder than the drill's usual flat snap. It missed the post by a wide, embarrassed margin, curved wider than any bolt had any business curving, clipped the yard's low stone rim at a shallow angle, and skipped off it entirely — a pale streak of light that arced, absurdly, sideways across the whole width of the drill line before losing its force against the chalk square Rynn had, until roughly one second earlier, been standing directly in front of.
-
-Rynn was not standing in front of it any longer, because Aldric — moving on a reflex he did not examine until well after the fact — had already gotten a hand on his collar and pulled him half a step sideways, which put both of them well clear and left the ricocheting bolt to spend the last of its force smearing a wide, harmless print across a target square that now belonged to nobody.
-
-The yard went very quiet for exactly one second.
-
-"That," Rynn said, into the silence, with real wonder, "went absolutely nowhere near where it was supposed to."
-
-"Neither of you did," Solen said.
-
-Davan stood with his hand still raised, staring at the empty air where his bolt had gone, wearing the specific stricken expression of a man who has just watched an argument he was winning turn, without warning, into evidence against him.
-
-"That's not — I don't usually — " he started, and gave up on the sentence entirely, which was, Aldric thought, probably the most honest thing he could have said.
-
-Bavel crossed the sand at his usual unhurried pace, looked at the smeared chalk square, looked at the low stone rim with its fresh pale scorch, looked at Davan, and said nothing for a long, uncomfortable moment that Aldric suspected was doing more disciplinary work than an actual sentence would have.
-
-"Lightning," Bavel said finally, "does not need help going fast. It is already the fastest thing most of you will ever throw. What it needs is somewhere to go. You gave it effort instead of a destination, and effort with no destination goes wherever it likes." He looked at Rynn, who had the good sense to say nothing at all. "You. Post. You were standing in the one place a wild bolt was statistically unlikely to reach twice in the same afternoon. Don't test that a second time."
-
-"Understood, sir."
-
-"You." Bavel's eyes returned to Davan. "Same post. Same distance. This time aim at the post and not at your own pride. The post has never once insulted you."
-
-"Yes, sir."
-
-"Again," said Bavel, and walked away, and that — the whole of it, four sentences and a walk — was, Aldric understood, watching the rest of the yard exhale at once, the entire disciplinary consequence Davan was going to face for nearly setting a friend's face on fire out of sheer competitive enthusiasm. It was, somehow, more effective than shouting would have been. Aldric had come to recognise, over fifteen weeks, that this was simply how Bavel administered consequences: not with volume, but with a sentence precise enough that the boy carrying it would still be turning it over a week later.
-
-"I owe you," Davan said to Rynn, once Bavel was safely out of earshot, sheepish in the specific way of someone whose pride had just been handed back to him slightly dented. "That was — I don't usually overcast. I don't know what happened."
-
-"You got competitive," Rynn said, with the easy, immediate forgiveness of a man who had clearly done the exact same thing to someone else at some earlier point and simply hadn't been caught for it. "It happens. I once set my own sleeve on fire trying to impress a girl who wasn't looking."
-
-"That tracks," Solen said.
-
-"Nobody asked you."
-
-"You told the story unprompted. I'm allowed to react to it."
+"Continue," said Maret, a half-beat too evenly, and the review went on to the next name.
 
 ---
 
-They packed up for the day in the loose, relieved good humor of people who had narrowly avoided a story that would have needed explaining to an office, and it was Solen — because it was always, eventually, Solen — who noticed the thing nobody else had bothered to.
+"That," said Rynn in the corridor afterwards, at a volume that suggested he hadn't worked out how loud the sentence deserved to be, "was *extremely* not normal."
 
-"That's odd," he said, crouching by the low stone rim where Davan's bolt had skipped off at its wide, embarrassed angle. He touched the scorch mark with one careful finger and drew it back a half-second later, faster than the heat alone would have warranted.
+"No," Aldric agreed.
 
-"What's odd?" Aldric asked.
+"Does anyone know him? Has anyone ever *talked* to him?"
 
-"Mana Bolt doesn't burn. It's in the profile — everyone's been taught that since the first week. It's a fist, not a flame. It shouldn't leave a mark that smells like this."
+"I know his name," said Solen. "I don't know anything that would make the name useful."
 
-Aldric crouched beside him. The stone did, faintly, unmistakably, carry the sharp, clean smell of something scorched — not the flat char of a fire, but something thinner, colder, gone almost as soon as he noticed it.
+"That's the least useful thing you've said all week, and yesterday you told me Halvon's boots are new because his old ones would have cracked at the toe by now."
 
-"Maybe it's the stone," Rynn offered. "Old stone. Reacts weird."
+"That was useful. This is a gap." Solen walked with his folded page held flat against his chest. "He's said nothing all term. Today he said one sentence, in front of forty people, at the exact moment the review came up — and he said it to Vane. That isn't a boy losing his temper. That's a boy who's been waiting for an opening."
 
-"Maybe," Solen said, in the specific tone he used for things he did not believe even slightly. He straightened, folded nothing, and looked at the mark for a moment longer than the explanation required. "I don't have a theory. I'm noting it because I don't have a theory, which is unusual for me, and I dislike things I can't immediately account for."
+"*Or*," said Rynn, laying down what was clearly his last card, "he's just strange, and it's a coincidence, and we're building a whole conspiracy out of one odd sentence from a boy who eats lunch alone."
 
-"You could ask Davan," Aldric said. "It was his bolt."
+"That is also possible."
 
-"I intend to. Later, when he's not still apologising to a post." Solen glanced once more at the faint, cooling mark, tucked it away wherever he kept the things he refused to explain, and turned toward the gate. "Add it to the list."
+"You don't sound like you believe it."
 
-Aldric looked at the mark himself on his way out — small, pale, already fading in the afternoon light, the kind of thing that would be gone entirely by morning and remembered by no one except a boy who counted things for a living and hated not knowing why.
+"I don't. But I'd like it noted that I considered it." Solen glanced at Aldric, sidelong. "There's a third possibility."
 
-He didn't have a theory either. He filed it anyway, the way he filed everything, and told himself, without much conviction, that it probably meant nothing at all.
+"Which is?"
 
-"For what it's worth," Rynn said, catching up with him at the gate, "today was still an improvement. Nobody's record got reopened. Nobody got hit. The only casualty was a rock, and the rock started it."
+"That he's telling the truth," said Solen, "and it isn't about him at all."
 
-"The rock did not start it."
+Rynn opened his mouth twice and shut it twice, which for Rynn was a full minute of private debate. Then he gave up and asked whether the kitchens would still have bread, which Aldric understood was Rynn's way of setting something down gently rather than dropping it.
 
-"The rock was *standing there*. That's practically provocation, in a yard like this."
+Down the corridor, Dross had reached the theory-wing stair and turned onto it without looking back.
 
-"I'm going to tell Bavel you said that."
+"I'll catch you up," said Aldric.
 
-"You are not."
+Solen didn't ask where he was going. He only watched him go, with the look of a man adding a line to a page he hadn't yet decided to show anyone.
 
-"I'm considering it," Aldric said, and let Rynn spend the rest of the walk back arguing, at length and with real conviction, for the structural innocence of a low stone rim that had, by any reasonable account, done nothing at all except exist in the wrong place at the wrong moment — which was, Aldric thought, turning it over once more before he let it go, roughly the story of the whole afternoon.
+---
+
+Aldric had come to Maret's room that morning meaning to find Dross afterwards. Sable had given him the name two days ago. He'd spent the two days working out how you walked up to a stranger who'd failed a year and asked him what it had cost.
+
+He hadn't worked it out. Now he didn't have to.
+
+He caught him on the theory-wing stair, going down. Dross walked like a man who'd stopped expecting anyone to walk beside him and had made a kind of peace with it.
+
+"Sable told me to ask you," said Aldric.
+
+Dross didn't stop. "Sable tells a lot of people to do a lot of things."
+
+"She said to ask what it cost."
+
+That stopped him.
+
+Not all at once. He took two more steps and then stood on the landing with his back to Aldric, very still, the way you stand when someone has said the name of a thing you've been carrying so long you'd forgotten it had one.
+
+"She told you about Varen," Dross said.
+
+"Yes."
+
+"And you came anyway." Dross turned round. His eyes were very tired and very clear. "That's either brave or stupid. Last year I'd have said it was the same thing."
+
+"What did you notice?"
+
+Dross looked at him for a long moment. Then he looked down the stair, and up it, the way a man checks a road before crossing. The stair was empty.
+
+"Not here," he said.
+
+---
+
+Not here turned out to be the Records corridor. Aldric's stomach went cold as they turned into it.
+
+Dross didn't go to the counter. He went to a narrow side door Aldric had never noticed, unlocked it with a key from his pocket, and led him into a cramped back passage behind the shelves, lit by one high window, smelling of dust and cheap ink. Somewhere beyond the shelves, the morning clerk was stamping something, over and over; Aldric could hear the thump.
+
+"I work here," said Dross. "Evenings. Shelf boy. It's what repeaters get, if they've no family to pay their keep. Somebody has to put the folders back." He leaned against a shelf. "Last year too. That's how I noticed."
+
+"Noticed what?"
+
+"A stamp." Dross's voice was flat. "*Assessment Bureau.* The Bureau reviews exam readings. Odd ones, the ones the glass can't hold. That's its whole job. So its stamp is all over the intake shelves. Nothing strange in that." He paused. "And then I found it on a beast report."
+
+Aldric didn't move.
+
+"A district report. A Feral, seen somewhere it had no business being. Clipped to it, a closure slip. *Reviewed. No further action.* With the Bureau's stamp, and an initial. A looped letter." Dross drew a shape in the air with one finger — the same loop Aldric had seen twice, pinned in his own folder. "An office that measures children, closing a report about an animal. I thought that was strange. I'm afraid I'm the sort of person who asks about strange things."
+
+"Who did you ask?"
+
+"The morning clerk, first. He said it wasn't his business and it wasn't mine." Dross's mouth went thin. "And then I made the mistake of saying it out loud at supper. To someone I thought found me interesting."
+
+"Varen."
+
+"Varen thought it was the most fascinating thing he'd ever heard." Dross laughed, without any amusement in it. "He asked about it. At the second-year table. *Loudly.* Who signs the Bureau's slips? Why would the Bureau care about a Feral? Isn't that *odd*, Dross, isn't that *wonderful*?" He looked at the shelves. "Everyone heard. Everyone. Some of them weren't bored. Some of them weren't kind."
+
+"And then?"
+
+"And then they took me off the shelves the next week. No reason given. And three months after that, I failed my review." Dross shrugged. "My answers were fine. I checked them against the ledger, after; I'm allowed. They were fine. Better than fine. The review found them insufficient anyway. And the review is final, and the record notes it, and *nothing else happens*."
+
+He said the last three words in Maret's voice, almost exactly.
+
+Aldric stood in the dusty passage with the high window's light falling across the shelves.
+
+*The Bureau hand.* Not only on his exam. Not only on Ashford. On another beast report, a year before he'd ever come to Greyveil — and on a boy who'd asked about it.
+
+"Where was it?" he said. "The beast. The one you saw."
+
+"I don't know." For the first time, Dross looked genuinely sorry. "I didn't get to read the top of it. I saw the slip and the word *Feral*, and I put it back, because I was a shelf boy and that's what shelf boys do. Then I asked. Then I was gone." He shook his head. "It's not here anymore. I've looked, this year. Someone's taken it."
+
+"Then how would anyone—"
+
+"The Crown posts notices," said Dross. "Monster sightings, on the public boards. The district ones get copied up to the capital and posted for a season, then taken down. If it was posted, somebody saw it posted." He pushed off the shelf. "I didn't think to look, last year. I was too busy being interesting."
+
+---
+
+He walked Aldric back to the side door. At the door he stopped, with his hand on the key.
+
+"Why did you say it?" Aldric asked. "In Maret's room. In front of everyone. You hadn't said a word all term."
+
+Dross looked at him for a moment.
+
+"Because the evening clerk checks his shelves at third bell," he said. "And he's slow, and he's careful, and he's very nearly blind in his left eye. So the actual checking is done by the shelf boy."
+
+Aldric's mouth went dry.
+
+"Four weeks ago," said Dross, "on the last night of somebody's lamp duty, I found a folder on the third row, fourth shelf, pushed out a finger's width further than the ones either side. No line in the movement book." He turned the key over in his fingers. "*VANE, A. — Ashford.*"
+
+Neither of them moved.
+
+"I didn't open it," said Dross. "I didn't need to. I've seen what's in the back of folders on that shelf." He looked at Aldric, steady and tired. "I pushed it back flush. And I didn't write a line."
+
+"Why not?"
+
+"Because last year nobody pushed anything back for me." Dross opened the door. The corridor beyond was empty. "And because Varen's been looking at you since the yard. I know what that looks like. I know what it's going to cost." He stepped aside to let Aldric through. "I said it in Maret's room so you'd come and ask. You're the first person who has."
+
+"Thank you," said Aldric.
+
+"Don't." Dross's mouth moved; it might once have been a smile, before it got out of practice. "Thank me when it's cost you nothing. That'll be a first for both of us."
+
+Aldric went through the door.
+
+Behind him, Dross said, very quietly, as the door began to close:
+
+"Find the notice, Vane. Before someone takes that down too."
+
+The door shut. The key turned.
+
+Aldric stood alone in the Records corridor, where a month ago a warden had caught him with an unlit lantern, and understood three things at once.
+
+That there had been another beast. Before Ashford.
+
+That the hand which closed it had closed his file too.
+
+And that the boy who'd noticed it first was sitting at the back of Maret's room, repeating a year he'd passed, for asking one question at supper.
+
+---
+
+*End of Chapter 30*

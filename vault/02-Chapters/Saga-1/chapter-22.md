@@ -1,6 +1,6 @@
 ---
 chapter: 22
-arc: 4
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,94 +8,176 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2083
+word_count: 2005
 ---
 
-# Chapter 22: Lirien Is Already Watching
+# Chapter 22: Rynn's Notice
 
-### Saga 1, Arc 4
+### Saga 1, Arc 2
 
 ---
+
 — Aldric Vane —
 
-He has been staring at the back of Lirien's head for eleven minutes before he notices he's doing it, which is precisely the kind of failure of tradecraft that would have gotten him laughed out of a village he no longer entirely has the right to miss.
+Rynn was sitting on the corridor floor, a smear of brass polish still on one cheek that nobody had had the heart to mention, with his back to the wall, holding a single sheet of paper in both hands as if it might try to run.
 
-"You're doing the thing again," Rynn whispers, not quietly enough, from the desk to his left.
+That was how Aldric knew, before he'd read a word.
 
-"I'm not doing a thing."
+He crouched down. Rynn didn't look at him.
 
-"You're doing a thing where you look at the side of somebody's head like it owes you money."
+"Don't," Rynn said. "Whatever you're about to do with your eyebrows. Don't."
 
-"I'm thinking about circuit density," Aldric says, which is a lie so poorly constructed that even he can hear the seams in it.
+"I'm not doing anything with my eyebrows."
 
-"Sure you are," Rynn says, and goes back to his own diagram, which is, as usual, technically correct and drawn with the confidence of a man who has never once doubted a line he put on a page, right up until the moment it turns out to be wrong.
+"You are. They've gone sorry."
 
-"He's been at this since we sat down," Solen observes, from Aldric's other side, not whispering at all, in the specific carrying flatness of a man who has never once seen the point of lowering his voice for something everyone in a four-desk radius has already noticed. "Eleven minutes, by my count. I'm curious how long it runs before you notice yourself."
+He held the paper out without looking. Aldric took it.
 
-"I noticed myself several sentences ago," Aldric says. "I'm simply choosing not to react to being observed, which is, I'll remind you, the entire premise of this class."
+It was short. Academy notices always were; brevity seemed to be a kind of cruelty the institution practised for its own sake. *Notice of Record Review*, in the flat hand of a clerk who had written those four words a thousand times and felt nothing about any of them. Rynn's name. The date of his original reprimand. And a sentence Aldric had to read twice, because the first time his mind simply refused it.
 
-"It is not the premise of this class."
+*Evening conduct duty, final night of service: supervising signature absent. Per Academy Conduct Code, Section 4.2, a term of conduct duty not fully recorded is not considered served. The original infraction reverts to open status, pending review by the Disciplinary Review Board.*
 
-"It's the premise of my morning."
+A date at the bottom. Six days off.
 
-Mana Theory meets in the same steep half-bowl of benches it always has, Maret at the front with his ledger open and his coat doing whatever it is Maret's coat does when he isn't actively using the pocket that matters, and today's diagram is a mana-storage array with a fault Aldric spots almost before Maret has finished chalking the last line of it — a containment ring drawn one increment too wide for its own throughput, the kind of thing that would bleed slowly rather than fail all at once. He does not say so aloud. Being right in this room has a cost, and he has already spent this term's quota of Maret's four-second pauses on things he didn't mean to be right about.
+"It's a mistake," Aldric said. He said it the way you say a thing to make it true. "You did the duty. You polished every bracket on that stair for two weeks and complained about every single one. Nobody serves a punishment that loudly and doesn't actually serve it."
 
-Lirien sits two rows ahead and one seat to the left, which puts her, by the specific geometry of this room, directly and unhelpfully inside his sightline whenever he is meant to be looking at the board. She has not turned around once. She has not, as far as Aldric has been able to determine across several sessions of increasingly undignified observation, looked at him at all since the yard — not the glance over a shoulder that even Crest occasionally spares him, not the sideways calculation Seya does so openly it barely counts as subtlety. Nothing. A closed door with the light left on behind it, which is somehow worse than a door that's simply shut.
+"I did forty-three brackets," said Rynn, to the opposite wall. "On the last night I did all forty-three. I found the two behind the pillar. And then the bell went." He swallowed. "And then I was supposed to walk to the duty window and sign my name. One more time. And instead—"
 
-He wants to know why. It has become, over four days, an actual want, distinct from curiosity — the specific, itching need to understand a thing that has decided not to be understood, made sharper by the fact that she is one of exactly two people in this building who watched the ring in Bavel's yard and drew a conclusion from it, and the only one who drew a conclusion Aldric cannot begin to guess at.
+He didn't finish.
 
-"Halvon," Maret says, without inflection, "the array."
+He didn't have to. Aldric had been there. Aldric had *sent* him. Rynn had walked into the Records office at the bell with his chit in his fist, shouting about how to spell his own name, so that Aldric could get through a back door with a sticking hinge.
 
-Crest answers cleanly — he always answers cleanly, the polish is the one thing about him that never slips — and somewhere in the middle of a correct sentence about return-path throughput, his eyes drift sideways, find Aldric's face, and follow it precisely far enough to see what it's aimed at.
+"I forgot," said Rynn. "I just forgot. I was so — it was the plan, and I was the loud part, and I was *good* at the loud part, Aldric, I was *really good* — and I walked straight past the duty window and I didn't even see it."
 
-"Vane's not listening," Crest says, mild as milk, not breaking his own answer's rhythm. "Vane's doing inventory."
+---
 
-A ripple of quiet laughter, the kind that costs Crest nothing and costs Aldric a half-second of his composure he'd rather not have spent. Lirien does not turn around. If anything, Aldric thinks — and he is aware, thinking it, that he may simply be looking for a reaction that isn't there — her shoulders set very slightly straighter, the way a person's do when they've heard something and decided, deliberately, not to have heard it.
+"Then we tell them," said Aldric.
 
-"I was reading the diagram," Aldric says, mild right back, "which is more than I can say for the last time you tried it."
+It came out of him fast and certain, the way the right answer comes when you've been looking at a problem for less than a minute.
 
-"One. I read it until it fell apart," someone mutters from the third row, in a passable imitation of his own voice from a month ago, and Aldric can't even be annoyed, because it is, on reflection, a fair hit.
+"We tell the Board the truth. You finished the duty. You were at Records at the bell, returning the chit — the evening clerk saw you, he'll remember, nobody forgets you — and it was my idea, and I'll say so. It was my plan. You were there because I asked you to be."
 
-Maret does not comment on any of it. Maret's pen does not so much as pause. Aldric has learned, across enough sessions now to call it a pattern, that Maret only stops for the things that matter to him, and apparently a boy staring at the back of a girl's head does not currently rank.
+"No."
 
-Aldric's own partner for the stability exercise is Rynn, which both of them privately understand to be a mismatch bordering on comedy — Rynn's idea of talking someone out of their concentration involves volume rather than precision, and Aldric spends the first attempt entirely undisturbed, holding his construct steady while Rynn works through an increasingly desperate catalogue of provocations that includes his hair, his eating habits, and, with real creative effort, a wholly invented rumour about his relationship with a goat.
+"Rynn—"
 
-"That's not even a good rumour," Aldric says, not moving, not dropping the construct by so much as a flicker. "You didn't even name the goat."
+"*No.*" Rynn turned his head and looked at him for the first time, and Aldric had never seen his face like that. Not red. Not loud. White, and very still, and older than it had been that morning. "Think it through. You're the clever one. *Think it through.* We tell them I was at Records at the bell. They ask why. What do we say? *I was keeping the clerk busy so my friend could go through the shelves.* And they say, *which shelves*. And they say, *whose folder*. And then it's not my duty that's open, it's *your file* — and Solen's name, and that girl who lied to the warden for us. All of it. Over a signature."
 
-"The goat isn't the point, Vane, the goat is a *device*—"
+Aldric opened his mouth.
 
-"Swap partners," Maret says, somewhere behind them, and the room reshuffles for a second round, and it is in the reshuffle — desks scraping, partners crossing paths, everyone's attention scattered across six simultaneous small failures of concentration — that Aldric finds his own sightline drift, entirely without his permission, back toward the one desk in the room he has been instructed by every functioning part of his own judgment to stop watching.
+He closed it again.
 
-It is twenty minutes later, in the second half of the practical exercise — the same stability drill, hold a small mana construct steady while your partner tries to talk you out of your own concentration, an exercise Aldric privately suspects Maret invented specifically to watch which students crack under a voice instead of a spell — that he sees it.
+Rynn was right. He could see it, all the way down, every joint of it. The one true defence was a door that opened straight into the room he'd broken into — and behind that room, a folder with two slips pinned in it by a hand that had wanted them hidden.
 
-Lirien is not paired with anyone he can see clearly; the desks have shifted for the exercise, and her partner is turned half away, murmuring something designed to be irritating. Lirien's own hands are steady around whatever she's holding, unhurried, the same economy she brought to three bolts at eleven-second intervals in a yard that thought it was watching something else. But at the corner of her desk, where her left hand rests against the wood while her right does the actual work, there is, for just a moment, a thin white rim of frost creeping outward from her fingers across the grain — not drawn there, not intended, the kind of leak that happens when concentration is being spent somewhere other than where it's supposed to go.
+"Then I'll say it was all me," Aldric said. "I'll say I went alone—"
 
-It vanishes almost as soon as he sees it. Her hand moves, unhurried, wipes the desk clean with the side of her palm as though brushing away chalk dust, and the moment is gone so completely that if Aldric hadn't been looking — hadn't spent eleven ill-advised minutes doing exactly the thing Rynn accused him of — he would never have known it happened at all.
+"And I was there for what? Moral support? The clerk *saw* me, Aldric, I *spelled my name for him.*" Rynn laughed, and it wasn't a laugh. "No. I hit Halvon. That was mine. I forgot to sign. That's mine too. You don't get to throw yourself on a fire for me just because you're feeling guilty about it."
 
-It is such a small thing. It is, by any reasonable measure, nothing — a first-year's control slipping for half a second under an exercise built to make control slip. But Aldric knows what a leak at the seams looks like from the inside, knows the specific, private embarrassment of a thing escaping you that you'd rather keep filed, and the frost on Lirien's desk is not the frost of someone thinking about nothing in particular. It is the frost of someone thinking, very hard, about something she does not want anyone in this room — least of all him — to know she's thinking about.
+"I *am* guilty about it."
 
-He does not say anything. There is, he understands with some force, nothing to be gained from saying anything; whatever this is, it belongs to her exactly as much as the burst in the yard belongs to him, and he has spent his whole life learning what it costs to have something like that noticed before you're ready.
+"I know." Rynn looked back at the wall. "That's why you don't get to."
 
-But he knows, now, with a certainty that has nothing to do with guesswork, that whatever she saw when she turned away from the ring to watch the gate instead, it did not leave her as unmoved as the rest of her has spent four days insisting it did.
+---
 
-Class ends the way it always ends, with Maret closing the ledger and saying nothing further, and the room breaking apart into its usual currents — Crest and his orbit toward the door first, because Crest always leaves first, Nessa and Essa somewhere in the middle, Pell lingering by the window as though the room might tell him something on the way out that it didn't tell him during. Lirien is gone before Aldric has finished packing his own satchel, out and down the corridor at the unhurried pace of someone who has never once in her life needed to hurry, and by the time he reaches the door there is nothing left of her to watch except the fact that she was there.
+Solen found them like that, which was never entirely an accident with Solen.
 
-"You're doing the face again," Rynn says, falling into step beside him.
+He read the notice over Rynn's shoulder without asking. He read it twice. Then he was quiet for long enough that Rynn started to fidget.
 
-"I don't have a face."
+"Six days," Solen said.
 
-"You have several faces. That one's the thinking-too-hard one. You had it in the yard, you had it after the warden business you still haven't told me about properly, and you've got it now." Rynn considers this with the specific seriousness he reserves for questions he actually cares about the answer to. "Is it about her?"
+"Six days," said Aldric.
 
-"It's about the diagram," Aldric says, which fools no one, including himself.
+"That isn't a mistake's timeline." Solen's voice was the flat one he used for timing shells. "A mistake gets fixed in an afternoon, by whoever's embarrassed about it. A *Board* sits on a schedule. Slots fill weeks ahead. To get one six days out, someone had to request it — and had to know there'd be something to put in it." He handed the notice back between two fingers, as if it could still get worse by touch. "The duty clerk found the gap yesterday morning. This slot was booked before then."
 
-He carries it back to the dormitory with him, through the corridor, up the stairs, past the window that used to interest him considerably more than it does tonight — and it is only once he's lying in the dark, listening to Rynn's breathing even out across the room, that he realises what's actually strange about the evening. It isn't the frost. It isn't Crest's jab, or Maret's silence, or the particular shape of not being looked at by someone who is, apparently, looking at everything else in the room instead.
+Rynn stared at him. "You can tell all that from a date?"
 
-It's that he hasn't mapped a single exit since he walked in.
+"I can tell it from watching my father book slow things for fast reasons my whole life. It isn't magic. It's paperwork." Solen paused. "Paperwork is arithmetic that's taken a dislike to you."
 
-Fifteen weeks. Every room, every corridor, every yard and stairwell and lecture hall he has set foot in since the carriage brought him through Greyveil's gates — cataloged on arrival, without exception, without his even deciding to do it, the same reflex that once counted a village down to its last countable evening and, four nights ago, counted a warden's lantern and a yard's four exits before the man had finished introducing himself. It has never once failed him. It has never once asked his permission, either — it simply happens, the way breathing happens, a habit built by a childhood that taught him exactly what it costs to be the last one who notices a room has changed.
+Aldric looked at the notice again.
 
-Tonight he came in, sat down, and thought about a girl who won't look at him instead, and the door, the window, the distance to both, went entirely unrecorded. He does not know what to do with that fact except turn it over, once, twice, in the dark, the way he might turn over a stone he isn't sure is worth keeping.
+Not at what it said. At what it didn't. No room for an explanation. No line for a correction. Just the original sentence, sitting there with the flat permanence of something already decided and only now being announced.
 
-He lies there turning that over for longer than the fact should reasonably require, and underneath it, quieter, the question that actually keeps him awake: she saw everything in that yard — the burst, the ring, Maret arriving unseen at the gate — and she has spent four days behaving as though she saw nothing at all.
+He thought of Crest in the alcove. *The last night in particular. People in a hurry miss things.*
 
-He would very much like to know why the only person who saw everything is the one person pretending she didn't.
+Crest hadn't forged anything. He hadn't lied. He hadn't done one thing that would ever show up as a fingerprint. He'd found a real gap — a tired boy, a bell, a window walked past — and he'd asked the right question of the right clerk, and then made sure the answer arrived in a room with witnesses, on a date he'd chosen, where the first version written down would be the only one that mattered.
+
+*The exception is never a bigger fire. It's a smaller one, put in exactly the right place.*
+
+Crest had said that to him across a table in Doven's room, arguing an exercise that meant nothing. It meant something now.
+
+"This isn't him being petty," Aldric said slowly. "Petty costs him nothing and buys him the look on your face. This cost him effort. He went looking for the gap. He booked the room before anyone else knew there was a gap to book it for. That's not spite." He set the notice down on his knee. "That's a plan."
+
+"A plan to do *what*?" Rynn's voice cracked straight down the middle. "I'm not — Aldric, I'm not *important.* I'm not you. Nobody builds a *plan* around *me*."
+
+"That's what I thought too," said Aldric.
+
+And it was. That was the whole of it. Yesterday on the staircase he'd laid out his careful case, every joint fitted, and told Rynn he could stop bracing. *He lost. It's too expensive for him.* He'd watched Rynn's shoulders come down for the first time in six weeks.
+
+"I told you last night you could stop looking over your shoulder," he said.
+
+"You did." Rynn tried to smile. It didn't get very far. "It was really nice. For about a day."
+
+---
+
+"What happens," Aldric asked, "if the Board finds it unserved?"
+
+Rynn's jaw worked once before he answered.
+
+"The steward told me. The old one who does the east stair." His voice had gone flat and young. "Said it kindly, like he's had to say it to other people and it never gets easier. It's not a second reprimand. It's like the first one never got dealt with — so it goes up again as a fresh case. Striking a noble. On a record that's already got Halvon's name at the top of it." He looked at his hands. "And there's no House behind my name to write a letter. No father on a council to have a quiet word. For a noble that's an afternoon and an apology nobody means. For me it's—"
+
+He didn't finish.
+
+The corridor went on around them. Laughter from the common room. A door somewhere. The whole indifferent machinery of an ordinary afternoon, with no idea it was currently deciding whether Rynn got to stay in it.
+
+Aldric looked down at the notice on his knee.
+
+He thought about the plan that had put Rynn at a counter instead of a duty window. About the case he'd built on the stair. About two locked doors he'd tried and failed to open since he got here, and a third one he'd opened, and what it had cost someone else.
+
+He was good at reading pages. He'd read this one wrong twice in two days.
+
+"I'm going to fix it," he said.
+
+"*How?*"
+
+"I don't know yet." He folded the notice once, carefully, the way Solen folded things when he wanted the corners exact. "But I know what it isn't. It isn't me hitting him. And it isn't me standing in front of a Board trying to out-argue a boy whose family probably paid for the room it sits in." He looked up. "He built this quietly. I'm going to take it apart the same way."
+
+"The chit," Solen said quietly.
+
+They both looked at him.
+
+"The duty chit. Signed by the steward that afternoon. *Forty-three brackets, complete.*" Solen's grey eyes moved to Rynn's jacket pocket. "You still have it. You took it back off the evening clerk's counter. It's the only proof in the building that the duty was finished, and the clerk read it with his own eyes."
+
+Something lit in Aldric's chest. Small. Bright. The first handhold he'd felt all day.
+
+"Then that's it. That's the—"
+
+"It's also," Solen said, in exactly the same tone, "a piece of paper that a Records clerk will remember reading at the Records counter, at the bell, on the night someone moved a folder."
+
+The handhold went cold under Aldric's fingers.
+
+Rynn looked from one of them to the other. "So it saves me," he said slowly. "And it hangs you."
+
+"It could," said Solen. "Or it could do neither. It depends entirely on who reads it, and in what order, and what they already know." He looked at Aldric. "I'd want to know all three before I touched it."
+
+Aldric sat on the cold corridor floor beside the boy who'd taken a punch's worth of consequence for him twice now and never once asked to be thanked.
+
+"That's not really an answer," Rynn said. "*I'll take it apart the same way.*"
+
+"No," Aldric agreed. "It's a deadline." He stood up, and held a hand down to Rynn, and after a moment Rynn took it. His hand was cold, and it held on a second longer than it needed to. "Six days is enough time to find one. Ask me again in five."
+
+Down the corridor, a door opened.
+
+Crest Halvon came out of the administrative wing with a folder under his arm. He was talking to the duty clerk — easy, gracious, laughing at something the clerk had said — and as he passed the three of them he didn't look down. He didn't slow. He didn't need to.
+
+But he had the notice's twin in his hand. Aldric could see the heading, upside down, as it went by.
+
+*Disciplinary Review Board. Sitting: six days hence. Complainant—*
+
+The folder closed.
+
+Six days.
+
+---
+
+*End of Chapter 22*
+*End of Arc 2 — Circuits*

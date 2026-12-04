@@ -121,12 +121,12 @@ VERSION LOG: mastery upgrades (chapter + author approval)
 Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks marked "proposed" for Rynn, Solen and Lirien are working assumptions until canon sets them formally; the rank gate uses them in the meantime.
 
 - **Aldric Vane** — Phasite (not ranked; registers as D at entry, reassessed B by Saga 3) — Force — Phasite Applications: Pressure Field, Kinetic Reflect, Gravity Spike (Stage 2, Saga 3+; Saga 1 = uncontrolled bursts only, no named applications — the Ch. 18, Ch. 26, Ch. 42 and Ch. 44 bursts are all of these, off the spell ledger. Ch. 44's is a genuine escalation in Aldric's own relationship to the sensation — for the first time he chooses not to suppress it, rather than losing the fight to suppress it — but it remains an unaimed, unnamed, uncontrolled discharge, not a jump to Stage 2 deliberate control). Learned spells (approved 2026-09-26): he learns the standard academy curriculum spells — **Mana Bolt and Mana Shell — in Arc 4/5** through Combat Application, like every first-year. **Mana Bolt: taught on the page in Ch. 16 (Bavel's Yard); first cast there. Mana Shell: taught and first cast on the page in Ch. 18 (The Pressure Distortion).**
-- **Rynn** — proposed D — Fire-adjacent (with a physical-enhancement component) — Ignis Lance (signature; first cast on the page in Ch. 29, against Torval), Mana Bolt (Combat Application; first cast Ch. 16) and Mana Shell (Combat Application, first term; Ch. 18)
-- **Solen** — proposed D — Precision / Technical (Circuit Threading) — Mana Bolt (Ch. 16) and Mana Shell (Ch. 18); precision spells *not yet profiled*
-- **Lirien** — proposed C — Ice, precision — Frost Lattice (preferred technique; first cast on the page in Ch. 36, solo practice, fully controlled, per Decision 3), Mana Bolt (Ch. 16), Mana Shell (Ch. 18)
-- **Crest Halvon** — C (working) — Mana Bolt (Ch. 16, Ch. 18). Other spells not yet profiled.
-- **Seya, Milo, Nessa Croft** — D (working) — Mana Bolt (Ch. 16); Mana Shell (Ch. 18)
-- **Tavish Ardell** — C (working) — Water — **Tideguard (preferred/signature technique; mentor-taught, House Ardell family tradition, tutored since age six; first cast on the page in Ch. 44, the Grand Tournament Final — used identically both times within that match: banks Aldric's ordinary Mana Bolts across the opening three minutes, then fails outright against Aldric's fifth uncontrolled Phasite burst, which it cannot categorize as ordinary force per the Power System Bible's Conceptual Standard)**
+- **Rynn** — proposed D — Fire-adjacent (with a physical-enhancement component) — Ignis Lance (signature; first cast on the page in Ch. 28, with Torval stepping into the flare-back), Mana Bolt (Combat Application; first cast Ch. 13) and Mana Shell (Combat Application, first term; Ch. 15)
+- **Solen** — proposed D — Precision / Technical (Circuit Threading) — Mana Bolt (Ch. 13) and Mana Shell (Ch. 15); precision spells *not yet profiled*
+- **Lirien** — proposed C — Ice, precision — Frost Lattice (preferred technique; first cast on the page in Ch. 33, solo practice, fully controlled, per Decision 3), Mana Bolt (Ch. 13), Mana Shell (Ch. 15)
+- **Crest Halvon** — C (working) — Mana Bolt (Ch. 13, Ch. 15). Other spells not yet profiled.
+- **Seya, Milo, Nessa Croft** — D (working) — Mana Bolt (Ch. 13); Mana Shell (Ch. 15)
+- **Tavish Ardell** — C (working) — Water — **Tideguard (preferred/signature technique; mentor-taught, House Ardell family tradition, tutored since age six; first cast on the page in Ch. 36, Lirien's quarter-final, and used again in the Final (Ch. 41) — used identically both times within that match: banks Aldric's ordinary Mana Bolts across the opening three minutes, then fails outright against Aldric's fifth uncontrolled Phasite burst, which it cannot categorize as ordinary force per the Power System Bible's Conceptual Standard)**
 - **Daran** — Ki (Silver from Saga 4) — Sever Strike (from Silver)
 - **Beast** — Tier 6 — Crystal Echo
 - (others added as they first cast)
@@ -137,11 +137,11 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 
 | Name | Type | Rank / gate | Status |
 |---|---|---|---|
-| Mana Bolt | Spell | E, Universal | APPROVED (first used Ch. 16) |
-| Mana Shell | Spell | D, Universal | APPROVED (first used Ch. 18) |
-| Ignis Lance | Spell | D, Fire | APPROVED (first used Ch. 29) |
-| Frost Lattice | Spell | C, Ice | APPROVED (first used Ch. 36) |
-| Tideguard | Spell | C, Water | **APPROVED 2026-09-28 (first used Ch. 44)** |
+| Mana Bolt | Spell | E, Universal | APPROVED (first used Ch. 13) |
+| Mana Shell | Spell | D, Universal | APPROVED (first used Ch. 15) |
+| Ignis Lance | Spell | D, Fire | APPROVED (first used Ch. 28) |
+| Frost Lattice | Spell | C, Ice | APPROVED (first used Ch. 33) |
+| Tideguard | Spell | C, Water | **APPROVED 2026-09-28 (first used Ch. 36)** |
 | Sever Strike | Ki Technique | Silver title | APPROVED |
 | Pressure Field | Phasite Application | Aldric, Stage 2 | APPROVED |
 | Kinetic Reflect | Phasite Application | Aldric, Stage 2 | APPROVED (open point: whether it can redirect non-kinetic magic) |
@@ -178,7 +178,7 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 - COUNTERS / WEAKNESSES: Mana Shell absorbs it; wind and distance blunt it; Tideguard banks it (see that profile).
 - VISUAL / SENSORY SIGNATURE: Pale unaffiliated blue-white flash and a flat, dry crack.
 - TEACHABILITY: Academy, Combat Application, first term.
-- FIRST APPEARANCE: Ch. 16 (Bavel's Yard).
+- FIRST APPEARANCE: Ch. 13 (Bavel's Yard).
 - KNOWN BY: All first-years by end of first term. Davan.
 - STATUS: APPROVED
 
@@ -196,7 +196,7 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 - COUNTERS / WEAKNESSES: Degrades faster against Ki-coated blades; large sustained force outlasts it.
 - VISUAL / SENSORY SIGNATURE: A faint glassy shimmer at the surface, cracking into lines before it fails.
 - TEACHABILITY: Academy, Combat Application, first year.
-- FIRST APPEARANCE: Ch. 18 (The Pressure Distortion).
+- FIRST APPEARANCE: Ch. 15 (The Pressure Distortion).
 - KNOWN BY: First-years after their first term.
 - STATUS: APPROVED
 
@@ -214,7 +214,7 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 - COUNTERS / WEAKNESSES: Water suppresses it; wind disperses it; Mana Shell blunts it.
 - VISUAL / SENSORY SIGNATURE: A white-orange line, heat shimmer, the smell of scorched air.
 - TEACHABILITY: Academy, Elemental Foundations (fire branch).
-- FIRST APPEARANCE: Ch. 29 (Torval and Rynn).
+- FIRST APPEARANCE: Ch. 28 (Torval).
 - KNOWN BY: Rynn (signature, base version).
 - STATUS: APPROVED
 
@@ -232,7 +232,7 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 - COUNTERS / WEAKNESSES: Fire melts it fast; Ki-coated blades cut it cleanly.
 - VISUAL / SENSORY SIGNATURE: White branching crystals, a drop in temperature, breath fog.
 - TEACHABILITY: Mentor-taught or advanced curriculum.
-- FIRST APPEARANCE: Ch. 36 (Lirien Watching).
+- FIRST APPEARANCE: Ch. 33 (Lirien).
 - KNOWN BY: Lirien (preferred technique).
 - STATUS: APPROVED
 
@@ -251,7 +251,7 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 - COUNTERS / WEAKNESSES: Fire evaporates a freshly raised ward before it hardens. A force the ward's structure cannot categorize does not bank cleanly — it either shatters the ward immediately or passes through some of its effect regardless. Confirmed on-page (Ch. 44): a Phasite-conceptual force is exactly such a case, per the Power System Bible's Conceptual Standard — no two Phasites (or Phasite-adjacent forces) share a category with ordinary magic, so the ward has no bucket to sort it into.
 - VISUAL / SENSORY SIGNATURE: A curved sheet of water rising out of the air itself, rippling, then going glassy-still; a growing bank of held force shows as cloudiness stirring inside it, like silt in clear water.
 - TEACHABILITY: Mentor-taught; House Ardell family tradition, tutored since age six.
-- FIRST APPEARANCE: Ch. 44 (The Final).
+- FIRST APPEARANCE: Ch. 36 (Lirien's Match); used again Ch. 41 (The Final).
 - KNOWN BY: Tavish Ardell.
 - STATUS: APPROVED 2026-09-28.
 
@@ -268,7 +268,7 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 - COUNTERS / WEAKNESSES: A well-raised Mana Shell degrades under it.
 - VISUAL / SENSORY SIGNATURE: A faint grey-white sheen along the blade, a numb, dead feeling in the struck limb.
 - TEACHABILITY: Ki practitioners at Silver rank and above.
-- FIRST APPEARANCE: Not yet used on the page. Daran remains below Silver as of Ch. 34.
+- FIRST APPEARANCE: Not yet used on the page. Daran remains below Silver as of Ch. 60.
 - KNOWN BY: Daran (from Silver, Saga 4).
 - STATUS: APPROVED
 
@@ -319,14 +319,19 @@ Format: `Character — Rank — Affinity — [Spell (learned how/when)]`. Ranks 
 
 Not spells; logged here for continuity. Neither requires a Spell Gate pass.
 
-- **The hair-thin mana thread exercise** (Ch. 15, Ch. 22).
-- **The "sustained hold" stone exercise** (Ch. 26, "Ambient"): hold a small grey stone aloft on a bare thread of output. The vessel for Aldric's third uncontrolled Phasite burst.
+- **The hair-thin mana thread exercise** (Ch. 12).
+- **The "sustained hold" stone exercise** (Ch. 25, "The Stone"): hold a small grey stone aloft on a bare thread of output. The vessel for Aldric's third uncontrolled Phasite burst.
 
 ## PART 10 — ALDRIC'S UNCONTROLLED-BURST LOG (off-ledger, Stage 1, Saga 1)
 
 For quick reference — none of these are named Applications, ranked, or repeatable on cue:
-1. Ch. 6 — Ashford, the Greyback (full first awakening).
-2. Ch. 18 — Bavel's yard, triggered by Crest's third bolt.
-3. Ch. 26 — Mana Theory, the "sustained hold" exercise, no external trigger.
-4. Ch. 42 — the Semifinal vs. Torval, under sustained pressure; fought back down at real cost, does not release.
-5. Ch. 44 — the Final vs. Tavish Ardell; the first time Aldric consciously chooses not to suppress it rather than losing the fight to suppress it. Still unaimed, uncontrolled, and off the ledger — a change in will, not a jump to Stage 2.
+1. Ch. 2 — Ashford, the Greyback (full first awakening).
+2. Ch. 15 — Bavel's yard, the shell drill; the sand flattens into a ring.
+3. Ch. 25 — the stone, no external trigger, in a quiet room.
+4. Ch. 39 — the Semifinal vs. Torval; Aldric points his attention at the shift and interrupts it at eight (the count resets); does not release.
+5. Ch. 41 — the Final vs. Tavish Ardell; holds to ten, then chooses to permit it, then shuts it ("Enough"). The first time Aldric consciously chooses not to suppress it rather than losing the fight to suppress it. Still unaimed, uncontrolled, and off the ledger — a change in will, not a jump to Stage 2.
+
+6. Ch. 50 — the south gate: holds a shell over three children and keeps the lid shut by resetting at eight; no burst (crowded camp).
+7. Ch. 51 — Drel's hollow: permits the burst at ten to break the pull on the Greyback, then shuts it.
+
+*Registry note (2026-12-04, Saga 1 rewrite swap-in): all chapter references above now use the rewritten numbering; the rewrite is documented in saga 1 revision/.*

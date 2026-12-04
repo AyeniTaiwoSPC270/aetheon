@@ -1,6 +1,6 @@
 ---
 chapter: 11
-arc: 3
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,127 +8,299 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2242
+word_count: 2006
 ---
 
-# Chapter 11 — The Shape of the Place
-### Saga 1, Arc 4
+# Chapter 11: Solen Was Already Watching
+
+### Saga 1, Arc 2
 
 ---
-
 — Aldric Vane —
 
-He was awake before the bell.
+By noon, the story of the punch had a chair in it.
 
-This was not a surprise. He had been awake before the bell his entire life — some part of him that had never learned to trust the morning to arrive without being watched for it. He lay on the bunk for a moment in the dark before first light, listening to the dormitory block settle around him. Through the wall: someone turning over in a bunk. Further down the corridor, a door opening carefully, the way doors open when people are trying not to be heard. The stone held sound differently than wood did — flatter, less resonant, everything arriving as if slightly further away than it was.
+Nobody had picked up a chair. Aldric had been standing four feet away.
 
-He dressed, laced his boots, and looked at the room.
+"—and then Rynn, *Wren*, something, hit Halvon so hard he flew across the room—" said a boy by the stairwell.
 
-Same dimensions as yesterday. Same window, same desk, same hook. The pack on the hook was lighter now — he had put away what could be put away. He had not brought much. He mapped the room once more by reflex, the way you test a knot you have already tested, and then moved into the corridor.
+"He didn't fly," said the girl next to him.
 
-The dormitory block in early morning was a series of sounds and half-seen shapes — other students moving toward the washrooms, the common stairwell, the smell of something being burned in a lamp somewhere on the floor below. He followed the corridor to the stairwell and took it down.
+"He *staggered* across the room," the boy insisted.
 
-He had twelve minutes before the first bell. He used them to walk the route between the dormitory block and the main building, which he had taken once yesterday in the direction of his room and not yet taken in the other direction. He counted the turns. He noted which corridor had the best light and which had none. He found a side passage that the intake card's map had marked as a secondary route and confirmed it was real and unlocked.
+"He took one step," Aldric said, to no one, and kept walking.
 
-He arrived at the assembly hall with four minutes to spare and filed the route.
+By the third retelling, there was a second punch. By the fourth, Aldric was in it.
 
----
+"—the Ashford one. Stepped right between them and told them the office would want a list of who was standing where. Like he'd read the procedure," said a girl leaning against the wall.
 
-The first-year assembly hall was larger than the intake receiving hall and colder, in the specific way of rooms that were big enough to require more heat than they received. High windows on the east side let in the early light in long, flat angles across rows of stone benches facing a raised platform at the front. The platform held a lectern, a single chair, and a notice board mounted on the wall behind it with nothing yet posted.
+"Had he?" asked the boy beside her.
 
-Aldric entered and read the room in the first ten seconds.
+"Knows it by heart, apparently."
 
-The noble students had claimed the centre benches — not by instruction or discussion, but by the accumulated gravitational pull of people who had always sat at the centre of rooms and found no reason to stop. They moved through the space the way people move through spaces they have already decided belong to them. Conversations were already happening in the easy, shorthand register of students who had known each other at least by name before today. A boy in the front row with a dark blue collar and the posture of someone who had been told since childhood that posture was character caught Aldric's eye across the room and held it for two seconds before looking away. Filed.
+Aldric had read the curfew card twice. He supposed that counted as a related field.
 
-The commoner students were distributed around the edges and toward the rear, in the way Aldric recognised immediately and without needing to think about it. Not together — apart from each other, occupying separate positions rather than clustering, because proximity to other commoners did not confer safety and sometimes confirmed a category that was better left unnamed. A girl near the back wall with her gaze fixed on the platform and her hands folded in her lap in the careful posture of someone who had learned early that stillness drew less attention than movement. Another boy near the east wall, standing rather than sitting, with a coiled quality about him that Aldric mentally tagged and moved on from.
+Crest came down the corridor in the middle of the fourth retelling.
 
-He chose a bench on the left side of the hall, near the aisle, with a clear sightline to both the platform and the main door. He sat down.
+The lip had been treated, and treated well; only a slight fullness gave it away. Milo trailed a step further back than yesterday. Seya walked on Crest's other side, studying the ceiling, the walls, the window, everything except Aldric.
 
-His white hair drew looks. This was not surprising — it had drawn looks in Ashford, in Valdris Prime, in the carriage. It drew looks everywhere he went, and people interpreted it differently depending on what they needed it to mean. He noted the looks the way he noted the benches and the windows and the angle of the light, and did not respond to them.
+Crest didn't look at him either.
 
-The bell rang. The hall filled.
+Yesterday, he'd chosen his target. Today, he was avoiding one.
 
----
+Aldric didn't enjoy that as much as he'd expected to.
 
-The staff member who delivered orientation was a woman Aldric would have estimated at mid-forties, with the particular efficiency of someone who had given the same information many times and had long since stopped finding it either interesting or tedious — it simply was the information, and she was delivering it, and she would continue to do so until it was delivered. She stood at the lectern without notes and spoke at the measured pace of someone who knew exactly how many words she had.
+"Vane."
 
-She covered the rules in a sequence that was probably traditional: curfew times by bell number, access hours for the common spaces, the prohibited areas — the faculty wing beyond the marked corridor, the principal's building without appointment, the lower levels without an upper-year supervisor. She covered conduct expectations in two sentences that contained the word *honour* and the word *distinction* in close proximity.
+The junior administrator from the common space stood at the end of the corridor with the face of a man on his fourth errand of the morning. "The office wants your account. Now."
 
-*The academy expects its students to conduct themselves with honour and distinction at all times*, she said, with exactly the same cadence as the curfew instructions, as though honour and distinction were administrative matters like bell times — which, in this building, Aldric suspected they were.
+"I expected that."
 
-Then she covered the structure of the foundation year, and this part he listened to with more attention.
+"Did you."
 
-Four core modules, running concurrently: Mana Theory and Circuit Fundamentals with Instructor Maret. Combat Application with Instructor Bavel. Elemental Foundations with a third faculty member she did not name. Physical Conditioning integrated into the combat module. Assessment points at the end of each term, with a formal ranking review at the end of the year. Students who failed to meet minimum threshold at the year-end review would be placed on supervised remediation. Students who failed remediation would be reviewed for continued enrollment.
+"I did suggest it."
 
-The academy was old and it had systems and the systems worked and they would learn them.
+The administrator did not laugh. He walked. Aldric followed, and a few steps on the man said, without turning, "There's a conduct hearing on the table for your friend."
 
-She finished, asked for questions, received none — at least none from Aldric's section of the room, though he heard a voice near the front offer something that was answered briefly — and directed the cohort to move freely to the common spaces until the morning's module assignment was posted.
+Aldric's stride didn't change. Everything else did. "My what?"
 
-The hall dissolved.
+"Striking a noble student. Suspension is on the table. It depends on the witnesses."
 
----
+"How many have you got?"
 
-The first-year common space was off the main corridor, through a door that opened onto a room the academy had clearly furnished in the spirit of *functional adequacy* rather than any more ambitious principle. Tables. Chairs of varying age and matching solidity. A notice board on the far wall, blank except for a single sheet confirming that module assignment postings would follow. A window on the south side facing an inner courtyard, letting in light of adequate quality.
+"Two. You'd make three." A beat. "It depends what you say."
 
-It smelled of old wood and something faintly mineral — stone dust, possibly, the particular smell of very old buildings that had absorbed a long time.
+*Friend.* Aldric had known Rynn for about a day, one wall and one punch. He decided this was not the moment to correct the terminology.
 
-The sorting reconstituted itself immediately. The noble students entered the common space with the ease of people moving into their natural habitat — conversations resuming, chairs claimed with the proprietary confidence of students who had done this before in their minds if not in practice. The commoner students moved around the edges or found positions at the outer tables or, in the case of the girl Aldric had noted in the back row of the hall, appeared to have slipped out of the flow entirely and gone somewhere else.
-
-Pell — the demi-human, lupine sub-race, the only one in the year — chose a chair near the window and looked out at the courtyard with the expression of someone who had made a decision about this room and was not going to revisit it. He was quietly enormous in the way of people who carry themselves as though they have been told their size was the problem and have decided it is not. He did not glance at Aldric. He watched the window.
-
-Lira Voss moved through the common space efficiently, in a straight line from the door to a table near the notice board, and sat down with the quality of someone who had been the only elf in many rooms and had developed a system for it. She opened a small book she had been carrying and did not look up.
-
-Aldric moved to the notice board.
-
-The single posted sheet confirmed what had already been announced. He read it anyway, once, to confirm his understanding of the posting schedule against what had been said in the hall, and was standing there reading it when someone stopped beside him.
-
-He registered her peripherally — noble, by the quality of the clothes, about his height, brown hair pulled back, no particular urgency in the way she had approached. She was looking at the notice board with the same practical attention he was.
-
-"The block curfew," she said. Not *excuse me* first, not a preamble. Just the subject, directly. "Is it separate from the main curfew, or is the main bell sufficient?"
-
-Aldric considered the question. He recalled the intake card — the map on the back, the small printed note at the bottom edge that he had read because he read everything on cards that were handed to him.
-
-"Block-specific," he said. "Quarter-bell earlier than the main curfew. It was on the intake card."
-
-She processed this. "Quarter-bell earlier."
-
-"Yes."
-
-She nodded, the nod of someone who had received the information they needed and was filing it, and returned her attention to the notice board. She did not follow it with a comment about his hair or his clothes or the obvious question of where he was from and how he had arrived here. She had a practical question, she had asked the nearest person, she had received an answer, and the transaction was complete.
-
-She stepped away. He returned to the notice board.
-
-He stood there for a moment longer than necessary.
-
-The first person in this building who had spoken to him without an angle. Not warmth — he was not filing it as warmth. Neutrality was the correct word. She had treated him as a source of information rather than as a category, and the difference between those two things was significant enough to note. He noted it. He filed it.
-
-He went to find the door to the courtyard.
+"East stair. Third door. There's a bench. Sit." The administrator peeled off, and Aldric took the stairs faster than he'd have admitted.
 
 ---
 
-It was a side door, half-visible, set into the wall beside the window where Pell still sat with his book and his expression. It opened without resistance onto a stone-flagged inner courtyard that the common space window had shown him only in cross-section.
+The corridor was narrow and quiet: one window at the far end, one bench on the left, doors on the right. The flagstones were worn into a trough down the middle, by everyone who had ever waited here to be told something.
 
-The courtyard was not large. Four stone walls, the mountain visible over the northern roofline, two doors besides the one he had come through — one on the east side and one in the far corner, the far corner one slightly ajar. A path of lighter-coloured stone ran diagonally across the flagging from the east door to the north wall, worn smooth by many years of the same feet taking the same route. Late summer light came directly overhead, clean and even, the kind of light that made everything look the same age.
+He counted paces out of habit, a boy tallying stairs and bells and the number of times a clerk sighed. *Seven, eight—*
 
-He walked to the centre of it and stopped.
+"Nine," said a voice. "Ten, if you take the last one carefully."
 
-He mapped it: four walls, three doors, one path, open sky. Dimensions: approximately twelve metres east-west, ten north-south. The mountain above the northern wall was a dark shape against the sky. The light was direct and unhurried. The academy was around him in every direction — below him, probably, in the carved-out lower levels; above him in the towers he had seen from the road; to every side in corridors and halls and rooms full of students sorting themselves into the positions they would hold for the next six years.
+Aldric stopped.
 
-He was inside it.
+There was a boy on the bench.
 
-He knew where the exits were.
+Aldric had looked at that bench when he turned the corner. He'd put it in the catalogue as *bench, empty.*
 
-This was not comfort, exactly. Comfort was a different thing — it involved familiarity in the emotional sense, the specific ease of a place that had absorbed you and you had absorbed in return. He did not have that yet, and he was not certain when he would. But orientation was not the same as comfort, and he had orientation. He had the shape of the place. He had curfew times and module names and a map of the route from his room to this courtyard, and the knowledge that the door in the far corner was ajar and led somewhere north.
+The catalogue did not get things wrong.
 
-He could work with that.
+The boy was *neat*, and that was nearly all there was to him. Average height. Sandy hair cut exactly. A collar in some minor house's colour. Everything sat so precisely in place that the eye had nothing to catch on and slid right off. He looked like someone who had been arranged not to be remembered.
 
-The light was warm on the stone. Somewhere above the north roofline, a bird crossed the sky and was gone. He stood there with no task ahead of him and the academy mapped and the morning still young, and let the place be what it was.
+It was working. That bothered Aldric more than he'd have liked.
 
-In the distance, through the stone, the bell rang.
+"You looked straight at me from the corner," the boy said.
 
-Module assignment postings.
+"I looked at the bench."
 
-He turned and went back inside.
+"That's what I said."
+
+He unfolded the sheet in his hands, squared one corner against his knee, and folded it again. Then, as if it hadn't gone right, he did it a second time.
+
+"Solen."
+
+That was the whole name. In a building where nobles led with their houses the way other people led with *hello*, it was either an oversight or a decision.
+
+Aldric didn't think this boy oversaw things.
+
+"Aldric."
+
+"Vane. Ashford. Four days south, population two hundred, depending on the season." Flat, like reading a figure back. "I was by the gate yesterday. The south window, today."
+
+Aldric went back through the common space in his head. The south window was in it. Light. A chair. The courtyard beyond the glass.
+
+A hole in the catalogue, the shape of a person.
+
+"You timed it," Solen said, as if returning something Aldric had dropped. "Nine seconds from the end of Halvon's remark to the strike. Roughly ninety from the strike to the administrator. Your comment took up most of them."
+
+"You *counted*?"
+
+"It's a habit. Not a talent." Corner, square. "Halvon built the second remark from the same frame as the first, with the padding off. The first failed quietly. He could survive that. The second failed loudly."
+
+It was accurate. It was more accurate than anything Aldric had worked out himself, and he hated how much he wanted to say so.
+
+"Before Rynn moved, you shifted your weight," Solen went on. "Left foot, an inch forward. You were about to speak."
+
+"I was about to breathe."
+
+"You were about to say something. I'd like to know what."
+
+"It's on the record. What I said instead."
+
+"That isn't what I asked."
+
+"I know."
+
+Solen looked at him. Grey eyes, level. They didn't want anything. They just read, patiently, like a finger going down a page.
+
+Aldric had spent his whole life being the one who read the room. Nobody had ever read him back.
+
+He held still. He gave the page nothing to hold.
+
+Solen nodded slightly, as if that, too, were data. "I gave my statement an hour ago. They offered to let me leave. I said I'd wait for the third account."
+
+"Why?"
+
+"To see whether you'd tell it straight or tell it kind."
+
+"Which did you expect?"
+
+"Neither. That's why I stayed."
+
+Aldric glanced at the door. Glanced back. "Why were you watching? Before the punch."
+
+Solen considered it like a fair question.
+
+"I haven't finished working that out."
+
+The door opened.
+
+"Vane."
+
+---
+
+The office was small and mostly ledger. Aldric gave his account the way he'd have mapped it: who stood where, who said what, the split lip, the four feet between them. Crest's remark, word for word, because he remembered it word for word. He added no adjectives.
+
+Somewhere behind the closed back door, Rynn was waiting to find out what those words were worth.
+
+When Aldric finished, the stylus had stopped moving.
+
+"You remember it exactly."
+
+"I remember most things."
+
+"It's very close to the previous account. Almost word for word."
+
+*Previous.* Aldric thought of a folded page. A corner squared twice.
+
+"Then it's a coincidence of good memory," he said.
+
+The administrator glanced at the ledger. "Two consistent accounts, given separately. A strike against a noble goes to a conduct hearing as a matter of course. On these facts, this one won't." He looked up. "Written reprimand, on record, with the circumstances noted beside it. You and the earlier witness are the reason."
+
+Aldric let out a breath he hadn't known he was holding. Rynn was staying.
+
+"And Halvon?"
+
+"His remarks, as reported, don't amount to a breach. They're commentary."
+
+"On my family."
+
+"Commentary."
+
+He said it the way you set down something you hadn't chosen to carry. Aldric filed it under *Greyveil*.
+
+"Thank you," he said, which was the correct thing to say, and left.
+
+---
+
+Solen was still on the bench.
+
+Aldric sat beside him, an arm's length of wood between them. Neither spoke. Solen squared his page again. It was, by now, the most exact piece of paper in the academy.
+
+The back door opened, and Rynn came out like weather.
+
+He stopped. The flush was gone, replaced by something worse, a stricken red. He held a slip of paper in front of him as if it might go off.
+
+"I'M SORRY."
+
+The corridor absorbed this.
+
+"You could lower it," Aldric said.
+
+"I *AM*." Rynn checked. The volume hadn't changed. He tried again, visibly straining. "I'm sorry. I meant to hit him, I'll be honest, but I didn't mean for you to have to stand in the middle of it—" He ran out of sentence and looked at the slip. "Written reprimand. On file. Two weeks of evening conduct duty. No suspension." He read it again. "That's not as bad as it sounded in there."
+
+"Less bad than it was going to be."
+
+"Why?"
+
+"Someone gave a very accurate statement."
+
+Rynn looked at Aldric. At the boy on the bench. At Aldric again. "Who's this?"
+
+"A witness," Solen said.
+
+"A *what*?"
+
+"Yours, mostly. It was accurate." Level, no heat. "You struck him with the flat of your knuckles. That's why he's standing and you're on report. A closed fist and we'd all be having a different conversation." He glanced at the slip. "Rynn, I believe."
+
+"How does everyone know my name?"
+
+"It was on the report."
+
+"I'd do it again," Rynn said, with some dignity.
+
+"That," Solen said, "is the problem."
+
+Rynn turned to Aldric, with the desperate look of a man handed a stranger he doesn't know how to hold. "Is he always like this?"
+
+"I met him nine minutes ago."
+
+"Twelve," Solen said.
+
+"Twelve."
+
+Something twitched at the corner of Solen's mouth. It was gone before Aldric could swear to it. The page needed squaring again.
+
+"I didn't do it for you," Solen told Rynn, almost gently, as though the point mattered more than the courtesy. "I want that understood. Accuracy was all I had to give, so I gave that."
+
+Rynn frowned at this for a long moment, working it through with his whole face.
+
+"That's the weirdest way anyone's ever helped me," he said. "Thanks."
+
+"You needn't."
+
+"Doing it anyway."
+
+Solen inclined his head a quarter inch. It seemed to be all the acknowledgement he had.
+
+Rynn looked back at Aldric, and some of the red went out of his face, and something more awkward came in to replace it.
+
+"Also," he said. "The singing. Through the wall. I didn't know the rooms were that thin. I'll stop."
+
+"Don't," Aldric said.
+
+Rynn blinked. "Don't?"
+
+"It's the only thing on that corridor louder than my own head." Aldric heard it come out and couldn't take it back, so he left it there. "It's useful."
+
+Rynn stared at him. Then a grin broke over his face like a door flung open, enormous and unguarded, the grin of a boy who has been told all his life to be quieter and has just, for the first time, been told the opposite.
+
+"I know *forty* verses of the carters' one," he said.
+
+"I've heard nine. I think that's enough to be going on with."
+
+"Nine is the *start*—"
+
+Solen looked from one of them to the other with the expression of a man watching two strangers decide, in front of him, to stop being strangers. He didn't say anything. He didn't need to. He ran a thumb down the crease of his page and, for once, left the corners exactly as they were, as if something in the corridor had already been put in order without his help.
+
+Somewhere below, the next bell rang. Rynn remembered, suddenly and completely, that he had somewhere to be. He said "*Right*," and "Later," and "Thanks again," in that order, far too loudly, and took the east stair two at a time.
+
+---
+
+Aldric stood.
+
+"Later, Vane," Solen said, quietly.
+
+Aldric turned to answer.
+
+The bench was empty.
+
+He hadn't seen Solen rise. Hadn't heard him go. Light lay across the flagstones, and the trough in the stone held nothing but the wear of everyone who had ever waited there.
+
+He knew the shape of an empty space. He'd learned it on a bench in an assessment hall, a few days ago.
+
+This one was a different shape. This one had a word left in it.
+
+Aldric read rooms for a living. It was how he'd survived Ashford, and Valdris Prime, and one very long morning.
+
+Somebody had just read him back.
+
+And he hadn't felt it happen.
 
 ---
 

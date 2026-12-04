@@ -1,6 +1,6 @@
 ---
 chapter: 24
-arc: 5
+arc: 3
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,106 +8,183 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2155
+word_count: 2006
 ---
 
-# Chapter 24: Rynn's Problem
+# Chapter 24: The Stair
 
-### Saga 1, Arc 5
+### Saga 1, Arc 3
 
 ---
+
 — Aldric Vane —
 
-Rynn was sitting on the floor of the corridor outside the common room with his back against the wall and a single sheet of paper held in both hands like it might try to leave if he let go, and that was how Aldric knew, before he'd read a word of it, that eleventh place had just become the second-worst thing to happen to Rynn that week.
+Crest was on the east stair landing at the half-bell, alone, exactly where Solen had said he'd be, with a single lamp burning low in its niche above him.
 
-"Don't," Rynn said, when Aldric crouched down beside him. "Don't do the face. I can't deal with the face right now."
+"He goes there most nights," Solen had told him. "After the common room empties. He stands at the window and doesn't do anything. I think it's the only place in the building nobody expects him to be anyone." A pause. "Don't take Rynn."
 
-"Which face."
+Aldric hadn't taken Rynn.
 
-"The one where you already know it's bad before I tell you."
+He came up the last flight without hurrying. Crest heard him on the stone and turned from the window, and his face went through three things in under a second — surprise, suspicion, and then the slow settling into contempt that he wore the way other people wore a coat.
 
-"I don't know anything yet," Aldric said, which was true for exactly as long as it took Rynn to hand the paper over, silently, with the particular care of someone passing along something he suspected might be contagious.
+"Come to appeal, Vane?" he said. "I hear the steward's chit went over beautifully. Somebody must have been so proud of it."
 
-"If it helps," Aldric added, scanning the header, "eleventh place is looking a lot better than it did an hour ago."
+"I'm not here to appeal," said Aldric, and found that his voice was steadier than his knees.
 
-"It does not help."
+"Then you're here to threaten me, which is less dignified and will work less well." Crest leaned back against the window frame. "Go on. I've been looking forward to it."
 
-"I thought it might."
+Aldric stopped two steps below the landing. Close enough to talk. Not close enough to be anything else.
 
-It was short. Academy notices always were — brevity being, apparently, a kind of institutional cruelty all its own. *Notice of Record Review*, it said, in the flat official hand of someone who'd written the same six words a thousand times and felt nothing about any of them. Beneath that: Rynn's name, the date of his original reprimand, and a single sentence that took Aldric two readings to fully understand, because the first reading his mind simply refused it.
+He'd thought about what to say for most of a day. He'd built it carefully, a joint at a time, the way he built everything. Then, halfway up the stairs, he'd thrown all of it away.
 
-*Evening conduct duty entry for the eleventh night of service found incomplete — supervising signature absent. Per Academy Conduct Code, Section 4.2, an incompletely recorded term of conduct duty is not considered served. Original infraction reverts to open status pending review.*
+Careful was what had put a purple stamp on Rynn's chit.
 
-Beneath that, a date. Six days out.
+"In three days," he said, "the Board's going to ask Rynn why he was in the Records office at the bell."
 
-"It's a mistake," Aldric said, out loud, the way you said a thing to make it true by saying it. "You did the duty. You counted the brackets wrong every single night and complained about it the whole time. Nobody serves conduct duty that reluctantly and doesn't actually serve it."
+"I'd imagine so. It's a reasonable question."
 
-"I know I did it."
+"He's going to say he got lost."
 
-"Then it's a clerical thing. Somebody forgot to sign a page. It gets fixed with a conversation."
+"Then he'll lose." Crest examined a cuff. "It's a poor lie. Badly told, by a boy who can't lower his voice. I almost feel sorry for him."
 
-"That's what I thought," Rynn said, and there was something in his voice Aldric hadn't heard from him before — not the loud, apologetic panic of the administrative office, that first week, but something quieter and worse, the sound of someone doing arithmetic he didn't want to finish. "So I went and asked. This morning, before the yard. Asked the steward who signs the log — old fellow, does the east stair most nights, you'd like him, he complains about the brackets more than I do." A thin, unconvincing attempt at the old register, gone as soon as it arrived. "He remembered me. Remembered the night. Said he'd stepped out sick halfway through — his knee, apparently, does something specific and awful in cold weather — and the junior who covered for him never actually signed anything, because nobody told the junior he was supposed to. It's not that I didn't do it, Aldric. It's that the *paperwork* didn't."
+"He won't be telling it," said Aldric. "I will."
 
-"So tell them that. Tell them exactly that."
+Crest looked up.
 
-"I *did*. That's the part—" Rynn stopped, started again, quieter. "That's the part I don't understand. The steward already told them. He went to the office himself yesterday, soon as he heard someone was asking. Said it plain, put it in writing. And it's still — " he tapped the paper with one finger, hard enough that it nearly tore, "—still open. Still six days. Nobody's changed it."
+"When they ask him, I'm going to stand up," Aldric said. "And I'm going to tell them why he was there. All of it. Exactly. I'm going to tell them he was there because I asked him to be, and why I asked, and what I was doing in the back room while he was shouting at the clerk." He kept his voice level, uninflected, the voice he used for saying where a diagram would tear. "It'll finish me. I know that. Expulsion, probably. At the least my name in a ledger next to a word I'd rather it wasn't next to."
 
-Aldric read the notice a third time, looking now not at what it said but at what it declined to say — no acknowledgment of the steward's statement, no mention of any dispute, no space at all for the plain, boring, entirely mundane truth that everyone involved apparently already agreed on. Just the original sentence, sitting there with the flat permanence of something that had already been decided and was only now being announced.
+"Then you're an idiot," said Crest. "That's not a threat. That's a confession with extra steps."
 
-That was the moment the shape of it changed for him — not gradually, the way most understanding arrived, but all at once, like a shell finally giving out along a seam he hadn't known was under strain. He'd read the notice as an accident twice over, an honest mistake compounding an honest mistake, the kind of thing academies generated by the yard because academies ran on paper and paper failed the way everything failed, eventually, under enough weight. He'd been wrong. An accident didn't survive a direct, written correction from the one witness who could settle it. An accident got fixed with a conversation, the way he'd said it would. This hadn't been fixed. This had been *held open*, deliberately, by someone with enough reach into the process to make a settled fact stay unsettled — and there was exactly one person in Aldric's recent memory who'd stood in a corridor asking, in a voice built for exactly this, whether a piece of paper was recorded as *completed. Properly completed. Every night. Every signature.*
+"I'm not done."
 
-"Crest," he said.
+---
 
-Rynn looked up. "What?"
+"The duty clerk keeps a book," Aldric said. "Like the Records clerk. Every question asked at his window, every page he turns. And Solen — you know Solen. He doesn't forget dates. A Board slot six days out takes asking for. Someone asked for this one the day *before* the duty clerk turned the page and found the gap."
 
-"Yesterday. In the administrative corridor. I heard him asking about your log — whether it was recorded as complete. I didn't think anything of it. I thought it was just him being — " Aldric searched for the word and settled on the honest one — "petty. Small. The kind of thing he does that costs him nothing and means nothing. I didn't think it *meant* anything."
+Crest's face didn't move. That was how Aldric knew.
 
-"He can't just — " Rynn started, and stopped, because they both already knew that he could. That was the whole shape of it. Crest hadn't forged a signature or invented an infraction or done a single thing that would show up as his fingerprint on anything. He'd found a real gap — a sick old man's knee, an uninstructed junior, six weeks of ordinary institutional carelessness that happened to a hundred students a year and mattered to none of them — and he'd simply asked the right question of the right person at the right moment, and then, Aldric suspected, asked a second and a third question after that, quietly, through whatever channel a Halvon had access to that a groundskeeper's honest correction apparently didn't. He hadn't broken a single rule. He'd used the rules the way Aldric used a thin thread — finding the weakest point and putting exactly enough pressure there to make it fail on its own, leaving nothing behind that could be traced back to a hand.
+"So when I stand up in front of the Board and finish myself," he went on, "I'm going to finish one more sentence. I'm going to say: *and I'd like the Board to ask who booked this sitting, and on what day.* That's all. One question. I don't need proof. I just need it asked, out loud, in that room, in front of the people who sit on it."
 
-*The exception is never a bigger fire. The exception is a smaller one, put in exactly the right place.* Aldric had heard him say something close to that once, in Doven's classroom, arguing a counter rule for an exercise that hadn't meant anything at the time. It meant something now.
+Silence on the landing.
 
-"This isn't him being petty," Aldric said slowly, working it out as he said it, the way he'd worked out the diagram in Mana Theory — by refusing to reach for the word he didn't have and describing the failure instead. "Petty costs him nothing and gives him nothing back except the look on your face. This costs him effort. Somebody had to go and find that gap, and somebody had to go and make sure it stayed found after the steward tried to close it. That's not spite. That's a plan."
+"You'd go down," Crest said slowly, "to take me with you."
 
-"A plan to do *what*? I'm not — Aldric, I'm not important. I'm not you. Nobody's building a plan around *me*."
+"Yes."
 
-"That's what I thought too," Aldric said, and didn't say the rest of it — that he'd spent six weeks assuming Crest's silence toward him was a kind of surrender, when it had actually been Crest choosing, with real patience, to spend his attention somewhere the return was cheaper and the target had no defenses built for it at all. Rynn had never needed a defense against this. Rynn's entire strategy, for six weeks, had been to throw the first punch and let the consequence land where it landed, because the consequence had always, so far, been survivable — a reprimand, two weeks of lamp brackets, a story to tell later. Nobody had prepared Rynn for a fight with no punch to throw, fought entirely on paper, in a language he didn't speak and Crest had grown up fluent in.
+"Over a *lamp bracket*."
 
-"What happens at the review," Aldric said. "If it goes forward. If nobody fixes it."
+"Over Rynn," said Aldric.
 
-Rynn's jaw worked once before he answered, and when he did his voice had lost the last of its bravado entirely, gone flat and young in a way that made Aldric's chest tighten. "The steward told me, after. Said it kindly, the way you tell someone kindly because you've had to tell other people the same thing and it never gets easier to say. If the Board finds the duty unserved, it's not a second reprimand. It's treated as the *first* infraction never having been resolved — which means it goes up as a fresh case, on a record that already has Crest's name attached to what started it, and I don't have—" he stopped, started again. "There's no house behind my name to write a letter about it. No father on the Council to have a quiet word. For a noble kid, this is an afternoon's inconvenience and an apology nobody really means. For me it's—" he didn't finish the sentence. He didn't have to.
+He watched it go into Crest. Not the threat — Crest had heard threats all his life, from people who had more to threaten with than a commoner with white hair. What went into him was the *yes*. The plainness of it. No bluff in it, no performance, nothing to read between the lines because there was nothing between the lines. Aldric meant it, all the way to the bottom, and Crest was a boy who had spent his whole life reading people who meant very little of anything, and he could see the difference.
 
-"Six days," Aldric said.
+For one moment, the coat came off.
 
-"Six days."
+What was underneath was younger. Angrier for being caught being young. "You don't know *anything* about what it's like at my table," Crest said, low and fast. "What it costs to — you don't know *anything*—"
 
-They sat with that for a moment, the corridor's ordinary noise going on around them — someone's laughter from the common room, a door somewhere, the whole indifferent machinery of a Tuesday afternoon that had no idea it was currently deciding whether Rynn got to stay in it.
+"I don't need to." Aldric didn't raise his voice. "I just need to know what you're afraid it'll sound like at your table. *He found a tired boy's missing signature and used it on a commoner who can't afford a lawyer.* That's not a story about strength, Halvon. Everyone who hears it will know exactly what kind of story it is."
 
-Solen found them like that, which was not, Aldric had learned, ever entirely an accident. He read the paper over Rynn's shoulder without asking, the way he read most things, and was quiet long enough that Rynn started to fidget before he finally spoke.
+Crest's hand had closed on the window ledge. The knuckles had gone white.
 
-"Six days," Solen said. "That's not a mistake's timeline. A mistake gets fixed in an afternoon, by whoever's embarrassed about it. Six days is a *board's* timeline — someone had to request a slot on a schedule that fills up weeks out. Which means this was requested before the steward's correction even reached the office."
+"You told me once," Aldric said, "the exception is never a bigger fire. It's a smaller one, in exactly the right place." He looked up at him. "You built a very small fire. Precise. Deniable. Good work, honestly — I mean that. But it's in the wrong place now. It's in a room where I'm going to set myself alight on purpose just to make sure everyone looks at who struck the match."
 
-"You can tell that from a date," Rynn said, not quite a question.
+He turned and went back down the stairs.
 
-"I can tell that from having watched my father request slower things for faster reasons my whole life," Solen said. "It's not magic. It's paperwork. Paperwork is just arithmetic that hates you personally." He handed the notice back with the same careful two fingers he'd used to hold it, as if it might still be capable of getting worse by touch. "Whoever did this didn't want it fixed quietly. They wanted it fixed in a room with witnesses, on a date they chose, where the only version of events that gets to matter is the one written down first."
+He didn't wait for an answer. There wasn't going to be one worth hearing — not tonight, not from a boy standing on a landing with his pride coming apart in real time. The answer, if there was one, would come later, alone, when there was nobody left to perform for.
 
-"That's grim, even for you," Rynn said.
+His hands didn't start shaking until he was two flights down.
 
-"I contain multitudes," Solen said. "Most of them grim." He looked at Aldric, and something in his flat, precise face shifted a degree toward something that wasn't quite sympathy but stood near enough to it. "You've got the face again."
+He sat on a step in the dark until they stopped.
+
+It was the bravest thing he'd ever done, and he'd done it entirely by deciding he didn't mind losing everything, and he wasn't sure that counted as brave at all.
+
+---
+
+The answer came at the morning bell, in the corridor outside the duty office, in front of about thirty people.
+
+Aldric was there because he'd been there since before first bell, waiting, telling himself he wasn't. Rynn was there because he'd been summoned to sign an acknowledgement of the amended notice. Solen was there because Aldric was there.
+
+"I got lost," Rynn was saying, under his breath, to the wall. "I got *lost*. I took a wrong turn. It's a very confusing building." He tried it a different way. "I was *looking for the stairs*—"
+
+"There are seven staircases between the duty window and Records," said Solen. "You'd have had to miss every one of them."
+
+"Then I'm *bad at stairs*."
+
+"You've walked the east stair forty-three brackets' worth every night for two weeks."
+
+Rynn turned and stared at him in naked despair. "Whose *side* are you *on*?"
+
+"The side where you're believed," said Solen. "Currently it's a small side."
+
+Aldric said nothing. He had not told either of them about the landing. He'd lain awake half the night deciding not to, because if Crest didn't move, the only plan left was the one where Aldric stood up in front of the Board and burned, and he didn't want Rynn spending the morning trying to talk him out of it at a volume the Board could hear from inside.
+
+So he stood by the wall and watched the corridor and kept his hands in his pockets, where nobody could see whether they were steady.
+
+Crest came down the corridor with Milo half a step behind him and Seya at his side, and he stopped at the duty window, and he raised his voice exactly enough.
+
+"I'm afraid I've caused a great deal of trouble," Crest said, "and I'd like to correct it."
+
+The duty clerk looked up. So did everyone else.
+
+"The Rynn matter. The second charge. He was at the Records office at the bell on the last night of his duty." Crest sighed — a lovely, rueful, aristocratic sigh, a sigh with good tailoring. "Because I sent him there. I'd asked him to fetch me the text of the conduct code, the section on duty records. I wanted to be quite sure his service was being recorded *properly*." He spread his hands. "I'd no idea I was sending him somewhere restricted. Entirely my fault. And having now read the steward's statement, I'm quite satisfied the duty was served. I withdraw my complaint, with apologies to the Board for its time."
+
+The corridor went very quiet.
+
+Then it filled.
+
+"*Halvon*—" someone breathed, delighted. "That's — that's *decent* of him—"
+
+"—sent him on an *errand*, and then *owned* it—"
+
+"—didn't have to say anything, did he? Could've let it ride—"
+
+The duty clerk was already writing. Aldric watched the pen move and the second charge fold up and vanish, and the first one after it, and the whole careful machinery Crest had built over three weeks come apart in thirty seconds, taken down by the hand that built it — in public, beautifully, to applause.
+
+Rynn was standing very still beside him with the amended notice in his hand.
+
+"I didn't fetch him anything," Rynn whispered. "I've never fetched him anything in my *life*."
 
 "I know."
 
-"The arithmetic one."
+"He's *lying*. For *me*. Why is he lying for *me*?"
 
-"I know," Aldric said again, and this time didn't try to talk himself out of it. Aldric looked at the notice again, at the date circled at the bottom in the same flat official hand, and felt something settle into place that had nothing to do with fear and everything to do with the particular, cold clarity he only ever felt right before he did something he wasn't entirely sure he should.
+Aldric didn't answer.
 
-"I'm going to fix it," he said.
+Crest turned from the window. People were already moving toward him — a second-year clapping him on the shoulder, two girls from the noble benches saying something warm. Milo looked as if he'd been struck on the head with something heavy and pleasant. Seya, at Crest's side, was not looking at Crest. She was looking at Aldric, with the small, precise frown of someone who had just watched a chess problem resolve itself in a way she hadn't predicted and was now working backward to find the move she'd missed.
 
-"How?"
+Crest came through the little crowd of admirers toward the stairs. He passed Aldric close. He didn't stop. He didn't look down.
 
-"I don't know yet," Aldric admitted. "But I know what it isn't going to be. It isn't going to be me hitting him, and it isn't going to be me standing in an office trying to out-argue somebody whose family probably funds a wing of the building we're sitting in." He folded the notice once, carefully, the way Solen folded things when he wanted the corners square. "It's going to be something he doesn't see coming until it's already happened to him. He built this quietly. I'm going to take it apart the same way."
+But as he passed, he said four words, very quietly, at a volume meant for one person.
 
-Rynn looked at him for a long moment — not with the relief Aldric had half expected, but with something more complicated, something that had *worry* in it alongside the gratitude, the specific worry of someone watching a friend pick up a weight they weren't sure they should be carrying alone.
+"Now we're both liars."
 
-"That's not really an answer," he said.
+Then he was gone up the stair, into a morning that already belonged to him.
 
-"No," Aldric agreed. "It's a deadline. Six days is enough time to find one. Ask me again in five."
+---
+
+Rynn's notice came at midday. One line. *Matter resolved; record amended; duty confirmed served.*
+
+He read it four times, looking for the trick. When he finally believed it, he didn't ask how. He put a hand on Aldric's shoulder, brief and hard, and said nothing at all — which, from Rynn, was its own kind of very loud.
+
+Solen didn't say anything either. He just looked at Aldric for exactly as long as it took to confirm something he'd half-suspected, and went back to his tea.
+
+By the evening, the whole academy knew the story. *Halvon's mercy.* How he'd sent the loud commoner on an innocent errand and then, when it went wrong, stood up in a public corridor and taken the blame. The second-years were impressed. Doven, Aldric heard, had called it *unexpectedly gracious*. Somewhere, Aldric suspected, a letter was already on its way to a Council seat, carrying the first unreservedly good news about Crest Halvon it had received in a long time.
+
+Aldric lay in his room that night and listened to Rynn singing on the other side of the wall, for the first time in a week. Ninth verse. Badly.
+
+He'd won.
+
+He knew he'd won.
+
+He couldn't shake the feeling of having lost something too.
+
+Crest's lie had saved Rynn. It had also made the Records night Crest's story to tell — an errand, a fetched book — and as long as it stayed his story, nobody else would ever look at it twice.
+
+As long as it stayed his.
+
+*Now we're both liars.*
+
+Aldric had set out to make Crest back down. Instead, Crest had stepped forward, in front of everyone, and picked up the one thing in the building that could hang them both — and put it in his own pocket.
+
+---
+
+*End of Chapter 24*

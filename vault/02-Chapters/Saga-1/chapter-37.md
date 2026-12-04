@@ -1,6 +1,6 @@
 ---
 chapter: 37
-arc: 6
+arc: 4
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,145 +8,253 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2025
+word_count: 2408
 ---
 
-# Chapter 37: The Bracket
+# Chapter 37: Rynn and Torval
 
-### Saga 1, Arc 6
+### Saga 1, Arc 4
 
 ---
+
 — Aldric Vane —
 
+"I am not nervous," said Rynn, for what Aldric was fairly sure was the ninth time that morning, and was sick into a bucket.
 
-The board wasn't even up yet, and people were already fighting over where to stand.
+It was a good bucket. A heavy wooden one, kept by the arena stewards for exactly this purpose, with a handle worn shiny by generations of boys who had been calm. Rynn leaned on it with both hands, breathing through his mouth, and then straightened, wiped his chin on his sleeve, and gave Aldric a smile of tremendous dignity.
 
-Aldric got there early on purpose — early enough, he'd told himself, to read his own name once, privately, and be finished feeling anything about it before anyone could watch him do it. He had not accounted for the fact that half of Greyveil had had the same idea, and the other half had brought their parents.
+"I want that on the record."
 
-"Move," said a boy in Croft green, to a boy in nothing recognizable at all, "I can't see past you."
+"There's no record," said Solen.
 
-"You can't see past anyone. You're not tall."
+"Then I want it on *yours.* Page one. *Rynn, calm.*"
 
-Rynn arrived like a small localized weather event, already talking. "Tell me it's not up yet. Tell me I have time to eat something first."
+The tunnel under the arena stands was long and damp, lit by lamps in wall niches, and at its far end the daylight made a hard bright rectangle round the archway to the ring. The roar from beyond it had a texture now. Aldric had learned to tell the crowd's moods by the sound: the bored rumble between matches, the sharp rising note when a name was called, and this, the low expectant hum of four thousand people who had seen a girl lose to her own ice and were waiting to find out what would happen to the loud one.
 
-"It's not up yet," Solen said, not looking up from whatever he was counting. "You have four minutes."
+"He beat Lirien," said Rynn. "Ardell. Did you see?"
 
-"That's not enough time to eat anything."
+"I saw."
 
-"It's enough time to regret not eating something earlier."
+"The ice. She did the *whole ring.* I've never seen anything like it. I've never — and then the *water* — and then she was *sliding*—" He shut his mouth very hard. "I'm going to be sick again."
 
-Aldric said nothing. He'd learned, across two terms, that the fastest way to end up in the middle of one of these was to say something reasonable in the first three seconds, and reasonable was the last thing either of them wanted from him this morning.
+"You've got nothing left."
 
-The arena rose behind the notice board like something that had been waiting a very long time to be looked at properly. Grey stone in tiers, climbing higher than the assembly hall, higher than anything else Aldric had seen at Greyveil that wasn't a mountain. Banners in a dozen House colors hung from the upper rim, not yet moving in any wind. Somewhere above the north entrance, workers were still fitting the last panel of a box big enough to seat forty people in a single unbroken curve of good stone and better cushions.
+"I'm going to be sick *spiritually.*"
 
-"That's the royal box," Solen said, following his eyes without being asked. "In case you were wondering why it's the only one with a roof."
+Aldric didn't mention the tunnel. He didn't mention a handprint going slowly to water on a wall. He had seen her go up toward the daylight, back straight, and she'd said *go and watch Rynn*, and here he was, doing as he was told.
 
-"I wasn't wondering."
+"Listen," said Aldric. "Just one thing."
 
-"You were about to."
+"If it's *don't lean* I swear to you, I will—"
 
-A bell somewhere inside the arena rang twice, and the crowd did the thing crowds do — went instantly, uncannily quiet, then all talked again at once, louder, because a Records clerk had come out with a rolled paper under one arm and everyone had decided simultaneously that the wait was now, officially, unbearable.
+"It's don't lean."
 
-The bracket went up.
+"I *know*, Aldric! I've been not-leaning for three *weeks!* Do you know how boring it is to not lean? It's like trying to sneeze with your eyes open. It's *against nature.*"
 
-Aldric found his own name the way he always found things in a crowded room — not by looking for it, but by noticing where the noise thickened. Seed four. His name sat above a box that connected, two lines down, to a name he didn't recognize, and he had approximately one and a half seconds to feel nothing about that before Rynn made a sound like a kettle.
+"You've done it twice in a row."
 
-"Fourth," Rynn said. "Aldric. Fourth."
+Rynn blinked. "What?"
+
+"Last night, in the yard. I was watching. Twice." Aldric kept his voice dull and plain. "The lance ran the full three seconds, both times. No kick. No wander. It went exactly where you pointed it."
+
+"That was luck."
+
+"It wasn't. You had your weight on your heels. You looked like a man sitting down on a chair that wasn't there." He paused. "It was ugly. It worked."
+
+Rynn stared at him for a long moment. His face went through several things, red, white, blotchy, and ended up somewhere that Aldric had last seen it in a common room, over a bowl of stew, when Aldric had told him to sit at the far end of Crest's bench.
+
+"Again," said Rynn. "Once more. Just the part about it working."
+
+"It worked."
+
+"That's the least encouraging encouragement I've ever received. I love it. I'm going to keep it in a drawer." He picked up his gloves. His hands, Aldric saw, were shaking, and he put them on anyway. "Right. I'm going to win *one thing*."
+
+"It doesn't have to be the match."
+
+"I know what it doesn't have to be," said Rynn. "But I'm a boy who got punched into this tournament by a stranger, and I'd like to *win something* before they stop letting me in." He grinned, wide and tremulous and entirely alive. "Wish me luck."
+
+"I'd rather wish you good footing."
+
+"That's *worse*, and I accept."
+
+---
+
+Torval was already in the ring.
+
+He stood at the far end, hands loose at his sides, as unhurried as a hill, with his badge of faded thread at his collar and his shoulders squared against a morning that had decided to treat him like weather. He had not said a word to anyone. He never did. In the box above him, a dozen second-years who had come to see the quarter-final were making a noise that wasn't quite laughing.
+
+The judge raised her staff. "Curriculum spells. Mana Bolt, Mana Shell, Ignis Lance. First to yield, first out of the ring, or first I stop it."
+
+Rynn went in loud. That surprised nobody. He took three running strides and a shout, and his hand came up, and the lance came out of his palm in a thin white-orange line, and he leaned.
+
+He couldn't help it. Aldric saw him do it. The whole body went forward, shoulders, chest, the gaping eager lunge of a dog that sees a rabbit. The lance shuddered, wandered, and swept off Torval's shoulder across the sand.
+
+Rynn cut it. He stood there, breathing, his palm red.
+
+Torval hadn't moved.
+
+"Again," said Torval.
+
+Quietly. Not unkindly. It was the voice of a man who had already decided to spend the whole afternoon on a single lesson.
+
+And Torval raised a shell.
+
+---
+
+Aldric had raised a hundred shells.
+
+He knew them as he knew his own hands. A thin glassy bubble, a stretched skin of mana that leaked at the seams and strained behind his teeth. Lirien's, flawless and seamless but still a bubble. Bavel's, which he raised with a gesture and let drop without a sound, as if setting down a cup.
+
+Torval's stood up in the sand like a wall.
+
+It wasn't a bubble. It wasn't a skin. It was thick, he could see that from forty strides, thick as a hand's width of window glass, and it rose without a shimmer, without a ripple, without the faintest sign of strain in the man who'd raised it. He hadn't even braced. He'd just *put it there*, the way you'd put a book on a shelf.
+
+"That's the same spell," said Solen, very quietly, at his shoulder.
+
+"I know."
+
+"It's the *same spell.* Mana Shell. First term. Bavel taught it in a morning." Solen was leaning forward, and for once he was not squaring anything. "He's raised it at the same cost as we do. He's paid the same fee. And it's—" He stopped.
+
+*Four times as thick,* said a small voice in Aldric's head, and then he thought: *no. That's not right either. It's not four times anything. It's that he's wasting nothing.*
+
+Every shell Aldric had ever raised had been a leak. Mana poured through the seams like water through a sieve, and what was left standing was what hadn't escaped. Torval's seams didn't leak. There was nowhere for it to go. He had a mind and a body so dense with channels, so fine and so close-packed, that the same breath of mana that made Aldric's shell a bubble made his a wall.
+
+*He's never cast anything above a first-week drill,* Solen had said, weeks ago. *Nobody's seen him.*
+
+*No,* Aldric thought. *They've seen him. They just didn't know what they were looking at.*
+
+---
+
+Rynn threw the second lance.
+
+Aldric watched his feet.
+
+He saw Rynn's weight begin to go forward. He saw it start, the shoulders tipping, the body swelling toward the rabbit. And he saw, in the space of one heartbeat, a boy who loved fire more than anything in the world find his own heels, and sit back.
+
+Like a man lowering himself into a chair that wasn't there.
+
+The lance ran.
+
+It was thin. It was white. It was *straight.* It crossed forty feet of sand without a shiver, without a stagger, and struck Torval's shell dead centre in a hiss of steam, and held. One second. Two. The air round it glowed. The sand beneath it began to glaze. Rynn's arm was shaking from elbow to wrist, his teeth were bared, and the beam held *true*—
+
+*Three.*
+
+He cut it.
+
+For one moment nobody in the arena breathed.
+
+On the face of Torval's shell, exactly where the fire had struck, a hairline of white ran from the centre outward. Thin as a thread. A crack.
+
+It was the first mark that anything had made on him all year.
+
+Torval looked at it. Then he looked at Rynn. And for the first time since the bell, something moved in that broad, slow, unhurried face.
+
+"Good," said Torval.
+
+He said it as one says a word that doesn't get used often, to see whether it still fits. Rynn heard it from forty feet, and went the colour of a boiled lobster, and grinned so hard he almost forgot to be tired.
+
+"*GOOD?*" he bellowed. "*He said GOOD!* Did you hear that, Aldric? *Good!*"
 
 "I heard."
 
-"I'm ninth."
+"I am going to have that *engraved!*"
 
-"Congratulations."
+"Rynn," said Solen, in a voice like a closing door. "Your arm."
 
-"Nobody's congratulating me, I'm playing Nessa Croft in the first round, she's going to turn my own shield spell back into a *lesson*—"
+---
 
-"You'll be fine."
+He had one more lance in him. Aldric saw him reach for it.
 
-"You don't know that."
+He saw Rynn's knees, which had stopped being entirely under his control. He saw the line of sweat down his spine and the way his breath had changed. He saw a boy who had spent everything he had on the best three seconds of his life, and was reaching for the bottom of a well that wasn't there.
 
-"No," Aldric agreed. "But it sounded encouraging, and I'm told encouragement is a thing friends do."
+*Don't,* he thought. *Don't. Don't.*
 
-Solen had already moved two steps closer to the board, reading it the way he read everything — once, completely, without moving his lips. "Torval's top seed."
+Rynn raised his hand. The lance came, brave, thin and bright, and for one second it was perfect.
 
-"Good," Aldric said, and meant it.
+For the second second it began to shudder.
 
-"Crest's three. You're across from him if you both keep winning — not until the final, though. Different half of the bracket." A pause. "I'm eleventh."
+The flare-back came down the beam like a horse kicking a stall, a sheet of white-orange rolling over his hand, up his wrist, across the sleeve of his shirt, and he yelled, and cut it, and staggered.
 
-"How do you feel about eleventh?"
+And Torval crossed the ring.
 
-"Unbothered. Eleven's a fine number. It's done nothing to hurt me personally." Solen tilted his head, the smallest fraction, at something further down the sheet. "Huh."
+Three strides. Unhurried. He took Rynn by the collar, the way he'd done it once before in a practice yard, and for a moment the whole arena braced for the throw.
 
-"What."
+He didn't throw him.
 
-"Nothing. Sixteen names is a lot of names."
+He held him there, off-balance, for a count of two. Then he lowered him, very carefully, with both hands, as though setting a sleeping thing on the ground, until Rynn's back was against the sand and his shoulders were on the chalk, and let go.
 
-It was, Aldric thought, looking at the full spread properly for the first time. Sixteen. He found the others without trying very hard — Lirien, fifth, expression unreadable at a comfortable distance; Nessa Croft, eighth, arms folded, already looking less pleased than a moment ago because Rynn's name had just landed in her half; Davan somewhere near the bottom, loudly telling someone he'd drawn Seya and that this was, in his opinion, an outrage against a man who'd never done anything to anyone; Pell, quiet at the edge of the crowd the way Pell was quiet at the edge of most things, present and entirely unbothered by not being looked at. Lira Voss stood a little apart from everyone, reading the board with the specific patience of someone who had, at some point in her life, learned that reacting quickly in public rarely improved anything.
+"Down," said Torval. "That's the match."
 
-Torval wasn't there yet. Torval, Aldric had noticed, was rarely anywhere until he needed to be.
+The judge's staff came down.
 
-And near the top of the sheet, seed two, a name Aldric had never once heard in two terms at Greyveil: *Tavish Ardell.*
+For a heartbeat there was a silence in the arena that Aldric would remember for a long time. It was the silence of four thousand people who have just watched a very large boy do the gentlest thing they've ever seen in a ring.
 
-It meant nothing to him. It clearly meant something to several other people, because a ripple went through a cluster of second- and third-years near the arena steps the moment someone read it aloud, and one of them said, low, "House Ardell's actually entering someone this year?" in a tone that suggested this was itself the interesting part, more than the name.
+Then the noise came. Not a roar. A rolling, ragged, deeply moved applause, with some laughing in it, and Aldric saw the noble boxes rising to their feet, one after another, and in one of them a man with a clerk on either side lifted his head.
 
-Aldric filed it. Not urgently. Just — filed.
+---
 
-He was still filing it when the voice arrived from behind his left shoulder, pitched to carry exactly as far as it needed to and no further.
+Rynn lay on his back with one arm over his face, laughing.
 
-"Fourth seed." A man in expensive grey, older, the kind of well-dressed that assumed an audience by default. He wasn't speaking to Aldric. He was speaking to the woman beside him, who was nodding along in the specific way people nod when they've already agreed with something before it's finished being said. "Somebody's idea of a story, I imagine. The commoner boy, seeded above three actual noble houses." A small, dry laugh. "Charming, if it weren't going to embarrass someone in three days."
+"That's," he said, wheezing, to the sky, "the *second*-strangest way anyone's ever beaten me."
 
-Aldric didn't turn around. He'd had two years of practice at not turning around.
+"I didn't beat you," said Torval. "You were on the chalk."
 
-Crest, elsewhere in the crowd, would have made him feel something sharp and specific — an old grievance in a familiar shape, easy to file under *known.* This wasn't that. This was a stranger who had looked at a piece of paper and decided, instantly and with total confidence, that the number next to Aldric's name was an administrative error rather than a fact about him.
+"I'm on my *back,* on the *chalk,* with my arm *burning.*"
 
-It didn't sting the way Crest stung. It sat somewhere lower, and colder, and stayed.
+"The chalk is still the ring."
 
-Rynn, who had heard every word and gone very still beside him, opened his mouth. Aldric put a hand very lightly on his arm — not a stop, just a *not yet* — and Rynn, for once in his life, read the room correctly and closed his mouth again.
+Rynn laughed so hard he had to stop. Torval offered a hand down, and Rynn took it, and Aldric, watching from the arch, saw the difference in the two hands. Rynn's disappeared in the other's like a child's in a grown man's. Torval hauled him to his feet with no more effort than a man lifting a coat.
 
-"He's wrong," Solen said, quietly, not looking at the man at all. "For what that's worth."
+"The shell," said Rynn, still breathing hard. "That's — you can *cast.* You can really — I thought you never—"
 
-"I know he's wrong."
+"I cast the whole time. You just didn't see it." Torval considered him, and then, which was rare, looked at Aldric too. "Same spell. Same cost. It doesn't feel like anything from the inside. I raise it, and it's there, and nobody has ever been able to tell me whether that's a lot or a little." He glanced at the crack in the dark glass. "You're the first person who ever made a mark on it."
 
-"I don't think you fully know it yet. I think you're currently deciding whether to know it." Solen's eyes were back on the bracket. "You'll get there. You usually do, eventually, and generally later than would be convenient."
+"I'm going to tell everyone," said Rynn.
 
-Aldric didn't answer that, because it was true, and because the thing shifting into place in his chest right then didn't have words attached to it yet — only a decision, arriving whole and without ceremony, the way the pressure sensation used to arrive back in Ashford before he had a name for that either. He wasn't going to win this because of Crest. He wasn't going to win it to settle anything with Daran, four days and a lifetime away, training alone against a deadline nobody here knew existed. He was going to win it so that a man in expensive grey would have to stand in this same courtyard in three days and be *wrong,* out loud, in front of the woman who'd already agreed with him.
+"Please do."
 
-It wasn't a noble reason. It didn't need to be.
+"Is that *sarcasm?*"
 
-The rest of the morning went the way mornings before a tournament always went, apparently — a great deal of standing around, a great deal of noise, and then, abruptly, none of it, because someone official rang the bell a third time and announced that the Round of Sixteen would be run through the day in a rotating series of short bouts across four practice rings, results posted as they came, official matches beginning tomorrow.
+"No," said Torval, looking at the crack. "I'd like them to know."
 
-Aldric's went by so fast he almost missed being nervous about it. His name was called for the third ring an hour after midday; his opponent was a broad-shouldered second-tier commoner named Jareth Combe, who fought like a man convinced that enthusiasm was a substitute for a plan, and who put himself directly in the path of a Mana Bolt he could easily have avoided within the first thirty seconds. It ended on a yield rather than a knockdown, which Aldric was grateful for, because it meant nobody had to watch his shell hold or fail under real pressure, not yet, not today.
+---
 
-He didn't see most of the other results. He heard them, secondhand, in fragments carried across the courtyard by people who had — Torval through in four moves nobody could quite describe afterward, Crest clean and fast and utterly without theatrics, Lirien over almost before anyone in the stands had settled, Rynn's own match not until tomorrow's proper draw, since apparently the Round of Sixteen results only mattered for seeding the eight who remained, and Aldric was one of them, and so, it turned out, were most of the names he already knew, and one or two he didn't.
+Rynn didn't come out of the medical tent for a long time.
 
-Somewhere between the third and fourth ring, word went round that the King himself would not arrive until the day of the final — a scheduling matter, someone said, though nobody could say whose schedule, exactly, outranked a Grand Tournament — but that a royal envoy would be present from tomorrow onward, watching the quarterfinals in the crown's stead. This did nothing to lower the noise. If anything it raised it, because now every noble family in the stands had two audiences to perform for instead of one, and Rynn spent a full five minutes working out, aloud, exactly how badly he needed to not embarrass himself in front of an envoy whose name he didn't know and would probably never learn.
+Aldric waited outside it, on an upturned crate in the afternoon sun, while the arena filled for Crest Halvon's quarter-final. He didn't look in. A healer had gone in with a salve, and Solen had gone in with nothing at all, and there had been low voices and, once, a clatter, as of someone throwing a bandage.
 
-"He won't remember your name either way," Aldric pointed out.
+When Rynn came out, his right hand was wrapped to the elbow in white linen and he was holding it against his chest like something that might get away.
 
-"That's worse. That means I could disgrace an entire House and nobody official would even write it down properly."
+"Three weeks," he said. "No casting. She said." He tried to grin and didn't entirely manage it. "She said *that's the burn of a boy who held a beam past what he should have.* I told her it was the best three seconds of my life. She said that was the problem."
 
-"You're not going to disgrace a House. You don't have one."
+"It was."
 
-"I'm borrowing Nessa's for the day. In my head. It felt like it needed to be somebody's."
+"I know." He sat down on the next crate, heavily. For a while neither of them said anything. The crowd roared, far away, as a herald called Crest Halvon's name. "I wanted to win one."
 
-"That's not how Houses work."
+"You made a mark on him."
 
-"It's how mine works. I invented it forty seconds ago and I'm already very loyal to it."
+"I know. I *know.* It's the best thing I've done. I'm going to tell everyone." He looked at the white bandage on his arm. "But I wanted to win *one.* Not a punch. Not a — a *bucket,* or a *hearing,* or a *brilliant bit of losing.* One proper one."
 
-Solen, from three feet away, didn't look up from the board. "House Rynn's colors are going to be whatever's cheapest to dye."
+Aldric didn't have anything to say to that. He had a lot of words, and they were all the wrong shape. So he stayed where he was, and let the silence be there, and let Rynn have it.
 
-"House Rynn's colors are going to be *dignity,*" Rynn said, with the specific wounded gravity of a man who had lost an argument he'd started and knew it.
+"You've got him next," said Rynn at last. He didn't look up.
 
-Aldric let himself smile at that — small, private, the kind that didn't cost him anything — and thought, not for the first time, that whatever else this week turned into, at least it had started with this: two people who would stand in a crowd with him and make it smaller.
+"I know."
 
-He found out who the eight were, and who he'd face next, on the way back to the dormitory that evening, from Solen, who delivered it the way he delivered everything that mattered — flatly, mid-sentence, about something else.
+"Torval. In the semi."
 
-"You're through," Solen said. "Quarterfinal's tomorrow. You've got Corwin Bale."
+"I know."
 
-Aldric turned that over and found nothing there. No weight, no history, no reason for the way three separate people within earshot went suddenly, deliberately quiet at the name, the way the second-years had gone quiet at *Ardell* that morning.
+"He's going to be so *gentle,*" said Rynn, with real despair, and a crack in his voice that his volume didn't quite cover. "He's going to put you down like a *baby.* And you'll have *nothing.*"
 
-"Who's that."
+Aldric thought of a wall of glass standing in the sand like a book on a shelf. Of a lance, thin and white and perfect, striking it dead centre. Of a hairline crack.
 
-Solen didn't answer immediately. When he did, it wasn't really an answer.
+Three seconds of the best fire a boy had ever thrown, and it had made one thread of damage.
 
-"You'll find out tomorrow," he said, and did not sound like a man who was looking forward to it.
+"I know," he said again.
+
+It was the only true thing he had.
+
+---
+
+*End of Chapter 37*

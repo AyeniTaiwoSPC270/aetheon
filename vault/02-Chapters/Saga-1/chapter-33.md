@@ -1,145 +1,214 @@
 ---
 chapter: 33
-arc: 5
+arc: 3
 saga: 1
-pov: [Aldric Vane]
+pov: [Lirien]
 status: approved
-characters: [Aldric Vane]
+characters: [Lirien]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2200
+word_count: 2013
 ---
 
-# Chapter 33: Dross
+# Chapter 33: Lirien
 
-### Saga 1, Arc 5
-
----
-— Aldric Vane —
-
-Three days after a girl he'd known for four minutes told him a stranger's interest in him "had a cost," Aldric had developed a working theory of his own: if you sat still long enough in a room, the room eventually decided to talk about you anyway.
-
-He'd tested it twice already this week. Both times, correct.
-
-"You're doing the face," Rynn said, not quite under his breath, as they crossed the courtyard toward the theory wing.
-
-"I have several faces."
-
-"The arithmetic one. Solen's face." Rynn said it like an accusation. "It's contagious. I caught it off him in October and I still haven't fully recovered."
-
-"You're describing a personality trait like a rash."
-
-"It *is* a rash. A very precise, very smug rash." Rynn glanced sideways, checking whether that had landed. It hadn't, not visibly, which only made him try harder. "Are you going to tell me what's actually wrong, or are we doing the thing where you carry it around for a week and then mention it once, sideways, like it's not important?"
-
-"That's usually the plan, yes."
-
-"I hate the plan."
-
-"Everyone hates the plan. The plan persists anyway." Aldric had told them both a flattened, edgeless version of Sable's warning three nights ago — *someone's worried about someone else's interest in me, no further detail available* — and Solen, walking a half-step behind them now with a folded page whose corners he'd already squared twice, had not pressed for more. Solen always pressed. The not-pressing was its own small weight, sitting exactly where the questions should have been.
-
-"I did look into it a little," Solen said, unprompted, in the tone he used for information he was fairly sure Aldric didn't want yet. "The name you wouldn't give me. I have three candidates and no confidence in any of them."
-
-"I'd like it to stay that way for now."
-
-"Noted. I'll keep guessing badly in silence, then." Solen said this without any evident distress about it, which was somehow worse than if he'd complained.
-
-The theory wing swallowed them the way it swallowed everyone at this hour — a corridor, a stair, the specific hush of forty people arranging themselves into the same half-bowl of benches they arranged themselves into three times a week. Instructor Maret was already at the board when they filed in, setting a fresh diagram with the flat, unhurried economy that Aldric had stopped finding remarkable somewhere around the fourth week of term. No greeting. There never was one.
-
-Aldric copied the diagram out of habit rather than need. His actual attention was three days old and standing behind the library, and it had not moved since.
-
-*Not to him. To you.* He'd turned the sentence over enough times now that it had started to lose its shape, the way any word did if you repeated it into a mirror too long. He went back to the diagram instead, which at least had the decency to stay the same shape every time he looked at it.
-
-"Croft," Maret said, and Nessa answered without standing, crisp and correct, and the review ground forward the way it always did — a name, an answer, the pen moving or not moving, no one ever told which. The year-end assessment was close now — close enough that most of the benches had stopped joking loudly about it, not close enough that anyone had actually stopped thinking about it, Aldric included, for reasons the room didn't share and never would.
-
-"My cousin failed his second year in the review, two years back," said a boy near the front — one of the ones who'd decided academic dread was a subject worth performing at volume. "Nobody would tell him why. He just — didn't clear it. Repeating everything now."
-
-"Comforting," Rynn said. "Truly. Thank you for that. I'll sleep beautifully tonight."
-
-"I'm just saying it happens."
-
-"It happens to people who don't study," Seya said, from two rows over, in the register of someone laying down a fact rather than offering an opinion. "It isn't a lottery. It's arithmetic with consequences."
-
-"That's the least comforting sentence I've heard today," Rynn muttered, "and I was in the room for the cousin story."
-
-Aldric didn't join it. He had his own private, unfinished arithmetic running underneath the diagram — about what a review that compared recorded answers without correcting any of them might actually be *for* — and none of the numbers in it were friendly. He kept it to himself and let his pen move.
-
-"Halvon."
-
-Crest answered cleanly — return continuity, correct branch, no embellishment laid over the top. He'd been like that for a while now: precise, economical, no performance in it at all. Since the stair. Aldric watched him sit back down without so much as a glance sideways and thought, not for the first time, that a person could win an argument so completely that the other person simply stopped being interesting to watch lose.
-
-Milo, beside Crest, glanced back once toward the last row — the row nobody in the first year sat in, by an unspoken zoning that had existed before Aldric arrived and would presumably outlive him — and then didn't look again. Aldric followed the glance out of pure old habit, the room-mapping reflex that had, admittedly, been running a little slower this term than it used to.
-
-Four second-years sat back there, repeating core modules alongside a cohort that had already overtaken them once. It was, Aldric understood distantly, not a subject anyone discussed. You didn't ask why someone was sitting through your year's class for the second time. You noted it the way you noted everything that didn't concern you, and moved on, and the review moved on with you.
-
-One of the four — thin, dark-haired, a jaw set permanently against something that had nothing to do with the lecture — had not said a single word in any class Aldric had shared with him since the term began. Aldric knew his face and had never once heard his voice. He hadn't even had a name for him until Solen supplied one weeks ago, in passing, with the flatness Solen reserved for information he'd catalogued but hadn't yet found a use for: *Dross. Repeating.* Nothing further offered. Nothing further asked.
-
-"Vane."
-
-Aldric answered — return path, weak branch, the pressure finding the thinnest wall rather than the nearest one, the same answer he'd given in October and still believed — and Maret's pen moved the ordinary amount, which these days felt like a small mercy rather than the insult it once had.
-
-The review ground on. Aldric let it, and went back to not thinking about the library cut-through, and failed at that too.
-
-He was still turning Sable's sentence over — *I don't know yet. That's not me being careful. That's me being honest* — when Nessa, three benches down, asked the question that cracked the hour open without meaning to.
-
-"What happens," she said, plainly, the way she asked everything, "if you fail it? The review. Specifically. Not the rumor version."
-
-The room's attention, which had been diffuse a moment before, found a single point and stayed there. Even Maret's pen paused — not for two seconds this time, for one, and Aldric noticed only because he'd learned, over the term, exactly what to notice.
-
-"You repeat the modules you failed," Maret said, without inflection, as though reading it off a card he'd read a hundred times before. "The record notes it. Nothing else happens."
-
-"That's the official version," Crest said — not a challenge, just an observation, delivered in his newly economical register. "Is there an unofficial one?"
-
-"There's a version students tell each other in corridors," Maret said. "I don't correct rumors. I correct diagrams." He tapped the board, once. "Continue."
-
-It was, by any reasonable measure, a small moment. Nobody laughed. Nobody flinched outright. The class moved on to the next name within four seconds, the way classes always did, closing back over the gap like water over a dropped stone.
-
-Except that in the back row, for the first time all term, somebody spoke without being called on.
-
-"That's not true."
-
-Every head in the room turned at once — not toward Maret, toward the voice, because nobody in living memory of this term had heard it before. Dross hadn't raised his hand. He hadn't stood. He'd simply said it, flat and quiet, into a silence that had already been closing, and the effect was somehow louder than shouting would have been.
-
-Maret looked at him for a long moment. Whatever calculation happened behind that look resolved into something Aldric couldn't read from four rows away.
-
-"Go on, then," Maret said.
-
-Dross didn't look at Maret when he answered. He looked, very briefly, at Aldric — long enough that Aldric felt it land somewhere just under his sternum, the way a look did when it wasn't asking anything, only confirming something the speaker had already decided — and then he looked back down at the desk in front of him, finished with the room entirely.
-
-"They fail the ones who notice," he said. "I noticed."
-
-Nobody asked him what he meant. Nobody, Aldric understood with a cold, settling certainty, was going to. Maret said "Continue" a half-beat too evenly, and the review moved on to the next name as if nothing at all had happened, and the second-year at the back of the room had already gone back to being someone nobody looked at.
+### Saga 1, Arc 3
 
 ---
 
-"That was," Rynn said afterward, in the corridor, at a volume that suggested he hadn't fully worked out how loud the sentence deserved to be, "extremely not normal."
+— Lirien —
 
-"No," Aldric agreed.
+The letter had been in her pocket for three days, and she had not opened it.
 
-"Do we know him? Does anyone know him?"
+She was aware that this was not like her. She opened everything. She read everything to the end, including the parts other people skimmed, because the parts other people skimmed were where the real terms of an agreement were usually hidden. A sealed letter in her pocket for three days was, by her own standards, a small act of cowardice.
 
-"I know his name," Solen said. "I don't know anything that would make the name useful."
+She'd decided to allow herself one.
 
-"That's the least useful sentence you've said all week, and you told me yesterday that Crest's boots are new because his old ones would've cracked at the toe by now."
+She put her palm flat on the stone.
 
-"That was useful. This is a gap. There's a difference between not having information and having decided not to give it to me." Solen said it without heat, the way he said most true things about himself. "He's said nothing all term. Today he said one sentence, to Vane specifically, in front of forty people, at the exact moment the review came up. That's not a boy losing his temper. That's a boy who's been waiting for an opening."
+---
 
-"Or," Rynn offered, with the air of a man laying down his single remaining card, "he's just strange, and it's a coincidence, and we're building a whole conspiracy out of one weird sentence from a boy who eats lunch alone."
+The courtyard behind the east wing was empty at this hour. It was always empty at this hour. Nobody at Greyveil was awake before first light without a reason, and nobody but Lirien had found this courtyard worth a reason.
 
-"That is also possible," Solen said.
+She breathed out, and the cold went out of her hand into the flagstones.
 
-"You don't sound like you believe it."
+Frost Lattice.
 
-"I don't. But I'd like to note, for the record, that I considered it." Solen squared the corners of his folded page, once, out of habit rather than need. "Two candidates for the strange-coincidence theory. One for the other one."
+It came up from under her palm in white threads, fine as hair, and ran outward across the stone. The threads branched. The branches crossed. Where they crossed, they bound — interlaced, knotted, a woven floor of ice spreading in a widening circle, every strand exactly as thick as she told it to be, every gap exactly as narrow. The temperature in the courtyard dropped. Her breath came out white. In the space of three heartbeats the lattice reached its full spread, six strides out on every side, and held there, perfect, silver-grey in the dark.
 
-"What's the other one?"
+No gaps. No unevenness. Nothing hurried.
 
-"That he's telling the truth, and it isn't about him at all."
+She held it a moment. Then she lifted her hand, and let it go, and watched it recede, unhurried, the way it had come.
 
-Nobody had anything to say to that. Rynn opened his mouth twice and closed it again both times, which for Rynn constituted a full minute of visible internal debate, and then gave up and changed the subject to whether the kitchens would still have bread by the time they got there, which Aldric understood, correctly, to be Rynn's version of setting something down gently rather than dropping it.
+Most people thought of control as a wall. Something you built once, thick enough, and stood behind.
 
-Aldric thought about the rest of it the whole way back across the courtyard — about a boy who'd sat silent for a full term through a class he was already failing once, holding one sentence in reserve for the moment it would land hardest, and choosing, of everyone in the room, to spend it looking at him.
+Lirien had never found a wall that didn't crack somewhere nobody had thought to look. She thought of control as a debt instead — paid down to nothing, every single time, so that there was never any balance left over for something to leak out of.
 
-He didn't have a shape for what it meant yet. That night, lying with the ceiling doing nothing in particular above him, he ran the two conversations against each other the way Solen would have — one cost with no shape, promised by a girl who watched Varen and clearly, generally didn't misspeak; one accusation with no evidence, delivered by a boy who apparently hadn't spoken since the term began and had chosen, out of every possible audience, him. Different people. Different rooms. No thread he could point to that ran between them, only the same low, cold note underneath both — that Greyveil had a way of dealing with people who saw more than they were meant to, and that whatever it was, it had already started paying attention to him twice this week, from two directions that didn't know about each other.
+It was less comforting than a wall. It had also never once failed her.
 
-He filed it anyway, on top of a stack that was getting harder to close the drawer on, and did not mention to either of them that it was the second time in three days someone had told him, in almost so many words, that noticing things at this academy came with a bill nobody had shown him yet.
+Except twice.
+
+Once on a desk in Maret's room, under a stability drill, with her mind somewhere it shouldn't have been. And once on a window sill, with Mireth's voice in her ear and a boy with white hair standing an arm's length away, watching.
+
+She did not like to think about the window. She thought about it anyway. She was honest with herself on principle, even when it would have been more comfortable not to be.
+
+---
+
+She ran the lattice again, because a thing worth doing once was worth confirming twice.
+
+While it spread, she reviewed him.
+
+She'd been reviewing him for some weeks now. She had started for good reasons. He was the most interesting technical problem the yard had produced in a year: a control failure with no clean cause; an output that refused to plateau where every visible factor said it should. She'd told him the truth about his attention, by post seven. She'd told him about the eleven seconds, too — and that part, if she was precise, was not confirmed. It was a pattern from three incidents, pushed forward. She believed something changed for him at that mark. She did not know it.
+
+The distinction mattered to her more than it seemed to matter to most people.
+
+What she had not told him — what she had not, in fact, looked at very closely herself — was that she'd started timing him before she had any technical reason to.
+
+And now there were the nights. Twelve of them, in the yard, with her bolts and his shell and his voice counting in the dark. He could feel it now. Not cleanly, not every time, but more often than not, and earlier each week: the shift at the back of him, before it leaned. Seven, last night. Once, six. He'd gone white the first time he caught it, and then grinned at her from the sand like a boy who'd been handed a key.
+
+She'd hit him in the stomach with a bolt for that. It had seemed the safest response.
+
+It was, she told herself, a trade. A partner who could stand in the lattice at full. That was what she needed, and he was the only person in the building who kept getting up. It was a sensible arrangement, defensible in clean, exact terms.
+
+She held that thought for precisely as long as it took to notice she was still holding it, three days after the last time she'd told herself the same sentence, in the same tone, about the same boy.
+
+It wasn't entirely true.
+
+She did not enjoy discovering that. She discovered it anyway.
+
+Last night, at the end, he'd lain on his back in the sand by post seven, too tired to get up, looking at the stars over the yard wall.
+
+"Can I ask you something?" he'd said.
+
+"You've been asking me things for twelve nights."
+
+"Something that isn't about my shell."
+
+She had been gathering her bag. She had not stopped gathering it. "Ask."
+
+"Do you ever fall over?"
+
+She'd looked down at him. He'd looked back, from the sand, with that dry, flat face he used when he wanted to know something and didn't want to be seen wanting it. She knew the face. She'd been making it at mirrors since she was eight.
+
+"No," she'd said.
+
+"Never?"
+
+"Not where anyone can see."
+
+He'd thought about that for a while. The stars had gone on being stars.
+
+"That sounds exhausting," he'd said.
+
+Nobody had ever said that to her. People had called her cold. Proud. Gifted. *Difficult*, at dinners, in her hearing, by adults who thought children didn't listen. Nobody had ever looked at the whole careful structure of her — the debt paid down to nothing, every time, for years — and said, mildly, from the ground, *that sounds exhausting*.
+
+She hadn't answered. She'd fired one more bolt into the sand beside his head, close enough to spray grit across his face, and left while he was still spluttering.
+
+It had seemed the safest response.
+
+She'd thought about it all night.
+
+---
+
+"You practise at an hour nobody civilised is awake for."
+
+Mireth was standing in the far archway, arms folded, in the posture of someone who had been there longer than she'd admit.
+
+"Which means either you're better than the rest of us," Mireth went on, "or you need more repetitions than the rest of us to feel like you are. I've never decided which."
+
+"Both, most days."
+
+"At least you're honest." Mireth came no closer. That was a message between them too — years of an unspoken agreement about the minimum distance a conversation required. "You've been watching that yard more than your own drills lately. Nights, I'm told. The bolt-shell boy."
+
+"You're told a great deal."
+
+"I listen. It's practically my hobby." Mireth's smile had exactly as much warmth as Lirien's usually did, which was to say a precisely chosen amount. "The bracket goes up tomorrow. You'll be third seed. Try to look surprised when they read it out."
+
+Lirien didn't answer. Mireth was usually right about seeds. It was one of the few things she was usually right about.
+
+But Mireth didn't leave. That was unusual. Mireth always left first; leaving first was how she won.
+
+"Your mother wrote to mine again," Mireth said.
+
+"I know."
+
+"Have you read yours?"
+
+Lirien said nothing.
+
+Mireth looked at her for a long moment. Something moved in her face that Lirien had not seen there since they were eight years old, in the same tutor's room, the day Mireth's grandmother died.
+
+"She's frightened, Lirien," said Mireth. "Your mother. I've known her my whole life, and I've never once known her frightened." She unfolded her arms. "My mother says it's about the tournament. My mother won't say anything else. And my mother tells me *everything* that might make your House look small." She turned to go. "So whatever's in that letter. I'd read it before tomorrow."
+
+She went.
+
+Lirien stood alone in the courtyard while the last of the lattice withdrew from the stones.
+
+Then she took the letter out of her pocket and broke the seal.
+
+---
+
+Her mother's hand was small and upright and very black. She wrote the way she spoke: no greeting, no sentiment, every word placed like a piece on a board.
+
+It was short.
+
+*You will be seeded third. You will reach the quarter-final round without difficulty. I do not concern myself with that.*
+
+*There is a first-year in your cohort named Tavish Ardell. A water mage, of a minor branch. Since he was six years old his tutoring has been paid for by another House, which took him into its household as a ward.*
+
+*That House has a son. He is a second-year at Greyveil. You will know him. His name is Varen.*
+
+Lirien stopped reading.
+
+She stood very still in the grey dawn, with the frost gone from the stones and her breath still white in front of her, and read the last lines twice.
+
+*If you meet the Ardell boy in that arena, you will win. I do not care what else you lose. I do not care whom else you lose to.*
+
+*Not him.*
+
+*If Varen's House puts its ward over a daughter of ours in front of the King, there are people on the Council who will read it as a sign, and they will not be wrong to. I will not explain further in a letter. You are clever enough to begin working it out, and wise enough, I hope, not to finish working it out where anyone can see you.*
+
+*I will be in the box. Do not look for me.*
+
+*Win.*
+
+No signature. Her mother never signed. Everyone who received her letters knew whose they were.
+
+---
+
+Lirien folded the letter along its creases and put it back in her pocket.
+
+She thought of a quiet water mage she had barely looked at all year. A boy who sat near the front of Doven's room, polite, tidy, unremarkable. A boy whose tutoring had been paid for, since he was six, by a family she'd never once thought about.
+
+She thought of a second-year at a dormitory window, standing very still for a long time. Watching a yard.
+
+Watching the boy who could stand up in her lattice.
+
+*There's someone I'm going to have to cast it at, at full,* she'd told Aldric, by the yard gate, in the dark. She'd meant Mireth, perhaps, or simply whoever the bracket gave her. She had meant it as an exercise in thoroughness.
+
+She hadn't known his name.
+
+Now she did, and it had a House behind it, and the House had a son, and the son had spent most of the year watching the only partner she'd found who wouldn't fall.
+
+She tried to remember anything about him at all.
+
+A morning in Doven's room. A bout in Bavel's yard, early in the term, that she'd half-watched from her own post. He had not won it quickly. He had not seemed to try to win it at all. He'd simply stood there, polite and unhurried, and let the other boy spend bolt after bolt against him, and had not seemed to mind, and had not seemed to tire. And then, at the very end, when the other boy was emptied out and shaking, Ardell had done something small and quick that she hadn't properly seen, and the other boy had been sitting in the sand.
+
+She had thought, at the time, *patient*.
+
+She thought now, with the letter in her pocket: *no. Not patient. Saving.*
+
+She looked down at her hand.
+
+On the flagstone beneath it, where she had not told it to, frost had begun to creep outward from her fingertips. Thin. White. Branching.
+
+A leak.
+
+She pressed her palm flat on the stone and held it there until it stopped.
+
+Then she went to find out everything she could about Tavish Ardell before the bracket went up.
+
+---
+
+*End of Chapter 33*

@@ -1,6 +1,6 @@
 ---
 chapter: 38
-arc: 6
+arc: 4
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,121 +8,243 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1969
+word_count: 2493
 ---
 
-# Chapter 38: Round One
+# Chapter 38: Crest's Match
 
-### Saga 1, Arc 6
+### Saga 1, Arc 4
 
 ---
+
 — Aldric Vane —
 
+Aldric wanted to want Crest to lose.
 
-Corwin Bale turned out to be the answer to a question Aldric hadn't known he'd been asking, which was: what does it look like when someone's spent an entire year training specifically to beat you, without you noticing they existed?
+He'd wanted it since autumn, steadily, like wanting rain to stay off a picnic: a small, standing preference that needed no daily upkeep. He'd taken it for granted. And now he sat on the commoner benches an hour into the afternoon, watching Crest Halvon warm up alone at the edge of the ring with the same economical precision he brought to everything, and discovered, with some irritation, that the preference had stopped holding.
 
-"He requested this ring," Solen said, low, as they walked out. "Not this match — this *ring.* Third one from the left. Same one you fought in yesterday."
+"You've gone quiet," said Solen.
 
-"Why does that matter?"
+"I'm thinking."
 
-"I don't know yet. I don't like not knowing things a day before they matter."
+"About?"
 
-Rynn, jogging to keep up, had opinions about this. Rynn had opinions about most things, but this one arrived with unusual speed. "Maybe he likes the acoustics."
+"How annoying it is that I don't want him to lose."
 
-"Nobody requests a ring for the acoustics."
+"That is annoying," Solen agreed, in the flat tone that meant he found it interesting rather than conversational. "When did it start?"
 
-"I would. If I ever won anything, I'd want people to hear it properly." Rynn considered this further. "Actually, no, forget the ring, what I'd really want is a small bell. Rung once. Just so there's a *sound* attached to it afterward."
+"I don't know. Around the east stair, probably."
 
-"That's not a prize, that's a cowbell."
+He didn't say which east stair. Solen, mercifully, didn't ask, though the look he gave suggested he had a fair idea. He'd had a fair idea about most things for as long as Aldric had known him.
 
-"It's dignity, Solen. You wouldn't understand it, you've never wanted anything that loudly." Rynn peeled off toward the stands with a last, "Don't die, I've got money on you with Davan," delivered at a volume that suggested several people three rows back now also knew about the bet.
+Two rows down, Milo and Seya had claimed a good place and were being loud in a way neither of them usually permitted in public. "Two bolts, clean, that's all he needs," Seya was saying, to nobody. She said it with the confidence of someone who had actually done the sums. "He's better than the seeding suggests."
 
-"You bet on me?"
+"He's always better than the seeding suggests," said Milo. "It's the entire Halvon strategy. Look unbothered. Be extremely bothered in private, at length, for weeks."
 
-"I bet on you *winning,* which is different from betting on you generally, which would be reckless." Rynn was already gone, swallowed by the crowd filling in around the third ring, which had, Aldric noticed once he actually looked at it properly, filled in considerably faster than yesterday's rings had. Word had gotten around about yesterday's match. People wanted to see whether it had been an accident.
+"That's not a strategy. That's anxiety with good posture."
 
-Bale was already waiting when they reached the ring — tall, unhurried, House colors Aldric didn't recognize stitched small and deliberately understated at the collar, the kind of understatement that cost more than the alternative. He didn't look at the crowd. He looked at Aldric, once, with an expression that wasn't hostile so much as *satisfied,* like a man confirming a measurement he'd already taken from a distance.
+"I never said it wasn't both."
 
-"Vane," he said. Not a question.
+Rynn dropped onto the bench behind them without being asked. His right hand was wrapped to the elbow in clean white linen, held against his chest like something he'd been told to guard, and he had the pale, shiny, over-bright look of a boy who is determined to enjoy the rest of the day.
 
-"That's me."
+"You two do this for every match? Sit and run numbers like a betting shop?"
 
-"I know." Bale's mouth did something that wasn't quite a smile. "I've watched you drill. Three sessions, from the upper gallery, where nobody thinks to look. You favor your right side by about a half-step when you're tired, and you always, always reset your stance the same way after a Mana Bolt — same foot, same beat, every time." A pause, unhurried. "I've had a year to plan around a half-step."
+"We ran yours," said Seya. "They weren't kind."
 
-The judge called the ring open before Aldric could decide whether that was meant to unsettle him. It worked anyway.
+"I don't want to hear it."
 
-The first exchange went the way the man in expensive grey would have expected it to, if he'd bothered to actually watch instead of reading a number off a sheet. Bale's Mana Bolt came in tight and precise, exactly where Aldric's stance would have put him a half-second earlier — except Aldric had heard the man say it out loud, which meant the half-step was no longer information Bale actually had, only information he thought he had, and the difference between those two things put four clear feet of open sand between the bolt and Aldric's shoulder.
+"You lasted four minutes against Torval, who's spent a year being the most dangerous person in the cohort without anyone noticing because he's polite about it. That's respectable." She didn't turn round. "I mean it as information. Aldric would mean it kindly."
 
-"Lucky," Bale said, resetting.
+"When *you* say it, it sounds like an insult wearing a compliment's coat."
 
-"You told me your plan. That's not luck, that's just—" Aldric caught his shell up a beat late, felt it crack along one seam, absorbed the second bolt with his forearm instead and hissed through it. "—a mistake. Yours, not mine."
+"That's because I'm not being kind," said Seya, entirely unbothered. "I'm being accurate. It's more useful."
 
-"One mistake." Bale didn't sound rattled. He sounded like a man crossing a single line off a much longer list. "I've got several more to try."
+---
 
-He wasn't lying. Over the next several exchanges Bale worked through what was, unmistakably, an actual campaign — testing the shell's timing, testing Aldric's guard when he cast one-handed versus two, testing whether tiredness changed his footwork the way a year of upper-gallery notes said it should. Each test cost Aldric something small. None of them, individually, cost him the match. All of them together were wearing him down faster than a straightforward beating would have, because a straightforward beating he knew how to read, and this was something else — patient, cumulative, designed.
+Crest's opponent turned out to be a broad noble named Bryn Aldous, seeded well enough to be a real threat and confident enough, in his first minute, to make the seeding look right. He came in fast, three bolts inside thirty seconds, testing Crest's guard like a man leaning on a door he expects to give.
 
-"You're not even trying to finish it," Aldric said, between exchanges, mostly to buy himself a second to breathe. "You're just — collecting data."
+It didn't give.
 
-"I collected the data a year ago." Bale reset his stance, unhurried as ever. "Today I'm spending it."
+Crest's shell went up clean and held clean. It smelled faintly of struck flint, because the thing under his mana was lightning and had been since he was small. There was a flicker of blue at its edges that nobody else's had. He reset his footing after the third bolt, and there was something in it that Aldric hadn't seen in the common room or the yard or on a stair landing in the dark. Not the boy who needed a weak target and an audience. Someone who simply stood where he was and was good.
 
-"That's a very calm way to describe hitting someone."
+"He's not talking," said Aldric, very quietly. "He always talks. Gets under a person before he needs to hit them."
 
-"I find calm is cheaper than the alternative. Costs less mana. Lasts longer." Another bolt, testing the same seam a third time, patient as a man checking whether a lock had changed since he'd last picked it. "You talk during fights. Is that a habit, or a delaying tactic?"
+"He hasn't said a word," said Solen. "Not to Aldous. Not to the crowd. Not to himself."
 
-"Bit of both. Mostly I'm hoping you'll get distracted and explain your whole plan out loud."
+It went on like that for three minutes: clean, exact, almost quiet by tournament standards. The sort of match that would read as dull to anyone who didn't understand what they were watching. Aldous, thrown by a silence he'd clearly expected to be filled with courteous cruelty, started pressing harder and sloppier, throwing bolts from angles that gave up accuracy for speed, trying to find a louder, faster Crest somewhere in the noise.
 
-"I already did."
+He wasn't there.
 
-"I noticed. Thank you for that."
+When the turn came, it was hardly a turn at all. Crest stopped absorbing and began reading. He caught the rhythm of Aldous's panic, stepped a bolt by exactly the width it needed, and answered with one small shot that caught the big boy mid-reset and sat him down in the sand.
 
-Bale's mouth twitched — not quite a smile, closer to a man recalculating a variable he hadn't accounted for — and the next bolt came in a half-beat faster than the pattern had promised, testing whether talking slowed Aldric's own reactions the way it apparently slowed nothing else about him. It didn't. Aldric's shell caught it clean, first time all match, and something in Bale's shoulders went very slightly rigid, the way a man's does when a plan he trusted develops its first crack.
+Nothing in it was cruel or showy. It was, Aldric realised, with something that felt dangerously like respect, simply *good*. A win that didn't need an audience to feel earned, delivered by someone who, a year ago, would have needed the audience more than the win.
 
-By the fourth minute his shell was thinner than he liked showing anyone, and the crowd noise had gone from background to a genuine pressure behind his ears, and somewhere in that pressure the *other* pressure — the one with no name he was allowed to say out loud, the one that had cracked a yard in half and put a mark on a ceiling that never asked permission — started, very quietly, to test its own weight against the inside of his chest.
+Aldous yielded before the judge finished the count. And Crest crossed the sand and offered him a hand, unhurried, with no spectacle in it, and said something too quiet for the stands to catch that made the big boy laugh in spite of himself and take it.
 
-Aldric noticed it the way you notice a held breath. Not as a thought. As a fact about his body that arrived slightly ahead of any thought about it.
+Aldric found he was clapping.
 
-*Not now.*
+He hadn't decided to.
 
-He didn't say it aloud. He didn't need to. What he did instead was the same thing he'd been doing since Ashford, since the drawer, since every time something in him arrived without asking — he set it down, deliberately, with both hands, the way you set down something heavy you can't afford to drop in front of people. It cost him a half-second of total stillness in the middle of a live match, which was either the single worst timing of his life or exactly correct, because Bale, expecting motion, threw his next bolt at where Aldric *would* have been moving, and hit air.
+"You're clapping," said Rynn, from behind. "For *Crest.* Did something happen to your head in your own match?"
 
-"That's new," Bale said, and for the first time, something in his patience actually flickered.
+"He won it clean. That's just true. I can clap for something being true."
 
-"I'm full of surprises," Aldric said. "Mostly to myself."
+"That's an extremely diplomatic way of saying you like him."
 
-He didn't win by being stronger. He'd known, walking in, that he probably couldn't — not against a year of specific preparation. He won the way Lirien had once, flatly, told him he ought to think about winning: not by fighting the pattern, but by noticing it was a pattern at all, and refusing to be predictable inside it. Bale's fourth test assumed Aldric would guard high after two low bolts, because that was what the notes said tired opponents did. Aldric guarded low instead, on nothing more than a guess and the growing, uncomfortable certainty that being unreadable to a man who'd spent a year reading him was the only weapon he actually had left in the ring. The guess held. The bolt that would have ended it went wide by inches, and Aldric's answering shot — nothing clever, just a plain Mana Bolt, point and push, exactly as Bavel had taught it two years ago in a yard that felt very far away right now — caught Bale flat in the chest and put him down onto the sand hard enough that the judge called it before he finished sitting up.
+"I don't like him. I've run out of reasons not to clap."
 
-The crowd noise, when it came, arrived like something physical.
+"That's the same thing with more words."
 
-Aldric didn't look for the man in expensive grey. He told himself that. He looked for him anyway, out of the corner of one eye, and found him not smiling, not frowning, just — watching, with the flat attention of someone recalculating.
+"It really isn't."
 
-*Good,* Aldric thought, and was surprised by how much he meant it.
+"You've gone the colour," said Rynn, with deep satisfaction. "The one you go when you've caught yourself doing something you didn't plan to. I've catalogued your colours."
 
-Solen met him at the ring's edge before the judge had even finished the count, already talking, already past the part where anyone else would have said *well done.*
+"You two have a shared hobby now," said Aldric, to the sky.
 
-"That cost you something," Solen said. Not a question either.
+"We had it a while ago," said Solen. "You just noticed it."
 
-"It was a hard match."
+---
 
-"That's not what I mean." Solen's eyes did the thing they did when he was deciding how much of an observation to actually say out loud. "You went still. Mid-fight. For about a second and a half. I timed it." A pause. "That's not a tactic I've seen you use before."
+They went down to wait at the foot of the noble stair.
 
-"It worked."
+It wasn't a plan. Rynn needed to be got to the medical tent for his dressing, and the quickest way from the commoner benches was a service passage that ran beneath the Council tier and came out at the bottom of the grey stone stairs where the winners returned from the ring. Aldric took Rynn's good arm. Solen took the other side, with his folded page, for no reason at all.
 
-"It worked," Solen agreed. "That's not the part I'm asking about."
+It was dim in the passage, lit only by slanting daylight from the arch at the far end and a lamp in a niche. The noise of the arena came down through the stone as a steady dull roar. It smelled of damp straw and old rope.
 
-Aldric didn't answer that directly, because the honest answer was a thing he still didn't have words for — that the stillness hadn't been a tactic at all, that it had been the only thing standing between a won match and whatever the Ch. 26 ceiling-crack had been, small and unprovoked and entirely his own, arriving again in a stadium full of people who had come specifically to watch him. He'd held it. This time. By a margin he didn't especially want to measure too closely.
+They were nearly past the foot of the noble stair when someone began to descend it.
 
-"I'm fine," he said instead, which was, as ever, the single least true word in his vocabulary, and the one he reached for the most.
+Aldric stopped.
 
-Solen looked at him for a moment longer than the sentence deserved, the way he looked at a diagram he suspected of lying to him, and then, apparently, decided to let it go — for now, his expression said, in the particular way Solen's expressions said things without using any words at all.
+He knew who it was before the man reached the bottom. He didn't need the steward walking two steps in front of him, bearing a staff with the Halvon colours on it, or the pair of men in dark coats a pace behind. He knew by the way the passage rearranged itself. The loiterers by the wall found something to look at. A boy with a bucket put it down and stood to attention, as if on a signal he'd been born knowing.
 
-Rynn arrived a moment later at a dead run, already loud before he was close enough to be heard clearly, something about *did you see that, he went completely still, that was the strangest thing I've ever seen you do and I've watched you do a lot of strange things* — and then, arriving at the actual point with the specific triumphant urgency of a man who has been vindicated financially, "*Also,* I have won money. I would like that noted somewhere official."
+The man was tall and spare, in his fifties, with the same dark, close-cut hair as his son going iron at the temples. He wore a plain grey coat of excellent cloth, with no jewel and no chain, and moved with a slow, unhurried economy that said he had never in his life had to raise his voice in a room. His face was lean and handsome and entirely without warmth. And his eyes, a pale, cool grey, went over the passage and its contents in one pass, like a man glancing over a shelf of things he does not intend to buy.
 
-"You bet on me winning. That's not a prediction, that's just having met me."
+*Lord Berrin Halvon,* thought Aldric. *Noble Council. Traditionalist.*
 
-"It's *risk,* Aldric. You could have lost. You didn't. I am now four coppers richer and considerably more insufferable." Rynn beamed at him like this was, itself, a form of congratulations. "Davan's furious. He bet on the *other* half-step guy specifically because he liked the stitching on his collar."
+A lamp seemed to have gone out in the passage, though the lamp was still burning.
 
-"That's not a strategy."
+---
 
-"It's Davan's strategy. It's mostly always been Davan's strategy." Rynn's grin faltered for half a second, replaced by something closer to actual attention. "You alright, though? You went still. Right in the middle. I've never seen you do that."
+Crest came in from the arch at the far end.
 
-"I'm fine," Aldric said, and let Rynn's noise carry him past the question, the way it always did, the way he'd learned to let it — and let the noise of that carry him away from the quieter, colder fact sitting underneath it: that the thing from Ashford hadn't gone anywhere in two years. It had only gotten better, this whole time, at waiting for exactly the moment he was least prepared to notice it arrive.
+He walked slowly. He was breathing a little hard, with his hair damp at the temples and a smear of sand on one cheek, and for a moment, before he saw who was waiting at the foot of the stair, he looked exactly like what he was. A boy of fifteen who'd just won a quarter-final.
+
+Then he saw his father.
+
+The change was so quick that Aldric would have missed it if he hadn't spent a year learning to read the faces of people who were trying not to be read. His shoulders went back. His chin came up. His hands, which had been loose, folded neatly in front of him. The boy with the sand on his cheek was simply gone, and in his place, as smooth and immaculate as a coat on a hook, stood Crest Halvon.
+
+"Father."
+
+"Crest."
+
+They did not embrace. They didn't touch. Lord Halvon looked at his son for a long moment with those pale eyes, and Aldric, standing in the shadow beside a coil of rope with a bandaged boy at his elbow, found that he was holding his breath.
+
+"A clean match," said Lord Halvon.
+
+"Thank you, Father."
+
+"The third exchange." His voice was low, light and exact. It carried perfectly in the quiet and never rose. "You allowed him to reset. He was open for the better part of two seconds."
+
+"Yes, Father."
+
+"A man who is open should be finished, Crest. Not allowed to recover his dignity."
+
+"Yes, Father."
+
+"And at the end you gave him your hand."
+
+"It's the custom—"
+
+"It is a custom," said Lord Halvon, mildly, "of people who have nothing to lose by it." He tilted his head, a fraction. "Mercy is a tax, Crest. It's paid by someone. I should prefer, in my arena, that it was not you."
+
+"Yes, Father."
+
+Aldric thought of a boy on a stair landing in the dark, saying *Now we're both liars.* Of a public corridor, and a lie told with a lovely sigh, and a record amended. Of a face that had gone through three calculations in a second and settled into contempt like a coat.
+
+*Contempt as a coat,* he thought. *And whose tailor?*
+
+He was looking at him.
+
+---
+
+"That boy," said Lord Halvon.
+
+He hadn't turned his head. He had simply, without any change in his voice, begun to look at the passage's far shadows, at a coil of rope and a bandaged boy and a boy with a folded page and a boy with white hair.
+
+"The Ashford one."
+
+Crest's face did not move. But Aldric saw something happen to his hands, folded in front of him, a small tightening of the knuckles, white at the joints.
+
+"Yes, Father."
+
+"The one who ruined your autumn."
+
+A pause. A very short one, no longer than a held breath.
+
+"He's irrelevant, Father."
+
+Aldric felt it land. It should have stung. A year ago it would have been *exactly* what Crest said: the clipped contempt, the careless wave of a hand. And a year ago Aldric would have taken it exactly as it was meant.
+
+But he was looking at Crest's hands. At the knuckles. At a boy who had just been asked, in a voice like cool water, about the single thing he cared about most in the world, and had answered it in the one way that would make his father stop looking.
+
+*Irrelevant.* The cheapest word he owned, spent to buy something.
+
+Lord Halvon's eyes rested on Aldric for a moment longer, and Aldric held very still, because he had learned something from Torval about not wasting a body in front of a man who might read it. Then the pale gaze moved on, dismissive, to something else entirely.
+
+"Then you will make certain," said Lord Halvon, "not to lose to him."
+
+"I'd not meet him until the final, Father."
+
+"Then you will be careful about the final."
+
+"Yes, Father."
+
+Lord Halvon inclined his head, once, to nobody, and went back up the stair. The steward went with him, and the two men in dark coats. A boy picked up a bucket. A lamp in a niche went on burning in an empty passage.
+
+---
+
+Crest stood at the foot of the stair for what felt like a long time.
+
+Then he turned round.
+
+He'd known Aldric was there. Of course he had. He'd been aware of it since he walked in. He looked straight at him now across twenty feet of damp stone, with sand on his cheek and his hands folded, and Aldric saw him do what he always did: reach for the coat.
+
+It wasn't there.
+
+For one second, no more, the face that was looking back at Aldric belonged to a boy who had never in his life said anything he meant to anyone who might use it. He looked tired. He looked very young. He looked as if someone had taken a coat off him and not yet told him where the next one was.
+
+It lasted perhaps the length of a breath.
+
+Then the contempt came down over it, smooth and perfect, and he gave Aldric a thin, cold, bored smile, and walked off toward the arch, past Milo's startled grin and Seya's already-arriving remark about the third exchange, with his back perfectly straight.
+
+Nobody in the passage said anything for a while.
+
+"Well," said Rynn eventually, in a hoarse voice, at a volume that for once matched the room. "That was the worst thing I've ever watched. And I once saw a man try to eat a lit candle."
+
+"Don't," said Aldric.
+
+"I'm just saying—"
+
+"Don't say it."
+
+"I was going to say I didn't know it was *possible* to feel sorry for him," said Rynn. He rubbed his bandaged arm with his good hand. "It's very inconvenient."
+
+Solen hadn't spoken. He was standing by the wall with his page folded in his hands, and he was looking at the empty stair with the particular stillness he kept for sums that had just come out differently from his workings.
+
+"I'd assumed," he said at last, slowly, "that he was cruel *because* he was strong. That it was a thing he'd chosen."
+
+"So had I," said Aldric.
+
+"That isn't what that was." Solen tucked the page away. "That was somebody who learned it in a very small room. From a very quiet teacher."
+
+Aldric thought of the staging area. A boy with a dark blue collar and a perfectly made voice, saying to the air, *the hair is new, though.* Of every cold, careful thing that had ever been done to him, and of a lean grey man at the foot of a stair, saying *mercy is a tax.*
+
+For a year, he'd known exactly who Crest Halvon was. He'd had him in a ledger, in a column marked *enemy.* It had been simple, and a little comforting.
+
+He took the ledger out and looked at it.
+
+There was a different name at the top of the page.
+
+---
+
+*End of Chapter 38*

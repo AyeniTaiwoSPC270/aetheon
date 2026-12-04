@@ -1,6 +1,6 @@
 ---
 chapter: 12
-arc: 3
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,115 +8,257 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1807
+word_count: 2015
 ---
 
-# Chapter 12 — The First Move
-### Saga 1, Arc 4
+# Chapter 12: Circuit Fundamentals
+
+### Saga 1, Arc 2
 
 ---
-
 — Aldric Vane —
 
-The module assignment posting had gone up at the tail end of the previous evening, and by morning the first years had organised themselves around it the way people organised around any new piece of information — according to what they already believed before they read it.
+"This diagram is wrong," said Instructor Maret. "Find out why."
 
-Combat Application was first bell, second day. Staging area outside the combat yard. Practical clothing. No equipment provided for the first session.
+He hadn't said good morning. He hadn't said his name. He sat down at the desk at the front of the room, opened a large ledger, uncapped a pen, and waited.
 
-Aldric had read this, noted it, and gone to sleep.
+Aldric looked at the board.
 
-The staging area turned out to be a flagstoned rectangle between the main building's east wing and the combat yard's outer wall — open to the sky, wide enough to hold the full first-year cohort with room to move, narrow enough that voices carried without effort. The yard gate was set into the far wall, iron, closed. Through the gap beneath it: flagstone, and beyond that the yard itself, which he could not yet see properly and did not try to. That introduction would come when it came.
+Someone had drawn a circuit diagram on it before they arrived. A thick trunk line ran up from the bottom, split into three branches, and each branch split again into knots and fine lines. The whole thing looked finished. It looked like something a textbook would print without embarrassment.
 
-He arrived four minutes before the bell, found a position toward the rear-right of the space with a clear sightline to the gate and to most of the cohort, and waited.
+That was the trap. He could feel it, like a step that isn't where your foot expects it.
 
-The cohort filled in around him. The same sorting as the assembly hall — noble students gravitating to the front and centre, commoner students distributing to the edges, the demi-human taking a position near the far wall with the self-contained quality Aldric had noted in the common space. The elf arrived exactly on time and stood where there was space. Nobody made room for her. She did not appear to require it.
+Mana Theory ran on a different rotation from Combat, which meant this was the first time since he'd arrived that someone had put Aldric in a room and expected him to *know things*. The room itself was a steep half-bowl of benches, worn smooth by decades of students trying not to be called on.
 
-Crest Halvon was already there when Aldric arrived.
+"Answers are given aloud, in seating order, starting at the front," Maret said, without looking up. "Each answer is recorded. Nothing is corrected today. At the year-end review, your answers are compared."
 
-This was, Aldric suspected, deliberate — not the arrival time itself but the fact of being settled and visible before others arrived, which was a way of establishing that you had chosen your ground rather than been assigned it. He stood in the front-left of the staging area, at ease, in conversation with the boy on his right — dark-haired, slightly shorter, who laughed at whatever Crest said with the practiced ease of someone who had made laughing at the right times a social habit. On Crest's other side, a girl with dark red hair pulled back, who was not laughing — watching instead, with the particular quality of attention that belonged to someone doing real-time calculation.
+Nobody breathed.
 
-Crest had noticed Aldric the moment Aldric entered the staging area. Aldric had noticed Crest noticing him. Neither of them had acknowledged this. The two minutes since had been, in their way, a negotiation.
+"Recorded," whispered Rynn, next to Aldric. "*Compared.* I was up until midnight polishing lamp brackets, and now I'm being *compared.*"
 
-The bell rang.
+He looked as though he'd been hit by a cart and then asked to recite poetry. He had slid onto the bench four seconds before Maret started talking, and his hair still stuck out on one side.
 
-The instructor had not yet appeared.
+"Forty-one brackets," he muttered. "On the east stair. I counted them."
 
----
+"Forty-three," said Solen.
 
-It was a simple move. Aldric had to give him that — it was cleanly constructed.
+Aldric turned his head. Solen sat on his other side, neat as ever, a folded page squared to the edge of the bench in front of him.
 
-Crest did not cross the staging area. He did not lower his voice. He spoke at the volume of someone making a general observation to no one in particular, which meant everyone, and the content arrived in the staging area the way well-placed comments always arrived — as though they had simply appeared, without a sender.
+"Two are behind the pillar," Solen said. "You can only see them from the landing."
 
-"Interesting cohort this year." He was still looking at the gate, which was still closed. "First years always are. You can usually read the shape of things from the first day — who's going to make it to third year, who got in on family connections, who's going to spend the entire foundation year catching up to everyone else."
+"How do you know that?" Rynn hissed.
 
-He paused. The boy to his right made a sound that was mostly agreement.
+"I walked past them yesterday."
 
-"The hair is new, though." And now Crest turned, briefly, in the specific direction of Aldric. Not pointed — a glance, as though he had simply been looking around the staging area and Aldric happened to be in the range of that look. "White hair at the academy usually means something, doesn't it? Old bloodline. Interesting lineage. Someone back a few generations who made an impression." He let this sit for a moment. "Can't quite place the family, though. Vane — that's not a name I recognise from the register. Which either means the family is very new to the register, or very old and very quiet, or—" Another pause, this one slightly longer. "—or the hair is a coincidence, and there isn't really a story behind it at all."
+"You *counted lamp brackets*?"
 
-The laugh that came was from Crest's immediate orbit — the dark-haired boy, a couple of others who had been listening. Not large. Calibrated. The kind of laugh that was designed to be a social signal rather than a response to something genuinely funny — *this is the established reading, agree or decline.*
+"It took nine seconds."
 
-The staging area had the quality of a held breath. Not the whole staging area — the noble cluster was doing its social calculus, most of them landing on the safe read, a few staying quiet in the way of people who had not yet decided. The commoner students near the edges had gone carefully still.
+Aldric decided he was going to enjoy this friendship, or whatever it was going to turn out to be. Provided he survived the morning.
 
-Aldric considered the move.
-
-It was well-constructed. The target was correct — the white hair was the most visible marker of his anomaly, and the bloodline question was the right lever because it ran in two directions: if he had notable bloodline, how did a commoner end up with it, and if he didn't, the hair was pretension without substance. The delivery was clean. The laugh was already in the room. The expected responses were anger, which would give Crest a posture to respond to; embarrassment, which would confirm the framing; or silence, which in the current atmosphere would read as acceptance.
-
-He had been in smaller rooms with this kind of move. Ashford was a village and villages had their own versions of Crest Halvon, less polished and less careful, but the architecture was the same. You learned the architecture young or you didn't survive it.
-
-"You're right," Aldric said. "There isn't a story."
-
-His voice was level, unhurried. Not loud — the staging area was quiet enough that it did not need to be loud. He was looking at Crest the way you look at someone you are having a normal, unremarkable conversation with, which in this context was its own kind of statement.
-
-"I grew up in Ashford. It's four days south. Population about two hundred, depending on the season. I spent most of my childhood doing errands and failing to replicate hand positions from a pamphlet." He paused for a fraction of a second. "The hair has been there the whole time. If it means something, it hasn't told me yet."
-
-The laugh that came this time was different.
-
-Not large — smaller than Crest's, in fact. But distributed differently. It came from the middle of the cohort rather than from one cluster, which meant it had not been organised in advance, which meant it was a genuine response to something that had landed. One sharp sound from somewhere to his left — instinctive, quickly suppressed. A quieter one from the right.
-
-The silence that followed was also different.
-
-Crest's move had been built on a premise — that the white hair required an explanation, and the absence of explanation was itself damaging. Aldric had accepted the premise entirely and extended it one step further: there is no story. I am a boy from a village with unusual hair and no interesting lineage. I am telling you this plainly and without embarrassment. What does that leave you with?
-
-What it left Crest with, structurally, was nothing. He could pursue the angle, but pursuing it now would mean insisting that the absence of story was itself the point, which was a harder position to hold publicly because it was more obviously contempt rather than genuine curiosity, and contempt required a social cost to attach itself to.
-
-Crest turned back toward the gate.
-
-"Foundation year will sort it out, then," he said, at the same casual volume. "It usually does."
-
-The dark-haired boy — Milo, Aldric thought he had heard someone say, Milo Draft — laughed again. But it was a fraction shorter than the previous laugh, and a fraction later, and the specific quality of it had changed in a way that was small enough to miss if you were not paying attention.
-
-Aldric was paying attention.
-
-He went back to watching the gate.
+At the front, Maret's pen touched the ledger. "Mr. Halvon."
 
 ---
 
-Bavel arrived at one minute past the bell.
+Crest stood up as though the room had been built around him.
 
-He came through a side door in the east wing rather than through the yard gate, which Aldric noted because it meant the instructor had his own access and had chosen to let the cohort wait in the staging area for a reason rather than from delay. He was not a large man — medium height, spare, with the particular economy of movement that belonged to people who had spent a long time in environments where unnecessary motion had consequences. He crossed the staging area at a pace that communicated clearly that the session had started the moment he appeared and the cohort would catch up or it wouldn't.
+The lip had healed almost completely. Only a slight shadow remained, and he carried it like a medal he refused to acknowledge. He didn't glance at Aldric. He'd made a point of not glancing at Aldric since yesterday, which Aldric found more interesting than being glared at.
 
-He stopped at the yard gate and looked at the assembled first years with the expression of someone taking a very rapid inventory.
+"The diagram violates return continuity," Crest said. "The terminal at the third branch has no closing loop. In sustained flow the mana would accumulate against the terminus with no route back to the trunk."
 
-"Combat Application. Foundation year. My name is Bavel." He pulled the gate open. "In."
+Every word was correct. Every word had also been polished on someone's tongue for years.
 
-No preamble. No welcome. The gate was open and the yard was beyond it and the session had begun.
+"Recorded," said Maret. His pen scratched. "Miss Seya."
 
-The cohort moved.
+"Missing return path, third branch, as Halvon said," said Seya. She had the air of a girl who had never lost an argument by agreeing.
+
+"Recorded. Miss Croft."
+
+Nessa Croft, the noble girl who had asked him about curfew on the first day, stood up. She wasn't nervous. She wasn't showing off either. She looked at the board for a moment as if it were a mildly inconvenient fence.
+
+"It doesn't go back anywhere," she said. "The last part is a dead end. Stuff would get stuck."
+
+Someone near the front snickered. Nessa waited, looking politely uninterested, until they stopped.
+
+"Recorded," said Maret, and Aldric thought the pen moved more slowly than it had for Crest.
+
+"Mr. Halvon's phrasing is loose," a voice added from the second row. It was the elf, Lira Quillane, dry as paper. "Not continuity. Loop closure. The flow continues just fine. It just has nowhere to *end*."
+
+"Miss Quillane, you were not called on." Maret's pen kept moving. "Recorded regardless."
+
+Aldric's stomach did something complicated.
+
+The diagram wasn't the problem. He could see the problem. There was a dead end at the far tip of the third branch, drawn as neatly as everything else, and any flow that went in would simply stay there. But he'd learned this from the inside. He knew what it *felt* like when a line went nowhere. He didn't know a single one of the words the others had just used.
+
+*Return continuity. Loop closure. Terminus.* They fell out of these people's mouths like coins.
+
+He had a pamphlet. He'd had *one* pamphlet, and Daran had paid a week of lunches for it.
+
+The thought landed harder than he'd expected. He shoved it away.
+
+"Mr. Solen."
+
+Solen stood. He did it without any fuss, the way he did everything.
+
+"Node six is drawn as a terminal," he said. "A terminal can hold flow but not release it. Sustained input would saturate the upstream branch. The fix is a return path from six to the trunk."
+
+Two sentences. No wasted words. Aldric saw Crest's shoulders tighten.
+
+"Recorded," said Maret. "Mr. Vane."
+
+Aldric stood.
+
+He was very aware of his own hands. He was very aware of the room, and of the exact number of people who would enjoy watching him fail. Crest, Milo, Seya. A couple of nobles near the back who'd been eyeing his hair since the assembly hall.
+
+*Bluff,* said a small useful voice in his head. *Pick one of their words and use it.*
+
+He didn't like it. It would work for about a sentence. Then Maret would ask a follow-up, and the whole thing would collapse in front of everyone, and Crest would get exactly what he'd been denied since he'd arrived.
+
+So he didn't.
+
+"I don't know the word for it," Aldric said.
+
+Someone snickered. Crest's mouth curved.
+
+"Can I say what it does instead?"
+
+Maret's pen paused. It didn't stop. It just hesitated, the way a hand does over a step it hasn't seen before. "Go on."
+
+"The last knot is a dead end." Aldric pointed at it. "If you push anything through, it has nowhere to go. So it piles up, and then it pushes back the way it came."
+
+"That's what Mr. Solen said," Crest said, without turning around.
+
+"Mostly." Aldric kept his eyes on the board. "But it wouldn't fail at the dead end."
+
+The room went quiet in a different way.
+
+"It'd fail *here.*" He stepped closer and put a finger on the branch just before the terminal, where the lines pinched to almost nothing. "This part. It's thin. Pressure doesn't go to the nearest wall. It goes to the weakest one. So that's where it'd tear."
+
+He stopped. He realised he'd said all of it without a single formal word.
+
+Nobody moved.
+
+Maret's pen had stopped. Not paused. *Stopped*, hovering just above the ledger, and it stayed there for a count of two.
+
+Then it moved on again and wrote.
+
+"Recorded," said Maret.
+
+That was all. His face hadn't changed at all. Aldric thought he'd probably have seen more emotion on the board.
+
+Crest turned around at last. It was the first thing he had said to Aldric all morning.
+
+"Read that in a pamphlet, did you, Vane?" he said, lazily.
+
+It was a *good* line. It had exactly the right amount of contempt, and half the room laughed. It would have landed perfectly, a few days ago.
+
+"One," said Aldric. "I read it until it fell apart. Then I read the pieces."
+
+There was a beat.
+
+Then Rynn snorted so violently that he had to bury his face in his sleeve, and the laughter that followed wasn't the same laughter. Even Pell, the lupine boy by the window, huffed through his nose. Crest sat down more slowly than he'd stood up.
+
+Aldric sat too. His knees weren't quite steady.
+
+"That," Solen murmured beside him, without moving his lips, "was not what I expected."
+
+"Neither was I," Aldric muttered.
+
+"Good. I dislike being right about people too early."
+
+On Aldric's other side, Rynn had recovered enough to lean in. "*The pieces,*" he breathed, with enormous satisfaction, as though he'd been handed a coin in the street. "I'm going to use that. I'm going to use that on my *sister.*"
+
+"You can't. It only works if you actually read the pamphlet."
+
+"I'll read a pamphlet," said Rynn. "I'll read *two*."
 
 ---
 
-In the reorganisation as students filed through the gate — the brief, fluid moment when groupings dissolved and reformed around the new geometry of the yard entrance — Aldric's attention moved across the staging area one final time.
+The rest of the round passed in a blur. The remaining students repeated versions of the same three terms. Maret recorded them all in the same even hand, and none of them earned a stopped pen.
 
-He found Seya standing three positions to Crest's left, moving with the group toward the gate. She was not looking at Crest. She was not looking at the yard. She was looking at Aldric, with an expression he could read precisely because it was the expression of someone who had just finished running a calculation and arrived at a result they found worth noting.
+Then he closed the ledger and stood.
 
-Not sympathy. Not hostility. Not the careful nothing of social neutrality. Something sharper and more specific than any of those — the expression of a person who understood exactly what had just happened and what the result of it meant, and was filing the result somewhere it would be useful.
+"Exercise," he said. "Right hand, palm up. Draw a thread of mana across the palm. One thread, no thicker than a hair. Hold it for sixty seconds."
 
-The calculation was this, as best Aldric could read it: the move had not worked. Not entirely, and not in the way it was designed to. And she knew it, and she was not certain yet what she was going to do with that knowledge.
+"Sixty seconds," Rynn whispered in horror. "Of *thin*."
 
-It lasted one second.
+"Thin is the whole point, Mr. Rynn."
 
-Then she turned toward the gate and was through it, and the yard received them all, and Bavel was already speaking.
+Aldric put his hand out and thought about not doing anything.
 
-Aldric filed it and followed.
+That was the trick. Everything he'd been taught by accident, and everything he'd kept from being taught at all, said the same thing: go small. Keep it small. Whatever you have, don't hand it over all at once. Ashford had made him careful long before this room had.
+
+He drew the thread.
+
+It came easily. It always did. A fine bright line across his palm, thin as a hair, steady as a taut string. He held it and did not push. He kept his breathing level and his face bored.
+
+Around him the room hummed with small effortful sounds. Someone's thread frayed and snapped. Crest's, three benches up, was perfect. Rynn's kept flaring and jumping at the edges, and he swore under his breath every time.
+
+Maret walked the rows.
+
+He didn't hurry. He passed along each bench and looked at each hand for a moment, the way a tailor might look at cloth. Aldric heard every step without meaning to.
+
+Maret stopped at his desk.
+
+Aldric kept his eyes forward. He kept the thread thin. He kept his breathing exactly where it had been.
+
+*One.*
+
+Maret didn't say anything.
+
+*Two.*
+
+Aldric's thread didn't waver. He had the strangest feeling he was being read.
+
+He'd had it once before. In the Ashford guild hall, when the assessor had checked his result twice and said nothing at all. It was the same pause. It even had the same shape.
+
+*Three.*
+
+*Four.*
+
+Maret took a small notebook out of his coat, a different notebook from the ledger, and wrote a single line. It took no time at all. Then he put it away and moved on to the next bench.
+
+Aldric held the thread for another thirty-one seconds.
+
+"Time," said Maret.
+
+---
+
+"Read chapters two through four of the foundation text before the next session," said Maret, at the door. "That is all."
+
+The room emptied noisily, like a bucket tipped over. Rynn stumbled out first, muttering about lamps. Crest went past without a glance. Seya glanced at him, briefly, in the way of someone adding a line to a very long list.
+
+Aldric took his time packing his things.
+
+"Don't turn around," said Solen quietly.
+
+Aldric didn't. He put a book into his bag very slowly.
+
+"He stopped at your desk for four seconds," Solen said. He was squaring the corners of a page, and he did it perfectly. "He stopped at nobody else's."
+
+Aldric's hand paused on the strap.
+
+"Maybe he liked my thread."
+
+"Maybe."
+
+"You timed him," Aldric said.
+
+"It's a habit." Solen tucked the page away.
+
+He left before Aldric could reply. That was becoming a habit too.
+
+Aldric stood alone at the bench for a moment. Then he turned, very casually, as if he were looking for something he'd dropped.
+
+Instructor Maret was back at the front desk.
+
+The big ledger lay open in front of him, every answer from the morning laid out in careful ink, for anyone to read. He wasn't looking at it. He was standing very still, facing the window, one hand resting on the pocket of his coat.
+
+The one with the small notebook in it.
+
+The ledger stayed on the desk, open.
+
+The notebook did not.
 
 ---
 

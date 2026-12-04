@@ -1,6 +1,6 @@
 ---
 chapter: 54
-arc: 7
+arc: 5
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,160 +8,175 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2058
+word_count: 2033
 ---
 
-# Chapter 54: What He Carries Back
+# Chapter 54: Two Things
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
 — Aldric Vane —
 
-"You went to the post house," Rynn said, "and came back looking like the sky had insulted you personally. I need details."
+"You look like a man with something to think about," said Bavel. He held out a rake. "Think it with this."
 
-"I posted a letter."
+Aldric looked at the rake. It was a very good rake, iron-toothed and long-handled, with the air of an instrument that had ended more than one difficult conversation.
 
-"That's not details. That's a receipt." Rynn dropped onto the dormitory step beside him with the total confidence of a man who had never once been refused a seat. "Did the clerk say something? Was there a line? Did you cry over the letter? You can tell me. Solen's not here, so it's only me who'll judge you."
+"Instructor, I don't recall volunteering."
 
-"I'm here," Solen said, from two steps above, without looking up from whatever he was counting. "I'm judging in advance. It saves time."
+"You didn't. The yard's closed for resurfacing. Someone has to pull up the old sand before the crew comes at noon, and you were standing in my doorway at first light looking for a place nobody would find you." Bavel's face gave away nothing at all. "This is a place nobody will find you. Congratulations."
 
-Aldric looked at the two of them and felt the story sit in his mouth like a stone he'd swallowed the wrong way.
+"That's very generous."
 
-There was a version he could tell. A man in irons, a hillside, some soldiers, a very upright person in white armor. He could feel exactly how it would go, the way you can feel a joke landing before the punchline is out. Rynn would say *and then what*. Solen would say *and then who*. And Aldric would say *and then it was over*, and they would both look at him with the same expression, waiting for the rest of it, because a story was supposed to have a rest of it.
+"It's very practical. Rake it into rows. Keep them straight. Don't leave anything under the surface I'd have to explain to the crew." He was already walking away, wiping his hands once on his rag, which Aldric noticed and chose not to think about. "Noon, Vane."
 
-He didn't have a rest of it. He had a face.
+The yard was empty and enormous and smelled of cold stone and old scorch. Aldric took the rake, and the sand began to argue with him.
 
-"It was a long letter," he said. "I was very moving."
-
-"Liar," Rynn said, delighted.
-
-"It's efficient," Aldric said, and stood up before either of them found the seam.
+It had been walked into that yard by a great many frightened first-years and had absorbed, in return, a great many frightened first-year secrets. Nobody had ever dug up the middle of it. Bavel, apparently, had been waiting years for someone to do it for free. It gave none of them back. It was, he decided, the most discreet thing at Greyveil, and he would have hired it.
 
 ---
 
-Dinner was loud, which helped, and then dinner was over, which didn't.
+It turned out that raking was very good for thinking, in the same way that being hit by a cart was very good for clarifying your priorities.
 
-He had a plan for the evening. It was a short plan: walk somewhere quiet, sit down, think about a man's face until it either meant something or stopped. Aldric had made worse plans. He'd made several in the last month that involved running at things.
+Pull, step, pull, step. A long grey ridge curled up behind the tines, and the yard laid itself out in orderly rows while his mind, unattended, went straight back to the ridge at the camp.
 
-The trouble was that the academy had no interest in his plan.
+*Two things,* he thought. He'd learned it from Maret, over a diagram with a missing return path: when a mess wouldn't resolve, stop looking at the mess. Find the two smallest pieces and set them side by side. See which one refuses to fit.
 
-A second-year with a stack of ledgers walked straight through his path and apologized to a pillar. Two first-years argued about whether the tournament bracket had been rigged, in the loud, careful voices of people who hoped to be overheard. A notice on the east board announced, in Bavel's handwriting, that the yard would be closed for resurfacing on the following morning and that anyone found in it would be resurfaced with it. Somebody's kettle was screaming in a stairwell. Life at Greyveil went on, thorough and cheerful and indifferent, exactly as if a man hadn't been walked out of a valley at dawn in front of a single, silent witness on a hill.
+He had two pieces.
 
-He found, halfway across the lower court, that he'd stopped being angry about it. It wasn't the academy's fault. Nobody here knew. That was the whole problem, tidily stated, and it didn't feel any better for being tidy.
+The first was the armour. White, with a grey trim the colour of a blade left out in the rain. A man standing apart from the rest, not calling orders, not moving, and yet somehow the axis on which the whole hollow turned. Twenty soldiers, trained and armed, and every one of them had kept a little of their attention pointed at him, as iron filings do toward a lodestone.
 
-*Quiet,* he thought. *Somewhere with a wall.*
+He hadn't cast anything. Aldric had watched for it. He'd stood there with a plain sword on his hip, wearing an authority that needed no spell to hold it up.
 
-His feet, which had opinions of their own, took him to the library.
+The second piece was a number.
 
-He made it as far as the foot of the gallery stairs before Solen caught up with him. Solen never ran. He simply arrived, the way weather did.
+*Two.*
 
-"You ate four bites," Solen said.
+Pull, step. The rake caught on a buried scrap of old chalk-board and he freed it, and found, absurdly, a coin, with a hole in its middle, that somebody's frightened first-year pocket had lost to the sand some decades before.
 
-"I wasn't hungry."
+Two Greybacks. One in the market at Ashford, a summer ago, walking past chickens. One at the carters' camp, walking past an ox. Both of them a very long way from the trees they should have been sleeping in. Both of them on feet that had split to the bone. And the second one, he knew, because he had felt it on a thread in his own chest, had been *pulled.*
 
-"You're always hungry. It's a structural feature of you." He fell into step, hands behind his back, eyes on the floor a few paces ahead as though it might try something. "Rynn thinks you're being mysterious for fun. I've told him it isn't fun. He's decided that means it's worse mysterious, which is an improvement on his previous position."
-
-"Solen."
-
-"I'm not asking." He said it flatly, like a man reading a notice. "I want that noted. I've asked you a great many things this term and been told 'fine' by a person who couldn't have been less fine. I've retired the question. I'm just pointing out that I noticed, and that it's on the record, and that if anything you saw today has a shape you can say aloud, I'll be somewhere with a door that closes."
-
-It was, Aldric thought, the kindest thing anyone had said to him all week, delivered in the tone of a man reporting a broken hinge.
-
-"There isn't a shape yet," he said. "There's just a face."
-
-"Then keep the face," Solen said, "until it grows a shape. I'll count in the meantime." He stopped at the stairs. "The arithmetic one. You're doing it again."
-
-"I have several faces."
-
-"You have one. It's just very good at looking like several." And he was gone before Aldric could produce a rebuttal, which was, Aldric considered, exactly the sort of exit a person built for himself when he wanted to leave a kindness where it had landed.
-
+He set the two pieces side by side, as Maret would have. He waited, with the patience of a person who has been told the answer will come eventually and suspects it will arrive at the worst moment.
 
 ---
 
-The corner was where it always was: the far end of the second gallery, behind the shelves nobody read because nobody was assigned them, where the ceiling dropped and the lamp had been put by someone who understood that people who came here wanted to be found only on purpose. Two chairs. A table with a ring burned into it from some long-dead student's mistake. A window the color of slate.
+"You're doing it wrong," said Rynn.
 
-He had already stepped past the last shelf before he registered that the lamp was lit.
+Aldric didn't jump. He'd been aware of Rynn for forty paces, as you're aware of a wagon rattling up a hill. "You can't see the rows from there."
 
-Lirien sat in the far chair, a book open in front of her, one hand resting flat on the page as if she were holding it down against a draft. She did not look up.
+"I can see that they're tidy. It's suspicious. Nobody rakes that tidily when they're happy." Rynn perched on the low wall that ringed the yard, one arm in its board, a cloth of rolls in the other hand. "Solen told me not to ask. I want it on record I'm not asking. I'm bringing bread. It's a completely different act."
 
-Aldric stopped.
+"That's very legalistic."
 
-Every instinct in him produced the same sensible instruction, which was to turn around. He had done it before, in doorways and on staircases, the small, dignified retreat of a person who has walked into someone else's silence. He was good at it. He had a whole technique.
+"I'm learning from the best." He tossed a roll. Aldric caught it left-handed without breaking rhythm, and Rynn made a sound of profound wounded pride. "I brought you *food* and you've made me feel clumsy."
 
-He stayed where he was, and something odd happened in the back of his mind. It was the sensation of a drawer sliding open on its own.
+"You are clumsy."
 
-*Not the first time.*
+"I'm *loud.* It's a different qualification." Rynn bit into his roll, chewed, swallowed, and said, much more quietly than usual, "Whatever it is, you don't have to have it worked out before you say it. I'd like you to know that. I'm not clever, but I've got a very large pair of ears and nothing much in them."
 
-He tried, for a moment, to be reasonable about it. There were, after all, only so many quiet corners in a library, and Lirien was a person who valued quiet with the enthusiasm other people reserved for money. A pattern of two was a coincidence. A pattern of three was a habit. A pattern of more than that was something he did not currently have the vocabulary to call by name, and he had a very good vocabulary.
+Aldric stopped raking.
 
-He tried to remember the last time he'd come to this corner and found it empty. He went back through the term, through the evenings he'd carried a problem up the stairs like a sack of flour, and the lamp was always already lit. He'd assumed the lamp was a feature of the room. He had, he realized, spent the better part of a year mapping every exit, every angle, every second-year who might be watching from a window, and had never once noticed that the one person in the school he couldn't read kept turning up in the place he went to be alone.
+It was such a Rynn thing to say that for a moment he stood there, rake propped in the sand, holding a roll and a stone that had gone a great deal lighter and a great deal heavier at once.
 
-It was, he thought, an extraordinary failure of tradecraft. It would have gotten him laughed out of a village he no longer entirely had the right to miss.
+"I know," he said. "Thank you."
 
-Lirien turned a page.
+"Good. Enough emotion. I have to be somewhere else. Bavel's crew is coming at noon, and I heard they've got a *cart.*" He went, loudly, in the wrong direction, and corrected himself two turns later without a flicker of embarrassment.
 
-He could ask. *Do you come here often* was, at least, the right kind of stupid. *Did you know I'd be here* was worse, because it had an answer, and he wasn't sure he wanted it.
+Aldric picked the rake up again.
 
-"I can go," he said instead.
+---
 
-She didn't answer. She didn't look at him. Her left foot, under the table, moved out a few inches, and the far chair, the empty one, the one that had been tucked neatly in, slid back from the table with a small, dry sound against the stone.
+The first answer came without any drama, like a splinter working itself out of a thumb.
 
-Then the foot went back where it had been, and Lirien went on reading as though nothing at all had happened, which was the kind of thing she did so well that it was practically a signature.
+The two pieces didn't fit. Not as he'd wanted. They pointed opposite ways, and he had spent a night trying to make them point together.
 
-Aldric looked at the chair.
+The armour was a permission.
 
-He was aware that this was not a large gesture. In another person, in another room, it would have barely counted. It was a chair, moved four inches, by a girl who had never once, in a year of watching, said a thing she didn't mean.
+It arrived slowly, like a light being brought into a room. The man in white had not needed a spell. That didn't prove he couldn't cast. But he hadn't needed to, in a hollow full of people who could, and that was what mattered. Aldric had spent a year assuming the world ran on the power he understood: circuits, channels, the hair-thin threads he'd been drilled to hold. And it had shown him, from a hill and then from a few yards, that it didn't only run on that. It had a very large place for a person who stood up straight with a plain blade and let the work speak.
 
-He sat.
+*Daran.*
 
-The library breathed around them: a shelf settling, a far-off cough, the small industrious noise of a lamp doing its best. He put his hands on the table and looked at the burn ring for a while, and for the first time all evening he did not think about the face. He waited for it to arrive, the way it had in the post house and on the road and all through dinner, and it didn't come.
+He said it in his head, carefully, as you set down something you've been afraid to drop.
 
-That was strange. He tested it, carefully, the way you test a tooth. The face was still there. He could reach it if he wanted to: a tired, ordinary, relieved man, looking at a lantern in the way people look at a thing that has finally stopped being a threat. It hadn't gone anywhere.
+Daran had stood in a hall in Valdris Prime and heard a list read that did not include him, and walked out before Aldric could turn round. Aldric had carried that ever since as a debt. *I got the door and he got the wall.* He'd assumed, as you assume the ground is solid, that Daran had walked into a dead end, and that every day since had only lengthened it.
 
-It was just that, for the moment, he wasn't holding it alone.
+But Daran had always given his wanting one shape. A blade. A yard. If he was anywhere, Aldric would have bet his last coin on steel in his hands, becoming the sort of person the world made room for.
 
-"It's a very large amount of nothing you're not saying," Lirien said.
+It wasn't a dead end. It had never been a dead end. It was a different road, and Aldric had been so busy feeling guilty about the fork that he'd never looked to see whether the other branch went anywhere.
 
-She still hadn't looked up. Her voice was as level as the frost she cast, and every bit as exact.
+He breathed out. It felt as if he'd been holding it since the exam.
 
-"I wasn't aware I was saying it loudly."
+*He's all right,* he thought, and didn't know whether he believed it or only wanted to. *He's not all right, probably. But there's a place for him.*
 
-"You weren't. That's what makes it loud."
+He didn't examine the relief. He'd learned this year that examining a good feeling too closely was an excellent way to lose it, and he had very few.
 
-He should have had something dry ready. He had a great many dry things, kept for exactly such emergencies. What he had, at present, was a stone in his throat and a very small, very unhelpful urge to laugh.
+---
 
-"I saw something today," he said. It came out more honestly than he'd planned. "I don't know what it was. I don't think it was about me. I keep thinking it was about me."
+The other half arrived on the heels of the first. That was the worst of it.
 
-Lirien turned another page.
+He was nearly at the far wall, and the sun had just cleared the stable roof, and the sand curled up behind the tines in straight grey ridges. And the second piece, the number, stopped pointing in a direction and started pointing at *him.*
 
-"Do you want an assessment," she said, "or do you want me to keep reading?"
+*Two.*
 
-He thought about it. It was, all things considered, the most generous question anyone had asked him in a month.
+*Both a long way south of where they belonged.*
 
-"Keep reading," Aldric said.
+*Both walked.*
 
-"Good."
+*One of them pulled.*
 
-She did. He reached behind him for the nearest book, purely so his hands would have an alibi, and opened it somewhere near the back with the air of a man who had been meaning to read this for weeks.
+He stopped raking.
 
-It was a survey of municipal drainage in the southern provinces.
+It was very quiet in the yard. Somewhere behind the stable wall a bell was ringing the hour.
 
-He read the first paragraph with great seriousness. He read the second with slightly less. Somewhere in the third, a sentence about the gradient of culverts made him think, without any warning whatsoever, of a very tired man in the back of a cart, and he turned the page a little too quickly.
+There was a man on the end of a rope. A man in boots, walking behind a Greyback for days on a road, in a dry ditch in the dark, with a thread of someone else's will running through his breastbone. A man who could not warn anyone about anything. And he had pulled the beast at the camp away mid-kill, with the same cold hand that had held it there.
 
-"It's a good book," Lirien said, not looking up. "Sluices are underrated."
+*And the first one?*
 
-"I was just about to say that."
+*Ashford?*
 
-"You were on page two hundred and eleven. It's the appendix."
+He had never once asked it, because he hadn't wanted the answer. A Greyback in a village market in the summer. A stray. *Beast felled.* Wyla had said *not for nothing.* Doven had said *pulled.* Dross had said *another beast,* and a boy in a Records passage had been failed for noticing.
 
-He closed the book and set it very gently on the table, as one might set down something that had betrayed him. It was the closest thing to a laugh he'd managed all day, and it came out through his nose, and Lirien, without a flicker, turned another page as though she had not heard it, which was how he knew she had.
+And at the camp, through a Greyback's eyes, someone had watched him with a pen in his hand.
 
-Neither of them said anything for what might have been an hour. Somewhere in that hour the lamp guttered and steadied, and he understood that he would remember this evening, and that he would not be able to explain to anyone, Rynn least of all, exactly why.
+*He wanted to see what I'd do.*
 
-When he finally stood to go, she didn't look up, and she didn't say anything. The far chair stayed exactly where she had moved it. She didn't push it back.
+The rake slid out of his fingers and lay across the sand.
 
-He noticed that on the stairs, and noticed himself noticing. He had walked into that corner carrying a thing he meant to turn over alone, in the dark, the way he turned over everything. He was walking out of it with the same thing, exactly as heavy, and the strangest sensation that somebody had been holding the other end.
+*That's what the market was.*
 
-Nobody had asked him a single question. It was the most thorough interrogation he had ever survived, and he had absolutely no idea what he'd confessed.
+It was so simple that he almost laughed. He'd been looking for a reason a Greyback came to Ashford, and the reason had been standing on the hill the whole time, in a boy's coat, with his hand out.
+
+He had been fifteen. He'd been in the market for an errand about root oil. He'd had a pamphlet and a wrist that asked permission and a pressure behind his sternum that he'd told nobody about, and somebody, a long way off, had known. Had known there was a boy in a village with no crystal. Had walked a creature four days on ruined feet to the one place it could be sure of an audience. And had watched, through a window that wasn't theirs, to see what the boy would do when his father fell.
+
+*Josse was in the market.*
+
+*Josse had an axe.*
+
+*They sent it at my father.*
+
+Not a thought: a cold clean line, like a thread being drawn tight, and it ran from the yard at Greyveil all the way back down the south road to a kitchen with herbs hanging from the beam.
+
+He couldn't prove it. He had a pile of closure slips and a map and a ranger's note and a man's face. He knew exactly how it would sound said aloud, to Solm, to Bavel, to the sort of man who'd say *a boy's imagination.*
+
+But he knew. He knew it the way he'd known, before it finished falling, that a Greyback was dead.
+
+*Bring me the end of it,* Solm had said, on nineteen steps, with his back to them. *Not the middle.* This was still the middle. He had a pile of slips and a map and a rope in his chest, and no idea at all who stood at the other end of it, or what they wanted a boy from Ashford *for.* An end needed a name, and he hadn't one yet. But he was nearly certain, now, whose village they'd started with, and that they had known exactly whose it was.
+
+*Ashford was sent.*
+
+And Ashford, he thought, with a stillness that went down through him like cold water, had *still* no crystal. Two hundred people and a fence. Wyla had said there was talk. *There's always talk.*
+
+At the gate, the crew's cart rattled into view, loud and cheerful and entirely unaware of him.
+
+He picked up the rake. His hands, he noticed, were quite steady. He finished the last row.
+
+It was perfectly straight, and it didn't help at all.
+
+In his room, on the table under the window, a half-written letter to Maren and Josse lay folded in three. It said *I'm well.* It said nothing else.
+
+He had not told them one true thing in a year.
+
+---
+
+*End of Chapter 54*

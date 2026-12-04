@@ -1,3 +1,5 @@
+> **NOTE (2026-12-04):** Saga 1 was fully rewritten (new Ch. 1–60, 5 arcs). The chapter numbers and "»» Ch. N" notes in this file describe the OLD text and are superseded by `vault/03-State/chapter-log.md`, `vault/03-State/trackers/*` and the chapters themselves. A line-by-line rewrite of this file is still open; use it for world facts and character profiles, not for chapter references.
+
 **CHARACTER BIBLE**
 
 *Web Novel — Epic Fantasy Series*
@@ -650,7 +652,7 @@ ESSA — Commoner. One of four commoners in the first year besides Aldric. Wind 
 
 PELL — Demi-human, lupine sub-race. Earth magic. »» Ch. 15: sits by the window in Mana Theory and huffs through his nose at Aldric's line to Crest. Quietly excellent, quietly furious about being treated as a novelty. On-page from Ch. 11. »» Ch. 16: his print comes out "small and tidy." »» Ch. 17: turns to watch the back row. »» Ch. 22: mentioned only. »» Ch. 26: settles by the window; no further development. »» Ch. 37: named among confirmed tournament competitors. Not on-page Ch. 42–46 beyond that.
 
-LIRA VOSS — Elf first year. No relation to Calder or Drel Voss. »» Ch. 15: unprompted, corrects Crest's phrasing. Only elf in the year. On-page from Ch. 11. »» Ch. 16: fires "with the expression of someone who'd been asked to represent all elves to a target." »» Ch. 26: witnesses the burst, turns fully around. »» Ch. 37: named among confirmed tournament competitors. Not on-page Ch. 42–46 beyond that.
+LIRA QUILLANE — Elf first year. Renamed from Voss (2026-12-04) to keep "Voss" for Drel Voss alone. »» Ch. 15: unprompted, corrects Crest's phrasing. Only elf in the year. On-page from Ch. 11. »» Ch. 16: fires "with the expression of someone who'd been asked to represent all elves to a target." »» Ch. 26: witnesses the burst, turns fully around. »» Ch. 37: named among confirmed tournament competitors. Not on-page Ch. 42–46 beyond that.
 
 DAVAN — Commoner first year. Lightning affinity (per this entry; not demonstrated on the page). »» Ch. 30 (first extended scene): goads Rynn into an informal yard contest; overcasts a Mana Bolt, ricocheting it into a near-miss on Rynn, cleared by Aldric's reflex. Genuinely apologetic. »» Ch. 35: still doesn't know what caused the anomalous scorch smell. Not on-page Ch. 42–46.
 

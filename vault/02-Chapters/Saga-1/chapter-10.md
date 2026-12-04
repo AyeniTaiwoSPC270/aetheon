@@ -1,147 +1,209 @@
 ---
 chapter: 10
-arc: 3
+arc: 1
 saga: 1
-pov: [Aldric Vane]
+pov: [Aldric Vane, Rynn]
 status: approved
-characters: [Aldric Vane]
+characters: [Aldric Vane, Rynn]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1888
+word_count: 2082
 ---
 
-# Chapter 10 — Same Day Transfer
-### Saga 1, Arc 4
+# Chapter 10: The Punch
+
+### Saga 1, Arc 1
 
 ---
 
 — Aldric Vane —
 
-The official was a woman with grey in her hair and an expression that suggested she had done this exact thing many times and found it neither exciting nor unpleasant. She stood at the head of the assessment hall's exterior yard with a clipboard under one arm and read names from it in the same tone a person might use to read a shopping list.
+The sandy-haired boy's name was Rynn, and by the second morning Aldric knew three things about him.
 
-"Successful candidates for same-day transfer to Greyveil Academy. When your name is called, collect your belongings and proceed to the convoy staging area. Carriages depart in one hour. Do not be late."
+He sang through walls. He apologised to furniture. And he could not, under any circumstances, stand still.
 
-Aldric was already holding his pack.
+"I can stand still," Rynn said, standing beside him in the common space after the second Combat session and moving from foot to foot like the floor was hot. "I stood still for an *hour* yesterday."
 
-His name had been on the first list — the results list — and now it was on this one. Two lists in one afternoon. He was starting to feel like a piece of furniture being moved between rooms.
+"You pulled a muscle."
 
-He followed the group out through the yard's side gate, into a wide courtyard where four carriages waited in a line. They were plain and functional — dark wood, no crests, the kind of transport that said *the institution is providing this* rather than *someone important is inside.* Two drivers per carriage, already sitting. A junior official at the staging area directing students with small pointing gestures.
+"I pulled a muscle *standing still*. That's commitment." He rolled one shoulder and winced. "Bavel hates me."
 
-Aldric counted the group as they assembled. Around twenty. Maybe twenty-two. He had not paid close attention to the other candidates during the exam — he had been paying attention to the exam — but he could read the group now well enough. The noble students moved as if the convoy had been arranged specifically for them, which in some sense it had. The commoner students moved as if they were trying to take up a precisely correct amount of space — enough to be present, not enough to invite comment.
+"Bavel hates everybody."
 
-He was familiar with that particular kind of walking.
+"Yes, but he hates me *by name*. He looked at me yesterday like he was writing it on the inside of his skull." Rynn lowered his voice, which brought it down to roughly the volume of a market crier. "Do you think he's got a list?"
 
-He chose the second carriage. Window seat on the left, which put his back partly to the interior wall and gave him a sightline to the door. He did not think about why he did this. He just did it.
+"I think he's got several."
 
----
+The common space was full. Combat had let out at the second bell and the whole cohort had come in hot and loose and loud, still in the register of bodies that had been doing things rather than sitting in rooms. The furniture already had territories. Nobles in the middle. Everyone else round the rim. Aldric had taken a spot by the notice board with the wall at his back, which gave him the whole room without needing to look at any of it directly.
 
-Valdris Prime took a long time to leave.
+Crest's table was where it always was. Front and centre.
 
-The convoy moved north through streets that grew quieter as the residential districts gave way to the outer ring, then to the northern gate with its traffic of carts and merchants and people moving in both directions on the road. The city had a weight to it — a density of presence that Ashford did not have, that Aldric had barely started to adjust to in the days they had been here.
+Milo stood at his right, half a pace further back than yesterday. A half pace was not much. It was, Aldric thought, about exactly the size of what yesterday had cost him. The red-haired girl — Seya, someone had called her — sat on Crest's left with her chin on her hand, watching the room and not speaking.
 
-*Had been here.* He and Daran.
+Crest himself was talking to Milo. Not to Aldric. Never to Aldric. That was the technique.
 
-He put his attention on the window.
+Aldric wanted, very simply, for it to pass.
 
-Through the glass: the northern gate arch, the pale stone giving way to packed road, the treeline beginning on either side as the city's edge fell back. The mountain became visible ahead — large, old, the kind of geography that made you aware of geological time in a way that was briefly disorienting. Somewhere up there, built into its base, was a place that was about to become his life.
+Whatever Crest had been saving, let him spend it. Let him say it. Let it go over the room like weather, and land, and be ugly, and be over. He'd planned his face for it. He'd planned something to say — short, flat, true — and then he would let it go, and Crest would have had his move, and by the end of the week the cohort would have moved on to something else.
 
-The carriage smelled faintly of pine resin and something metallic. There were five other students in his carriage. Three of them were talking quietly — two boys and a girl, all noble by the look of their clothes, the girl doing most of the speaking and the two boys nodding with the body language of people who had agreed with her before she started. A fourth student, a boy about Aldric's age with dark hair and a very upright posture, sat reading a small book with the concentration of someone blocking out everything around him. The fifth was a girl with red-brown hair who sat with her hands folded in her lap and looked out the other window.
+He'd been doing this his whole life. It was easier than it looked.
 
-Aldric looked at the mountain and filed the carriage.
+"Instructive session," Crest said.
 
-One of the noble boys shifted in his seat and said, to no one in particular: "I expected private transfers. My father took a private carriage to his intake."
+He said it to Milo, but he said it at carrying volume, and the room did what rooms did around Crest: it got quieter.
 
-"That was forty years ago," the girl said, without looking up from whatever she was saying.
+"You can see the gaps early," Crest went on. "Some students arrive with foundations. Proper training. You can see it in how they stand." A pause. "And some arrive with nothing but what they've picked up in the dirt, from people who never had anything to teach them."
 
-"Still."
+Milo laughed. A couple of others with him.
 
-Aldric thought: *your father's carriage probably smelled better.* He did not say this. He turned back to the window and watched the city finish disappearing.
+"I've been thinking about yesterday," Crest said, and now there was something under the easy voice, something that had been sitting on him all night and gone sour. "About the village with the fence. And the carpenter with the axe, who I'm sure we all admire very much." He let that sit. "I don't need to write to anyone to know how that ended. I can guess."
 
----
+The room was very quiet now.
 
-The road climbed.
+"The carpenter got his ribs stoved in," Crest said. "Didn't he?" He didn't wait for an answer; he could see it on Aldric's face, and Aldric could see him see it.  "Lying in the dirt in the market, while the *real* work was done by whoever happened to be passing. Because the village was too poor for a crystal, and too proud to ask for one, and that's what happens to people like that. They stand in front of things they can't stop and call it courage, because it's the only thing in their house that costs nothing."
 
-The treeline thickened on both sides and the air through the cracked window edge changed — cooler, drier, carrying the particular smell of altitude that Aldric associated with the higher fields east of Ashford in autumn. The mountain was ahead and then it was beside them and then they were inside the shadow of it, moving along a road that had been cut into the slope.
+Aldric's chest locked.
 
-He saw Greyveil first as a shape.
+He hadn't asked it to. It locked the way a door slams in a wind, and behind it something heaved.
 
-It resolved gradually from the treeline — stone against stone, walls that had been built to be part of the mountain rather than placed in front of it. The lower sections were darker, carved directly from the rock face. Above them: towers, structures, the geometry of a very large building that had been added to over a long period by people who were not always talking to each other. It was older than anything Aldric had seen. It was larger than the correspondence had made it sound.
+*Josse on the ground. The sound his ribs made. Daran's hands.*
 
-He had read the line *the Greyveil Academy of the Arcane Arts, located at the northern edge of Valdris Prime* and constructed a building from those words. What he had constructed was wrong. Not wrong in a specific detail but wrong in scale — the way a map is technically accurate and still fails to prepare you for the actual road.
+"And the mother sells weeds in jars," Crest said. "And between the two of them, they produced *this*." His hand moved, a small idle gesture, toward the notice board. "White hair, no name, no training, and a talent for being amusing in staging areas. I suppose when you can't give a boy anything else, you teach him to be funny about it."
 
-He looked at it for a long time.
+The pressure came up.
 
-The carriage descended slightly, following the road around a final curve, and the gates came into view. Stone pillars. Iron. An arch above with something carved into it that he could not read at this distance. The gates stood open. Two figures in grey uniforms flanked the entrance with the still, managed posture of people whose job was to look like they were not waiting.
+Not like on the road. Not a surge. A *climb*, slow and enormous and absolutely certain, the way water climbs inside a lock. It filled Aldric's chest and pushed against his ribs from inside and the edges of the common space went bright, very slightly, just at the corners, like light coming under a door.
 
-He had no word for what he felt.
+He clamped down with everything he had.
 
-He filed the image instead.
+He didn't move. He couldn't move. If he moved, if he so much as unclenched his jaw to say the short, flat, true thing he had planned, something was going to come out of him in this room full of people, and it wasn't going to be words. He held. He held so hard he could hear his own pulse in the backs of his eyes. His hands were fists at his sides, and the fists were shaking, and he couldn't stop them.
 
----
+The pressure leaned on the door.
 
-The intake process was efficient.
+*Not here. Not here. Not in front of—*
 
-A receiving hall just inside the gates — high-ceilinged, stone, lit by the kind of suspended lamp arrangement that said someone had made an institutional decision about adequate lighting and implemented it consistently across the whole building. Two long tables with academy staff behind them. Students formed a line without being asked to. This, Aldric noted, said something about the group he was arriving with — they already knew how to queue in front of a table.
-
-He mapped the hall while the line moved: two doors off the main space besides the entrance, one east and one west. Ceiling approximately four and a half metres. Exits confirmed. Thirty-odd students in total across both tables. The staff behind the tables moved through names with practiced efficiency — name, confirmation, room assignment, brief verbal orientation in the time it took to find the correct page.
-
-When he reached the table, the staff member — a man of middle age with the specific beard of someone who had decided to stop shaving and then slightly reconsidered — found his name on the third page.
-
-"Vane, Aldric." Not a question.
-
-"Yes."
-
-"First-year placement, Foundation track. Dormitory block C, third floor, room fourteen. Orientation begins tomorrow morning, first bell. Common spaces are open this evening. Curfew at second night bell." He slid a small card across the table with a room number printed on it and a hand-drawn map of the dormitory block on the back. "Next."
-
-Aldric took the card, moved aside, and looked at the map.
-
-Block C. He oriented it against the hall's layout and the gates' position and determined that C was north-east. He did not ask for clarification. He walked toward the east door.
+Then somebody moved.
 
 ---
 
-The dormitory corridor was narrow.
+It was not a clean punch.
 
-Not uncomfortably so — two people could pass if they turned slightly — but narrow in the way of buildings that had been designed with function in mind and architecture as an afterthought. Stone floor, stone walls, wood-framed doors at regular intervals on both sides. The sounds of the other new students moving through the space came from behind him, ahead of him, through the walls.
+It was the swing of a boy who had started moving before he'd finished deciding to. Rynn crossed the common space in three strides, all momentum and no technique, and his fist caught Crest on the line of the jaw with the flat of the knuckles rather than the point. That was why Crest went back a step instead of down.
 
-Room fourteen was on the right side, third from the end.
+The sound was very loud in the silence. A short, flat crack.
 
-He pushed the door open.
+Crest's head snapped sideways.
 
-Small. Clean. A single bunk — frame, mattress, a folded blanket at the foot. A desk against the wall under a narrow window. A hook beside the door for a pack. A lamp on the desk, unit, beside a short candle stub.
+He didn't fall.
 
-The window faced north. Mountain behind it, which meant the light in the morning would come from the side. He noted this.
+For one second nothing in the room happened at all. Then three things happened at once: voices, chairs scraping, and Milo taking two rapid steps in the direction of *elsewhere*.
 
-He set his pack on the floor and sat on the edge of the bunk.
+Rynn stood where he'd stopped, feet planted, both hands half-raised. His face said he didn't think the situation needed a second punch, but he was keeping the option open in case it asked politely.
 
-The room had one bunk. He had known it would have one bunk. He had known since the letter, since the inn, since before — since the moment he had understood what three-stage meant and what sub-threshold meant. He had known. He still noticed it.
+Crest straightened. His lower lip was split. He touched it. Looked at his fingers. Looked at Rynn, and for a moment his face was doing a great many things at once — shock, and the machinery of recovery starting up, and underneath both, held down very hard, a fury that made him look about twelve.
 
-The absence was not a thought. It was not a name. It was more like the awareness of a space where a sound had been and was not anymore — the moment after a door closes when the room recalibrates around the new quiet.
+He didn't go for Rynn.
 
-He let it be there.
+"Do you have any idea what you've just—" he began.
 
-Then he filed it.
+"Yes," Rynn said. His voice was too loud for the room. It was always too loud for the room. "I know what I've done. I did it on purpose. You can write that down."
 
-He looked at the window. The light had gone from gold to the particular flat grey that came just before dark — that narrow seam between day and night where colours lost their specificity. The mountain was a shape outside the glass. Beyond the wall, down the corridor, voices moved through the stone in fragments. Someone laughed once, short and bright. A door opened and closed.
+And inside Aldric, the pressure — the climbing, lock-filling, door-leaning pressure — had nowhere to go anymore.
 
-Aldric put his pack on the hook. He sat back down on the bunk.
+The thing it had been coming up to meet was gone. Somebody else had met it. The anger in the room had been spent, all of it, in one bad punch from a boy whose name Aldric had known for a day, and the pressure stood in his chest for a moment with its hands empty, like a guest who arrives at a party just as everyone's leaving.
 
-He mapped the room: one door, one window, one bunk, one desk, one lamp. Four metres by three and a half, approximately. Hook by the door, functional. Floor level, stone, no irregularities worth noting. Ceiling height adequate. No draft from the window.
+Then it sank.
 
-Contents: himself.
+Slowly. All the way down. The corners of the room went back to being corners.
 
-He lay down.
+Aldric breathed out. His hands unclenched. There were eight little crescents in his palms, again.
 
-The blanket smelled like it had been stored somewhere dry and a long time. The bunk frame was solid — no movement when he shifted his weight, which suggested either good construction or recent reinforcement, and he found he could not currently bring himself to care which. His boots were still on. He did not take them off.
+Crest was opening his mouth, and his posture was rebuilding itself, the voice coming back with its edge on — and Aldric found his feet worked again, and he used them.
 
-The corridor sounds continued at their low, ambient level. The mountain was dark outside the window. Somewhere below, the academy was settling into its first evening with a new year of students, and Aldric Vane from Ashford — who had passed three exams today and arrived at a place he had been heading toward for as long as he could remember — lay on his bunk in a room the size of his bedroom at home, and listened to the dark arrive.
+He stepped into the gap.
 
-Tomorrow he would learn the shape of the place.
+Not like a hero. The gap was about four feet wide and nobody was going to hit him. He just stood in it, between the boy with the split lip and the boy with the sore hand, and said, to the room in general, in the voice of someone mentioning that it looked like rain:
 
-Tonight he would let the room be enough.
+"The administrative office is going to want a list of where everyone was standing."
 
-He closed his eyes.
+The room had already been quiet. Now the quiet changed.
+
+Twenty students looked down at their own feet as if their feet might be called to give evidence. Somebody shuffled half a step to the left, as though half a step would make a difference later. The temperature of the thing dropped a degree. Not because Aldric was frightening — because what he'd said was true, and dull, and *procedural*, and nobody could think what to do with a sentence like that in the middle of a fight.
+
+From the centre table, Seya made a short noise that was very nearly a laugh, and killed it.
+
+Crest looked at Aldric. A long look. The first one, Aldric realised, that had nothing in it but Crest.
+
+"You," Crest said quietly, "are going to regret this."
+
+Then he turned his back, set his collar straight, and performed a full recovery so good that someone watching from the door might have believed it.
+
+Someone was watching from the door.
+
+---
+
+The staff member who'd come in was young, mid-twenties, with the face of someone who'd been told *there's a situation in the first-year common space* and had arrived to find out what that phrase had been politely covering. He took in the room in about two seconds. Split lip. Raised fists. Twenty witnesses staring at their shoes.
+
+"You," he said to Rynn, without surprise. "Administrative office. Now."
+
+He looked at everyone else. "Next module. All of you."
+
+The common space emptied like a bath with the plug pulled.
+
+---
+
+— Rynn —
+
+In the half-minute between *you, now* and the room clearing, the white-haired boy was standing two feet to his left.
+
+Rynn was still coming down. Not off the punch — that was already fading — but off the heat of the deciding, which took longer to cool. He was aware of several things at once. The administrative office was going to be a conversation he didn't enjoy. His hand hurt in the way hands hurt when they've hit something harder than they were told it would be. And the boy beside him had just said the strangest sentence he'd ever heard anybody say in the middle of a brawl.
+
+He looked at him.
+
+"That was a weird thing to say," Rynn said. It came out at his normal volume, which was slightly too much.
+
+The white-haired boy looked back at him. His face was very pale. Paler than it had been in the staging area yesterday, Rynn thought — and his hands, down by his sides, were still trembling very slightly, in a way that didn't match the dry, level voice at all.
+
+"It worked," the boy said.
+
+Rynn thought about it. It had, actually, worked. He wasn't sure that made it less weird.
+
+"You're the one from Ashford," he said. "With the hair. And the axe."
+
+"Still yes to all three."
+
+"I'm Rynn."
+
+"I know. You sing through my wall."
+
+Rynn felt his face go hot. "That's — I didn't know anyone was on the other side of—"
+
+"*Now,*" said the staff member.
+
+Rynn went.
+
+---
+
+— Aldric Vane —
+
+He stayed where he was until the room was empty.
+
+Then he sat down on the nearest chair, because his legs had decided it, and looked at his hands.
+
+They had stopped shaking. Mostly.
+
+He thought about the corners of the room going bright. About the pressure leaning on the door, and the door beginning to give. He thought about what would have happened in the next five seconds if a loud boy he barely knew hadn't crossed the room and thrown the worst punch Aldric had ever seen.
+
+It wouldn't have been words that came out of him.
+
+It wouldn't have been a fist.
+
+Rynn thought he'd hit Crest for being cruel. He probably had. But he'd also, without knowing it, stood between Aldric and the one thing in this building Aldric couldn't afford to let anyone see — and now Rynn was walking down a corridor toward an office that would decide whether he stayed at Greyveil, for a fight that wasn't his.
+
+He'd taken the hit for Aldric. He just didn't know which one.
 
 ---
 
 *End of Chapter 10*
+*End of Arc 1 — The Greyback*

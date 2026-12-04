@@ -1,6 +1,6 @@
 ---
 chapter: 20
-arc: 4
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,92 +8,199 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2236
+word_count: 2020
 ---
 
-# Chapter 20: The Training Yard at Night
+# Chapter 20: The Frost Leak
 
-### Saga 1, Arc 4
+### Saga 1, Arc 2
 
 ---
+
 — Aldric Vane —
 
-The trick to breaking curfew is to walk like you have every right to be doing it, and Aldric has been walking like that since he was nine years old and stealing apples from Presswick's tree, so the first two corridors are almost boring.
+"You're doing the thing again," Rynn whispered, not quietly enough.
 
-It is the gate that worries him. Not because it is guarded — it is always guarded, that is the point of it — but because he has never once, in fifteen weeks, needed to find out what happens to a first-year who gets caught on the wrong side of it after block curfew. He would rather not learn tonight. He would rather, more specifically, spend the next hour finding out whether the thing that put four paces of flattened sand between him and Crest Halvon four nights ago can be made to happen again, on purpose, with nobody watching and nobody to protect.
+"I'm not doing a thing."
 
-It cannot, as it turns out. But it takes him most of the hour to be sure.
+"You're doing the thing where you look at the side of somebody's head like it owes you money."
 
-There had been, before he left, a brief and unglamorous negotiation with himself about whether this qualified as a plan or simply as the thing he was going to do regardless of whether it qualified. Rynn would have called it a plan and volunteered to come along and be caught with him, on principle. Solen would have asked three questions Aldric had no answer for and then, very probably, come along anyway, silently, to time it. Aldric had told neither of them. This felt, obscurely, like something that needed to happen without an audience of people who would worry about him doing it — which was, he was aware even as he thought it, exactly the kind of decision that got a person a written reprimand, or worse.
+"I'm thinking about circuit density," said Aldric. It was a lie so badly built he could hear the wind whistling through it.
 
-The yard at night is not the yard he knows. The posts are the same posts, chalk-white under starlight instead of morning sun, and the sand holds the day's warmth for exactly as long as it takes his own breath to stop sounding loud in his ears. He picks post seven — Bavel's post, the one that got wiped and re-chalked and told to be worse — because it feels correct in a way he does not examine too closely.
+"Sure you are."
 
-He starts with what he knows. Mana Bolt, three casts, evenly spaced, the way Bavel taught it: point, push, don't throw. Each one lands exactly where he puts it, tight and small and entirely unremarkable, the same habit that made his first bolt the talk of the yard for one uncomfortable afternoon. It tells him nothing. Of course it tells him nothing — a bolt is a bolt, drawn out of the ordinary part of him that everyone else in his year also has, just less of, and the thing he is looking for did not come from that part.
+"Nine minutes," said Solen, from his other side, not whispering at all. "Since we sat down. I'm curious how long it runs before you notice yourself."
 
-"Come on, then," he says to the dark, out loud, which is a foolish thing to say to a phenomenon with no ears, and he knows it is foolish even as he says it, and says it again anyway.
+"I noticed myself several sentences ago. I'm choosing not to react to being watched, which, I'd remind you both, is the entire premise of this class."
 
-Nothing comes on, then.
+"It is not the premise of this class."
 
-He tries what he remembers from the shell drill — the leak at the seams, the strain of holding something too thin for too long — and raises a shell until his arms ache with it, past the point any sensible person would keep going, waiting for that particular give, that particular *no* he felt with Crest's third bolt already cracking the air. His shell holds. It leaks a little at the edges, same as always, same familiar failure, and gives him nothing he did not already have four days ago. He drops it and swears, quietly, with real feeling, in a way Maren would have had opinions about.
+"It's the premise of my morning."
 
-He tries, briefly and with no dignity whatsoever, simply glaring at his own hand, as though it might be persuaded by eye contact alone to remember what it did four nights ago without being asked twice. His hand does not dignify this with a response. He decides, standing alone in a dark yard interrogating his own fingers, that this is possibly the single least impressive thing he has done since arriving at Greyveil, which is a genuinely competitive field, given that the field includes losing an argument with a lot-draw jar.
+Mana Theory met in the same steep half-bowl as always, Maret at the front with his ledger. Today's diagram was a storage array with a containment ring drawn one notch too wide for its throughput — the kind of fault that bled slowly instead of failing all at once. Aldric saw it before Maret had finished chalking. He didn't say so. Being right in this room had a cost, and he'd already spent the term's allowance of Maret's pauses on things he hadn't meant to be right about.
 
-He thinks about the Greyback. He has spent four days not thinking about the Greyback, filing it in the same drawer as everything else that happens to him without his permission, and now, deliberately, alone in the dark, he opens that drawer and looks at it directly for the first time since Ashford — Josse down, the axe useless in his hands, the specific, total certainty that something was about to end that could not be allowed to end. He holds that memory the way he held the shell. He waits for it to answer.
+Lirien sat two rows down and one seat left, which by the geometry of the room put her directly in his line of sight every time he looked at the board.
 
-It doesn't. It just makes him feel sick, and cold, and sixteen years old and very far from a village that no longer entirely exists for him except as something he is countable distance from.
+She hadn't turned round. She never turned round.
 
-That is the reckoning, and it arrives the way most of his reckonings do — quietly, without ceremony, while he is failing at something else. There is no Daran here to notice the shimmer and say something flat and devastating about it on the walk home. There is no one at this academy who knew him before any of this, who could tell him whether the thing in the yard four nights ago looked like anything, meant anything, was building toward anything at all. Rynn would ask questions Aldric doesn't have answers for. Solen would count something and refuse to say what. Neither of them was there in Ashford. Neither of them has ever seen his hand move on its own in the dark and understood exactly what that costs a person to carry alone.
+Three days since the corridor. Three days since she'd walked out of the dark and lied to the night warden's face — *I get lost* — and then turned left where they turned right and disappeared. Not a word to any of them. Not a glance. Since then, Aldric had tried twice to get close enough to say *thank you*. Twice she'd left a room thirty seconds before he reached the door, as if she could feel him coming through the walls.
 
-He is standing in the middle of an empty yard at an hour he is not supposed to be awake, trying to summon a thing that nearly killed a boy he does not like very much, and there is not one living person within four days' ride who would know what any of it meant even if he explained it perfectly. There had been a promise once, made in a field at dusk by two boys who believed it completely — *we'll both get in* — and whatever that promise had been worth, it had at least meant there was one other person on the planet who would have stood in this yard with him and not asked him to explain himself first. That person is somewhere else now, holding a sword instead of a promise, and would not recognise this version of the story if Aldric wrote it out for him in full.
+He owed her. He wanted to pay it. He didn't like owing people; owing was a door left open in a house you couldn't lock.
 
-He sits down in the sand, which is still faintly warm, and allows himself exactly one full minute of feeling that as completely as it deserves.
+"Halvon," said Maret. "The array."
 
-Then he stands up, because a minute is what he allows himself, and goes to post seven again.
+Crest answered cleanly. Crest always answered cleanly. Halfway through a correct sentence about return-path throughput, his eyes drifted sideways, found Aldric's face, and followed it far enough to see what it was aimed at.
 
-He does not hear the warden until the warden wants to be heard.
+"Vane's not listening," Crest said mildly, without breaking the rhythm of his answer. "Vane's taking inventory."
 
-"Vane."
+A small ripple of laughter. It cost Crest nothing and cost Aldric half a second of composure he'd rather have kept.
 
-Aldric does not jump, which he will later consider a genuine personal achievement, given that his entire body had spent the last hour assuming this exact sentence was coming from somewhere. He turns. The night warden is an old man, broad through the shoulders in the way of someone who used to be broader everywhere else too, carrying a lantern he has not bothered to light, which means he has been standing in the dark watching Aldric fail at something for longer than Aldric would like to think about.
+Lirien didn't turn round. But her shoulders set a fraction straighter — the way a person's do when they've heard something and decided, deliberately, not to have heard it.
 
-"I can explain," Aldric says, in the tone of someone who has never once had a good explanation ready when he said that sentence.
+"I was reading the diagram," said Aldric, just as mildly. "Which is more than you managed last time."
 
-"Don't need one." The warden sets the lantern down on the flagstones, unhurried, a man doing a job he has done for decades and sees no reason to rush. "Bavel said you'd come. Said not to stop you."
+"*One,*" someone in the third row intoned, in a decent imitation of his voice. "*I read it until it fell apart.*"
 
-Aldric's mouth is open for several seconds before anything useful comes out of it. "He said what."
+Aldric couldn't even be annoyed. It was a fair hit.
 
-"Word for word, if you want it. 'The Vane boy'll be in the yard some night this week. Let him be.'" The warden looks at him with an expression that is not unkind and is also not remotely surprised by anything it is looking at. "So I'm not stopping you. I am, however, going to sit on that bench and watch you do it, because I'm not paid to pretend I didn't see a first-year out past block curfew, whatever an instructor tells me about it privately."
+---
 
-"That's — " Aldric considers several words. "Efficient."
+The practical was a stability drill. Hold a small construct steady between your palms while your partner tried to talk you out of your concentration. Aldric privately suspected Maret had invented it to find out which students cracked under a voice rather than a spell.
 
-"He's an efficient man. Four words is practically a speech from him. I've had entire conversations with Bavel that were shorter than the one we just weren't having about you." The warden settles his coat around himself against the cold with the air of someone arranging his own comfort as a form of protest. "For what it's worth, Vane, in thirty-one years on this gate I have caught exactly one other student out here at this hour who wasn't drunk, lost, or meeting somebody they shouldn't have been meeting. Wasn't as polite as you when I found him, either."
+His partner was Rynn.
 
-"It's a small academy full of people who think they're the only ones being careful," the warden says, sitting, exactly as promised. "Get on with it. I've got the whole night, and I'd rather you finish before my knees do."
+This was a mismatch bordering on comedy, because Rynn's idea of breaking someone's focus involved volume rather than precision. Aldric held his construct without a flicker while Rynn worked through an increasingly desperate catalogue: his hair, his eating habits, his *face*, and finally, with real creative effort, an invented rumour about Aldric and a goat.
 
-Aldric gets on with it, though *it* refuses to cooperate any better with an audience than it did without one. He tries the shell again. He tries standing perfectly still and thinking about nothing at all, which fails immediately and completely, because a person who has just been told an instructor arranged for his curfew violation to go unpunished cannot, in fact, think about nothing at all. He tries anger, which is easy to find and useless once found. He tries fear, briefly, manufacturing it out of nothing, and it doesn't work either — his body, it seems, has opinions about which kinds of fear are load-bearing and which kinds are performance, and it will not be fooled by the second kind.
+"That's not even a good rumour," said Aldric, not moving. "You didn't even name the goat."
 
-Somewhere past the middle of the night the warden clears his throat.
+"The goat isn't the *point*, the goat's a *device*—"
 
-"Bavel say why?" Aldric asks, before he can decide whether he wants to know.
+"Swap," said Maret.
 
-"Bavel," the warden says, with the particular patience of a man who has known Bavel for longer than Aldric has been alive, "does not explain himself to me. He tells me things I need to know to do my job, which tonight was exactly four words long, and not one syllable more."
+The room reshuffled — benches scraping, partners crossing — and in the reshuffle Aldric's eyes went, entirely without permission, back to the one desk he'd told himself to stop watching.
 
-"That sounds like him."
+Lirien's partner was a nervous boy from the east dormitory, turned half away, murmuring something meant to be irritating. Lirien's hands were steady round her construct. Unhurried. The same economy she'd brought to three identical marks on a post.
 
-"It generally is." The warden studies Aldric for a moment in a way that makes him feel, not for the first time this term, exactly measured. "You're not the only name I've had this week, if it helps."
+But at the corner of her desk, where her left hand rested flat on the wood, something white was creeping outward from her fingertips.
 
-Aldric goes very still. "What does that mean."
+Frost.
 
-"Means what it means," the warden says, and does not elaborate, and Aldric understands, with the particular clarity of someone who has spent a great deal of his life reading what people choose not to say, that this is as far as the sentence is ever going to go.
+A thin rim of it, spreading across the grain like breath on a cold window. Not drawn. Not meant. A leak — the kind that happens when concentration is being spent somewhere other than where it's supposed to go.
 
-He gives it another twenty minutes for form's sake, gets nothing for his trouble but sore arms and sandy boots, and calls it a night before the warden's knees can outvote him. He is at the gate, the warden already turning back toward his bench and his unlit lantern, when Aldric looks up out of pure habit — the same habit that maps every room he has ever stood in — and finds the theory wing across the courtyard almost entirely dark.
+It lasted a breath. Her hand moved, unhurried, and swept the desk with the side of her palm as if brushing away chalk dust, and the frost was gone. If Aldric hadn't been looking — hadn't spent nine ill-advised minutes doing exactly what Rynn had accused him of — he'd never have known it was there.
 
-Almost. One window, third floor, is lit.
+Nobody else had seen. He was nearly sure.
 
-It is late enough that the light should not be there. It is precisely, unmistakably, the kind of late Doven jokes about and Bavel would call efficient and nobody with anywhere better to be would choose on purpose. Aldric stands at the gate a moment longer than he needs to, watching it, and for just a second — he will not be able to say afterward whether he imagined this, and it will bother him for exactly that reason — something in the window that might have been a shape shifts, very slightly, as if whoever is standing behind it has just decided not to be seen standing there.
+It was nothing. A first-year's control slipping for half a second under a drill built to make control slip.
 
-*You're not the only name I've had this week.*
+Except Aldric knew what a leak looked like from the inside. He knew the private, hot embarrassment of a thing getting out of you that you wanted kept in. And that frost hadn't come from someone thinking about nothing. It had come from someone thinking very hard about something she didn't want anyone in the room to know she was thinking about.
 
-Aldric does not know who else. He does not know why a window in the theory wing is burning oil at an hour reserved for people who are either desperate or careful, and he has learned enough about this academy in fifteen weeks to know those are frequently the same people. He carries it back with him anyway — the light, the shape, the four words the warden wouldn't finish — adding it to a private ledger of his own that is getting far too full for one person to keep, and walks to his dormitory without looking up again, because looking up again will not tell him anything looking up once didn't.
+---
 
-Somewhere behind that window, someone is not asleep either, and Aldric would very much like to know why.
+He didn't catch her at the door. He'd stopped expecting to.
+
+He caught her at the corridor window instead, by luck. The first-years had streamed out past her toward the stairs and she'd stopped at the tall window halfway down, looking out at the courtyard, and for once she was simply standing there. As if she'd forgotten to leave.
+
+Aldric stopped beside her. Not close. An arm's length of stone between them.
+
+"The corridor," he said. "Three nights ago. Thank you. I owe you one."
+
+She didn't look at him.
+
+"No," she said.
+
+It was the first word she'd ever spoken to him. It was cold and short and dropped in front of him like a stone, and somehow it was more interesting than anything anyone else had said all week.
+
+"I'd rather pay it," Aldric said. "I don't like owing people."
+
+"There isn't anything to pay." Her eyes stayed on the courtyard. "I wasn't there for you."
+
+Then who, he wanted to say. *Then why.* He didn't. He'd learned, from a lifetime of reading what people chose not to say, that when someone gives you a sentence that short, it's because the next one would cost them more than they have on them.
+
+He was still deciding what to do with that when the corridor changed temperature.
+
+---
+
+"Still walking the night corridors, Lirien?"
+
+The girl who'd come up behind them was older. Second-year — the collar said so. Pale, sharp-boned, with the kind of composure that had been sanded smooth by years of practice. She had a book under one arm and the air of someone who'd crossed the corridor on purpose to say one sentence.
+
+Lirien didn't turn round. "Mireth."
+
+"Your mother wrote to mine again." Mireth said it lightly, the way you'd mention the weather to someone you knew was afraid of storms. "She's very interested in the tournament this year. Very interested. She asked my mother whether you'd been *seen to practise*." A small, precise smile. "I said I'd heard you were up at all hours. She was so pleased."
+
+Lirien said nothing.
+
+"The House will want a result," said Mireth. "A real one, this time." Her eyes flicked, briefly, to Aldric — took in the hair, the eyes, the plain coat — and moved off him as though he were a smudge on the glass. "I'd hate for you to be distracted."
+
+Then she went, unhurried, her heels quiet on the stone.
+
+Lirien stood exactly where she was.
+
+Her face didn't change. Her hands stayed folded in front of her. She looked out at the courtyard as though Mireth had never existed and nothing had been said.
+
+On the stone sill, an inch from her right hand, frost was spreading.
+
+Faster than in the classroom. Thicker. It came off her fingers in fine white ferns and crept across the sill and up onto the glass of the window, branching, climbing, a pane of winter growing out of nothing in a corridor that was not cold at all. The courtyard behind it blurred and went white.
+
+Lirien looked down at it.
+
+For half a second something went across her face that Aldric had no name for. Then she put her palm flat against the frosted glass and held it there — and the frost stopped growing. It didn't melt. It simply stopped, as if she'd put a hand on a dog's neck and told it *enough*.
+
+She took her hand away. A perfect print of her palm was left in the white.
+
+Then she turned her head, and for the first time since the yard, she looked straight at Aldric.
+
+Her eyes were grey and very clear and they held no warmth at all. They held something else. They held the look of someone who had just been seen doing a thing she would rather have died than be seen doing — and who had realised, in the same instant, that the person who'd seen it was the one person in the building who would know exactly what it was.
+
+Neither of them said anything.
+
+She left. Not fast. She never went anywhere fast. But she left, and the corridor felt larger when she'd gone.
+
+Rynn found him there a minute later, still standing at the window, looking at a handprint in a pane of frost that was beginning, very slowly, to weep.
+
+"You've gone quiet in the eyebrows," Rynn said.
+
+"Eyebrows aren't quiet or loud."
+
+"Yours are. Yours have *moods*. That one's the thinking-too-hard one. You had it in the yard, and you had it after the corridor, and you've got it now." Rynn peered at the window. Then at the sill. Then, with dawning alarm, at the frost. "Was that *her*? Did she do that? Is it *cold* in here? It's not cold in here."
+
+"It's not cold in here," Aldric agreed.
+
+"Is it about her? The eyebrows?"
+
+"It's about the diagram."
+
+Rynn looked at him with enormous, open pity, as one looks at a man insisting the rain is somebody spitting.
+
+"Course it is," said Rynn, and steered him toward the stairs by the elbow.
+
+---
+
+"*Mireth*," said Solen that evening, on the east stair, as though Aldric had asked him to identify a plant. "Second-year. Old House, ice line, same as Lirien's. Their mothers have been rivals since before either girl could walk. They were put in the same tutor's room at eight and haven't spoken a civil sentence since."
+
+"How do you know all that?"
+
+"I listen to people who think nobody's listening. It's most people." Solen folded his page.
+
+"So it's a *family* fight," said Rynn, scandalised. "Between their *mothers*. And they make the daughters do it?"
+
+"Most fights at Greyveil are family fights," said Solen. "The students are just where they're held."
+
+Aldric said nothing.
+
+Later, lying in his room with the lamp out and Rynn's carters' song coming muffled through the wall, he realised that he hadn't mapped the exits in Maret's room that morning. Or the corridor. For the first time since the carriage brought him through Greyveil's gates, he'd walked into a room and sat down and thought about a girl instead, and the doors and windows and the distances to both had gone entirely unrecorded.
+
+He didn't know what to do with that, so he set it to one side and picked up the other thing instead. The one that had been sitting on his chest since the corridor.
+
+*The House will want a result. A real one, this time.*
+
+A result. At a first-year tournament.
+
+He'd seen what happened to Lirien's hands when Mireth said it.
+
+What did her family need her to win *for*?
+
+---
+
+*End of Chapter 20*

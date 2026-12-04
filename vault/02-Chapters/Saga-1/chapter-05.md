@@ -8,161 +8,209 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1955
+word_count: 2145
 ---
 
-# Chapter 5 — The Road Begins Here
+# Chapter 5: The Instrument
+
 ### Saga 1, Arc 1
 
 ---
 
 — Aldric Vane —
 
-He was up before the household was.
+"There's a line," Daran said, "and everything depends on which side of it you are."
 
-Not by much. The sky through the window above his bed was the specific grey that came just before the light committed to being light, and the village outside was quiet in the way it was only for that one hour — before the market stalls went up, before the first carts came through on the south road, before Ashford remembered it had things to do. Aldric lay still for a moment longer than he needed to. Then he got up.
+He had the pamphlet open on the inn table between their bowls, pinned flat under the salt pot. The page showed a drawing of a tall glass column in a metal frame, like a lamp chimney standing on a plinth. A third of the way up, a short horizontal mark.
 
-His pack was already assembled. He had done it the night before, methodically, the way he did things he didn't want to think about too hard — keeping his hands busy so his head didn't have to work. Spare clothes. The pamphlet, folded into the inner pocket where it wouldn't crease. The small amount of coin Josse had pressed into his hand three days ago without comment. Everything accounted for. Nothing left to do but go.
+"The column fills with your circuit capacity," Daran said. "How much your body can carry and move. That mark's etched into the glass. Under it, the academy can't train you. There's nothing there to train." He tapped the mark. "Over it, you're a candidate. That's the only line that matters on the whole day."
 
-The workroom door was open. Through it he could see Maren's jars on the lower shelf, arranged in their specific order that was not alphabetical, not by size, not by anything Aldric had ever been able to categorise — just the order she had always kept them in, the one that made sense to her hands. A shallow bar of early light was beginning to come through the south-facing window and lay across the drying rack. The herbs hanging from the ceiling beams moved slightly in a draught from somewhere.
+"And how far over it you go?"
 
-He stood in the doorway for a moment. He was not aware he had stopped walking.
+"Matters later. For ranking." Daran pulled the pamphlet back and folded it on its old crease. "Tomorrow there's one line."
 
-Then Maren came in from the other side and he straightened and kept moving, because standing in doorways looking at jars was not something he planned to be caught doing on the morning of his departure.
+Aldric looked at the drawing for longer than he needed to. He was thinking about a plate in a guild hall. About an assessor bending to read it twice.
 
-She had a cloth bundle in her hands. She set it on the table beside his pack without ceremony.
+*You don't offer them anything else.*
 
-"Road food," she said. "Nothing that'll turn."
+"You'll be over it," he said.
 
-"I know how to eat."
-
-"You know how to forget to eat. Different thing."
-
-He picked up the bundle. It was heavier than it looked. He didn't ask what was in it.
-
-Maren moved to the worktable and began doing something with her hands — sorting, checking, the morning work that started before everything else and would still be going after he'd been on the road for an hour. Her back was to him. He watched her for a second.
-
-"Maren."
-
-She turned. Looked at him directly, the way she always had — not past him, not around him, but at the specific person standing there.
-
-"Travel well," she said.
-
-That was all. It was enough.
-
-He was still figuring out where to put what she'd just done to him when Josse came in from outside, already returned from wherever he'd been — the woodpile, probably, or the fence along the back that always needed something. He looked at Aldric's pack, then at Aldric.
-
-"Keep your boots dry the first day," he said. "If you start wet you stay wet."
-
-Aldric looked down at his boots, then up at Josse. "We're four days from summer rain."
-
-"Doesn't matter. Rule holds."
-
-There was nothing to say to this that improved on it, so Aldric didn't try. He shouldered his pack. Josse clapped him once on the shoulder — brief, firm, the same weight as everything Josse did — and stepped back. Maren had turned back to her work.
-
-Aldric left.
+"I know I'll be over it." Daran said it the way he said everything he'd already decided. "I'm only telling you so you know what you're looking at."
 
 ---
 
-The south road ran through the edge of Ashford before it became actually the south road, which meant he had a few minutes of village to move through before the fields opened up and the journey was real. Morning was happening around him. The baker two streets over had his door propped open and the smell came out warm and specific. A cart was being loaded outside the farrier's — a big horse standing with the practised patience of an animal that had done this before. Somewhere up near the well, two people were having the early version of an argument that would probably finish itself by afternoon.
+Valdris Prime had been visible for an hour before they reached it, and for most of that hour Aldric had thought it was a ridge.
 
-He passed Wyla's stall. She was setting out her goods in the same order she always did — root oil at the front, dry goods behind, the small locked box for the things people bought quietly. She didn't look up. He didn't stop. The account between the Vanes and Wyla would presumably persist without him in it.
+Then it went on not getting smaller, and he understood. It was a wall. A pale stone line across the whole width of the world, with a city behind it that didn't bother to show itself over the top. You could see all of Ashford from its own south road, every roof, which chimney was Wyla's. Valdris Prime showed you a wall and let you work out the rest.
 
-He kept moving. His feet knew the village. Left at the baker, straight past the guild hall, down the gentle slope toward the south road marker — a carved stone post that had been there longer than anyone he'd ever asked about it. The stone had a crack down the middle from some winter years ago and someone had filled it with mortar that had never quite matched. He had walked past it more times than he could count. He looked at it the way he looked at everything this morning — the way he always did, which was the problem, because the way he always did suddenly felt different from the inside and he couldn't work out if anything had actually changed or if that was just him.
+The south gate was a queue, and the queue was a lesson in how many people there were in the world. Carts. Traders. A woman arguing with a gate guard about a basket and then, quite suddenly, not arguing. Two guards checked documents with the expression of men who had checked a thousand documents and expected the next thousand to be the same.
 
-He decided it was just him. Filed it. Kept walking.
+Daran had the correspondence in his outer pocket. He'd put it there four days ago and checked it was still there at every milestone.
 
----
+The guard read it. Looked at Aldric — the hair, the eyes, one extra second — and back at the paper, as if checking the description matched. It did, presumably, since nobody had written one.
 
-Daran was already there.
+"Purpose?"
 
-Of course he was. He was standing at the road's proper edge — the point where the packed-earth village track gave way to the broader stone-laid road that the kingdom maintained — with his pack on and his eyes on the middle distance, like he'd been waiting long enough to start thinking about the destination rather than the departure. He heard Aldric coming and turned.
+"Academy examination," Daran said.
 
-"You're slow," he said.
+The guard handed the paper back and stepped aside.
 
-"I had breakfast."
+That was it. They were in. Nobody in the entire city cared that they were here, and Aldric walked through the gate into the noise and the smell and the press of more people than he'd seen in his life put together, and felt something in his shoulders come down an inch.
 
-"I had breakfast and I'm still here first."
-
-"You live closer to the south road than I do."
-
-Daran considered this. "That's not the point."
-
-"What is the point?"
-
-"The point is I'm here and you're just arriving, which I am noting for the record."
-
-"The record no one keeps."
-
-"I keep it," Daran said, already turning back toward the road, already moving. "Get your count up. We're losing light."
-
-They weren't losing light — the morning was just beginning to properly arrive, the grey tipping into gold at the horizon ahead of them — but Aldric fell into step alongside him without arguing, because this was how it always went and he didn't see any reason today should be different.
+Nobody here had been in the market. Nobody here had felt it in their teeth.
 
 ---
 
-The road south from Ashford was the kind of road that made walking feel like the correct speed for the world. Wide enough for two carts to pass without trouble, stone-laid with good drainage on either side, lined at intervals with the old wayfarer's markers that told you how far to the next village, the next water, the next place a traveller might sleep. The countryside around it was the low rolling farmland of central Valdris — the same fields Aldric had grown up looking at, golden now in the late summer, stubble from the first harvest cut and the second growth coming in low and green.
+The Common Ring was packed earth underfoot, same as home. That was the first thing he noticed, and he suspected it said something about him that it was. Above the earth: everything else. Buildings leaning so close overhead their upper storeys nearly touched. A forge somewhere to the left, ringing. A food stall still doing business and smelling like it deserved to.
 
-Daran was talking about the practical assessment.
+"You looked at a map," Aldric said, as Daran took a left without hesitating.
 
-"—the circuit evaluation is the part I want to be clean on," he was saying. "The written I'm not worried about. The combat section should be straightforward. But the circuit evaluation is the one with the most variables because you can't fully control how the instrument reads you on a given day, and I want to understand what their weighting actually is between raw output and circuit quality—"
+"Before we left."
 
-"I don't think they publish the weighting."
+"Of course you did."
 
-"No, but there are accounts. From people who went through it. There was a section in the back of the pamphlet about what the examiners are generally looking for in the practical stage and it mentioned circuit efficiency specifically as distinct from raw output, which implies they're scoring them separately, which means—"
+"There are inns near the Mage Quarter border. Cheaper than inside it, close enough to walk."
 
-"You read the back of the pamphlet?"
+"Walk," Aldric said. "My feet are delighted."
 
-Daran stopped walking for exactly one step. "I read the whole pamphlet."
+"Your feet have had four days to adjust."
 
-"I know you read the whole pamphlet. I meant the back. The appendix section."
+"My feet have had four days to form opinions. Strong ones. They've been sharing them with me since the second milestone."
 
-"It has useful information."
+The inn had a painted sign of a bird. Weather had removed most of the bird's details, so it was now simply a bird, brownish, mid-air, with no particular plans. The innkeeper named a price. Daran didn't haggle. They got a key and a room with two narrow beds and a window full of city noise, and a metallic clank somewhere out there that came at uneven intervals all night and that Aldric never managed to find the source of.
 
-"It has three pages of administrative notes about the appeals process."
+Daran slept like he did everything else. Efficiently. Without waste.
 
-"Which I may need."
+Aldric lay awake with his hands flat on the blanket and his chest locked, waiting for the pressure to come.
 
-"You're not going to need the appeals process, Daran."
-
-"No," Daran said, with the specific quality of certainty that meant he'd decided something and filed it somewhere load-bearing, "I'm not. But I read it anyway."
-
-Aldric laughed — not a polite laugh, a real one, the kind that came out before he'd decided to make it. Daran's mouth did the thing it did when he was trying not to be pleased about something, which meant he almost certainly was.
-
-They walked.
-
-The sun was properly up now, the gold going white at the edges the way it did when the day was going to be warm. Around them the fields were doing what fields did — growing, sitting, being entirely unconcerned by the two boys on the road. A hawk was working a thermal over the far tree line. Two crows were having a disagreement on a fence post. The world was going about its business.
-
-The pressure came when he was mid-sentence.
-
-He'd been saying something — about the exam, probably, or about Daran's obsessive pamphlet literacy, something ordinary — and then it was there, the same way it was always there: no announcement, no build, just present. Moving through the centre of him. The particular quality of pressure that was not quite heat and not quite weight and not quite either of those things and didn't have a name he'd found for it yet.
-
-He didn't break stride.
-
-He didn't finish his sentence immediately — there was a gap of maybe a second, the kind of gap that could be a breath or a pause or nothing — and then he picked up where he'd been and kept going. Daran was already responding to whatever he'd said. The conversation continued.
-
-The pressure passed. He filed it. Same as always.
-
-Daran was saying something about the weighting of the combat section relative to the practical assessment and whether sheer technique could offset a lower output score and what the historical pass rate had been for applicants from non-mage families. Aldric listened. He responded. He was present in the conversation.
-
-He was also, underneath that, not thinking about the feeling that had just moved through him and left again. He was very specifically not thinking about it, which was almost the same thing as not thinking about it, and would have to do.
+It didn't. Somehow that was worse.
 
 ---
 
-Ashford went away.
+The assessment hall was three storeys of fitted stone on the Mage Quarter side of the border road. There was no decoration on it. It didn't need any; it was big enough to make the point by itself.
 
-There was no dramatic moment of it — no hill he crested to look back, no clearing of trees that gave a final view. The road bent south-west around a long curve, following the line of the old drainage channel that ran along the field edge, and by the time the curve was done Ashford was behind the tree line and there was nothing behind them but road and sky.
+A queue of about thirty applicants waited along the outer wall. The coats told you everything. Good wool in the middle, cut by people who knew what a shoulder was. Patched and pressed at the edges. Aldric was wearing his best clothes. He had known that in the abstract when he packed them. He knew it differently now.
 
-Daran was in the middle of a sentence. Aldric was in the middle of listening to it.
+A clerk at a folding table checked their names and handed out wooden tiles with numbers burnt into them.
 
-The road ahead was long and pale in the morning light, running straight toward the first wayfarer's marker and then curving out of sight. Four days to Valdris Prime. The formal exam at the end of it. Everything that came after.
+Daran's was six. Aldric's was fourteen.
 
-He didn't look back.
+"We won't go together," Daran said, looking at the tiles.
 
-The road was there. They were on it.
+"No."
 
-Daran finished his sentence. Aldric responded. They kept walking.
+"Doesn't matter." He turned his tile over and over in his fingers. "One line."
+
+The written stage was a long room of desks and a proctor who explained the rules in a voice that had explained them so many times the words had worn down to a single sound. Circuit theory, which Aldric knew. Elemental classification, which he had read everything about and therefore knew in the way that people who've only read about swimming know swimming. Historical applications, which he mostly invented with confidence.
+
+He finished early and didn't look at Daran. He didn't need to. Daran had finished earlier.
+
+Then the bench outside the plate room.
+
+They called the tiles in order. One. Two. Each candidate went in through a heavy door and came out a few minutes later, and none of them said anything about it. Some came out pale. Some came out flushed with relief. One girl came out and sat down very carefully, as if the bench might not hold her, and stared at the opposite wall. The room ate everything and gave nothing back.
+
+"Six."
+
+Daran stood. He didn't look at Aldric. He went in.
+
+Aldric waited. He watched the door. He thought about the drawing on the inn table, the column, the mark a third of the way up.
+
+Daran was going to be over it. Daran was over everything. Daran had held the pamphlet's position for a full minute while the rest of the world gave up after ten seconds. He'd run the field's length forty times one summer because he'd heard examiners liked stamina. He did not lose things. Not running, not sums, not the bigger half of the bread.
+
+The door opened.
+
+Daran came out and sat down on the bench beside him.
+
+His face was the same face. Closed. Jaw set. Eyes forward.
+
+But something was behind it now that hadn't been there in the inn, or on the road, or that morning. Aldric couldn't read it. He could only see that it was there, the way you can feel weather coming before the sky has changed.
+
+He didn't say anything. Aldric didn't ask.
+
+Seven went in. Eight. The bench emptied one place at a time.
+
+Daran's hand, on his own knee, was holding his tile so hard the burnt number had printed itself backward into his palm.
+
+"Fourteen."
+
+---
+
+The examiner was a woman in faculty grey with the quick, economical attention of someone who had assessed several hundred candidates and learned to see what mattered fast. She did not look at his hair. That alone made him like her.
+
+The instrument stood in the middle of the room on a stone plinth. It was the drawing from the pamphlet, made real and much more expensive: a crystal-housed column in a calibrated steel frame, its glass so clear it was hard to look at. The etched line was there, a third of the way up. A short pale scratch. That was all it was. A scratch.
+
+Two contact plates were set into the frame at chest height, worn smooth by years of palms.
+
+"Both hands on the plates," she said. "Sustain a comfortable output for five seconds on my count. Don't push. It doesn't reward pushing."
+
+*They'll measure what they measure.*
+
+He put his hands on the plates. Cool metal.
+
+He reached for the ordinary part of himself. The part that had always been there, the part the guild hall plate had read before the long line in the ledger. He did not reach for anything else. He locked his chest as he'd learned to on the road, every muscle shut tight around the place where the pressure lived, and he let the ordinary part move out of him slowly, like pouring from a jug that's too full.
+
+"Begin."
+
+The column lit.
+
+It filled from the bottom like a glass of water, pale and steady. It reached the scratch. It went past the scratch. Something in Aldric's chest unlocked a fraction, and he locked it again. The column climbed. A quarter. A third above the line. Halfway up the glass.
+
+The examiner's eyes didn't move from it.
+
+At the midpoint, the column stopped.
+
+Then it dropped. All at once, back down to the scratch — and climbed again, to exactly the same height, as if it had been asked the same question twice and given the same answer twice.
+
+The examiner frowned.
+
+It was a very small frown. She reached for the frame and made an adjustment, a calibration screw at the midpoint, without taking her eyes off the glass.
+
+"Again," she said. "Five seconds."
+
+He did it again. He kept his chest locked so hard it ached.
+
+The column rose, past the scratch, to the middle. It stopped. It dropped. It rose again to the same height, exactly, a doubled reading, like an echo.
+
+The examiner looked at him for the first time.
+
+Not at his hair. At his face. Then she picked up her stylus and wrote on the sheet in front of her, and the notation was longer than any she'd written for a candidate before him. He could tell, because the sheet was half-full and his line took up three.
+
+"Thank you," she said. "Please wait in the side room. Through there."
+
+"Is something—"
+
+"Through there, please."
+
+She was already writing a note on a separate slip of paper. She folded it and gave it to a runner at the far door, a boy of about twelve, who looked at Aldric with frank interest and went off at a trot.
+
+The side room was small and bare. A bench. A window too high to see out of. He sat down.
+
+The door didn't close properly. It hung on its hinge a hand's width open, and through the gap he could see the corridor and, against its far wall, a clerk's easel with a slate on it.
+
+The clerk was chalking numbers. Every time a candidate came out of the plate room, a slip came out with them, and the clerk read it and added the tile number to the slate. There was a horizontal line drawn across the middle of the slate in chalk. Most of the numbers went above it.
+
+Aldric read the slate upside down and sideways, which was the only way he'd ever read anything that wasn't meant for him.
+
+One, above. Two, above. Three, above. Four, below. Five, above.
+
+Six.
+
+Six was below the line.
+
+He read it again. The chalk didn't change.
+
+Seven, above. Eight. Nine. Ten. The numbers went on climbing over the line in a tidy column, and under the line, small and alone except for four, sat the number of the boy who had held the third diagram's position for a full minute, run the field forty times, read the appeals process just in case.
+
+And beside the slate, in a different hand, the clerk had chalked a fourteen in the margin, outside both columns. With a question mark after it.
+
+Down the corridor, a door opened. Footsteps came toward the side room. Two sets. One quick. One slower, heavier, and in no hurry at all.
+
+Aldric sat on the bench with his hands locked together between his knees.
+
+The boy who was sure had fallen under the line.
+
+And the boy who had locked everything away and offered them nothing extra was sitting in a room with the door not quite shut, waiting for someone important to come and ask him why the glass had answered twice.
 
 ---
 
 *End of Chapter 5*
-*End of Arc 1 — The Village Years*

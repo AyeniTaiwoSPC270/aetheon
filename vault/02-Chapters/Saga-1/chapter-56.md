@@ -1,6 +1,6 @@
 ---
 chapter: 56
-arc: 7
+arc: 5
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,147 +8,197 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2007
+word_count: 2035
 ---
 
-# Chapter 56: The Seat With No Name
+# Chapter 56: What the Kingdom Filed
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
 — Aldric Vane —
 
-"You're late," said the clerk.
+"Ten stones says he reads it standing," Rynn whispered.
 
-"The notice said by the end of the week."
+"He always stands," Solen whispered back.
 
-"The notice said *by the end of the week*," the clerk agreed, in the voice of a man who had been waiting to be contradicted since breakfast, "and it is, as you'll observe, the end of the week." He pointed at the clock with a stamp. It was the only weapon he seemed to own, and he held it like a man who knew what it could do. "Sixteen minutes. I've had to enter it as a *tardiness.*"
+"Then twenty says he doesn't *look* at it. He memorises it. He's the type. He'll recite the whole thing to the back wall with his eyes shut and dare us to laugh."
 
-"Is that a real category?"
+"That is not a bet. That is a character assassination."
 
-"It is now."
+"It's both," said Rynn, with dignity.
 
-He took out a fresh ledger sheet, ruled a line across it with a steel edge, and wrote the word *TARDINESS* at the top in careful capitals. Aldric had the distinct impression of watching a man found a small nation.
+Aldric kept his eyes on the ledger in front of him and did not join in. Maret had walked in with a sealed sheet of good paper in his left hand, the Crown's mark pressed into the corner in wax, and had set it on the lectern without a word. He had opened the register. He had taken the roll without speaking a single name. He had then stood, hands folded behind his back, and looked at the sheet for almost a full minute, as though it were a diagram somebody had drawn incorrectly.
 
-"Do I get a certificate?"
+The room went quiet in stages, as a room does when it can feel weather coming.
 
-"You get a *record,*" the clerk said, with something close to pride. "Certificates are for people who do things right."
+It had been some days since the term's last real event, and the academy had spent every one of them pretending, with great skill, that nothing was outstanding. The tournament was settled. The attack had been discussed to death and then buried under a rumour about a second-year's engagement. In the corridors and the refectory and the long dull afternoons of a winding-down term, the general agreement was that the year had had its drama and would now be so good as to conclude.
 
-Aldric set the box on the counter. It held everything the Grand Tournament had lent him and now wanted back: a competitor's sash, a badge with a number on it that had, at one point, been the most important number in his life, a pouch of unused visitor tickets nobody had ever come to claim, and a sheaf of printed sheets with his own name on them, in several typefaces, none of which he'd been asked about. He'd been told to return it to the records office by noon. He had, in fact, been told this on three separate occasions, by three separate people, each of whom had used a slightly different tone of voice to imply that he would forget.
+Then the notice had arrived. Every class, the order said, in every academy of the realm, to be read aloud before noon.
 
-He had forgotten. Ordinarily this would have bothered him.
+Maret broke the seal. He did not look at any of them.
 
-This morning, with the yard raked and the sand gone and a face he still couldn't put down, it felt like a mercy. A small, dull errand. A counter, a clerk, a stamp. Nothing on the other side of it that could possibly turn out to matter.
+"By order of the Crown," he read, in the exact voice in which he read a diagram's title, "the investigation into the deliberate redirection of creatures within the southern provinces has concluded."
 
-"Sash," the clerk said, and took it. "Badge." He weighed it in one palm like a man testing fruit. "Tickets. All four unused?" A pause, and a quick, involuntary look up. "Nobody came?"
+Rynn's elbow found Aldric's ribs. He did not turn his head.
 
-"It was a short guest list."
+"A single individual, one Drel Voss, formerly a handler of beasts, has been taken into custody. A stray Feral beast, discovered dead near the southern approaches of Valdris Prime, is held to have been under his influence. The Crown is satisfied that the individual responsible has been identified and apprehended, and that no further danger to the realm arises from him. Details of the offences and of the proceedings are sealed by order of the Crown and will not be released. The earliest of the offences in question predates the present academic session. The Crown thanks the investigating officers and the public for their patience. The matter is closed."
 
-"Mm." The clerk wrote something. It was probably not unkind. "Sheets. I'll need you to check these against the master before I can sign you off. Standard procedure, in case the printers made an error." He slid the sheaf back across the counter and flipped open a great slab of a ledger with the other hand. "Read them. Tell me if anything's wrong. If nothing's wrong, say *nothing's wrong* and sign. If something's wrong, say *something's wrong,* and I will be forced to think about it."
+Maret turned the page over. There was nothing on the back.
 
-"I see the appeal of the first option."
-
-"Everyone does."
-
-"Is there a third option?"
-
-"There is no third option. I've checked. I checked at length. It's why the chairs are hard."
+Silence.
 
 ---
 
-There were eleven sheets. Aldric went through them at the speed of a man who wants to be finished: his bracket, his match order, his badge number, the competitor list with his name lodged awkwardly among a great many better-bred ones, a sheet for the Final that had the wrong hour on it in one corner and had been corrected in ink by someone with a very steady hand. Everything was in order. He was reaching for the pen when his eye slid off the bottom of the ninth sheet and caught on a table he hadn't expected.
+*Drel Voss.*
 
-*NOBLE COUNCIL TIER: SEATING (SEMIFINAL).*
+Aldric sat very still with his pen in his hand.
 
-It had ended up in his set by accident, he assumed. A stray. Someone had filed the wrong tier's chart in with a competitor's packet, and it was going to become somebody's entire afternoon.
+It was such a plain name. Short, unremarkable, the kind a man could carry for forty years without anyone noticing it was a name at all. He tried it against a face: a lean, weathered man in cracked boots, kneeling in flattened grass with tears running off his jaw. *Only a man passing through,* the pleasant voice had said, and the door had slammed.
 
-He should have turned the page. It was, quite precisely, none of his business. He held it, for a moment, in the deliberate, careful way of a person handling something they had already decided not to read.
+*Voss.*
 
-Then he read it.
+The man had had a name for the whole of the time. It had been sitting on the other side of a door.
 
-It was tidy work. A grid, five rows deep, the seats numbered left to right across the curve of the tier. Beside every number, a name and a House in the same square, upright print. *A delegate of the river trade. The steward's deputy and guest. The envoy's secretary.* Every seat a person, every person a seat, the whole tier laid out like a very expensive game of draughts.
+"That's it?" Rynn breathed.
 
-He was not looking for anything. He wanted that clear, later, when he tried to explain it to himself. He was doing what he always did with any room: counting. Rows, seats, exits, who sat beside whom. It was a nervous habit, the sort of thing a man did with his hands. And at some point during the counting, quite without permission, his eyes went to the third row back from the envoy's box.
+"That's it," said Solen, in a voice with nothing in it at all. "A hundred and thirty-nine words. I counted. Last year's harvest levy notice was four hundred."
 
-He had spent two matches looking at that row. He knew, without needing to check, which seat it was: the ninth from the aisle, three rows behind the box. He'd learned it the way you learn the location of a sore tooth.
+"It's *shorter than a tax.*"
 
-He found the ninth seat on the chart.
+"It's shorter than a sale on wool," said Nessa Croft, from the row behind, in the flat practical tone of someone reading a price. Aldric hadn't heard her lean forward. "My mother's runner said it would be. She said that when the Crown wants a thing to stop being discussed, it says almost nothing in the most official possible way." A pause. "She said the shorter the notice, the bigger the file."
 
-There was a number. There was a small square beside it.
+Nobody answered that.
 
-The square was empty.
+A hand went up two rows ahead, small and hesitant, belonging to a first-year Aldric only half knew. "Instructor? Does that mean we're safe?"
 
-Not blank, in the way a printer's error is blank, a gap or a smudge or a place where the ink ran dry. It had a border, like every other square. Inside it, set in the same neat type as everything around it, was a single dash. A small, deliberate horizontal line. The kind of mark a person makes when they mean *nothing goes here*, and want everyone to know that they knew.
+Maret regarded the hand for a moment. "It means the Crown has stopped discussing it," he said. "That is a different claim. I do not answer questions the notice did not."
 
-Aldric read it again.
+The hand went down slowly. Somewhere in the back a very small voice said *thank you,* and Maret, who did not respond to gratitude any more than to anything else, turned a page.
 
-He turned to the tenth sheet. It was the Final's chart, printed on the same grid, in the same hand. The ninth seat, third row back, carried the same border and the same dash.
+*A stray Feral beast.*
 
-*Clerical,* he told himself. *A seat that was cancelled. A guest who never came.*
+Aldric read the three words again in his head, as you press on a bruise.
 
-But a cancelled seat would have said so. It would have said *withdrawn*, or *released*, or carried a line through a name. There was no name to strike. This seat had not been given up, or reassigned, or lost. It had been printed, twice, on the official record of an event a king had attended, and both times it had been very carefully, very officially, given to no one.
+It hadn't been a stray. It had walked four days on feet that split to the bone, past a hundred carters' oxen, and had been called off an ox by a hand on the end of a rope, in the middle of the kill. He had *felt* it. A stray. It was the same word on a different slip, and written, he was almost sure, by the same kind of person.
 
-And someone had sat in it.
+And there was the other line.
 
-He had seen it. A man in expensive grey, unhurried and unreadable, watching the yard the way no one else in that tier was watching it. Watching *him.* Aldric had felt the attention like a hand between his shoulder blades. He had looked up in the semifinal and found the seat occupied, and looked up in the Final and found it occupied, until it wasn't, and in every case been so thoroughly convinced of the seat's reality that it hadn't occurred to him to wonder whether it existed.
+*The earliest of the offences in question predates the present academic session.*
 
-There was one more detail, and it arrived a moment late, the way the last stair in a dark house does. Every other seat in that tier had carried a cushion. Council blue, tasseled, rather too plump for a stone bench. He'd noticed them in passing during the semifinal and thought only that the nobility took its comfort seriously. He had never once noticed that the ninth seat, three rows back, had not had one.
+He'd gone over it twice before he saw what it said.
 
-The man in grey had sat on bare stone, perfectly upright, for the length of a match. And Aldric hadn't seen it, because the whole of his attention had been on the man's face.
+*Present academic session.* A year of lessons and brackets and nights in the yard. What came before it? A summer. A market. A village with a fence and no crystal, and a Greyback walking past chickens.
 
-*Ask,* said a small, cold voice at the back of his mind, and it sounded suspiciously like Solen.
+The Crown had written it down. In plain print, on good paper, with a wax mark in the corner, the Crown had said that the earliest of Drel Voss's offences was older than this year, and there was only one of those.
 
-*Don't,* said another, and that was his own.
+*Ashford was his.*
 
-"Something wrong?" the clerk said, without looking up.
+*They know.*
 
-"I don't think so." He was pleased to find his voice entirely steady. "There's a chart in here that belongs to the Council tier. I don't think it's meant for me."
+They had a name, and a man, and a date; they had known for some time. And a slip in the back of Aldric's own folder, pinned there in the week of his entry by a hand with a looped initial, still said, in the Bureau's neat black ink: *Stray Feral, out of range. Reviewed. No further action.*
 
-"Ah." The clerk held out his hand for it, then paused, and squinted, and took the top sheet back from Aldric with a small sigh. "Yes, the printers do that. The Steward's office sends everything in one lump, and they feed it through as one lump, and I have been *telling* them." He glanced at the chart, briefly and without interest, in the manner of a man who has looked at a great many charts. "Seating's issued against slips. Every seat. If no slip, no name, and if no name, the seat doesn't print. Steward's rule. Otherwise the cushions aren't paid for."
+*They filed it as a stray,* he thought. *And then they wrote it down as a crime. And nobody has told Ashford.*
 
-"The cushions."
+---
 
-"They're expensive cushions. It's a Council tier." He tapped the chart, above the ninth seat, without seeming to see it. "Nothing to it. Every square's a slip."
+Maret laid the sheet on the lectern and squared it against the edge with two fingers. He did not speak. He did not look up, or offer a word of comfort or context, and Aldric, who had spent a year learning to read a man whose feelings went nowhere but inward, found himself watching Maret's other hand.
 
-"And a square with nothing in it?"
+It had gone to the pocket of his coat. It came out with the small black notebook.
 
-"That would be a slip that was never written." The clerk looked at him, as though only now noticing he was there. "Which can't happen. Nobody sits without a slip. If anyone had been sitting there they'd have been turned away. I'd have heard about it. The Steward's office reports every seat problem to me, in writing, at length, three times."
+Maret opened it. He uncapped a pen. He wrote one line, quickly, in a hand too small and too far off to read from the third row, and then he did something Aldric had never once seen him do.
 
-"Of course," Aldric said. "That's very thorough."
+He underlined it. Twice.
 
-"Who signs off on those? The Steward's office?"
+For perhaps a second, his eyes lifted from the page and found Aldric's.
 
-"A deputy. A very thorough man. Do not go asking the Steward's office things, Vane." The clerk lowered his voice, as though the wall might be taking notes. "They'll send you a form to ask the question. Then they'll send you another form for the answer. I once waited a full term for a receipt for a receipt."
+It could have been nothing. Maret's gaze went over every student in that room at least once a lesson, checking the benches for a diagram gone wrong. But it stopped. It stopped for the length of a single breath. And then it went on, unhurried, to Pell at the window, and the wall clock, and the ceiling, as though checking every place a wrong answer might hide.
 
-"That sounds exhausting."
+"Return path," said Maret, and turned to the board. "Diagram seven. You have thirty minutes."
 
-"It's a nightmare." The clerk stamped the ninth sheet with something like tenderness. "There. That's you finished. You may be released into the world."
+---
 
-Aldric looked at the stamp, and then at the small initials beside the dash, which he had not noticed before. There were two of them, in a firm, unremarkable hand: not the printer's, and not the clerk's.
+It was, in fairness, a very ordinary thirty minutes.
 
-The Steward's office had reviewed the seating chart. It had approved the empty square.
+Aldric drew the return path. It came out clean, with all three branches and the small feedback loop everyone else got wrong. He had a fairly precise sense of what he was doing with his hands and almost none of what he was doing with his mind, and this, he supposed, was the healthiest state available to someone who had just been handed a wall with a notice painted on it.
 
-He signed the receipt. He said *thank you*. He walked out of the records office, and down a flight of stairs, and across a lower court, at the pace of a person with nowhere in particular to be, and only when he had come to the end of the colonnade, where the light fell across the flagstones in long, ordinary bars, did he stop.
+"You're pressing," Solen murmured at his shoulder, not looking up. "The line's gone thick. It'll show on the copy."
 
-"You've got a face," Solen said.
+"I'm aware."
 
-Aldric didn't jump. He'd been aware of Solen for the last several paces, in the way you're aware of a clock. Solen was standing in the shade at the end of the colonnade with a stack of returned library slips, looking as if he'd happened to be there for some time.
+Something landed on his desk. A folded scrap, of the sort Rynn believed undetectable by instructors, which said, in large hopeful capitals, *I OWE SOLEN TWELVE STONES. DO YOU HAVE ANY STONES.*
 
-"It's paperwork," Aldric said.
+He passed it back without looking, with *no* and *pay him* added underneath in a very small hand.
 
-"The face for paperwork is different. It has more contempt in it." Solen tilted his head, a fraction. "That one's for something with a name."
+"You've got a face on," said Solen, apparently to the diagram.
 
-"It hasn't got a name yet."
+"It's the same face."
 
-"Then I'll be somewhere with a door that closes." He shifted the slips to his other arm and went on past, unhurried, and did not look back, which was the kindest thing he could have done.
+"It isn't." Solen made a small exact mark in his margin. "You've done arithmetic all week and nobody's told you the answer. I'd like to say it gets easier, but I have no data."
 
-Aldric watched him go. He would tell him. He was nearly certain he would. But not yet, not until the thing had a shape that would hold, and he had, at present, a dash in a square and a stack of cushions to go on.
+That, at least, was true.
 
-He was thinking, quite calmly, about the cushions.
+At the front of the room Maret had returned to the lectern and taken up his ledger. He had not glanced at his coat pocket since the pen went in.
 
-Somebody had sat in a seat the academy had never issued. Somebody had watched him across two matches from a place that did not exist on paper, and the paper, when asked, had been very careful to say that nobody had.
+*He underlined it.*
 
-It hadn't said *I don't know who that was.*
+Aldric considered how many things there were on a Crown notice to underline. He wasn't sure there were any. It had been designed to be read once, shelved, and forgotten, and the only person in the room who'd treated it as evidence of something was the one man who never answered anything aloud.
 
-It had said, in a firm and unremarkable hand, *there was no one there.*
+Which meant either that Maret knew something the notice hadn't said, or that it had said something Aldric hadn't heard.
+
+He went back over the words as you go back over a tune. *Redirection of creatures.* *Southern provinces.* *Sealed.* *Predates the present session.*
+
+He stopped on *redirection.*
+
+It was an odd word. Not *attack.* Not *summoning.* It described a thing that already existed, turned somewhere it hadn't meant to go.
+
+*A Greyback in a market. A Feral on a road. A creature at a camp. Turned.*
+
+*Turned toward what?*
+
+---
+
+Class ended as Maret's classes always ended, on the last syllable of a diagram and not a moment after. The room broke into its usual currents. Rynn, halfway to the door, announced to no one in particular that he was owed twenty stones by a man who didn't technically exist, and Solen, walking beside him, corrected the figure to twelve.
+
+Aldric was the last to leave, for no reason he could have explained.
+
+At the door he glanced back. Maret stood at the lectern alone, the register open, the Crown's sheet folded once and placed square beneath it. The notebook was gone.
+
+He did not look up.
+
+"Vane," he said.
+
+Aldric stopped.
+
+He'd been prepared, on some level, for almost anything. A question. A reprimand about the thickness of his line. A sentence with a hook in it.
+
+"Your third branch," said Maret, to the ledger. "It's correct."
+
+That was all. It was the nearest thing to praise he had ever heard from him, and it landed like a stone in a very still pond, without splash, and with a great deal spreading out from it in rings.
+
+"Thank you, Instructor."
+
+Maret turned a page. It was over.
+
+Aldric stepped out into the corridor. Light lay across the flagstones in long bars, and somewhere down the hall Rynn was arguing with Solen about whether wool could technically be called a sale. An ordinary day. In an hour, an ordinary afternoon.
+
+*Drel Voss.*
+
+The kingdom had a name for the man, and a date for the first crime. It had a notice with a wax seal, and a hundred and thirty-nine words, and the matter was closed.
+
+And in a village four days south, two hundred people and a fence were waiting on a report that had been closed in six days.
+
+Nobody in Ashford had been told. Nobody, he suspected, was going to be. They would learn it, if they learned it at all, from a boy with a half-written letter and not one word of it he could prove.
+
+*Tonight,* he thought.
+
+He had tried to write it for a year. He had written *I'm well* a dozen different ways, and every one was true and not one was the truth. There was a table under a window with a letter on it folded in three.
+
+The Crown had put it away.
+
+He would have to be the one to take it out.
+
+---
+
+*End of Chapter 56*

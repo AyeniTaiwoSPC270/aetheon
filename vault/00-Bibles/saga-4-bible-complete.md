@@ -18,7 +18,7 @@
 | 6 | The First Warped | Ensemble | A Warped sighting near a border village reaches the academy as a lesson-plan case study before it reaches anyone as a real threat. Tier 3, not yet on-page combat — discussed, filed, a background hum starting. |
 | 7 | Crest, Watching Himself | Crest | A brief Crest-POV chapter — he catches himself about to make his old move on a first-year and stops. Doesn't understand why yet. Doesn't like that he stopped. |
 | 8 | The Investigation's Shadow | Aldric | Aldric learns, secondhand, that the academy's internal investigation into Saga 3 never actually named who else might have been compromised. The uncertainty sits wrong with him. |
-| 9 | Varen's Distance, Closer | Aldric | Varen's quiet watching continues, but for the first time he's in the same practical session as Aldric and their eyes meet directly. Nothing said. Sable clocks it from across the room. |
+| 9 | Varen's Distance, Closer | Aldric | Varen's quiet watching continues, but he is in the same practical session as Aldric again and their eyes meet directly. Nothing new is said; they have already spoken once (Saga 1, Ch. 29). (Reworded 2026-12-04 for the Saga 1 rewrite.) Sable clocks it from across the room. |
 | 10 | A Letter, Early | Interlude | A letter from Ashford — Maren and Josse, ordinary village life, a small joke that lands exactly right. Aldric reads it twice. |
 | 11 | Nessa's Question | Aldric | Nessa Croft asks Aldric a genuinely difficult question about whether the academy actually got safer or just quieter. He doesn't have a clean answer. |
 | 12 | Picking Up the Pieces | Aldric | Arc close — the friend group has an unplanned, honest dinner where nobody performs being fine. It's the first time since Saga 3 that it feels like they actually are. |
@@ -36,7 +36,7 @@
 | 17 | Solm's Door Open Again | Aldric | Solm's office door, closed through most of Saga 3's investigation, is open again. A real conversation — not political, not performative. The bond deepens exactly as flagged for his eventual death. |
 | 18 | The Second Warped | Ensemble | A second Warped incident, closer to the capital this time. Military response, not academy response — but it reaches student conversation. Escalation felt, not yet seen. |
 | 19 | Crest's Almost-Apology | Crest | Crest gets close to actually apologizing to Rynn and can't finish the sentence. Rynn, surprising himself, lets it go without pushing. Hairline shift, still not a turn. |
-| 20 | What Varen Wants | Aldric | Varen finally approaches directly — not hostile, genuinely curious what Aldric is. Sable's earlier warning about the cost of his interest gets its first real test. |
+| 20 | What Varen Wants | Aldric | Varen seeks Aldric out for a second, franker conversation after Saga 1, Ch. 29 — not hostile, genuinely curious what Aldric is. (Reworded 2026-12-04 for the Saga 1 rewrite.) Sable's earlier warning about the cost of his interest gets its first real test. |
 | 21 | Doven, Teaching Again | Aldric | Doven's classroom presence starts to feel like itself again — genuinely good at his job, which makes the Saga 3 betrayal land harder in memory, not softer. |
 | 22 | Rebuilding, Slowly | Rynn / Solen | A joint POV chapter — the friend group doing something ordinary (studying, a bad meal, a stupid argument about nothing) that matters precisely because it's ordinary. |
 | 23 | The Council Murmurs | Political | Background political noise: the Noble Council discusses the rising Warped incidents. No urgency yet — filed as a regional problem, not a kingdom one. |

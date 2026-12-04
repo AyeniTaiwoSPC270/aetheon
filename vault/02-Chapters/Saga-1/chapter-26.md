@@ -1,6 +1,6 @@
 ---
 chapter: 26
-arc: 5
+arc: 3
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,86 +8,140 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2196
+word_count: 2220
 ---
 
-# Chapter 26: Ambient
+# Chapter 26: Sharp
 
-### Saga 1, Arc 5
+### Saga 1, Arc 3
 
 ---
 — Aldric Vane —
 
-"You look pleased with yourself," Solen said, which from Solen was practically an accusation.
+"You're doing it again," Crest said, not unkindly, which was somehow worse than the usual register. "Looking at the ceiling like it owes you an apology."
 
-"I'm always pleased with myself. It's a low bar and I clear it constantly."
+"It does," Aldric said. "It cracked. That's practically an admission."
 
-"You're pleased with yourself in a specific way. The way where something worked and you're not going to say what."
+They were three days past the stone, and the mark was still there — a small grey bruise on the plaster that the maintenance staff had apparently put down as one of those matters no one had died from yet. Aldric had made the mistake, twice now, of glancing up at it during a lull, and both times someone had caught him doing it.
 
-"That's most of my pleased," Aldric said, and let it stay there, because four days had passed since the stair landing and he still hadn't told anyone — not Rynn, who'd stopped asking out of what Aldric suspected was genuine, hard-won restraint, and not Solen, who hadn't stopped asking so much as switched to asking sideways, in the hope Aldric would trip over an answer without noticing he'd given one. He hadn't yet. It felt, four days on, like something he'd built and didn't want handled — not out of secrecy for its own sake, but because saying it out loud might make it smaller than it had felt at the time, on a dark landing, watching a very careful boy's face come apart by degrees.
+Bavel's yard didn't allow for many lulls. Post six, post seven, the same posts as always, and today's drill was a plain refresher — three bolts each, twelve seconds apart, the kind of exercise that existed to remind a cohort it hadn't forgotten anything over a slow week.
 
-They walked to class together, the three of them, in the loose formation that had stopped needing discussion weeks ago — Rynn in the middle doing most of the talking, Solen at the edge doing most of the listening, Aldric somewhere between the two depending on the hour. Rynn was mid-complaint about a second-year who'd apparently claimed the good practice post before dawn out of what he insisted was pure spite and Solen insisted was pure scheduling, and Aldric let the argument wash past him the way he let most of Rynn's arguments wash past him, content, for once, to simply be walked alongside rather than watched.
+"Cold makes twelve feel like fifteen," Rynn announced from post ten, blowing on his hands between casts. "That's a fact. I read it somewhere."
 
-"You've been easier to be around," Rynn said, apropos of nothing, breaking off his own complaint mid-sentence the way he sometimes did when a truer thought elbowed a lesser one out of the way. "Since — whatever it was. Last week."
+"You didn't read it anywhere," Solen said, from post nine, not looking up. "You invented it four seconds ago because your hands are cold and you wanted a reason that wasn't you."
 
-"I'm always easy to be around."
+"It could be true."
 
-"You're really not," Solen said. "You're precise to be around. It's adjacent to easy but costs more attention."
+"It could also be that you're cold."
 
-"High praise."
+"Both things can be true, Solen."
 
-"I don't do low praise. It's inefficient." Solen adjusted the strap of his bag with the same exactness he did everything, and added, in the tone of a man closing a ledger entry, "Whatever it was, it's holding. You've stopped doing the thing where you map every room before you sit down in it."
+"One of them is true. The other is an excuse dressed up as weather."
 
-"I still map every room."
+Aldric's first bolt landed where it always landed: tight, small, dead centre, a habit he'd stopped fighting weeks ago. Crest's had gotten better. Not tight — Crest would never be tight, his output ran wide and hot by nature — but controlled now, deliberate, the visible product of practising something on purpose instead of performing it.
 
-"You map them slower now. That's the improvement." Solen let that sit, then delivered the last of it with no visible change in delivery at all, which was how Aldric had learned to recognize when he meant something. "I'd like it to keep holding."
+"You've been better," Aldric said, because it was true and because saying true things to Crest lately produced interesting results.
 
-Aldric didn't have an answer for that one that didn't risk saying more than he wanted to say in a corridor with witnesses, so he let it go unanswered, and the three of them reached the lecture room's steep half-bowl of benches in the same comfortable quiet that had, somewhere in the last four days, stopped feeling like something he had to manage and started feeling like something he simply got to have.
+"I've been focused," Crest said, which was as close as he'd come, in three days, to admitting anything had changed between them at all. He didn't smile when he said it. He hadn't smiled at Aldric since the stair.
 
-Mana Theory that morning had the particular hush of a room settling into its own routine. Maret's ledger was already open on the front desk when they filed in, his small notebook nowhere visible, which Aldric had learned meant nothing — the notebook came out when it came out, on its own schedule, for its own reasons, and speculating about when only wasted attention better spent elsewhere. Lira Voss took her usual second-row seat and corrected nobody today, for lack of anything yet worth correcting. Pell settled by the window. Two rows ahead and one seat over, in the periphery Aldric had stopped pretending he didn't track, Lirien sat with her usual stillness, already working before the bell had properly finished.
+Bavel called the drill to a close with his usual economy — one word, "Done," and a wave toward the gate — and the yard began its slow drain, students peeling off in twos and threes, Rynn already halfway to the gate arguing with Solen about whether twelve seconds felt longer on a cold day. Aldric started after them and got as far as the threshold before Bavel's voice found him.
 
-"Today," Maret said, without preamble, because Maret had never once opened a class with anything resembling one, "a sustained hold. Not the thread — you've done the thread. A weight, this time. Small, constant, held without flinching for the length of the exercise." He didn't explain further. He never did. He simply produced, from beneath the desk, a tray of smooth grey stones the size of a knuckle, and began setting one before each student with the flat efficiency of a man dealing cards he found personally uninteresting. "Hold it aloft with a bare thread of output. Not lifted — held. There is a difference, and by the end of the hour you will each have discovered it the hard way."
+"Vane. Post."
 
-Aldric's stone sat in front of him, unremarkable, grey, entirely unaware of the several dozen students about to resent it. He caught Rynn's expression beside him — the particular dread of someone who had already, this term, discovered the hard way that his own output did not believe in *bare threads* of anything — and offered, low enough not to carry, "Think of it as a very small, very judgmental pet."
+He went back. Bavel didn't explain — Bavel never explained — and handed him a rag and pointed at post seven, which had taken a smear of chalk dust across its face that offended some private, unstated standard. Aldric wiped it down while Bavel watched him do it, said nothing about the ceiling, the stone, any of it, and eventually grunted something that might have been dismissal.
 
-"It's already judging me," Rynn muttered back. "I can feel it."
+By the time Aldric reached the gate, the yard had mostly emptied.
 
-"Everyone can feel it. That's the exercise."
+Lirien hadn't.
 
-Solen, on Aldric's other side, didn't look up from settling his own stone with the exact, unhurried care of a man defusing something. "The exercise is watching Rynn's face while he tries not to think about brackets."
+She stood at her usual post at the far end of the row, alone, finishing a hold she hadn't needed to finish — the drill was over, nobody was scoring it, and she was still standing there with a small shell drawn tight and seamless around her hand, watching it the way she watched everything, as though it might eventually confess to something. Aldric had never once seen her linger. Lirien read the board and left. That was the whole of what he knew her to do.
 
-"I resent that."
+He should have kept walking. He knew that even as he stopped.
 
-"You resent it accurately," Solen said, "which is the best kind of resentment to have," and there — Aldric felt it land even in Solen's flat register, the small private amusement of a joke that cost nothing and meant everything to the three of them specifically, the kind that had started to make this room, this hour, feel less like an obstacle and more like something close to easy.
+"You're not leaving," he said, which was not a question and not, on reflection, a particularly good opening.
 
-He was, he realized, settling into the exercise the way he hadn't quite settled into anything at the academy before — not watching the door, not counting exits, not holding some part of himself in reserve against whatever the next six weeks intended to do to him. Four days since the stair. A stone the weight of a large coin, hovering a careful two inches above his desk on the thinnest output he could manage, steady as anything. He'd solved a problem that should have been beyond him, quietly, without a mark on him anywhere. For the length of one held breath, in a room full of other people's small grey stones wobbling and dipping and occasionally clattering back to their desks in defeat, Aldric let himself believe, fully and without qualification, that he was finally, actually, in control of something.
+"Neither are you," Lirien said, without looking up from her hand.
 
-The stone did not move. Nothing about the stone changed at all.
+It was the most she'd said to him since a window full of frost and *I wasn't there for you*. Weeks across a yard and a lecture room, watching her not-look at him, and her opening move was a correction.
 
-The air around it did.
+He let the shell hold for another second before she dropped it, clean, no residue, no shimmer left behind to mark where it had been. Then she looked at him — properly, for the first time he could remember, not past him or around him or through the gap the yard always left around her — and something in her expression had already decided this conversation, whatever it was going to be, was going to be short.
 
-It wasn't like the yard. He understood that instantly, in the half-second before understanding became useless — the yard had come with a shape he could point to afterward, a shell cracking, a bolt landing, a *because*. This came from nothing. No provocation. No Crest timing a third shot for the widest gap. No memory of a Greyback bearing down on his father. He was sitting perfectly still, holding a stone above a desk in a room that had, until one breath ago, been the safest hour of his week, and the pressure simply *arrived* — the same silver-white distortion, the same bending of the air at its edges, except smaller this time, and worse for being smaller, because smaller meant it hadn't needed a reason at all.
+"You've wanted to ask me something for weeks now," she said. "Ask it or don't. I have somewhere to be."
 
-The stone shot upward and cracked against the ceiling. A gasp went round — not a scream, nothing so dramatic, just the collective intake of thirty people registering, in real time, that something had gone visibly and inexplicably wrong two feet from where they sat. Aldric's ears rang faintly, the specific dull pressure of a held breath released too fast, and his hands, on the desk in front of him, were shaking in a way he had no order to give them that would make them stop.
+He hadn't expected the door to open at all, let alone this fast, and it cost him half a second he'd have preferred not to spend recalibrating in front of her.
 
-He looked for the cause on pure reflex — the way he'd have looked for a door, an exit, a reason. There wasn't one. No Crest smiling somewhere in his peripheral vision. No memory surfacing hard enough to explain it. Just his own body, doing the thing it did, apparently now on no schedule and no provocation he could name, and that absence — the sheer, featureless absence of anything to blame it on — frightened him more than the burst itself had.
+"The yard," he said. "The burst. You watched the gate instead of the ring."
 
-*If it doesn't need a reason,* he thought, with a clarity that felt almost separate from him, watching itself arrive, *then there's no version of careful that keeps it from happening again.*
+"I know what I watched."
 
-Rynn's hand found his shoulder, the same instinct as always, half a beat too late to matter and entirely sincere for it. "You alright?"
+"I'd like to know what you saw."
 
-"Fine," Aldric said, which was becoming, he noticed distantly, the single least true word in his vocabulary and the one he reached for the most.
+"You'd like to know what I *concluded*," Lirien said. "Those aren't the same request, and you know it, which is why you phrased it the soft way." She studied him for a moment with the flat, assessing patience she'd have given a diagram. "Ask the real one."
 
-Lira Voss had turned fully around in her seat, more startled by the ceiling than by him. Pell had stood halfway up before catching himself. And two rows ahead, Lirien had not turned at all — had, if anything, gone even more still than her usual stillness, the particular concentrated quiet of someone doing careful arithmetic behind an unmoved face, though whether the arithmetic was about the cracked plaster or about him, Aldric had no way to tell and told himself, firmly, that it didn't matter which.
+Aldric had spent his whole time at Greyveil reading rooms for a living. He had never once had a room read him back this precisely, this fast, by someone who hadn't even bothered to raise her voice doing it.
 
-Maret did not rise from behind his desk. He did not cross the room, did not ask a question, did not so much as look, for more than the length of a single unhurried glance, at either the small scorch of dust drifting down from the ceiling or the white-knuckled boy sitting directly beneath where it had struck. He simply reached for his ledger, made a note — one line, unhurried, in the same flat hand he used for every answer given aloud in seating order — and said, to the room at large, in a voice that hadn't changed pitch at all, "Continue. You have forty minutes remaining."
+"Fine," he said. "What's wrong with my control."
 
-That was all. No pause in the schedule. No excuse offered to the room, the way Bavel had offered one in the yard — *ambient discharge, old sand* — no cover story at all, because apparently none was needed for an instructor who simply declined to react. The other students returned, with visible relief, to their stones. Rynn's hovered and dipped and clattered down twice more before the hour ended, and each time he swore under his breath in a register Aldric found, despite everything, distantly funny.
+"Everything," Lirien said, and for a moment he thought that was going to be the entire answer — one word, delivered flat, the conversational equivalent of a door closing. Then she went on, and he understood she'd only been deciding, in that half-second, whether he'd actually earned the rest of it.
 
-Aldric did not manage his stone again. He sat with his hands flat on the desk instead, feeling the aftertremor work itself slowly out of his fingers, and watched Maret's pen move twice more before the bell — small, unhurried marks in a ledger Aldric would never be shown, about an event Maret had just watched happen from twelve feet away and declined, entirely, to acknowledge.
+"Your shell doesn't fail at the seams," she said. "That's what you tell yourself, because it's tidy, and because it means the fault is structural — something built in, something you can't help. It isn't true. It fails at the parts you stopped paying attention to." She nodded, once, toward the post he'd just wiped clean. "Your bolt is the tightest thing in this yard because you never once, not for a second, stop watching it. You watch it the way you watch everything — like it might turn on you if you look away. Your shell is the opposite. You raise it and then you relax, because you think holding it is the hard part and maintaining it is the easy part. It's backwards. The hold is instinct. The maintenance is where you actually have to be present, and you aren't. You're already thinking about the next thing."
 
-It was the silence that stayed with him longest, walking out at the end of the hour with Rynn already loudly reconstructing the incident for anyone who'd listen and Solen quiet at his other side, watching him with the specific attention of someone doing his own private ledger work. Bavel's cover story had been a kind of shelter, however thin — a lie built to keep the yard from asking questions Aldric couldn't answer. Maret hadn't bothered building anything. He had simply looked, noted, and moved on, as though the event required no explanation because he'd already decided, privately, exactly what it was.
+"That's — " Aldric started, and stopped, because the honest end of that sentence was *accurate*, and he didn't especially want to hand her that for free.
 
-That was worse, Aldric thought, than any reaction would have been. A reaction would have told him something — surprise, alarm, even the small performed calm Bavel had managed in the yard, all of it information he could have used. The silence told him only that Maret already knew enough not to need to react at all — that whatever the pattern was, this was simply the newest data point in it, expected, unremarkable, already accounted for somewhere in a ledger Aldric would never be shown — and gave him no way of finding out what that meant, or how long Maret had known it was coming before it came.
+"I've watched you three times now," Lirien said, before he could find a version of the sentence he liked better. "The first, in the yard, your bolt came out tighter than you meant it to — twice — no matter how hard you tried to ruin it on purpose. Your attention was already fixed on being small. It wouldn't move even when you ordered it to. The second, your shell cracked twice before it broke. Both cracks came from the same direction, on the same seam, because you'd stopped watching that side the instant you'd decided the other side was the interesting one. The third—" a pause, brief, the first hesitation he'd seen from her, gone as fast as it arrived, "—there was no shell. There was nothing to watch fail, because you weren't holding anything at all. You were holding a *stone*, and it still found the one place you weren't looking. That's not a flaw in your shell. That's a flaw in your attention. It goes wherever you've stopped pointing it, and it does that reliably enough that I could tell you, before it happens, roughly where."
 
-Four days ago he'd stood on a dark stair landing and made a very careful, very frightened boy back down without ever raising his voice, and he'd walked away from it believing, for the length of exactly one good week, that carefulness was a thing he could keep building — that if he just stayed patient enough, watched closely enough, he could out-think anything the academy put in front of him, including the parts of himself he didn't yet understand. The ceiling still had a faint grey mark on it where the stone had struck. Nobody had cleaned it. It would still be there tomorrow, and the day after, small and unexplained and entirely his, a permanent little proof that some things did not ask permission before they arrived.
+She had just described the yard, and the sustained-hold exercise, in the same breath, without naming either of them, and Aldric felt something in his chest go very still and very cold, the stillness of being seen by someone who had clearly been keeping better notes than he had.
+
+"You've been watching that closely," he said, "for weeks now. And you never once looked like you were watching anything."
+
+"I never look like I'm doing anything," Lirien said. "That's the entire skill. You'd think, given your own habits, you'd have recognised it sooner."
+
+It was, he realised, the closest thing to a compliment she was capable of giving — an accusation shaped exactly like one, aimed at the part of him that filed and suppressed and gave nothing away, delivered by someone who apparently did the same thing better than he did and had simply never needed anyone to notice.
+
+"Why tell me now," he said. "You had weeks."
+
+"Because you finally asked instead of staring," Lirien said. "I don't answer staring. Staring is a request with no shape to it. I answer questions." She reached down for her bag, and something in the movement told him the conversation had already ended, was ending now, would be over before he found a way to make it longer. "And because it's going to happen again, and next time it might not be a stone."
+
+"That's not comforting."
+
+"I wasn't offering comfort," Lirien said. "I was offering an accurate assessment. You asked for the second, not the first. Learn the difference, it'll save you time." She slung the bag over one shoulder and started for the gate, unhurried, the same pace she'd used the day the board first told the whole yard what he was.
+
+He let her get three steps before he found the only honest thing left to say.
+
+"Thank you," he said, "for saying it plainly."
+
+She stopped. Didn't turn round. For a moment he thought that was going to be the whole of her answer — silence, the gate, the usual exit — and he was already composing the version of this conversation he'd tell no one, when she spoke again, quieter, to the gate rather than to him.
+
+"You held the stone for eleven seconds before it went," she said. "Everyone else in that room was looking at the crack in the ceiling. I was counting." A pause, brief, deliberate. "You should ask yourself what changes, between the tenth second and the next one, that you can't feel happening. I don't think it's random. I think it's a threshold, and I think you're the only person in this academy who's had three separate chances to notice that and hasn't."
+
+She left before he could answer that either — out through the gate at her own unhurried pace, the gap the yard always made for her closing up behind her the moment she was gone, and Aldric stood alone by post seven with a rag still balled in one hand, turning over the fact that she hadn't just watched the burst.
+
+She'd timed it. Independently. To the second. Same as Solen, who'd refused to say what he'd counted, except Lirien had just told him outright — handed it over, unasked for, at the exact moment she'd decided he'd finally earned it.
+
+A different number from Solen's four in the yard, from a different exercise, and she'd noticed the shape of it anyway, closely enough to have already built a theory he didn't yet have the pieces to test.
+
+He was still standing there when he understood, slowly, what actually unsettled him about the conversation. It wasn't that she'd been right about his control, though she had been, more precisely than he'd have managed about himself. It was that she'd clearly been keeping her own private ledger this whole time, the same as Maret, the same as Bavel, the same as Solen with his declined counts and his careful silences — except Lirien's ledger didn't stop at *something is wrong with him.* Hers had a number in it. A threshold. A single second that meant something she hadn't finished explaining and didn't seem inclined to finish explaining today.
+
+He looked up at the ceiling one more time on his way out. The mark was still there, small and grey and unbothered by any of it.
+
+He had the uncomfortable, settling feeling that it wasn't the only thing in this academy that had been quietly counting toward the same second.
+
+Rynn and Solen were waiting by the gate, in the posture of two people who had been arguing about something for several minutes and had run out of new ground to cover.
+
+"You were ages," Rynn said. "What happened? Did Bavel finally explain himself? Did the ceiling apologise?"
+
+"I had a conversation," Aldric said.
+
+"With Bavel."
+
+"With a post."
+
+"That's not an answer."
+
+"It's the answer you're getting," Aldric said, and Rynn made a noise of profound betrayal that carried most of the way back to the common room, which Aldric judged, on balance, to be a fair price for not saying the rest of it out loud. Solen didn't ask. Solen only glanced at him once, the glance that meant he'd noticed something had changed and had decided, for now, to let Aldric keep it.
+
+The number. He turned it over the whole walk back, and did not arrive anywhere that felt like an answer.
+
+---
+
+*End of Chapter 26*

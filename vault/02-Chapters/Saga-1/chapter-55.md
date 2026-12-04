@@ -1,6 +1,6 @@
 ---
 chapter: 55
-arc: 7
+arc: 5
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,139 +8,161 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2052
+word_count: 2001
 ---
 
-# Chapter 55: Two Things
+# Chapter 55: The Seat With No Name
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
 — Aldric Vane —
 
-"You look like a man with something to think about," Bavel said. He held out a rake. "Think it with this."
+"You're late," said the clerk.
 
-Aldric looked at the rake. It was a very good rake, iron-toothed and long-handled, and it had the air of an instrument that had ended more than one difficult conversation.
+"The notice said by the end of the week."
 
-"Instructor, I don't recall volunteering."
+"The notice said *by the end of the week,*" the clerk agreed, in the voice of a man who had been waiting to be contradicted since breakfast, "and it is, as you'll observe, the end of the week." He pointed at the clock with a stamp. It was the only weapon he seemed to own, and he held it like someone who knew what it could do. "Sixteen minutes. I've had to enter it as a *tardiness.*"
 
-"You didn't. The yard's closed for resurfacing. Somebody has to pull up the old sand before the crew comes at noon, and you were standing in my doorway at first light looking for a place nobody would find you." Bavel's face gave away nothing at all. "This is a place nobody will find you. Congratulations."
+"Is that a real category?"
 
-"That's very generous."
+"It is now."
 
-"It's very practical. Rake it into rows. Keep the rows straight. Don't leave anything under the surface I'd have to explain to the crew." He was already walking away, wiping his hands once on his rag, which Aldric noticed and chose not to think about. "Noon, Vane."
+He took out a fresh ledger sheet, ruled a line across it with a steel edge, and wrote the word *TARDINESS* at the top in careful capitals. Aldric had the distinct impression of watching a man found a small nation.
 
-The yard was empty and enormous and smelled of cold stone and old scorch. Aldric took the rake, and the sand began to argue with him.
+"Do I get a certificate?"
 
-He raked for a while in respectable silence. The sand had been walked into that yard by a great many frightened first-years and had absorbed, in return, a great many frightened first-year secrets. It gave none of them back. It was, he decided, the most discreet thing at Greyveil, and he'd have hired it.
+"You get a *record,*" said the clerk, with something close to pride. "Certificates are for people who do things right."
 
----
+Aldric set the box on the counter. It held everything the Grand Tournament had lent him and now wanted back: a competitor's sash, a badge with a number that had once been the most important number in his life, and a sheaf of printed sheets with his own name on them in several typefaces, none of which he'd been consulted about. He had been told to return it by noon. He had been told so three times, by three people, each of whom used a slightly different tone to imply he'd forget.
 
-It turned out that raking was very good for thinking, in the same way that being hit by a cart was very good for clarifying your priorities.
+He had forgotten. Ordinarily that would have bothered him.
 
-The trouble was the pattern of it. Pull, step, pull, step, a long grey ridge of sand curling up behind the tines, and the yard laid itself out in front of him in orderly rows while his mind, unattended, went straight back to the hill.
+This morning, with the yard raked and a closure slip in his head that he couldn't stop reading, it felt like a mercy. A small, dull errand. A counter, a clerk, a stamp, and a smell of ink and floor-polish and chalk and long afternoons. Nothing on the other side of it that could possibly matter.
 
-*Two things,* he thought. It was a habit he'd learned from Maret, over a diagram with a missing return path: when a mess wouldn't resolve, stop looking at the mess. Find the two smallest pieces and set them side by side. See which one refuses to fit.
+"Sash," said the clerk, and took it. "Badge." He weighed it in one palm like a man testing fruit. "Visitor tickets. The stubs, at least. All four redeemed." A quick, involuntary glance up. "To the same signatory."
 
-He had two pieces.
+"Yes."
 
-The first was the man. Not his crime, or his name, which Aldric didn't have. Just his face, kneeling in the trampled grass. Tired, and thin in the specific way of someone who has been walking for too long, and looking at the soldiers with something that was not defiance and had stopped, somewhere underneath, being fear. It had taken Aldric most of a day to put a word to it. *Relieved.* The man had looked like someone who had finally been allowed to put a heavy thing down.
+"Four tickets, one pair of hands."
 
-The second was the armor.
+"She had a large family. And a friend."
 
-White, with a grey trim the color of a blade left out in the rain. A figure standing apart from the rest, not calling orders, not moving, and yet somehow the axis on which the whole valley turned. A ring of soldiers, trained and armed and plainly dangerous, and every one of them had kept a little of their attention pointed at him, the way iron filings keep a little of themselves pointed at a lodestone.
+"Mm." The clerk wrote something. It wasn't unkind. "Sheets. I'll need you to check these against the master before I can sign you off. Standard procedure, in case the printers erred." He slid them back across the counter and flipped open a slab of a ledger with the other hand. "Read them. If nothing's wrong, say *nothing's wrong* and sign. If something's wrong, say *something's wrong,* and I will be forced to think about it."
 
-He hadn't cast anything. Aldric had watched for it, out of habit and something like hunger. Not a flicker. He had simply stood there with a plain sword on his hip, wearing the kind of authority that didn't need a spell to hold it up.
+"I see the appeal of the first option."
 
-Pull, step. The rake caught on something and he freed it. A ridge of sand, straight as a ruler.
+"Everyone does."
 
-He set the two pieces side by side, as Maret would have. And he waited, with the specific patience of a person who has been told that the answer will come eventually and suspects it will arrive at the worst possible time.
+"Is there a third?"
 
----
+"There is no third option. I've checked at length. It's why the chairs are hard."
 
-"You're doing it wrong," Rynn said.
+"Has anyone ever chosen the second?"
 
-Aldric didn't jump. He'd been aware of Rynn for the last forty paces, in the way you're aware of a wagon rattling up a hill. "You can't see the rows from there."
+"A Mr. Halloran, in my first year at this counter." The clerk's mouth did something that might, in a looser man, have been a smile. "He said *something's wrong,* and I was forced to think about it, and it took four days, and in the end it was the printer's commas. He was very gracious. He sends me a card at midwinter. It's the only card I get."
 
-"I can see that they're tidy. It's suspicious. Nobody rakes that tidily when they're happy." Rynn perched on the low wall that ringed the yard, holding two rolls in a cloth, one of which he was clearly planning to eat regardless of what happened next. "Solen told me not to ask. I want it on record I'm not asking. I'm bringing bread. It's a completely different act."
+"That's lovely."
 
-"That's very legalistic."
-
-"I'm learning from the best." He tossed a roll. Aldric caught it left-handed without breaking the rhythm of his rake, and Rynn made a sound of profound wounded pride. "Do you know how irritating you are? I brought you *food* and you've made me feel like the clumsy one."
-
-"You are the clumsy one."
-
-"I'm the *loud* one. It's a completely different qualification." Rynn bit into his roll, chewed, swallowed, and said, much more quietly than usual, "Whatever it is, you don't have to have it worked out before you say it. I'd like you to know that. I'm not smart, but I've got a very large pair of ears and nothing much in them."
-
-Aldric stopped raking.
-
-It was such a Rynn thing to say that for a moment he simply stood there, the rake propped in the sand, holding a roll and a stone in his chest that had suddenly gotten a great deal lighter and a great deal heavier at once.
-
-"I know," he said. "Thank you."
-
-"Good. Enough emotion. I have to go be somewhere else." Rynn slid off the wall. "Bavel's crew is coming at noon and I heard they've got a *cart.* I want to see the cart." He went, loudly, in the wrong direction, and corrected himself two turns later without any sign of embarrassment.
-
-Aldric picked the rake back up.
-
-Pull, step.
+"It's *accurate.* Don't confuse the two. Read."
 
 ---
 
-The answer came without any drama, the way a splinter finally works itself out of a thumb.
+There were twelve sheets. Aldric went through them at the speed of a man who wants to be finished: his bracket, his match order, his badge number, the competitor list with his name lodged awkwardly among a great many better-bred ones, a sheet for the Final with the wrong hour in one corner, corrected in ink by someone with a very steady hand. All in order. He was reaching for the pen when his eye slid off the bottom of the ninth sheet and caught on a table he hadn't expected.
 
-It was not that the two pieces didn't fit. It was that they fit *backwards*. Each one pointed the opposite way from the other, and he had spent a day and most of a night trying to make them point in the same direction, out of a stubborn conviction that pieces of the same event were supposed to agree.
+*NOBLE COUNCIL TIER: SEATING (SEMIFINAL).*
 
-The man's face was a warning.
+A stray, he assumed. Someone had filed the wrong tier's chart in with a competitor's packet, and it was going to become somebody's entire afternoon.
 
-He could see it now, quite plainly, laid out like a diagram. A man with a gift that answered to somebody else's will. A man who had been used and used, and had walked into a valley and felt, when it was over, the first honest thing in months. Nobody had asked him to. Nobody had needed to. The world was simply a place where a person could be turned into a tool, and hollowed out, and put down when he stopped being useful, and the only thing anyone would say about it afterward was that the investigation had concluded.
+He should have turned the page. It was, quite precisely, none of his business. He held it for a moment in the deliberate way of a person handling something they have already decided not to read.
 
-That was the shape of the thing. A face at the end of a rope somebody else was holding.
+Then he read it.
 
-And the armor was a permission.
+It was tidy work. A grid, five rows deep, the seats numbered left to right across the curve of the tier. Beside every number, a name and a House in the same upright print. *A delegate of the river trade. The steward's deputy and guest. The envoy's secretary.* Every seat a person, every person a seat, the whole tier laid out like an expensive game of draughts.
 
-He stopped raking. This one arrived slowly, like a light being brought into a room, and it took him a moment to recognize what it was he was looking at.
+He wasn't looking for anything. He wanted that clear, later, when he tried to explain it to himself. He was doing what he always did with any room: counting. Rows, seats, who sat beside whom. A nervous habit, like drumming fingers. And at some point during the counting, without permission, his eyes went to the third row back from the envoy's box.
 
-The figure in white had not needed a spell. That didn't prove he couldn't cast. But he hadn't needed to, in a valley full of people who could, and that was the part that mattered. Aldric had spent a year assuming that the world ran on power in the way he understood it: circuits, channels, output, the hair-thin threads he'd been drilled to hold. And the world had shown him, from a hillside, at a very great distance, that it didn't only run on that. It had room in it for other kinds of strength. It had a place, a very large one, for the person who stood up straight with a plain blade and let the work speak.
+He had spent two days looking at that row, from the sand and from the rail and, afterwards, in his sleep. He knew which seat it was: the ninth from the aisle, three rows back, near the middle, under the Crown-blue awning. He'd learned it as you learn the location of a sore tooth.
 
-*Daran.*
+He found the ninth seat on the chart.
 
-He said it in his head, carefully, the way you set down something you've been afraid to drop.
+There was a number. There was a small square beside it.
 
-Daran had stood in a hall in Valdris Prime and heard a list read that did not include him, and had walked out before Aldric could turn around. Aldric had spent every day since carrying that as a debt. He'd rehearsed a dozen versions of it. *I should have looked for him. I should have said something. I got the door, and he got the wall, and I let it happen.* He'd assumed, in the flat, unexamined way you assume the ground is solid, that Daran had walked into a dead end, and that every day since had only made the end longer.
+The square was empty.
 
-But Daran had always, ever since they were children, given his wanting one shape. A blade. A yard. A person who stood up straight and let the work speak. If he was anywhere, Aldric would have bet the last of his coin on steel in his hands, becoming the sort of person the world made room for.
+Not blank, as a printer's error is blank, a smudge or a gap where the ink ran dry. It had a border, like every other square. Inside it, in the same neat type as everything around it, was a single dash. A small, deliberate horizontal line, the mark a person makes when they mean *nothing goes here,* and want everyone to know they knew.
 
-It wasn't a dead end. It had never been a dead end. It was just a different road, and Aldric had been so busy feeling guilty about the fork that he'd never once looked to see whether the other branch went anywhere.
+He turned to the tenth sheet. The Final's chart, in the same hand. The ninth seat, third row back: the same border, the same dash.
 
-He breathed out. It felt as if he'd been holding it since the exam.
+*Clerical,* he told himself. *A cancelled seat. A guest who never came.*
 
-*He's all right,* he thought, and did not know whether he believed it or only wanted to. *He's not all right, probably. But there's a place for him. There was always going to be a place.*
+But a cancelled seat would have said so. *Withdrawn.* *Released.* A line through a name. There was no name to strike. This seat hadn't been given up or reassigned. It had been printed, twice, on the official record of an event a king had attended, and both times very carefully, very officially, given to no one.
 
-He didn't examine the relief. He'd learned, this year, that examining a good feeling too closely was an excellent way to lose it, and he had very few of them.
+And someone had sat in it.
 
-Pull, step. Sand curled behind the tines. Somewhere behind the stable wall a bell was ringing the hour, and a small, dry, entirely reasonable voice in the back of his head observed that he was two-thirds done and that the crew would be here at noon, and he set his shoulders and picked up the pace.
+He had seen him. A lean, clean-shaven man of fifty, in a coat of green so dark it passed for black, with black gloves on his hands, and a bare pole at the end of his bench where every other seat flew a House's cloth. Aldric had felt his attention across a whole match, like a hand between the shoulder blades. He had looked up at the semifinal and found the seat occupied, and at the Final, and found it occupied, and then not, and had been so sure of the seat's reality that it hadn't occurred to him to ask whether it existed.
+
+One more detail arrived late, as the last stair does in a dark house. Every other seat in that tier had carried a cushion. Council blue, tasselled, much too plump for a stone bench. He'd noticed them in passing and thought only that the nobility took its comfort seriously. He had never once noticed that the ninth seat had none.
+
+The man in the green coat had sat on bare stone, perfectly upright, for the length of a match. And Aldric hadn't seen it, because the whole of his attention had been on the man's face.
+
+*Ask,* said a small cold voice at the back of his mind, and it sounded suspiciously like Solen.
+
+*Don't,* said another, and that was his own.
 
 ---
 
-He was nearly at the far wall when the other half of the thought caught up with him.
+"Something wrong?" said the clerk, without looking up.
 
-It came from the same direction as the good one. That was the worst of it. It arrived on the heels of the relief, the way the second bolt of lightning follows the first, and it was made out of exactly the same material.
+"I don't think so." He was pleased to find his voice entirely steady. "There's a chart in here that belongs to the Council tier. I don't think it's meant for me."
 
-*The world has room for people who can't cast.*
+"Ah." The clerk held out his hand for it, paused, squinted, and took the sheet back with a small sigh. "Yes, the printers do that. The Steward's office sends everything in one lump, and they feed it through as one lump, and I have been *telling* them." He glanced at the chart, without interest, as a man does who has seen a great many. "Seating's issued against slips. Every seat. No slip, no name, and if no name, the seat doesn't print. Steward's rule. Otherwise the cushions aren't paid for."
 
-*The world has room for people who can be used.*
+"The cushions."
 
-The same fact. The same door. He had just spent an hour convincing himself that there was a wide, generous space out there for a boy with the wrong kind of hands, and it hadn't occurred to him until this moment that a space that size had to be shaped by something. That the room the world made for Daran was made, in some very real way, by the same world that had walked a man into a valley and hollowed out his choices. That wide roads had wide ditches. That any place with room for a Daran also had room for a Drel Voss, whoever he'd been, and a shelf for the people nobody had looked for afterward.
+"Expensive cushions. It's a Council tier." He tapped the chart above the ninth seat, without seeming to see it. "Nothing to it. Every square's a slip."
 
-And Aldric had been placed, on the day of the exam, in a very particular slot in that machinery. The examiners had doubled back. Maret had written something in a notebook. Somebody had sent five people in tournament uniforms to a courtyard, and one of them had looked at him on the way out.
+"And a square with nothing in it?"
 
-He had assumed, all year, that he was on the outside of the thing, looking in. A witness on a hill.
+"That would be a slip never written." The clerk looked at him as though noticing he was there. "Which can't happen. Nobody sits without a slip. If anyone had been sitting there they'd have been turned away, and I'd have heard about it. The Steward's office reports every seat problem to me, in writing, at length, three times."
 
-It occurred to him, standing in a half-raked yard with an iron rake in his hand and the sun just clearing the wall, that he had absolutely no way of knowing how close to the machinery he already was. Or whether he'd been standing inside it since before he could walk.
+"Of course," said Aldric. "That's very thorough."
 
-At the gate, the crew's cart rattled into view, loud and cheerful and entirely unaware of him.
+"A deputy signs off. A very thorough man. Do not go asking the Steward's office things, Vane." The clerk lowered his voice, as though the wall might be taking notes. "They'll send you a form to ask the question. Then another form for the answer. I once waited a full term for a receipt for a receipt."
 
-Aldric finished the last row. It was perfectly straight.
+"That sounds exhausting."
 
-It didn't help at all.
+"It's a nightmare." The clerk stamped the ninth sheet with something like tenderness. "There. You may be released into the world."
+
+Aldric looked at the stamp, and then at two small initials beside the dash, which he hadn't noticed before. A firm, unremarkable hand. Not the printer's, not the clerk's.
+
+The Steward's office had reviewed the seating chart. It had approved the empty square.
+
+He signed the receipt. He said *thank you.* He walked out of the records office and down a flight of stairs and across a lower court at the pace of someone with nowhere to be, and only when he reached the end of the colonnade, where light lay across the flagstones in long ordinary bars, did he stop.
+
+"You've got a face," said Solen.
+
+Aldric didn't jump. He'd been aware of him for several paces, as you're aware of a clock. Solen stood in the shade with a stack of returned library slips, looking as if he'd happened to be there some time.
+
+"It's paperwork," said Aldric.
+
+"The face for paperwork is different. It has more contempt in it." Solen tilted his head a fraction. "That one's for something with a name."
+
+"It hasn't got a name yet."
+
+"Then I'll be somewhere with a door that closes." He shifted the slips to his other arm and went on past, unhurried, and did not look back, which was the kindest thing he could have done.
+
+Aldric watched him go. He would tell him. He was nearly certain he would. A lie had gone into the space between them at a wall at the edge of a lawn, small and neat, and it was still sitting there, and Solen, who had never once asked twice, had walked round it every day since with perfect courtesy. But not yet, not until it had a shape that would hold, and he had, at present, a dash in a square and a pile of cushions to go on.
+
+He thought, quite calmly, about the cushions.
+
+Somebody had sat in a seat the academy never issued. Somebody had watched him from a place that did not exist on paper, and the paper, when asked, had been very careful to say that nobody had.
+
+It hadn't said *I don't know who that was.*
+
+It had said, in a firm and unremarkable hand, *there was no one there.*
+
+---
+
+*End of Chapter 55*

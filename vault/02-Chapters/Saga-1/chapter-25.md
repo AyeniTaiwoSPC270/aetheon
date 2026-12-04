@@ -1,6 +1,6 @@
 ---
 chapter: 25
-arc: 5
+arc: 3
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,74 +8,201 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2182
+word_count: 2003
 ---
 
-# Chapter 25: What Aldric Does About It
+# Chapter 25: The Stone
 
-### Saga 1, Arc 5
+### Saga 1, Arc 3
 
 ---
+
 — Aldric Vane —
 
-"Absolutely not," Nessa said, before Aldric had finished the second sentence of asking. "Not because I don't want to. Because it wouldn't work, and I'd rather tell you that now than let you find out in four days with less time left than you started with."
+"You look smug," said Solen, which from Solen was practically a formal accusation.
 
-They were in the corner of the library nobody used for studying, which was where Nessa had suggested they talk once Aldric had made clear this wasn't a question about circuit diagrams. She had listened to the whole thing without interrupting, which he'd come to recognize as her particular courtesy — she let a problem finish being a problem before she started dismantling it.
+"I don't do smug."
 
-"Your mother's on the Council," Aldric said. "A word from House Croft about how a review's being scheduled—"
+"You do a quiet version. The one where something worked and you're not going to say what."
 
-"Would take longer than four days to write, longer than that to be answered, and when it finally landed it would look exactly like what it was — one noble house leaning on a process to protect a commoner, which is a story certain people on that Council have been waiting years to tell about my family specifically." She said it without heat, the way she said most things, a fact laid flat on the table between them. "My mother is a pragmatist. She votes with whoever's winning. If I ask her to spend real capital defending your friend's lamp-bracket log, the very first thing she'll ask is what it costs her, and the honest answer is more than she'll want to pay for six days and two weeks of evening duty. I'm not saying that because I don't care. I'm saying it because you'd be trading a slow problem for a slower one, and you don't have six days to spend finding that out."
+"That's most of my quiet versions," said Aldric, and left it there.
 
-"That's bleak."
+Four days since the corridor. Four days since *Halvon's mercy* went round the academy like a warm draught, and Rynn sang through the wall again, and Crest walked the halls receiving small compliments from second-years and accepting every one of them with the face of a boy chewing glass. Aldric still hadn't told anyone about the landing. Rynn had stopped asking, out of what Aldric suspected was hard-won restraint. Solen hadn't stopped so much as started asking sideways, in the hope that Aldric would trip over an answer without noticing.
 
-"That's Thursday," Nessa said, "in my family," and it took Aldric a moment to realize that had been, in its own dry way, a joke — offered flatly enough that he almost missed it entirely, which he suspected was exactly how she preferred them landed.
+He hadn't yet.
 
-Doven was the second door he tried, less because he expected it to open and more because it was the kind of door he felt obligated to knock on before admitting he'd have to go somewhere colder. He found the instructor after hours, chalk on both hands as usual, halfway through erasing a diagram nobody but him had asked him to erase.
+"You've been easier to be around," said Rynn, walking between them, breaking off a complaint about a second-year who'd taken the good practice post before dawn. "Since whatever it was."
 
-"I could ask," Doven said, when Aldric had laid it out — the notice, the six days now four, the shape of what he suspected without saying Crest's name aloud, because some instinct told him not to say it aloud even here. "I could absolutely ask. I like Rynn. Anyone who apologizes that loudly has clearly got a good heart working overtime." He set the chalk down, and something in his easy face went, for a moment, genuinely regretful. "But you're not really asking me to ask, are you. You're asking me to make it faculty business. And the second it's faculty business, it's not quiet anymore — it's a formal inquiry, with formal questions, and formal questions have this unfortunate habit of turning around and asking about the person who raised them, not just the person they were raised for."
+"I've always been easy to be around."
 
-Aldric said nothing, because there was nothing to say that wouldn't have confirmed exactly what Doven had just, gently, declined to make him confirm out loud.
+"You really haven't," said Solen. "You're *exact* to be around. It's next door to easy, but it costs more attention."
 
-"I'm not telling you not to fight for him," Doven said. "I'm telling you that some fights get worse the more people are standing in the room when they happen. You strike me as someone who already knows that better than most people your age ought to."
+"High praise."
 
-So that was two doors, and Aldric left the second one with four days become three and the uncomfortable, clarifying knowledge that every path running through someone else's authority ran, eventually, back toward his own — toward Bavel's watching, Maret's notebook, the burst he still had no name for and had no intention of explaining to a Disciplinary Review Board that had never once asked him a question he could safely answer. He couldn't fight this with status, because he had none that wasn't borrowed and none he could afford to spend. He couldn't fight it with faculty, because faculty asked questions in both directions. Which left, when he actually sat with it — alone, that evening, turning the problem the way Solen turned a folded page until its corners squared — the one lever he'd been avoiding because it required doing something he didn't especially want to become good at.
+"I don't do low praise. It's inefficient." Solen adjusted his bag strap. "Whatever it was, it's holding. You've stopped mapping every room before you sit down in it."
 
-He thought about Crest the way he'd once thought about a flawed circuit diagram: not what it looked like from the front, where all the confident lines were drawn, but where it would actually fail if you found the thin place and leaned on it. And he had, without ever intending to collect it, gathered more about that thin place than he'd realized. A slow smile that came only when a plan worked, never when a fight was fair. A refusal, twice now, of a friend's offered hand, because being seen needing help was apparently a worse injury than the one that put him on the ground. A father on the Council who opposed concessions on principle and had, by every account Aldric had ever half-overheard, never once let a result be good enough on its own to need no further explaining.
+"I still map every room."
 
-*Underneath the contempt is a student who is terrified of not being good enough for the name he was born into.* Nobody had told Aldric that in so many words. He'd built it the way he built most things — by watching, filing, saying nothing, until the shape of a person assembled itself whether he wanted it to or not.
+"You map them slower now." A pause, and then, with no change in delivery at all, which was how Aldric had learned to tell when Solen meant something: "I'd like that to keep holding."
 
-He found Crest alone the next evening, which took less effort than he'd expected, because Crest — like Aldric — apparently preferred to do his real thinking somewhere nobody else could watch him do it. The east stair landing, past curfew for anyone official but early enough that no warden would trouble two first-years standing near a window. Aldric had chosen the spot on purpose. No witnesses. Nothing for either of them to perform for.
+Aldric didn't have an answer for that which wouldn't say more than he wanted to in a corridor, so he let it go unanswered, and they reached Maret's half-bowl of benches in a quiet that had, somewhere in the last four days, stopped being something he managed and started being something he simply got to have.
 
-Crest's expression, on seeing him, went through three separate calculations in under a second — surprise, suspicion, and then the slow, practiced settling into contempt, the register he wore the way other people wore a coat. "Come to appeal, Vane? I hear Doven's already told you how well that goes."
+---
 
-"I'm not here to appeal anything," Aldric said. "I'm here to tell you what happens if the review goes forward."
+"A sustained hold," said Maret, without greeting, because Maret had never once greeted anyone. "Not the thread. You've done the thread. A weight. Small, constant, held without flinching for the length of the exercise."
 
-"I know what happens. That's rather the point."
+He produced a tray of smooth grey stones the size of a knuckle and went down the benches setting one before each student with the flat efficiency of a man dealing cards he found personally uninteresting.
 
-"Not to Rynn. To you." Aldric kept his voice flat, unhurried, the register he used for explaining a diagram's failure point to a room that expected him to bluff. "Right now, this is invisible. Nobody knows your name is anywhere near it. A steward forgot to sign a page, a junior forgot to cover for him, paperwork did what paperwork does. That's the story, as far as anyone official is concerned. Clean. Untraceable. Very good work, honestly — I mean that."
+"Hold it aloft on a bare thread of output. Not lifted. *Held.* There is a difference. By the end of the hour, each of you will have discovered it the hard way."
 
-Something flickered across Crest's face at *very good work*, quick and involuntary, gone before he could smooth it away. Aldric noted it and kept going.
+Aldric's stone sat in front of him. Grey. Unremarkable. Entirely unaware of how many people were about to resent it.
 
-"But it doesn't end quiet. It ends in a room, with a Board, and a steward who already went to the office once to correct the record and will absolutely go a second time, in person, under oath if it comes to that, because he's an honest man who's annoyed someone's making him repeat himself. And when he does, somebody on that Board is going to ask the obvious question — not whether the entry was signed, that's settled, but why a closed matter got reopened at all, and reopened fast enough to beat his correction to the office. That's not a hard question to answer. It just has an answer nobody's going to like."
+Beside him, Rynn regarded his own with the dread of someone who had learned this term that his output did not believe in *bare threads* of anything.
 
-"You have no proof of anything," Crest said, but the flat certainty from the yard was gone from it now, replaced by something more careful.
+"Think of it as a very small, very judgmental pet," Aldric murmured.
 
-"I don't need proof. I need the question asked in front of people. You know how this academy works better than I do — you've had longer to learn it. A rumor that a Halvon spent a week quietly maneuvering a records office against a commoner's lamp-bracket duty doesn't need to be proven. It just needs to exist, in the right rooms, told by people who weren't even trying to hurt you, just repeating what they overheard because it was a good story." Aldric let that sit for a second before he added the part he'd actually come to say. "I keep thinking about what that story sounds like, told badly, at your own table. Not *he beat someone in front of the whole yard.* Not even *he lost, but it was close.* Just — *he found a sick man's forgotten signature and used it against a boy who can't afford a lawyer.* That's not a story about strength. Everyone who hears it is going to know exactly what it's a story about instead."
+"It's already judging me. I can feel it."
 
-Crest didn't answer for a long moment. When he did, his voice had lost the practiced edge entirely, and what was underneath it was younger than Aldric had ever heard it before, and angrier for being caught being young. "You don't know anything about what my table sounds like."
+"Everyone can feel it. That's the exercise."
 
-"I don't need to," Aldric said. "I only need to know what you're afraid it sounds like. I think you already told me, back in the yard, the first week. *The exception is never a bigger fire. It's a smaller one, in exactly the right place.*" He watched that land — watched Crest hear his own words handed back to him, stripped of whatever cleverness they'd carried the first time. "You built a very small fire, Halvon. Precise. Deniable. I'm telling you, as one favor, unpaid — it's currently burning in exactly the wrong place. Put it out before someone else notices where you lit it."
+"The exercise," said Solen, settling his stone with the care of a man defusing something, "is watching Rynn's face while he tries not to think about brackets."
 
-He didn't wait for an answer. There wasn't going to be one worth hearing, not tonight, not standing on a stair landing with his pride still recalculating in real time — and Aldric had learned, from a lifetime of knowing which fights mattered, that the last word in a conversation like this one was never actually the important part. The important part was what happened after, alone, when nobody was left to perform contempt for.
+"I resent that."
 
-He got his answer two days later, in the common room, secondhand and exactly the way he'd designed it to arrive — not from Crest, and not to him. Nessa mentioned it first, between bites of something she was pretending was breakfast, in the mildly surprised tone of someone reporting mild weather. Apparently Crest Halvon had gone to the administrative office himself, that morning, and personally cleared up an "unfortunate clerical confusion" regarding a certain steward's conduct log — had, in fact, been quite gracious about it, in front of two separate witnesses, mentioning that he'd "looked into the matter further" and found the steward entirely credible, and didn't the Academy owe men like that more patience than it generally gave.
+"You resent it accurately. That's the best kind."
 
-"Very noble of him," Nessa said, not quite looking at Aldric as she said it, in the specific way of someone who suspected there was a version of this story she wasn't being told and had decided, for now, not to ask for it. "Everyone's saying how decent it was. Halvon, showing mercy. It's going to do wonders for his standing with the second years."
+Aldric lifted his stone.
 
-Rynn's notice arrived that afternoon, one line, unsigned: matter resolved, record amended, duty confirmed served. He read it four times in front of Aldric, checking for a trick that wasn't there, and when he finally believed it he didn't ask how. He just put a hand on Aldric's shoulder, briefly, hard, and said nothing at all — which from Rynn, who apologized too loudly for everything, was its own kind of very loud.
+It rose two inches off the desk on the thinnest output he could find, and stopped there, and stayed. Steady. He'd been doing threads like this since the summer, with a pamphlet and a fence post and Daran telling him his wrist was asking permission. A stone was only a thread with weight on the end.
 
-Aldric never told him what four days had actually cost, or what he'd said on a dark stair landing to make a very small fire go out somewhere nobody else would ever see it burning. Somewhere in the yard tomorrow, Crest would be receiving quiet compliments on his grace from students who had no idea what they were praising him for, and would have to decide, every single time, whether to let himself believe the version everyone else already had.
+Around the room, other people's stones wobbled and dipped. One clattered back onto a desk with a sound like a dropped plate. Someone swore and was looked at by Maret and stopped swearing. Rynn's stone rose, hung, and began a slow, accusatory spin.
 
-Solen, across the table, said nothing at all — just looked at Aldric for exactly as long as it took to confirm something he'd apparently already half-suspected, and went back to his tea without a word.
+"Why's it *spinning*?"
 
-Only two people in the whole academy would ever know whose idea the mercy had actually been. Neither of them was talking. Aldric intended to make sure it stayed that way.
+"You're thinking about brackets."
+
+"I'm *not* thinking about—" The stone dropped. "I'm thinking about brackets."
+
+Aldric's stone did not move.
+
+He realised, sitting there, that he was settled in a way he hadn't been since the carriage. Not watching the door. Not holding some part of himself in reserve against whatever the academy meant to do to him next. He'd faced Crest on a dark landing and come down the stairs with Rynn still in the building. He'd been afraid and done it anyway. And now he was sitting in the safest hour of his week, holding a stone in the air on a thread no thicker than a hair, steady as a nail in a beam, and for the length of one breath he let himself believe it all the way down:
+
+*I've got this. I've finally got hold of something.*
+
+The stone didn't move.
+
+The air around it did.
+
+---
+
+It wasn't like the yard.
+
+He understood that in the half-second before understanding stopped being any use. The yard had come with a shape he could point to afterwards. A shell cracking. Crest's third bolt. A *because*. The market had had a Greyback and his father on the ground. The road had had Daran's laugh, and the common room had had Crest's mouth full of his parents.
+
+This came from nothing.
+
+No bolt. No Crest. No memory dragged up hard enough to explain it. He was sitting perfectly still in a quiet room, holding a stone, *happy* — and the pressure simply arrived. Not up through his chest like water up a well. Not a shove between the shoulder blades. It was just *there*, all at once, full, as though it had been standing in the room behind him the whole time and had only now decided to put its hand on his shoulder.
+
+The silver-white bend in the air. Smaller than the yard. Tighter.
+
+Worse for being smaller. Because smaller meant it hadn't needed a reason.
+
+He didn't have time to clamp it. He didn't have time to do anything.
+
+The stone went up like a struck bell.
+
+It hit the ceiling with a crack that went round the half-bowl like a shout, and stuck there for one impossible instant, pressed flat against the plaster — and then dropped, and bounced once off his desk, and rolled to the edge, and stopped.
+
+Dust drifted down. A fine grey powder, falling through the window light.
+
+Above his desk, the plaster had cracked. A small starburst, four fingers wide, every line running out from one point in the middle.
+
+A gasp went round the room. Not a scream; nothing so dramatic. Just thirty people breathing in at once, the way people do when something has gone visibly and inexplicably wrong two feet from where they're sitting.
+
+Aldric's ears were ringing. His hands, flat on the desk, were shaking, and he had no order he could give them that would make them stop.
+
+He looked for the cause.
+
+Pure reflex — the way he looked for exits, for doors, for reasons. He looked at the front bench: Crest, half-turned, his face white and blank. Not smiling. Not *anything*. Crest hadn't done this. He looked at his own hands. He looked inside himself, at the door, the one that only opened from the other side —
+
+There was nothing there to blame.
+
+No one had pushed. Nothing had threatened. He'd been sitting still and calm and pleased with himself, and it had come anyway.
+
+*If it doesn't need a reason,* he thought — and the thought arrived very clearly, as though somebody else were thinking it beside him — *then there's no amount of careful that keeps it from happening again.*
+
+Rynn's hand landed on his shoulder. Half a beat late. Entirely sincere.
+
+"You all right?"
+
+"Yes," said Aldric.
+
+It was a lie, and they both knew it, and Rynn left his hand where it was anyway.
+
+Across the room, Lira Quillane had turned right round in her seat, staring at the ceiling. By the window, Pell had half-stood before catching himself. Nessa had her pen raised and was very obviously writing nothing with it.
+
+And two rows ahead, one seat left, Lirien hadn't turned at all.
+
+If anything, she'd gone stiller. Stiller than her usual stillness, which Aldric had not thought possible. Her own stone hung motionless above her desk. Her head didn't move. But her right hand — her free hand — lay flat on the bench beside her, and her fingers were moving, very slightly, one after another, the way someone's do when they're keeping a tally they don't want anyone to see.
+
+---
+
+Maret didn't rise.
+
+He didn't cross the room. He didn't ask a question. He looked — once, unhurried, a single glance — at the starburst in the plaster, and at the boy sitting white-knuckled beneath it. Then he reached for his ledger and wrote one line, in the same flat hand he used for every answer given aloud in seating order.
+
+"Continue," he said to the room. His voice hadn't changed pitch at all. "You have forty minutes."
+
+That was all.
+
+No *ambient discharge*. No *old sand*. Bavel, in the yard, had built a story to hide inside. A thin one, but a shelter. Maret hadn't bothered to build anything. He'd simply looked, noted, and moved on, as if what had just happened needed no explaining because he had already decided, privately, exactly what it was.
+
+The room went back to its stones with visible relief. Rynn's hovered, spun and clattered down twice more before the hour ended, and each time he swore under his breath in a way that Aldric found, despite everything, distantly funny.
+
+Aldric didn't lift his stone again.
+
+He sat with his hands flat on the desk and felt the shaking work slowly out of his fingers, and watched Maret's pen move twice more before the bell. Small, unhurried marks in a ledger he'd never be shown.
+
+That silence stayed with him longer than the crack.
+
+A reaction would have told him something. Surprise. Alarm. Even Bavel's careful little performance of calm, all of it was information, all of it was something he could have used. Maret's silence told him only that Maret wasn't surprised.
+
+That he'd known it was coming.
+
+Maybe for a long time.
+
+In the corridor afterwards, Rynn was already reconstructing the incident at volume for anyone in range — "*straight up*, like a *cork*, and it *stuck* there, I swear on my mother's knees—" — and Solen walked on Aldric's other side without saying anything for nearly the full length of the hall.
+
+Then, at the corner, so quietly it barely carried:
+
+"Nobody touched you. I was watching the whole room. Halvon didn't move. Nobody cast. Nothing was said."
+
+"I know."
+
+"I'm telling you so you don't spend the night looking for someone to blame." Solen kept his eyes ahead. "There isn't anyone. I checked."
+
+It was, Aldric understood, the kindest thing Solen knew how to do: close off a door before you wasted a night trying to open it.
+
+It didn't help. He was grateful for it anyway.
+
+---
+
+He looked up at the ceiling on the way out. He couldn't help it.
+
+The starburst was still there. Small. Grey. Every line running out from one point. Nobody had cleaned it. Nobody would, for a while; it was a crack in the plaster above a desk, and nobody had died of it yet.
+
+Four days ago he'd stood on a dark landing and made a frightened, careful boy back down without once raising his voice, and he had walked away believing, for the length of one good week, that carefulness was a thing he could keep building. That if he watched closely enough, he could out-think anything this place put in front of him.
+
+Including himself.
+
+The stone had shown him otherwise. In a quiet room, in the safest hour of his week, with no one to blame and nothing to fight, the thing inside him had stood up and put its hand on his shoulder just to remind him it could.
+
+It used to need a Greyback.
+
+Then it needed a bolt.
+
+Now it didn't need anything at all.
+
+---
+
+*End of Chapter 25*

@@ -1,6 +1,6 @@
 ---
 chapter: 21
-arc: 4
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,140 +8,221 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2135
+word_count: 2065
 ---
 
-# Chapter 21: Rynn and Solen
+# Chapter 21: The Quiet
 
-### Saga 1, Arc 4
+### Saga 1, Arc 2
 
 ---
+
 — Aldric Vane —
 
-"Forty-one," Rynn announces, from the top of the east stair, with the specific pride of a man who has just finished the worst job of his life and intends to be congratulated for it. "Forty-one brackets. Two weeks. I have polished more brass than the entire kingdom's cavalry."
+"Last," said Rynn, "is a strong word."
 
-"Forty-three," Solen says, from three steps below, not looking up from the paper he is folding into careful quarters. "You've missed the two behind the pillar again. Both times. It's almost impressive."
+"It's the correct word."
 
-"Forty-three, then. Forty-three brackets," Rynn concedes, "is not a number that requires congratulation—"
+"There are *nine pairs*. I'm *ninth*. Ninth is a position. Ninth is a place on a board. People have *heard* of ninth."
 
-"It requires," Solen finishes for him, "that you never hit anyone in this building again."
+"Ninth of nine is last," said Aldric. "You're describing last in a nicer coat."
 
-"I would like it noted," Rynn says, "that I do not regret it."
+Rynn looked at Bavel's board with the face of a man who believed that if he stared at bad news long enough it would apologise. The morning drill had left a fine grey dust over everything, including his opinion of himself.
 
-"Nobody asked you to regret it," Aldric says. "We asked you to survive it. There's a difference. One of them gets you free tonight. The other one gets you a plaque."
+"You were ninth," said Solen, not looking up, "because on the walk back you tried to shoulder Halvon's post over, missed, and lost your last cast."
 
-Rynn descends the last few steps two at a time, buoyant in the way of someone who has been counting down a sentence for fourteen days and can, as of the bell that will ring at midnight, finally stop. "Tonight," he says, with the weight of a declaration, "is a celebration."
+"That's not relevant."
 
-"Tonight," Solen says, "is a Tuesday."
+"It's extremely relevant. It's the entire reason."
 
-"Tonight is the first Tuesday in two weeks I haven't spent talking to a bracket, and I intend to mark the occasion." Rynn spreads his arms to indicate the general scale of the marking he has in mind, which appears, from the gesture alone, to be considerable. "We should do something. Something with a bit of — " he searches for the word — "consequence."
+Rynn opened his mouth, visibly weighed the argument against the breath it would cost, and let it go, which was as near to conceding as Rynn ever came.
 
-Aldric, who has spent two weeks quietly making sure Rynn's evenings produced no further consequences of any kind, feels the specific dread of a man watching a fire he only just finished putting out reach for a second match. "No."
+Aldric was watching Crest.
 
-"You haven't heard the idea."
+He'd been watching Crest, on and off, for weeks. Not with Rynn's simple hostility or Solen's flat bookkeeping. He'd been reading him as he read everything — like a page, looking for where the sentence was going.
 
-"I don't need to hear the idea. I can see your face. Your face is already doing the idea."
+And for weeks now, the sentence had stopped.
 
-It is Crest, as it happens, who supplies the actual idea, though not on purpose. He passes them at the base of the stair with Milo a half-step behind and Seya not bothering to hide that she's watching for a reaction, and says, without breaking stride, "Last night, is it? Enjoy it. I hear the honest work suits you." He says *honest work* the way other people say a word they've decided is beneath them, and keeps walking before anyone can answer, which is, Aldric has noticed, becoming Crest's preferred exit whenever he isn't certain the answer will go his way.
+Since the sand. Since Crest had sat in a ring of flattened yard with his mouth open in front of the whole cohort. Crest had come at Aldric exactly once since: one passing jab in Maret's room, *Vane's taking inventory*, mild as milk. Nothing else. No staging-area speeches. No remarks aimed at the air. He walked past Aldric in corridors as though Aldric were a pillar. Milo had moved a full step further back than he used to stand, which by Milo's standards was practically a resignation.
 
-Rynn's face does the idea harder.
+Aldric had built a case. He was good at cases. He'd built this one carefully, the way Josse built a joint, every piece checked against every other.
 
-"Did you hear that," he says. "*Enjoy it.* Like I've been — like this was a *holiday.*"
+Crest had lost. Publicly, physically, on sand. He'd made the *push less* trick into a weapon and it had blown up in his face. He was a boy who lived on being looked at, and the whole year had looked at him sitting in the dirt. The only thing left for a boy like that was to stop playing, quietly, and hope everyone forgot the score.
 
-"It was two weeks of lamp brackets," Solen says. "It was, technically, the opposite of a holiday."
+It was a good case. It fitted everything.
 
-"I want to do something," Rynn says, rounding on both of them with the specific heat of a man who has just been handed a perfectly good grievance and intends to spend it immediately, "that makes it very clear I am not embarrassed. Something with consequence."
+He'd started, very cautiously, to believe it.
 
-"The word you keep using," Aldric says, "is doing a great deal of unpaid labour. What, specifically, is the consequence."
+At midday he tested it.
 
-"You could also," Solen adds, not looking up, "consider that the office is already disposed to believe the worst of you specifically. Any celebration involving a bucket will be assumed, correctly, to be yours before anyone has finished asking whose it was."
+The common room's centre table belonged to Crest. Nobody had ever said so. Nobody needed to. It was simply where Crest sat, and where Milo stood, and where Seya watched the room from, and the rest of the cohort flowed round it like water round a rock.
 
-"That's slander."
+Rynn stopped at the edge of it with his bowl, the way he stopped every day, and glanced at the empty far end of the bench with naked longing. It had the best light in the room.
 
-"It's a documented pattern. I could show you the ledger."
+"Sit," said Aldric.
 
-"Nobody wants to see the ledger, Solen."
+Rynn looked at him. "That's—"
 
-"I want to see the ledger," Aldric says. "Purely for research."
+"I know whose it is. Sit."
 
-Rynn's plan, once extracted, involves the training yard, a bucket, several feet of twine, and enough confidence in his own aim that Aldric can tell — purely from the shape of the explanation — that Solen has already run the numbers and arrived at a mark, a hearing, or both. Solen, in fact, has his arms folded before Rynn finishes the sentence, which is as close to visible alarm as Aldric has ever seen him produce without a stopwatch involved.
+So they sat. At the far end of the centre bench, in the good light, with their bowls, like two people who had every right to.
 
-"That plan," Solen says, "ends with your name back on that ledger inside a week. I've done the arithmetic. You have not."
+The room noticed. Aldric felt it notice — the little hitch in conversations at the nearby tables, the heads that didn't turn and the eyes that did.
 
-"It's a victory lap."
+Crest came in a minute later with Milo half a step behind him and Seya at his side. He saw them. He stopped.
 
-"It's a hearing. This time an actual one, since you'd be doing it on purpose and sober, which the office weighs rather differently than doing it once, badly, in anger." Solen unfolds his page, refolds it the other way, a habit Aldric has come to recognise as Solen buying himself a few seconds to choose the least inflammatory version of a true sentence. "You have two weeks of good behaviour on the record now. That's worth more than a bucket."
+Aldric kept eating. He'd decided in advance what his face would do, and it did it: nothing.
 
-"It doesn't *feel* like it's worth more than a bucket."
+Crest looked at the far end of his bench for about the length of a breath. Then he turned, without a word, and sat at the next table along. As though that had been his plan all morning.
 
-"Most correct decisions don't," Aldric says. "That's rather the design flaw in them."
+Milo's mouth actually fell open. He shut it again quickly and sat down beside Crest, looking at his own spoon as if it had betrayed him.
 
-Rynn looks between the two of them, betrayed on a scale usually reserved for actual crimes, and says, with real feeling, "I have spent two weeks being *responsible.* I would like, for one evening, to not be."
+"Did you *see* that?" Rynn breathed, at roughly the volume of a herald. "He just — he *moved*. For *us*."
 
-"You could," Aldric offers, "be irresponsible somewhere that doesn't end in a ledger."
+"I saw it."
 
-"Such as."
+"I've never seen him move for *anyone*."
 
-"Such as here. With us. Doing nothing whatsoever that a hearing could describe." Aldric sits down on the step Rynn just vacated, which he intends as a small, undramatic gesture and which Rynn, predictably, receives as an occasion. "We could simply be three people, sitting on a stair, being deeply irresponsible about absolutely nothing."
+Aldric ate his stew. He was careful not to look pleased. Inside, the last joint of the case clicked into place, neat and square.
 
-"That's not a celebration. That's just — the three of us. Existing."
+Only Seya didn't sit down straight away. She stood beside the next table a moment longer, and she wasn't looking at Aldric at all. She was looking, with a small, considering frown, at Rynn.
 
-"I'm told," Aldric says, "that some people call that a group."
+Aldric noticed. He put it down to the stew, which was mostly turnip, and thought no more about it.
 
-It lands harder than he means it to. Rynn stops mid-protest, something shifting behind his eyes that has nothing to do with buckets, and even Solen looks up from his page for a fraction of a second longer than the sentence strictly requires. Aldric had meant it as a joke — a small, deflating one, the kind he uses to let air out of a moment before it becomes something he'd have to mean on purpose — and it has, without his permission, become something closer to true. Three people who did not choose each other on any particular day, who have exchanged perhaps two hundred words apiece and a great deal of proximity, sitting on a stair at an hour nobody made them share, none of them elsewhere.
+---
 
-"A group," Rynn repeats, testing the word the way he tests everything, out loud and at volume. "Huh." He sits down on the step below Aldric's, uninvited and entirely certain of his welcome, which turns out to be accurate. "I could live with a group."
+They took the east stair that evening, as had become their habit — three people who had never decided to be a group sitting on a staircase being, as Rynn put it, *deeply irresponsible about nothing*.
 
-"I would prefer," Solen says, sitting on Rynn's other side with the careful economy of someone who has decided a thing and is now merely completing the paperwork of it, "that this group not generate any further ledger entries."
+"I'm taking the alternative assessment," Solen said, out of nowhere. "Instead of the tournament."
 
-"No promises," Rynn says.
+Rynn nearly fell off his step. "You're *what*? You'd win half your bracket without trying!"
 
-"That was not a real request for promises. That was a hope, stated aloud, which I already know will not survive contact with you."
+"Probably." No false modesty. Somehow that made it more convincing. "It counts the same on the record. And nobody hits me in a written assessment. I find that arrangement suits me."
 
-They sit like that for a while, saying very little, in the specific comfortable silence of people who have run out of things that need to be argued about tonight, and it is Solen — of course it is Solen — who breaks it first, not with a joke but with a fact, delivered in the same flat register he uses for everything from lamp brackets to shell-hold times.
+"That's not a reason! That's barely a sentence!"
 
-"Second-year," he says. "Third window along, east dormitory face. He's been there eleven minutes."
+"It's a perfectly good sentence. It has a subject and a verb and everything a sentence requires." Solen folded his page into a shape too small to unfold without effort. "I've made the decision. I'd rather not make it three more times this evening."
 
-Aldric follows the angle of Solen's gaze without moving his head, a habit he's picked up without noticing he was picking it up. There is, indeed, a figure at a lit third-floor window across the courtyard — too far to make out a face, close enough to make out that the figure is not doing anything, simply standing, in the specific stillness of someone who has stopped pretending to be doing something else.
+Aldric watched him say it. It was a good answer. It was a little too good — built in advance, like a shelf made to fit a space you've already measured. He didn't ask. Solen had shut a door with exactly enough courtesy that opening it again would cost more than either of them had on them.
 
-"Probably reading," Rynn says, unbothered. "People read near windows. It's a whole thing people do."
+"Second-year," said Solen, a minute later, in the same flat voice. "East dormitory face. Third window. He's been there since we sat down."
 
-"He isn't watching Rynn," Solen says, which is not the sentence anyone expected, and lands with considerably more weight than the observation about the window did on its own. "He was watching Rynn for the first four minutes, while you were shouting about buckets. He's been watching Vane for the other seven."
+Aldric followed the line of Solen's eyes without moving his head. Across the courtyard, a figure stood at a lit window. Too far to see a face. Close enough to see he was doing nothing at all, in the stillness of someone who had stopped pretending to be doing anything else.
 
-Rynn stops being unbothered. Aldric does not say anything at all for several seconds, because there is, genuinely, nothing useful to say to a fact like that — a second-year he has never spoken to, watching him from a window, for reasons nobody in this group can begin to guess at.
+"Probably reading," said Rynn. "People read near windows. It's a whole thing."
 
-"Do you know who he is," Aldric asks.
+"He was watching Rynn for the first four minutes," said Solen. "While you were shouting about ninth. He's been watching Vane since."
 
-"Not by name. I know the collar — second-year, and not a house I've had reason to learn." Solen says this with the specific dissatisfaction of a man reporting an incomplete answer, which Aldric is beginning to understand is nearly as uncomfortable for Solen as not answering at all. "I'll have a name by the week's end. I don't like not having one."
+Rynn stopped being unbothered.
 
-"Add it to the list," Aldric says, and means it as a joke about Maret, and Doven's warmth, and Bavel's *worse*, and it comes out sounding less like a joke than he intended and more like an actual inventory, which — he realises, saying it — it rather is.
+"Do you know who he is?" Aldric asked.
 
-The window goes dark a minute later, all at once, the way a light goes out when someone decides, deliberately, that they are finished being looked at rather than that they are finished with whatever they were doing. Nobody says anything about that either. There isn't, really, anything to say.
+"The collar. Not the name. Not yet." Solen sounded genuinely annoyed, as though an unlabelled jar had been left in his kitchen. "I'll have it by the end of the week."
 
-It's Solen, once the stair has gone quiet enough that his voice barely needs to work to fill it, who delivers the evening's second piece of news, in exactly the tone he'd use to report a shell-hold time.
+The window went dark a minute later. Not the way a lamp goes out when someone's finished reading. The way it goes out when someone has decided they're finished being looked at.
 
-"I've decided against the tournament," he says. "I'm taking the alternative assessment track instead."
+Nobody said anything for a while.
 
-Rynn sits up so fast he nearly loses his footing on the step. "You're *what.* Solen. You'd win half your bracket without trying."
+Then Aldric said, because the dark window had left a cold spot in the evening and he wanted to put something warm in it:
 
-"Probably," Solen agrees, entirely without false modesty, which is somehow more convincing than modesty would have been. "It counts the same on the record either way, and nobody hits me during a written assessment. I find that arrangement suits me."
+"Crest's done, by the way."
 
-"That's not a reason. That's a — that's barely even a sentence."
+Rynn turned his head. "Done?"
 
-"It's a perfectly good sentence. It has a subject and a verb and everything a sentence requires." Solen folds his page one final time, into a shape too small to unfold again without effort, and puts it away. "I've made the decision. I'd rather not make it three times over the course of the evening."
+"Finished. He's stopped." Aldric laid it out — the case, piece by piece, every joint fitted. The sand. The single jab in a month. Milo's full step back. The pillar treatment. "He lost, Rynn. In front of everyone. He's not going to come at either of us again — it's too expensive for him. You can stop sleeping with one eye open."
 
-Aldric watches him say it — watches the particular economy of it, the sentence built to be complete and unarguable and entirely lacking in the one thing Aldric has come, over fifteen weeks, to expect from Solen whenever he explains himself: the sense that he has told you the true reason and not merely a reason that will hold up under questioning. It is a good answer. It is, Aldric thinks, a little too good, constructed with the specific care of something built in advance rather than arrived at on the stair just now.
+Rynn looked at him for a long moment. Then something in his shoulders, something that had been held tight since the common room, came down.
 
-He does not ask. Some part of him — the part that reads a hundred small things before anyone else in the room has noticed one — understands that Solen has just closed a door with exactly enough courtesy that opening it again would cost more than either of them currently has to spend.
+"Really?"
 
-"Suit yourself," Rynn says, deflated in a way that has nothing to do with buckets or ledgers. "I was looking forward to watching you make somebody's afternoon miserable."
+"Really."
 
-"I still might," Solen says. "Just not somewhere with a bracket attached to it."
+"Huh." Rynn leaned back on his elbows on the stair, looking up at the dark. "Huh. I didn't know I'd been — huh." He laughed, short and surprised. "I think I've been bracing for six weeks. I'd stopped noticing."
 
-The midnight bell goes not long after, somewhere above them, and Rynn stands up like a man being released from something with actual weight to it, stretching until his shoulders crack, grinning in the dark at nobody in particular.
+Solen hadn't moved.
 
-"Free man," he announces, to the empty courtyard, the dark window, the two people who are apparently, as of tonight, officially a group whether any of them planned it or not. "Free man, first day. Somebody should mark the occasion."
+"He hasn't looked at you in nine days," Solen said. "I timed it."
 
-"We did," Aldric says. "We sat on a stair and were deeply irresponsible about absolutely nothing. Try to contain your excitement."
+"Exactly," said Aldric.
 
-"I'm containing it beautifully," Rynn says, and does not, in fact, contain it at all, the whole walk back.
+"That isn't what I meant."
+
+"It's what it means."
+
+Solen looked at him with his level grey eyes, for a long moment, the way he looked at a sum that hadn't come out even. Then he looked away.
+
+"Perhaps," he said.
+
+Aldric let it go. Solen hedged everything; it was what Solen did. Aldric had built the case. He'd checked every joint.
+
+He felt, sitting on that stair with the dark window across the courtyard and Rynn grinning up at nothing, something he hadn't felt since the carriage. Something that might, if he squinted, be called *settled*.
+
+He should have noticed how good it felt. Things that feel that good usually have a hole in them.
+
+---
+
+He found the hole the next morning.
+
+He was cutting through the administrative corridor on his way to Maret's room — the same corridor with the worn trough in the flagstones and the bench where Solen had first read him back — when he heard Crest's voice.
+
+Not in the yard register. Not in the common-room register, the easy carrying one built for an audience. This was low and level and very careful, and it was coming from the alcove by the duty-clerk's window, where the conduct logs were kept.
+
+Aldric's feet slowed before he told them to.
+
+"—only ask because I'd hate for it to lapse on a technicality," Crest was saying, to someone out of sight. "Two weeks of evening conduct duty. Ending last week. I'd only like to be sure it's recorded as *completed*. Properly completed. Every night." A pause, perfectly judged. "Every signature."
+
+A rustle of paper. A murmur Aldric couldn't make out. The duty clerk.
+
+"The last night in particular," Crest said. "If you wouldn't mind checking. He was in rather a hurry to be finished, I gather. People in a hurry miss things."
+
+More rustling. Longer this time.
+
+Then the clerk's voice, closer, puzzled: "…That's odd."
+
+"Is it?" said Crest, with no surprise in his voice at all.
+
+Aldric stood in the corridor with his satchel strap in his fist.
+
+*The last night.*
+
+Two weeks of lamp duty. A signature at the end of every evening, at the duty-clerk's window, to say the brackets were done. Forty-three of them. And on the last night, at the bell that made him a free man, Rynn should have walked to this window and signed his name one final time.
+
+He hadn't.
+
+Because on the last night, at that bell, Rynn had been standing at the Records counter with his chit in his hand, shouting about how to spell his name — so that Aldric could get through a door with a sticking hinge.
+
+Aldric's idea. Aldric's consequence.
+
+He went back through the case. The case he had built so carefully. The joints he had checked.
+
+Crest hadn't gone quiet because he'd lost. Crest had gone quiet because he'd stopped wasting words on a target that bent and went sideways and made the room laugh. He'd looked for a target that didn't. One with a reprimand already on file. One who hit things first and apologised later, at volume. One who couldn't build a careful case if his life depended on it.
+
+Nine days without looking at Aldric, Solen had said.
+
+Not because Crest was beaten.
+
+Because Crest had been busy, looking somewhere else.
+
+*It was never for you,* Aldric thought. *You just happened to be standing where it used to point.*
+
+And last night, on a staircase, he had told Rynn he could stop bracing.
+
+From the alcove, Crest's voice came again, warm now, gracious, the voice of a boy doing a small civic favour.
+
+"Thank you. I'd hate for anyone to think the record was being kept *carelessly*."
+
+Footsteps. Crest came out of the alcove and turned toward Aldric, and saw him, and did not stop.
+
+He didn't smile. He didn't say anything. He walked past Aldric at an easy pace, close enough to touch, and as he passed he inclined his head, very slightly — the bow of someone acknowledging a player at the next table who has only just understood what game is being played.
+
+Then he was gone down the corridor.
+
+Aldric stood in the trough in the flagstones where everyone who'd ever waited to be told something had stood before him.
+
+He'd read the page. He'd been so sure of where the sentence was going.
+
+He'd just been reading the wrong page.
+
+---
+
+*End of Chapter 21*

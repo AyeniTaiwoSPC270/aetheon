@@ -1,6 +1,6 @@
 ---
 chapter: 44
-arc: 6
+arc: 4
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,107 +8,225 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2047
+word_count: 2220
 ---
 
-# Chapter 44: The Final
+# Chapter 44: The Look
 
-### Saga 1, Arc 6
+### Saga 1, Arc 4
 
 ---
+
 — Aldric Vane —
 
+"You can't stay," said the healer.
 
-The King of Valdenmere turned out to be a smaller man than his portraits suggested, and considerably more bored-looking, at least until the moment Aldric actually stepped into the arena, at which point every single thing about his posture changed at once.
+She said it without unkindness, the way you tell a man the river is cold. She was the broad woman in the grey tabard, with quick, clean hands and sleeves rolled to the elbow, and she was standing in the flap of the long canvas tent where the arena's injured had been carried, with a basin on her hip.
 
-Aldric noticed this the way he noticed everything that mattered before he'd decided to notice it — a fact arriving ahead of any thought about it — and filed it, because there wasn't time to do anything else with it. The Grand Arena was fuller than it had been for any match yet, tier upon tier of House colors and commoner overflow crowding the cheap stone above the noble boxes, and the noise that met him walking out wasn't the noise of a crowd anticipating a good match. It was the noise of a crowd that had already decided this one mattered more than the others, for reasons that had very little to do with swordplay or spellcraft and everything to do with a story they'd all quietly agreed, over the last four days, that they wanted to watch finish.
+"He's my friend."
 
-Rynn's voice found him even over that, because Rynn's voice found him over most things. "You've got this," he shouted, from somewhere in the stands Aldric couldn't immediately place. "You've absolutely — I can't see you properly, is that you, the one who looks nervous—"
+"He's your friend and he's asleep, which is the whole point of what I've given him." She moved aside an inch and Aldric saw the cot. "He'll sleep till morning. He doesn't need two of you hovering. One's enough, and that one's already here."
 
-"That's me."
+Solen was sitting on an upturned crate at the head of the cot with his hands flat on his knees. He had not moved since they carried Rynn in. His trodden page was on the ground beside him, smoothed flat and dirty, and he wasn't looking at it.
 
-"GOOD LUCK THEN."
+Rynn lay on his back with his arm bound to a board and his face turned a little to one side. The grey had gone out of it. He looked young, and quite peaceful, and extraordinarily quiet. Aldric had known him for a year and had never once seen him so.
 
-Somewhere closer to the noble tiers, considerably quieter, Solen was almost certainly counting something. Aldric didn't look for him. He'd learned, across two terms, that some kinds of support worked better unobserved.
+"I'll sit with him," said Solen, without looking round. "I told him twice. I'd rather be here when he wakes."
 
-Tavish Ardell was already in the ring, and looked, as he had in every match Aldric had watched him fight, entirely unbothered by the size of the crowd or the weight of who was in it. He inclined his head once, formal, the first direct acknowledgment he'd given Aldric in four days of sharing the same tournament.
+"I know."
 
-"Vane," he said.
+"Go and find out what happened. Somebody ought to." A pause. "I'd go myself. I'm not able to."
 
-"Ardell."
+It was, Aldric understood, the most honest sentence Solen had ever said to him.
 
-"I've watched your matches. Bale, then Torval." A pause, unhurried in exactly the way Solen had warned him it would be. "You win by making yourself difficult to predict. I want you to know, before we start, that I've accounted for that. I don't need to predict you. I only need you to eventually spend more than you can afford."
+He went out.
 
-"That's very honest of you."
+---
 
-"There's no advantage in hiding it. You already know how I fight. Solen scouted me two days ago, from the gap in the east stands. I saw him." The faintest suggestion of something that might, on a less controlled face, have been amusement. "I let him watch. It didn't change anything I planned to do."
+The courtyard had changed.
 
-Aldric filed that too — a small, cold confirmation that whatever quiet advantage Solen thought he'd handed him, Ardell had already priced it in — and felt, for the first time all week, something closer to real fear than nerves.
+Where the lanterns had been a pale show under the sunset, there were torches now, and the torchlight had a different quality, harder and more yellow. Faculty moved across the flagstones in pairs, with the clipped economy of people who had a job and weren't going to discuss it with anyone standing nearby. City watchmen in green cloaks were spreading out from the dais in a loose, purposeful fan. A broom lay abandoned beside a pool of dark glass.
 
-*You've made him wait longer than his plan accounts for,* Solen had said, three days ago, in a gap between the stands. *That's the only gap there is.*
+He wanted, with a hunger that surprised him, to understand what had just happened. He suspected he wouldn't be allowed to.
 
-It was the only plan he had left. He decided, walking to his mark, that it would have to be enough.
+He tried the most obvious source first.
 
-For the first three minutes, it very nearly wasn't.
+Bavel was crossing the dais with a strip of torn cloth wound round one forearm, moving like a man who meant to keep moving until someone made him stop.
 
-Ardell's water technique rose the moment the judge called the ring open — not a shield exactly, something closer to a curved sheet of the air's own moisture drawn taut and made solid, rippling faintly at its edges like a held breath. Aldric's first Mana Bolt struck it and simply vanished into it, absorbed rather than blocked, the way water takes a stone without ever quite breaking.
+"Instructor."
 
-"That's new," Aldric said, watching a faint cloudiness stir inside the ward where the bolt had gone.
+"Vane." Bavel didn't slow. "You're supposed to be with your friends."
 
-"It holds what it takes. Up to a point." Ardell didn't sound like a man explaining a trick. He sounded like a man stating a fact he'd stated many times before, to many opponents, none of whom had found a use for the information. "I'll release it eventually, on my own schedule, at a moment of my choosing. Until then, everything you spend against it is simply banked."
+"I was. I have a question."
 
-It was, Aldric realized with a sinking, familiar feeling, exactly the trap Solen had described — a wall that turned every attack into fuel for its own eventual answer, patient past the point where patience should have been possible for anyone his age. Aldric slowed his own pace deliberately, refusing the rhythm Ardell's stillness invited, and for a long, strange stretch of the match neither of them did very much at all — two patient fighters, each waiting for the other to be the one who broke first, while the crowd's noise thinned into something closer to held breath than cheering.
+"I have several answers, and none of them are for you." There was no cruelty in it. It was the same flat economy he gave everything, and it was somehow worse.
 
-It was Aldric who broke it, eventually, though not the way anyone watching expected. He stopped attacking the ward at all. He simply moved — sideways, low, forcing Ardell to track him rather than absorb him, spending nothing, offering nothing for the ward to bank — and watched, with something that might have been the first real hope of the match, the faint line of concentration deepen at the corner of Ardell's mouth.
+"Who were they?"
 
-*He's holding the ward open longer than he wants to. He doesn't like this. He's used to a fight that feeds it.*
+Bavel stopped.
 
-Aldric kept moving. He didn't attack again for nearly a full minute — an eternity, in tournament terms, long enough that a section of the crowd actually started to boo, certain they were watching two frightened boys stall a final neither wanted to lose — and somewhere in that minute, low and insistent, the thing in his chest started testing the door again.
+He turned, then. He looked at Aldric for exactly as long as it took to look properly, and something in his weathered face shifted by a fraction. Not warmth. Its nearest professional cousin.
 
-He recognized it instantly this time. There was no surprise left in it, only the same old, tired argument he'd been having with himself since Ashford: *not now, not here, not in front of the entire kingdom.*
+"You did well tonight," he said. "Better than well. I'd tell you to be proud of it, except I don't think you've room left over for pride, and I don't blame you." He was already moving again. "Go and sit down. That's an order, not a suggestion."
 
-And then, for the first time in two years, he heard himself ask a different question.
+"That isn't an answer."
 
-*Why not?*
+"It's the only one on offer," said Bavel, and the distance did the rest.
 
-He didn't have an answer that satisfied him. He had, instead, a memory — Essa, the day before, in the quiet behind the library: *that was the mistake, as far as this place is concerned. Just showing up looking the way you do.* He had spent his entire life at Greyveil treating the thing in his chest as a mistake to be managed, filed, suppressed before anyone could see it clearly enough to ask what it actually was. He had never once, not in two years, considered simply letting it be what it was, in front of everyone, and finding out what happened.
+---
 
-He stopped fighting it.
+Nessa Croft found him by the overturned tables.
 
-It didn't arrive the way it had every previous time — not a burst, not an ambush, not something that happened to him while he stood helplessly at the centre of it. It arrived the way a held breath finally, deliberately released arrives: total, immediate, and — for the first time — chosen. The air around him didn't merely distort. It bent, visibly, a silver-white shimmer rolling off him in a wave that had no clean edge to it, no aimed point, nothing that any registry entry could have called a technique. It was simply him, entirely, arriving all at once instead of leaking through a seam.
+She was still in her placement sash from the ceremony, arms folded, watching the faculty work with the flat assessing look she gave everything that wasn't a spell diagram. She didn't say hello. She never did.
 
-Ardell's ward met it the only way it knew how to meet anything — by trying to absorb it, to bank it the way it had banked every ordinary bolt and shell for three long minutes — and for one full second, the water held. Aldric watched, through the strange, cold clarity that always came with this, the cloudiness inside the ward go from faint stirring to something closer to storm, the whole curved sheet of it straining under a weight it had no category for.
+"My mother's sent a runner," she said, to nobody. She was looking at Aldric. "She wants to know whether the Council was the target or the Principal specifically. Nobody's told her either, which she's taking personally, because people generally do tell her things."
 
-Then it didn't shatter, exactly. It simply stopped being water at all, force passing through the place where a wall used to be as though the wall had never fully decided what it was fighting, and Tavish Ardell — controlled, patient, undefeated all tournament on nothing but precision — went down onto the sand without ever having thrown a counter, because there had been nothing left in his plan for an opponent who stopped trying to win.
+"What do you think?"
 
-The silence afterward lasted almost two full seconds before the crowd remembered how to make noise at all.
+"I think if it were the Council, they'd have hit the box, not the dais." She said it plainly, without performance, already turning to go. "Somebody wanted him. Just him. Draw your own conclusions about what that means for the rest of us."
 
-Aldric came back to himself the way he always did — the silver bleeding slowly out of his vision, the world resolving from something too bright and too still into ordinary color and ordinary sound — and found Tavish Ardell already sitting up, unhurt, staring at the space where his ward had been with an expression Aldric had never once seen on him before: something close to genuine confusion.
+"Nessa."
 
-"That wasn't a spell," Ardell said. Not accusing. Just accurate, in the same flat register he used for everything.
+She paused.
 
-"No," Aldric agreed, and offered a hand down, the same gesture Torval had given Rynn, the same one Crest had given Bryn Aldous, the small tournament grammar that meant this is over and we're both still here. "It wasn't."
+"Rynn's in the long tent. He's asleep. His arm's broken." He hadn't known he was going to say it. "He'd have liked someone to know."
 
-"I don't know what it was."
+Something in her composed, unbothered face went very still. She looked at the tent for a moment, at the canvas glowing orange from inside, and her mouth set.
 
-"Neither do I, most days."
+"I'll send a note to my mother," she said at last. "I'll tell her she's to find the best bonesetter in the city and put it on House Croft's account." A pause. "And that if she asks me why, I'll tell her it's the cost of a good question."
 
-Ardell took the hand, considering him with something that had shed all its earlier certainty and hadn't yet decided what to replace it with. "I built that ward on the principle that force is force. Something to be measured and absorbed and returned." A pause, and for once, something in his flat delivery genuinely faltered. "Whatever that was, it didn't measure."
+She went. Aldric stood where he was, rather moved, and not at all certain why.
 
-Aldric didn't have anything true to say to that, so he said nothing at all, and let the crowd's noise — now fully returned, now a solid physical wall of sound crashing down from every tier at once — carry the moment somewhere he didn't have to explain it.
+---
 
-He looked for the King first, out of some instinct he didn't examine closely, and found him on his feet, along with everyone in the royal box, applauding with the specific, slightly startled enthusiasm of a man who'd expected a good match and gotten something considerably stranger. Somewhere below the box, in the faculty tier, Maret sat with his notebook already open on his knee, not writing yet, simply watching, his face giving away exactly nothing. Further along the same tier, Lirien sat very still, hands folded, and did not applaud at all — watching the space where the wave had rolled through with an expression Aldric couldn't read from this distance and suspected he wouldn't have been able to read from any distance.
+He found, in the end, that he'd walked out to the edge of the grounds.
 
-He looked, finally, for the man in expensive grey — the same unhurried, unreadable presence from the semifinal, seated three rows back from the envoy's box — and found the seat empty. Gone, sometime in the last several minutes, without waiting to see how the match he'd apparently found so interesting actually ended.
+He hadn't meant to. His legs, which had been carrying him a good deal further than they were meant to all day, had simply gone on, down the length of the courtyard past the last of the lanterns to the outer wall, where the gravel path gave out and the grass began. Beyond the wall the trees rose black against a sky going from gold to deep blue. A line of torches moved along the edge of them, bobbing in and out of the shadow, faculty and watch, working the treeline in a widening arc.
 
-Aldric stood with that for a moment, the cheering enormous and disorienting around him, and felt something cold settle in underneath all the noise — a small, specific unease that had nothing to do with winning and everything to do with the particular kind of person who watched a thing that closely and then left before it finished.
+Somewhere out there were the three who'd got away.
 
-He filed it. There was, for the moment, nothing else to do with it.
+He stood at the wall with his hands on the cool stone and looked at the trees. He should have gone back. He knew that. The healer had told him to sit, and Bavel had ordered it, and a boy with a broken arm was lying under a canvas roof because Aldric had looked the wrong way.
 
-Rynn's voice found him again, closer this time, already climbing over three separate strangers to reach the rail. "YOU WON. Aldric. You WON the entire — I don't even have words, I've used all of them already, I used them all on the semifinal—"
+*Gone off to be a hero,* Rynn had said. *He'll want someone to be loud for him.*
 
-"You could try new ones."
+He was looking at the dark between two oaks when something detached itself from it.
 
-"There aren't any left. You've used up my whole vocabulary in four days. I'm going to have to learn new words just to keep up with you, and frankly I resent it."
+---
 
-Aldric let himself smile at that, finally, the first real one all match, and turned to meet him, and did not look back toward the empty seat again, though some part of him — the part that had spent two years reading rooms for a living — already knew he was going to think about it long after the cheering stopped.
+It didn't run.
+
+That was what he'd think of afterwards: it didn't run. It came out of the trees at a quick, controlled walk, with the unhurried look of a man who has realised that running will draw more eyes than walking. A catering uniform, gone wrong in the dusk. An apron torn at the hem. One of the three.
+
+It was a long way off. Thirty strides, perhaps forty, across the open grass between the wall and the trees. The torches were all in the wrong place. The nearest was a hundred strides to the west, bobbing, turned away.
+
+Nobody had seen him but Aldric.
+
+He ought to have shouted. His mouth was open, and he'd drawn the breath. But the figure didn't look at the torches, or at the courtyard, or at the dais, or at the wall, with its single boy standing against it.
+
+It stopped.
+
+It shouldn't have. Every part of the night had been built around not stopping, not being seen, being over the ridge before the line closed the gap. And for one full and deliberate second, a man with a price on his head and a search party on his heels stood in the open grass in the failing light and looked, directly, across forty strides of dusk, at Aldric.
+
+He was a stranger. Aldric would swear to that afterwards. Middle height, a lean face, hair cropped close. Nothing about him that he had ever seen. A face you'd pass on a market day and not remember.
+
+But he looked at Aldric as though he *knew* him.
+
+It wasn't hostility. Aldric had had a year of hostility and knew it intimately. It wasn't the idle curiosity of the man in expensive grey at the bracket board, nor the patient, open, unplaceable interest of the man in the bannerless seat. This was something else, and it took Aldric an appalled instant to name it.
+
+Recognition.
+
+The look of someone who had come to this place already knowing a face, and had found it in the crowd, exactly where he'd been told it would be.
+
+The man lifted one hand.
+
+Not a wave. Not a threat. Slowly, with an odd, almost courteous deliberation, he laid two fingers flat against the centre of his own chest. Just below the collar. Over the breastbone.
+
+Twice.
+
+Aldric's breath stopped.
+
+That was where it lived. The place behind the sternum where the pressure had always begun: the coal in the banked fire, the silver, the door. A place he had never named aloud to anyone. Not to Maren. Not to Daran. Not to Rynn, or Solen, or Lirien, who knew nearly everything and had never once been told where to look.
+
+He hadn't said it. He hadn't ever said it.
+
+*He knows where it is.*
+
+The man lowered his hand. For a moment longer he went on looking, and there was something in his face, now that Aldric could bear to look at it, that wasn't triumph either. It was nearer to wonder. Or to pity.
+
+Then he turned and walked, quite unhurriedly, back into the trees, and the dark closed over him like water.
+
+A shout went up, far away. Somebody on the search line had finally caught a movement at the treeline, too late to matter. Torches swung. Boots thudded. A whistle shrilled twice.
+
+Aldric didn't move. His hands had gone cold on the stone.
+
+---
+
+It was Solen who found him.
+
+He came up the grass slowly, a tall thin shape against the lanterns, with his hands at his sides and no page in them. He looked ill. He'd been in a tent with a drugged friend for an hour and he had the shut, careful look of a boy holding a very full cup.
+
+"The healer sent me out," said Solen. "She said I was making the tent worse." He stopped beside Aldric at the wall and looked at the trees. "They've sent for the Principal. They're calling it in. I overheard a watchman. They've lost them."
+
+"Yes."
+
+"You're very pale."
+
+"I'm tired."
+
+"You've been tired all day. This is different." Solen's flat grey eyes moved from the treeline to Aldric's face and stayed there, and Aldric felt them go over him the way they went over a ledger: carefully, completely, looking for the line that didn't add. "What did you see?"
+
+*A man touched his chest.*
+
+*He knows where it is.*
+
+The words were in his mouth. He could feel them there, exactly shaped. For a year he'd told Solen things, a little at a time, sideways, at the speed Solen's patience could bear. He'd told him about Records and Dross and the Greyback's torn feet. He had never told him about a door.
+
+If he told him now, Solen would work it out. He would do it before the sentence was finished, in that flat patient way, and he'd say *breastbone,* and he'd say *how does a stranger know,* and then the two of them would stand at a wall at the edge of the world with the sum on the grass between them and no way at all to make it come out kind.
+
+"Nothing," said Aldric.
+
+Solen looked at him.
+
+"One of them stopped. In the trees." It was true. It was the smallest true piece he could find. "He looked at me. That's all."
+
+"Looked at you."
+
+"Yes."
+
+"For how long?"
+
+"A second."
+
+"That's a long time, for a man running." Solen was silent for a moment. "I'd like to ask what it meant."
+
+"I don't know."
+
+It was the first time in a year that he had lied to Solen. He was aware of it. He had the feeling of having stepped off something, a very small step, a hand's breadth, off a stair he had thought was solid.
+
+Solen didn't say anything for a long moment. Then, very quietly: "All right."
+
+He didn't press. He didn't ask again. He turned his head and looked at the trees, and Aldric saw him fold the question away into some private ledger, with the same careful hands that had straightened a trodden page, and put a mark beside it that would stay there as long as it took.
+
+"I'm going back to him," said Solen. "He'll want someone there when he wakes."
+
+"I'll come."
+
+"No." It wasn't unkind. "Stay a little. You look as though you ought to." He went three paces down the grass and stopped, without turning. "Aldric."
+
+"Yes?"
+
+"Whatever it is." The thin voice was very steady. "I'd rather you told me late than never. I'd just like to be told."
+
+He went on up the lawn toward the long tent, with the lanterns making a thin gold edge on his shoulders.
+
+Aldric stood at the wall alone.
+
+The trees were very dark now. The torches had gone deep into them, small as sparks. Somewhere in there a man in a catering apron was walking away through the wood, and he knew exactly where to put two fingers on a boy who had never said it to a soul.
+
+It hadn't been a threat, or a signal, or a warning.
+
+It had been a greeting.
+
+---
+
+*End of Chapter 44*

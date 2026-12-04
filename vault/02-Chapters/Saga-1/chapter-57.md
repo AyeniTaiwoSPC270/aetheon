@@ -1,6 +1,6 @@
 ---
 chapter: 57
-arc: 7
+arc: 5
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,163 +8,185 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2015
+word_count: 2098
 ---
 
-# Chapter 57: What the Kingdom Filed
+# Chapter 57: The Last Ordinary Week
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
 — Aldric Vane —
 
-"Ten stones says he reads it standing," Rynn whispered.
+"It says *noted,*" said Rynn. "Not *fined.* Not *punished.* Noted. Do you know what that means?"
 
-"He always stands," Solen whispered back.
+"It means they'll write it down," said Solen.
 
-"Then twenty says he doesn't *look* at it. He memorizes it. He's the type. He'll recite the whole thing to the back wall with his eyes shut and dare us to laugh."
+"It means they'll write it down *forever.* In ink. In a drawer that outlives us all." Rynn tapped the refectory door, where a fresh notice had been pinned overnight in Bavel's handwriting: *ALL LIBRARY LOANS TO BE RETURNED BY FRIDAY. FAILURE WILL BE NOTED.* Somebody had drawn a small shocked face beside the last word. It was, Aldric was fairly sure, Rynn. "I've got a book on drainage I never finished. I'm going to be noted for *sluices.*"
 
-"That is not a bet. That's a character assassination."
+"Sluices are underrated," said Aldric, before he could stop himself.
 
-"It's both," said Rynn, with dignity.
+Solen gave him a look of mild flat interest. "Is that a quote?"
 
-Aldric kept his eyes on the ledger in front of him and did not join in. He did not need to. Maret had walked in with a sealed sheet of good paper in his left hand, the kind with the Crown's mark pressed into the corner in wax, and had set it on the lectern without a word. He had opened the class register. He had taken the roll, without a single name spoken aloud. He had then stood, hands folded behind his back, and looked at the sheet for almost a full minute as though it were a diagram somebody had drawn incorrectly.
+"Something I heard."
 
-The room had gone quiet in stages, the way a room does when it can feel weather coming.
+"From whom?"
 
-It had been some days since the term's last real event, and the academy had spent every one of them pretending, with great skill, that nothing was outstanding. The tournament had been settled. The attack had been discussed to death and then quietly buried under a rumor about a second-year's engagement. In the corridors, in the refectory, in the long, dull afternoons of the winding-down term, the general agreement was that the year had had its drama and would now be so good as to conclude.
+"A person," said Aldric, "who reads a great deal."
 
-Then the notice had arrived. Every class, the order said, in every academy of the realm, to be read aloud before noon.
+Rynn looked between the two of them like a man watching a match he'd bet on and could no longer follow, gave up, and opened the door one-handed.
 
-Maret picked it up, and broke the seal, and did not look at any of them.
+It was the last week of term, and the whole of Greyveil had gone soft at the edges.
 
-"By order of the Crown," he read, in the exact voice in which he read a mana diagram's title, "the investigation into the deliberate redirection of creatures within the southern provinces has concluded."
+The signs were everywhere, if you knew where to look. Trunks stood open in the dormitory corridors, half-packed and mostly abandoned, as though their owners had wandered off to reconsider. Second-years crossed the courtyard in loose clumps, carrying things they had no business carrying: a lamp, a chair, one enormous potted fern that two boys were moving between them with the terrible solemnity of a coffin. The lists for next year's sections went up on the east board on Friday. Everyone pretended not to be waiting for them. The pretence had lasted, at last count, about six hours.
 
-Rynn's elbow found Aldric's ribs. He did not turn his head.
+And nobody, Aldric noticed, knew what to do with the year.
 
-"A single individual has been taken into custody. The Crown is satisfied that the individual responsible for the offences in question has been identified and apprehended, and that no further danger to the realm arises from them. Details of the offences, and of the proceedings, are sealed by order of the Crown and will not be released." Maret turned the page over. There was nothing on the back. "The earliest of the offences in question predates the present academic session. The Crown thanks the investigating officers and the public for their patience. The matter is closed."
+He had expected it to be like finishing a book: a page, a last line, a closing of the cover. It was more like a house at the end of a long party, where everyone is on their feet looking for their coats and nobody wants to be first to say what the evening had been. People said *well.* People said *that was a term.* Two first-years had a long delicate conversation about the weather, each clearly trying not to say the word *tournament,* and each clearly aware that the other was doing the same.
 
-Silence.
+It was strange. It was almost restful. It was very much not restful.
 
-It was, Aldric thought, the least informative thing a person could say aloud in a room full of people who badly wanted information. It had a shape, and the shape was a door, being closed, quietly, by someone who knew exactly how it would sound.
+"We should do something," Rynn announced over the bread. "Tonight. The three of us. Something completely without purpose."
 
-"That's it?" Rynn breathed.
+"That is most of what we do," said Solen.
 
-"That's it," Solen said, in a voice with nothing in it at all. "Two hundred and sixty-one words. I counted. Last year's harvest levy notice was four hundred."
+"I mean *deliberately.*" He pointed the crust at Aldric like a small edible sword. "No plan. No mystery. Nobody attacked, nobody watched, nobody giving anybody's head a look. An entirely uneventful evening. I've researched it. It's a thing people do."
 
-"It's *shorter than a tax.*"
+"Where did you research it?"
 
-"It's shorter than a sale on wool," Nessa Croft said, from the row behind them, in the flat, practical tone of someone reading a price. Aldric hadn't heard her lean forward. "My mother's runner told me it would be. She said the Crown had a habit, when it wanted a thing to stop being discussed, of saying almost nothing in the most official possible way." She paused. "She said the shorter the notice, the bigger the file."
+"I read a book once." A pause. "It was about sluices."
 
-Nobody answered that.
+"That isn't a book about evenings."
 
-A hand went up two rows ahead, small and hesitant, belonging to a first-year Aldric only half knew. "Instructor? Does that mean we're safe?"
+"It had a *chapter.*"
 
-Maret regarded the hand for a moment. "It means the Crown has stopped discussing it," he said. "That is a different claim. I do not answer questions the notice did not."
+Aldric found that he was smiling. A real one, unguarded, the sort he hadn't caught himself wearing since some time before the bracket went up. It felt like using a muscle after a long illness: unfamiliar, a little sore, and unexpectedly good.
 
-The hand went down slowly. Somewhere in the back, a very small voice said, "Thank you," and Maret, who did not respond to gratitude any more than he responded to anything else, turned a page.
+"Fine," he said.
 
-Maret laid the sheet back on the lectern and squared it against the edge with two fingers. He did not speak. He did not look up, or offer the class a word of context or comfort or correction, and Aldric, who had spent the better part of a year learning to read a man whose reactions went nowhere but inward, found himself watching Maret's other hand.
+"Don't say *fine.* You say it like a man handing over a weapon."
 
-It had gone to the pocket of his coat. It came out with the small black notebook.
-
-Maret opened it. He uncapped a pen. He wrote, quickly, one line, in a hand too small and too far away to read from the third row, and then he did something Aldric had never seen him do in all the time he had watched him.
-
-He underlined it. Twice.
-
-Then, for perhaps a second, his eyes lifted from the page and found Aldric's.
-
-It could not have been anything. Maret's gaze went over every student in that room at least once every lesson, checking the row for a diagram gone wrong. But it stopped. It stopped for the length of a single breath. And then it went on, unhurried, to Pell at the window, and to the wall clock, and to the ceiling, as though checking every place a wrong answer might hide.
-
-"Return path," said Maret, and turned to the board. "Diagram seven. You have thirty minutes."
+"Yes," said Aldric. "Good. That's the plan."
 
 ---
 
-It was, in fairness, a very ordinary thirty minutes.
+They had the evening on the dormitory steps, because it was the only place any of them had ever chosen on purpose.
 
-Aldric drew the return path. It came out clean, with all three branches and the small feedback loop that everyone else got wrong. He had a fairly precise sense of what he was doing with his hands and almost none of what he was doing with his mind, and this, he thought, was probably the healthiest state of affairs available to a person who had just been handed a notice with a wall built into it.
+The same flight, the same worn edge, the same view of the empty courtyard and the dark window across it that no longer had anyone in it. Aldric sat on the third step. Rynn took the second, sprawled, one boot on the stone and the other on Aldric's shin, entirely without apology, his arm in its board propped on his knee like a piece of cargo. Solen sat above them both, with the exact economy of a man who had decided where he would be and was now merely completing the paperwork.
 
-*The earliest offences predate the session.*
+Rynn had brought a cake. It was a small, dense, slightly lopsided cake, and he refused to say where he'd found it. "It's a gift," he said, "from an anonymous friend. Or the kitchen. The distinction is legally murky."
 
-Which ones? There must have been several. There was a *deliberate redirection of creatures,* which meant plural, which meant a long list of unlucky places, and the southern provinces were not small. Somewhere on that list there was a farm, a road, a ford that had gone quiet after dusk. Whoever they were, they'd been told, in two hundred and sixty-one words, that it was over.
+"You stole it."
 
-He drew the next branch a little harder than it needed.
+"I was *given* it, in a manner that should not be examined."
 
-"You're pressing," Solen murmured, at his shoulder, not looking up. "The line's gone thick. It'll show on the copy."
+They ate. They talked about nothing. It was, Aldric thought, a very difficult thing to do properly, and the three of them were terrible at it: forty minutes of reasoned argument about whether wool could technically count as a sale, a heated exchange about the exact height of the ceiling in the refectory, and a long patient explanation from Solen of why a goat that did not exist could nevertheless be said to have lost a wager.
 
-"I'm aware."
+"It's hypothetical," said Solen.
 
-Something landed on Aldric's desk. It was a folded scrap of paper, of the kind Rynn believed to be undetectable by instructors, and it said, in large, hopeful capitals, *I OWE SOLEN TWELVE STONES. DO YOU HAVE ANY STONES.*
+"It's *mine,*" said Rynn.
 
-He passed it back without looking, with the words *no* and *pay him* added underneath in a very small hand.
+"You can't own a hypothetical goat."
 
-"You've got the face," Solen said, apparently to the diagram.
+"I'd like to see you take it from me."
 
-"It's the same face."
+"I could take it from you in a sentence."
 
-"It's not." Solen made a small, exact mark in his own margin, apparently a correction. "You've been doing arithmetic all week and nobody's told you the answer. I'd like to say it gets easier, but I've no data."
+"Try."
 
-That, at least, was true, and Aldric let it stand.
+He tried. He was correct. Rynn surrendered it with the wounded dignity of a man robbed of something very small and very dear, and Aldric laughed until his ribs hurt, and then, because it seemed the evening for it, laughed some more.
 
-"If the notice were a diagram," Rynn hissed, leaning across the gap, "where's the missing return path?"
+Torval came by about the fourth bell, carrying a wardrobe on his back. A whole wardrobe: oak, tall, the sort two grown men would call an afternoon's work. He did not seem in any difficulty. He set it down on the flagstones, nodded to the three of them with civil gravity, and said, "It belongs to my cousin. He asked me to move it," in the tone of a man reporting the weather.
 
-"Rynn."
+"Where's it going?" asked Rynn.
 
-"I'm being clever."
+"Up." Torval paused. "I thought I'd tell you. My House wants me home a week early." He looked, briefly, at Aldric. "It was good to fight you."
 
-"Be clever quieter," said Solen.
+"It was. I'm still sore."
 
-"He's not wrong," said Nessa Croft, from behind them, at a volume that made all three of them stop.
+"Good. It's meant to be." And he picked up the wardrobe again, and went up the stair with it as though it were a satchel, and none of them said anything for a moment.
 
-Behind them Rynn had begun trying to sneak a look at Maret's notebook by means of what he clearly believed was a subtle stretch, and was being ignored by the notebook's owner with an expression of near-perfect neutrality. It was, Aldric thought, the closest thing to a duel the room had produced all term, and Rynn was losing it politely. At the front of the room Maret had returned to the lectern and taken up his ledger, and had not so much as glanced at his coat pocket since the pen went in.
-
-*He underlined it.*
-
-Aldric considered, in the abstract, how many things there were on a Crown notice to underline. He was not certain there were any. The notice had not been designed to be underlined. It had been designed to be read once, filed, and forgotten, and the only person in the room who had responded to it as though it might, in fact, be evidence of something was the one man who never responded to anything aloud.
-
-Which meant either that Maret knew something about it that the notice hadn't said, or that it had said something Aldric hadn't heard.
-
-He went back over the words, quietly, the way you go back over a tune. *Redirection of creatures.* *Southern provinces.* *Sealed.* *The earliest predates the present session.* *A single individual.*
-
-*Redirection.* He stopped on it. It was an odd word. It wasn't *attack,* or *summoning,* or *release.* It described a thing that already existed, being turned somewhere it hadn't meant to go.
-
-He waited, quietly, for the thought to finish. It had the feel of a sentence with the last word missing.
-
-Nothing came.
+"That," Rynn said at last, "was the most Torval thing that has ever happened."
 
 ---
 
-Class ended the way Maret's classes always ended, on the last syllable of a diagram and not a moment after. The room broke apart into its usual currents. Rynn, halfway to the door, announced to no one in particular that he was owed twenty stones by a man who did not, technically, exist. Solen, walking beside him, corrected the figure to twelve.
+It was Rynn who suggested the awards.
 
-Aldric was the last to leave, for no reason he could have explained.
+He announced it sometime after the cake was gone. A *ceremony,* he said. A small one, held on the steps. Each of them would give a prize, in a category of his own devising, to whichever of the other two most deserved it. There would be no speeches. There would be one speech. It would be his.
 
-At the door he glanced back. Maret was at the lectern, alone, the register open, the sheet from the Crown folded once and placed square beneath it. The notebook was gone. If it was in the pocket, it gave no sign.
+"Most Improved Vocabulary," he said, presenting Solen with an imaginary medal. "For a man who has gone from *no* to *I would prefer that you didn't.*"
 
-Maret did not look up.
+"Thank you," said Solen. "I accept this on behalf of all my previous refusals."
 
-"Vane," he said.
+"Loudest Person In A Room Where I Was Trying To Be Quiet," said Solen, and Rynn took a bow. "Most Likely To Say *Fine* When He Means Something Else," Solen went on, and Aldric raised a hand and was applauded, ironically, by two people who knew exactly how deserved it was.
 
-Aldric stopped.
+"Most Likely," said Rynn, "To Run *At* Something."
 
-He had been prepared, on some level, for almost anything. A question. A reprimand about the thickness of his line. A sentence with a hook in it.
+The step went quiet.
 
-"Your third branch," Maret said, to the ledger. "It's correct."
+It wasn't a large quiet. It came in the space of a breath, as a shadow slides across a floor when a cloud passes the sun. Solen's hand, which had been half-raised in mock applause, stopped where it was. Rynn's grin stayed on his face for exactly one heartbeat longer than it should have, and then, quite slowly, ceased to be a grin at all.
 
-That was all. It was the closest thing to praise Aldric had ever heard from him, and it landed the way a stone lands in a very still pond, without splash, and with a great deal of consequence spreading out from it in circles.
+Nobody said the word. Nobody said *the attack,* or *the courtyard,* or *the camp,* or *a board and a sling.* But it was there in the air like a smell. A boy who had run at things, and a boy who had been told twice to stay, and a boy who had looked the wrong way. It had been building quietly in three people who had all been very careful not to mention it. It had found the shape of a joke to slip through, and was now standing on the step in front of them, waiting to be spoken to.
 
-"Thank you, Instructor."
+Aldric felt his mouth start to move.
 
-Maret turned a page. It was over.
+He didn't know what he was going to say. Something true, probably. It was that sort of evening, and he was very tired of *fine.*
 
-Aldric stepped out into the corridor. The light lay across the flagstones in long bars, and somewhere down the hall Rynn was arguing with Solen about whether wool could technically be called a sale. It was an ordinary day. In an hour it would be an ordinary afternoon.
+"—which," said Rynn, loudly, "brings me to the winner. Because the winner, and I want this on record, is the *goat.*"
 
-He had thought about a captured man for days. He had thought about his face, and his armored captor, and a sword that hadn't needed a spell, and a seat with a dash where a name should have been. He had thought about the shape of the world, and what it had room for, and whom.
+Solen blinked.
 
-And underneath all of it, unnoticed until now, a single word had been going round like a burr in a sock.
+"The goat," Rynn continued, rising, one hand pressed over his heart. "The hypothetical goat. Who has been *through* things this term. Who has lost a wager to a man who does not exist, been denied by a legal argument, been tried in absentia, and has *never once complained.* Ladies and gentlemen. The goat."
 
-*Redirection.*
+A pause.
 
-He had no reason for it to matter. It was a dull, official word, the sort a clerk uses when he does not want to say what happened. But it had felt familiar, standing in Maret's room with the notice in the air: a word he had heard once, a long time ago, in a language he hadn't yet learned to read. And Maret, who read everything, had read it first.
+Aldric started laughing. He couldn't help it. It came up from his chest, from somewhere underneath the shaking he'd carried since the day of the camp, and it wasn't at the joke. It was at the *timing.* At a boy who couldn't keep a secret for the life of him and had just kept the most important one of the year, in the space of a sentence, by being ridiculous.
 
-Aldric stood at the foot of the staircase for a long moment, holding a sentence with the last word missing, and could not, for the life of him, say why it frightened him.
+Solen was laughing too, in his own way: a single dry helpless exhale through the nose, and then a long silence in which he looked at neither of them. "That was an extremely bad speech," he said finally.
+
+"I know," said Rynn, sitting, and Aldric saw that his good hand wasn't entirely steady. "I've been working on it for hours."
+
+Nobody said thank you. It didn't need to be said. It hung there on the step, exactly as heavy as it should be.
+
+---
+
+It was quite late when they went in.
+
+Aldric stayed a minute after the others, as he always did, for no reason but that it seemed rude to leave a place without looking at it. The steps were cold. The courtyard was black and silent. The dark window across the way was still dark, and he didn't wait for anything to move in it.
+
+He had once said that some people called three of them a group, in this same courtyard, on these same steps, and hadn't meant it as a compliment. He hadn't meant it as anything. It had been a word for three people who kept sitting in the same place.
+
+That wasn't what this was anymore. Nobody had decided it. Somewhere between a bracket and a Final and a courtyard full of overturned tables, the three of them had stopped being a thing that happened to be true and become a thing that was simply so, as a house becomes home without anybody noticing the day the furniture stopped being borrowed.
+
+It was the best thing that had happened to him all year, and he had not been looking.
+
+He stood, and stretched, and went up.
+
+---
+
+The slip was on the floor just inside his door.
+
+It had been pushed under, he supposed, an hour or so ago: a small square of cheap grey paper, folded twice, in a cramped, careful hand he knew. He'd seen it once, drawing a loop in the air in a dusty passage behind a hundred grey shelves.
+
+*Third row, fourth shelf,* it said. *I went to put your folder back this evening after the clerk's rounds. It isn't there. Nor is the sleeve behind the last page. Both slips. They didn't sign the movement book either. They didn't need to. Whoever took them has the key.*
+
+*Don't come down. I'll keep looking.*
+
+*—D.*
+
+Aldric stood in the lamplit room with the paper in his hand.
+
+The trunk lay open on the floor where he'd left it that morning, empty except for the half-packed edge of a winter coat. The evening had been a good one. It had gone, in every way that counted, exactly right.
+
+And somewhere in a building he'd walked past a thousand times, in the dead of a night with no clerk in it, someone had opened a locked back room and lifted two slips of grey paper from behind the last page of a boy's file. The one that said *variance.* The one that said *stray.* The only written proof, anywhere in the kingdom, that the Bureau had closed Ashford in six days.
+
+*The Crown has filed it,* he thought.
+
+*And now somebody's taking the file away.*
+
+He folded the coat. It took much longer than it should have.
+
+---
+
+*End of Chapter 57*

@@ -1,77 +1,219 @@
 ---
 chapter: 34
-arc: 5
+arc: 3
 saga: 1
-pov: [Daran]
+pov: [Aldric Vane]
 status: approved
-characters: [Daran]
+characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2218
+word_count: 2026
 ---
 
-# Chapter 34: Daran Alone
+# Chapter 34: The Bracket
 
-### Saga 1, Arc 5
+### Saga 1, Arc 3
 
 ---
-— Daran —
 
-Three hundred and twelve.
+— Aldric Vane —
 
-He didn't say it aloud. He never said the number aloud, on principle — a number said aloud started to sound like an excuse the moment it left your mouth, and he had promised himself, somewhere around day forty, that he would not become a person who needed excuses ready in advance. But it sat behind his eyes anyway, the way it sat there every morning before the light was worth anything: three hundred and twelve days since a hall in Valdris Prime had read his name and then not read it again, and fifty-three left until the year he'd given himself ran out.
+Half of Greyveil had had the same idea, which was to get to the bracket early and read it privately before anyone could watch them read it.
 
-He drew the sword — a plain one, cheap steel, the kind a farrier's second cousin sold to men who couldn't afford better and didn't ask why they wanted it — and started the first form before his hands had finished being cold.
+So nobody read it privately. Everyone read it together, in a crush of elbows in front of the notice board outside the arena gate, pretending to each other that they were only passing by.
 
-The yard behind Hask's stable smelled the way it always smelled at this hour: manure, wet straw, the particular mineral sharpness of a well nobody had cleaned the moss out of in years. Hask paid him in a cot above the tack room and two meals and didn't ask questions, which made him, by a wide margin, the most useful person Daran had met since Ashford. Not a friend. Daran had stopped sorting people into friend and not-friend somewhere around month four; it turned out to be a category that cost more to maintain than it returned.
+Aldric had come early on purpose. It hadn't helped.
 
-Form one. Weight forward, blade low, the turn that opened into form two before the wrist had finished committing. He'd drilled it enough thousand times now that his body ran it without asking his permission, which he understood, intellectually, to be the entire point of drilling anything — and which still, some mornings, made him feel less like a swordsman and more like a bell somebody had rung once, a very long time ago, and left ringing.
+The arena rose behind the board like something that had been waiting a long time to be looked at. Grey stone in tiers, higher than the assembly hall, higher than anything at Greyveil that wasn't a mountain. Pennants hung from the top rail, still and heavy in the morning air. Workmen were hammering somewhere in the upper tiers, fitting the noble boxes with cushions.
 
-The book he'd learned it from — bought off a retired Sword Unit quartermaster for three weeks' wages and a lie about who it was for — had a diagram for this form with the weight distribution marked in careful, tidy percentages, as if a person's feet could be instructed in fractions. Daran had spent the first two months following the fractions exactly and falling down exactly as often as the diagram implied he shouldn't. It was only around month three that he'd understood the actual lesson buried underneath the numbers: the diagram was for a body that didn't yet know what it was doing. His job was to become the kind of body that didn't need the diagram, and then burn the diagram, metaphorically, since actually burning it would have wasted three weeks' wages twice.
+Late spring. Three weeks to the Grand Tournament. And this morning, the bracket.
 
-Form two failed him on the turn, same as it had failed him yesterday and the day before that and, if he was honest — which he tried to be, in the mornings, before the day gave him reasons not to be — probably every day back to whenever he'd started counting.
+Sixteen names. Sealed under glass in a fresh frame so that nobody's excitement could reach in and change anything.
 
-He reset. Did it again.
+He found his own as he found most things in a crowded room — not by looking for it, but by noticing where the noise thickened.
 
-His hands had changed more than any other part of him this year. He hadn't expected that — had expected the shoulders, the legs, the specific ache that lived now in a lower back that used to belong to a boy who thought a full day's farm work was hard labor. The hands had surprised him: a permanent thickening across the palm where the grip sat, two knuckles that no longer closed all the way flat, a scar along the outside of his left thumb from a training blade with a burr he hadn't caught until it had already opened him up. He looked at them sometimes, in the grey light before the sun cleared the stable roof, the way a stranger might look at another man's hands and wonder what they'd been used for. His own answer would have taken longer to give than anyone asking would have wanted to hear.
+*Fourth seed. A. Vane.*
 
-Hask came out once, midway through the fifth form, to throw slops to the hogs on the far side of the yard, and lifted two fingers at Daran without breaking stride — the whole of their morning conversation, most mornings, and more than sufficient. Daran lifted two fingers back. Neither of them had ever once discussed what he was doing out here before the stable woke, or why, and Daran had come to value the arrangement precisely because it required nothing further of him. A question would have meant an answer, and an answer would have meant deciding, out loud, what any of this was for — a decision he preferred to keep making silently, one form at a time, where it couldn't be argued with.
+He looked at it for a while.
 
-There was a version of this story, he thought, where a man appeared at the edge of a clearing at exactly this point — grizzled, silent, unimpressed, the kind of figure every training-montage instinct in him had been braced for since he was old enough to want one — and told him everything he was doing wrong in nine words, and the nine words fixed it. He had been braced for that man for three hundred and twelve mornings. The man had not shown up. Daran had started to suspect, somewhere around day two hundred, that the man did not exist, that swordsmanship at this level was not secretly handed down by grizzled figures in clearings but built, slowly and without witnesses, out of exactly this: get up, be wrong, get up again, in a stable yard that smelled like a well nobody had cleaned.
+---
 
-It would have been a good joke, if there had been anyone to tell it to. *I trained myself into a sword school. The alternative was waiting for someone to hand me one, and I've noticed that tends to happen to other people.* He didn't finish the thought all the way to a name he'd stopped saying even to himself. He'd gotten better at that too — stopping a thought two words short of where it wanted to go, the same discipline as the footwork, applied somewhere he couldn't see it working.
+"Torval's top seed," said Solen, reading the whole board once, completely, without moving his lips.
 
-Form two, again. The turn came a half-beat early this time, which was wrong in a new and interesting way, and he filed the wrongness for tomorrow and reset a fourth time.
+He wasn't on it. He'd said he wouldn't be, on the east stair, weeks ago, and Aldric had half-hoped he'd change his mind and known he wouldn't. Solen had written his alternative assessment last week and come out of the room looking exactly as he'd gone in, which Rynn had found personally offensive.
 
-Fifty-three days. He had built the number the way he built everything now — deliberately, with a reason he could defend if anyone had been present to ask him for one. A year, exactly, from the day the hall had not read his name, to the day he judged himself ready to walk into a sword school on his own two feet and be taken for what he could do, not what anyone owed him for trying. Not Ironmark specifically. He had crossed Ironmark off the list somewhere around month six, once he'd learned enough about how sword schools actually assessed a walk-in applicant to understand that arriving as a complete unknown, with no lineage and no letter, would get him a polite refusal and a recommendation to try somewhere smaller. He needed somewhere smaller. He needed, specifically, somewhere that would look at what his hands could already do and not ask first what his name used to mean in a village nobody there had heard of.
+"Sixteen," said Rynn, scanning it with his finger an inch from the glass. "Sixteen names. That's a lot of names. I'm—" He found himself and visibly deflated. "Fourteenth."
 
-He had a name for that place now, three towns south, gathered the slow way — a rumor from a cart driver, confirmed by a letter he'd paid a scribe to write on his behalf, confirmed again by the scribe's own cousin, who'd trained there for two years before deciding he preferred farming. A yard, not a school exactly — a master-at-arms who took six students at a time and turned away everyone he didn't like the look of, no exceptions made for coin. Daran intended to be someone he liked the look of. Fifty-three days to make that true, or close enough to true that a demonstration would carry the rest.
+"You're on it," said Solen.
 
-Form three. Clean. Form four, into the turn — and here, for the first time in three hundred and twelve mornings, something happened that Daran did not immediately have a name for.
+"Fourteenth of sixteen isn't *on* it, it's *clinging* to it—"
 
-It landed. All of it — the weight, the turn, the follow-through that form four demanded and that he had never once, not in three hundred and eleven previous attempts, gotten all the way through without a hitch somewhere in the last third — landed clean, in one motion, with no seam in it anywhere he could find by feeling for one afterward.
+"It's on it."
 
-He stood there a moment, sword still extended, waiting for the feeling that was supposed to arrive when a thing you'd worked at for a year finally worked.
+Aldric found the others without trying. Torval, first. Lirien, third — exactly where Mireth had said, and Lirien would not have been surprised. Crest, sixth, which Aldric suspected was costing Crest more than any of them would ever see. Nessa, eighth, already reading her own line with the face of someone composing the letter home.
 
-Nothing arrived. Not triumph. Not even relief, exactly — relief implied there had been a weight to set down, and what he felt instead was closer to nothing at all, a form completed the same way a form was supposed to be completed, unremarkable, correct, already halfway to ordinary. It should have felt like something. He had built three hundred and twelve mornings toward the specific idea that it would feel like something, and instead it felt like putting down a cup he'd finished drinking from — a small, complete, entirely forgettable act that his body would now simply expect of itself going forward, the bar quietly and permanently raised without ceremony.
+And second seed, a name he'd seen in Doven's room and barely noticed all year.
 
-That unsettled him considerably more than failing form four for the three hundred and twelfth time would have. Failure, at least, he understood. Failure told him exactly where he stood. This told him nothing except that the ground had moved under him while he wasn't looking, and that tomorrow the plain, unremarkable correctness of form four would simply be the new floor, and he would have to find some new failure to measure himself against or the whole apparatus of getting up every morning would stop making sense.
+*T. Ardell.*
 
-He lowered the sword. Somewhere in the stable behind him a horse shifted its weight and blew out through its nose, disgusted by something only it could smell, and the sound was almost enough like a laugh that Daran nearly answered it.
+A ripple went through a knot of second- and third-years near the arena steps the moment somebody read it aloud. "*Ardell?*" one of them said, low. "They're actually entering someone?" — in a tone that made it clear the interesting part wasn't the boy. It was the name.
 
-He thought, with the specific, flat clarity that came only in the half-second after a body finally did something right without asking permission: *he isn't in this anymore.*
+Aldric looked at the lines.
 
-The thought arrived sideways, the way the true ones always did, and took him a moment to recognize for what it was. He'd spent three hundred and twelve mornings measuring himself against a hall that hadn't read his name, and against the shape of a boy in it who had — Aldric's face at the exam, unbothered and unwatched by the same instrument that had doubled back on Daran twice; Aldric's silhouette in a field at dusk saying *we'll both get in* like a fact rather than a hope. He had assumed, without ever checking the assumption, that every morning's count was in some sense a count against that. That form four, when it finally landed, would land as a point scored somewhere Aldric could theoretically see it, even if Aldric never actually would.
+The seeds had been drawn into pairs by lot, the way Bavel said it was always done, so that the top seeds wouldn't always meet the same opponents year after year. You could follow the lines with your eye: each first-round box joined to its neighbour, each pair joined to the next.
 
-It wasn't. It hadn't been, he realized, for longer than he could pin down — weeks, maybe, the measuring quietly replaced by something with no name attached to anyone else at all, just his own hands, his own footwork, his own fifty-three days ticking down toward a yard three towns south that had never heard of the village he was from or the boy he used to know in it. He tried to find the exact morning the substitution had happened and couldn't. It hadn't been a morning. It had been all of them, a little at a time, the way water found its way under a door without ever announcing the specific drop that finally got through.
+He followed the third seed's line.
 
-He didn't examine that too closely. Examining it too closely felt like the kind of thing that could undo a year's work in an afternoon, and he had fifty-three days left and no intention of spending any of them on a feeling.
+If Lirien won her first bout, and Ardell won his, they met in the quarter-final.
 
-He sheathed the sword — cheap steel, plain hilt, wrapped twice more than it needed to be because the wrap was the one part of this whole endeavor he could actually afford to do well — and stood a moment in the grey stable-yard light, working the stiffness out of a shoulder that would ache by midday regardless of what he did about it now.
+He looked round. He didn't decide to.
 
-The road east ran toward Valdris Prime, toward the academy, toward everything he had already decided did not need thinking about this morning or most others. He didn't look that way.
+Lirien was at the very edge of the crowd, at the distance she kept from all crowds. Her eyes were not on her own name but on the line that joined it to *T. Ardell*, and her face was entirely still, and her hands were folded in front of her.
 
-He looked south instead — past the tree line, past where the road he actually cared about bent out of sight toward a yard he hadn't seen yet and a master-at-arms who might, in fifty-three days, decide to look at him twice — and found himself wondering, with no particular urgency and no answer waiting for him, what exactly he meant to do first once he got there.
+Her left hand was folded over her right. Tightly. As if she were keeping something in.
 
-He didn't know yet. For the first time in three hundred and twelve mornings, that didn't feel like a problem.
+She'd told him, in the yard, that there was someone she would have to cast at, at full. Someone who would stand up in it.
+
+She'd known. Before the bracket was posted, she'd known who.
+
+Then she looked up, across the crowd, and her eyes met his, and she turned and left before he could do anything with his face at all.
+
+---
+
+He was still looking at the space where she'd been when the voice arrived behind his left shoulder.
+
+"*Fourth* seed."
+
+It was pitched to carry exactly as far as it needed to and no further. A man in expensive grey, older, the kind of well-dressed that assumed an audience by default. A minor noble, by the cut of him; somebody's uncle, somebody's patron, the sort who came to look at the bracket early so he could be the first to have an opinion about it. He wasn't speaking to Aldric. He was speaking to the woman beside him, who was nodding in the way people nod when they've agreed with something before it's finished being said.
+
+"Somebody's idea of a story, I imagine," the man went on. "The commoner boy, the hair. Seeded above three real Houses." A small, dry laugh. "It would be charming if it weren't going to embarrass someone in three weeks."
+
+Aldric didn't turn round.
+
+Crest would have made him feel something sharp and familiar. An old grievance in a known shape. This wasn't that. This was a stranger who had glanced at a piece of paper and decided, instantly, with complete confidence, that the number beside Aldric's name was a clerk's mistake rather than a fact about him.
+
+It didn't sting the way Crest stung. It sat somewhere lower, and colder, and stayed.
+
+Beside him, Rynn had heard every word and gone very still. He opened his mouth. Aldric put a hand lightly on his arm. Not *stop*. Just *not yet*. And Rynn, for once in his life, read the room and closed his mouth again.
+
+"He's wrong," said Solen quietly, not looking at the man at all. "For what that's worth."
+
+"I know he's wrong."
+
+"I don't think you know it yet. I think you're deciding whether to know it." Solen's eyes stayed on the board. "You'll get there. You usually do. Generally later than would be convenient."
+
+Aldric didn't answer. Something was settling into place in his chest, and it didn't have words yet. Only a decision, arriving whole.
+
+He wasn't going to win this because of Crest. He wasn't going to win it for Varen's bet, or for a man at a window. He was going to win it so that a stranger in expensive grey would have to stand in this courtyard in three weeks and be *wrong*, out loud, in front of the woman who'd already agreed with him.
+
+It wasn't a noble reason. It didn't need to be.
+
+---
+
+The first round wasn't the tournament. The first round was the culling.
+
+Sixteen became eight in a single afternoon, across four practice rings behind the arena, without the King or the stands or any of the ceremony. That was saved for the eight who'd earned it, in three weeks' time, in the arena itself. Results posted as they came.
+
+Aldric's was called to the third ring an hour after midday.
+
+His opponent was a broad-shouldered commoner named Jareth Combe, who fought like a man convinced enthusiasm was a kind of plan. He came in fast and wide and loud, throwing bolts like a man throwing stones at a dog.
+
+Aldric raised a shell.
+
+He let the count start in the back of his head, the way he'd learned in the yard, without meaning to. *One. Two.* He didn't need it. Combe's bolts were heavy and slow and splashed off the shell like rain off a roof. But he listened anyway, to the quiet room at the back of him.
+
+*Four.*
+
+Nothing stirred. Nothing shifted its weight. Combe was loud, but loud wasn't a threat; loud was just loud. The thing in the back of Aldric's chest stayed exactly where it was, unbothered, asleep.
+
+Aldric dropped the shell, stepped inside Combe's next swing, and put one tight Mana Bolt into the sand an inch in front of his boots. The sand jumped. Combe jumped with it, lost his footing, and sat down hard.
+
+He looked up at Aldric for a long moment.
+
+"Yield," said Combe, with the honest relief of a man who'd been wanting a reason.
+
+That was it. Thirty seconds. Nobody had to watch his shell hold or fail under real pressure. Not yet. Not today.
+
+As he walked off the ring, he glanced up at the low wall where spectators leaned. Most of them were looking at the next ring already.
+
+One wasn't.
+
+Varen was leaning on the wall with his arms folded, and his eyes were on Aldric, not the ring. When Aldric met his eyes, he smiled — that easy, enjoying smile — and touched two fingers to his temple, like a man tipping a hat he isn't wearing.
+
+*Don't lose in the first round. I'd hate to be wrong in public.*
+
+He hadn't been wrong.
+
+Aldric looked away first. He wasn't proud of it.
+
+---
+
+He heard the other results in fragments, carried across the courtyard by people who'd seen them. Torval through in four moves nobody could quite describe afterwards. Crest, fast and clean and entirely without theatre. Lirien, over almost before the spectators had found their places. Ardell, who'd stood still and polite for a full minute and let his opponent empty himself out, and then — *something*, nobody was sure what, quick and small — and won.
+
+And Rynn.
+
+Rynn's name came across the courtyard at four o'clock, carried by Nessa Croft herself, who arrived at their wall looking faintly winded and entirely furious.
+
+"He beat me," she said.
+
+Rynn, who had been standing behind her, was grinning so widely it seemed likely to do him an injury.
+
+"*Fourteenth seed*," he announced, "beat *eighth*."
+
+"You knocked my bolt into the *wall*."
+
+"I *aimed* it at the wall."
+
+"You did not *aim* anything, you *flailed* and the wall was *there*—"
+
+"I flailed with *intent*—"
+
+Nessa looked at Aldric with the long-suffering face of a girl who had just lost a tournament bout to a boy who couldn't lower his voice, and who was already, somewhere behind her eyes, composing the letter home and finding it unexpectedly funny.
+
+"Congratulations," she told Rynn, with great dignity. "Please never tell my mother."
+
+---
+
+The eight were posted that evening. Solen read them aloud on the way back to the dormitories, in the voice he used for everything that mattered, which was the voice he used for everything.
+
+"Torval plays Rynn."
+
+Rynn stopped walking.
+
+"Halvon plays Bryn Aldous. Lirien plays Ardell." A pause. "You knew that one."
+
+"I knew that one," said Aldric.
+
+"You've got Corwin Bale."
+
+Aldric turned the name over and found nothing in it. No face. No history. "Who's that?"
+
+Solen didn't answer at once. He was folding his page, and for once he didn't square the corners.
+
+"Old family, quiet colours, stitched small at the collar. Middling record. Middling bolt. Middling shell." Solen put the page away. "And he has been sitting at the back of every one of your yard sessions since the start of autumn, Vane."
+
+Aldric stopped walking too.
+
+"Every one?"
+
+"Every one I was at. Which is most of them. Back row of the spectators' wall. He never fires when you're firing. He never trains when you're training." Solen's grey eyes were very level. "He writes."
+
+"Writes what?"
+
+"I never got close enough to read it. He was always careful about that." Solen looked down the long, darkening corridor toward the arena. "But I've timed him, Aldric. Most people watch a bout. He watches *you*. Your hands, your feet, your shoulders. How long you hold a shell before you change your weight. What you do in the second before you drop it." A pause. "He's been watching you all year. And in three weeks, in front of the King, he finally gets to use it."
+
+The pennants on the arena's top rail had begun to stir in the evening wind.
+
+Aldric thought about the nights in the yard. About the shift in the dark at the back of him, at seven, at eight. About how he'd learned to drop his shell the moment he felt it move.
+
+About how anyone watching him for long enough would know when.
+
+*Anyone watching you for two nights would know,* Lirien had said. *I've watched you for two nights.*
+
+Corwin Bale had watched him for a year.
+
+---
+
+*End of Chapter 34*
+*End of Arc 3 — The Log and the Threshold*

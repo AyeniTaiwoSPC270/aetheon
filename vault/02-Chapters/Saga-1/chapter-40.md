@@ -1,6 +1,6 @@
 ---
 chapter: 40
-arc: 6
+arc: 4
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,109 +8,215 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1631
+word_count: 2202
 ---
 
-# Chapter 40: Crest's Match
+# Chapter 40: Essa
 
-### Saga 1, Arc 6
+### Saga 1, Arc 4
 
 ---
+
 — Aldric Vane —
 
+"You're entitled to four," said a boy Aldric had never met, gravely, outside the dormitory, holding a wax-sealed form as though it might go off.
 
-Aldric wanted to want Crest to lose. He'd wanted it for two years, reliably, the way you want rain to stay away from a picnic — a small, standing preference that required no daily maintenance. Standing in the stands an hour before Crest's own quarterfinal, watching him warm up alone at the edge of the third ring with the same economical precision he brought to everything, Aldric discovered, with some irritation, that the preference wasn't holding.
+"Four what?"
 
-"You've gone quiet," Solen observed.
+"Visitor tickets. For the Final. I need to know *now,* because the seating chart closes at noon, and if you don't use all four they go to the waiting list, and the waiting list is — Vane, I want you to understand this — *considerable.*"
 
-"I'm thinking."
+"I don't have family coming."
 
-"About?"
+"None? Not even a—" The boy consulted the form, as if it might contain an answer Aldric himself lacked. "There's a line here for *guardian or sponsoring household.* Do you have one of those?"
 
-"About how annoying it is that I don't currently want him to lose."
+"I have a mother and a father in a village four days south. A workroom full of herbs, a carpenter's shop, and a neighbour's goat they don't like."
 
-"That is annoying," Solen agreed, with the particular flatness that meant he found this observation genuinely interesting rather than merely conversational. "When did that start?"
+"I can't write that on the form."
 
-"I don't know. Somewhere around the east stair, probably." Aldric didn't elaborate on which particular conversation on which particular east stair he meant, and Solen, mercifully, didn't ask — though the look he gave suggested he had a fairly good idea already, the way he had a fairly good idea about most things nobody had told him directly.
+"Then give the tickets to the waiting list."
 
-Milo and Seya had claimed a spot two rows down, loud in a way neither of them usually allowed themselves to be in public. "Two bolts, clean, that's all he needs," Seya was saying, to nobody in particular, the specific confidence of someone who had actually done the arithmetic rather than merely hoping. "He's better prepared than the seeding suggests."
+The boy looked faintly betrayed. "That *feels* like it should need more paperwork than it does," he said, and went away.
 
-"He's *always* better prepared than the seeding suggests," Milo said. "That's the entire Halvon strategy. Look unbothered. Be extremely bothered in private, at length, for weeks."
+---
 
-"That's not a strategy, that's just anxiety with good posture."
+The common room emptied the moment Aldric walked into it. A courtesy, he understood, and in practice exactly like being watched by an empty room.
 
-"I didn't say it wasn't both."
+He tried the yard. Torval was in it, doing nothing at all in the middle of the sand, standing as a hill stands, and Aldric left him to it. He tried the library. A librarian looked up and said *shh* at him before he'd opened his mouth.
 
-"You two do this for every match?" Rynn asked, dropping into the seat beside them without waiting to be invited, forearm still faintly pink from that morning's cooling charm. "Sit here running numbers like a betting shop?"
+He ended, finally, in the one place at Greyveil that had never once contained another living person when he wanted it to: the narrow cut-through behind the library's east wall. A strip of flagstone, two people wide, roofed with a ribbon of sky. He'd found it in his first week and, until Sable, had never met a soul in it.
 
-"We ran the numbers on your match too," Seya said. "They weren't kind."
+Someone had got there first.
 
-"I don't want to hear it."
+---
 
-"You lasted four minutes against Torval, which is genuinely respectable, considering he's spent a year quietly being the single most dangerous person in the entire year and nobody noticed because he's polite about it."
+Essa didn't look up. She sat on the low wall with a book she wasn't reading, in the stillness of someone who'd chosen the place for the same reason he had.
 
-"See, when *you* say it, it sounds like an insult wrapped in a compliment. When Aldric says something like that it just sounds like Aldric."
+"Sorry," said Aldric. "I'll find somewhere else."
 
-"That's because Aldric means it kindly and I mean it as information," Seya said, entirely unbothered, and returned her attention to the ring, where Crest had finished his warm-up and was standing very still, watching the entrance the crowd's noise indicated his opponent would come through.
+"You don't have to." She said it quietly enough that he had to attend to catch it. "There's room."
 
-Crest's opponent turned out to be a broad-shouldered noble from a House Aldric didn't recognize — Bryn Aldous, according to the murmur working through the stands, seeded well enough to be a genuine threat and confident enough, in the opening minute, to make that seeding look accurate. He came in hard and fast, three bolts inside the first thirty seconds, testing Crest's guard the way you test a door you expect to give.
+He sat, at a careful distance she'd have found strange if he'd sat any closer. She was the girl from the back row of Doven's first lesson, the one who'd said six words and shut a door, and whose six words he'd carried through most of a year.
 
-It didn't give. Crest's shell went up clean, held clean, and something in the way he reset his footing after absorbing the third bolt looked less like the boy who'd once needed six weeks of engineered institutional cruelty to feel secure and more like someone who had simply decided, at some point since the east stair, that being good at something didn't require making someone else feel small first.
+"You won," said Essa, after a silence long enough that he'd stopped expecting anything.
 
-"He's not talking," Aldric said, quietly. "Usually he talks. Says something. Gets under a person before he needs to hit them."
+"Yes."
 
-"He hasn't said a word," Solen confirmed. "Not once. Not to Aldous, not to the crowd, not to himself."
+"Everyone's talking about it. The whole year. Some of the second-years, too." A pause. "Nobody's talked about a first-year match like that since—"
 
-It went on like that for three full minutes — clean, precise, almost quiet by tournament standards, the kind of match that would read as boring to anyone who didn't understand what they were watching. Aldous, frustrated by a silence he'd clearly expected to be filled with exactly the kind of courteous cruelty Crest was famous for, started pressing harder, sloppier, throwing bolts from angles that gave up accuracy for speed, clearly hoping a louder, faster Crest would emerge somewhere in the noise and hand him an opening the quiet one wasn't giving.
+"Since I arrived."
 
-None came. Crest absorbed the fourth exchange the same way he'd absorbed the first three, unbothered, and something in his stillness seemed to unsettle Aldous more than any provocation could have — the specific unease of a man realizing, mid-fight, that the opponent he'd prepared for wasn't the one actually standing across from him.
+"Since your first week." She turned a page she wasn't reading. "They talked about you then, too. Differently."
 
-The turn, when it came, wasn't dramatic. Crest simply stopped absorbing and started reading — catching the rhythm of Aldous's increasingly frantic pattern, sidestepping a bolt by exactly the width it needed, and answering with a single, precise shot that caught Aldous flat-footed mid-reset. It wasn't cruel. It wasn't showy. It was, Aldric realized with something that felt uncomfortably close to respect, simply *good* — the kind of win that didn't need an audience to feel earned, delivered by someone who, two years ago, would have needed the audience more than the win itself.
+Aldric didn't need her to say what they'd said. He'd lived inside that attention since the second day: white hair, red eyes, no House, a bloodline for the nobles to puzzle over and nothing at all for the commoners to ask him. He'd got good at not noticing. He'd never got it to stop.
 
-Aldous went down clean, yielded before the judge even finished the count, and Crest didn't gloat. He offered a hand down — the same gesture Torval had offered Rynn, unhurried, without spectacle — and said something too quiet for the stands to catch, that made Aldous laugh despite himself and take the hand.
+"I remember what you told me," he said. "In Doven's room. *Nobody here forgets a first mistake.* I've thought about it more than I should have. It was six words, and you wouldn't explain any of them."
 
-Aldric found himself clapping before he'd decided to. It surprised him more than it should have.
+"I know you have." Something in her voice moved. Not warmer; more present. "You're not subtle about thinking. Even when you think you are."
 
-"You're clapping," Rynn said, arriving beside him at exactly the wrong moment, as always. "For *Crest.* Did something happen to your head during your own match that I should know about?"
+"That's alarming to hear this late."
 
-"I don't know," Aldric admitted. "He won it clean. That's — that's just true. I can clap for something being true."
+"It's not a criticism. I do it too. I just do it quieter." She closed the book without marking her place, which told him she hadn't been reading it. "I meant myself. My first week. An easy question, an obvious one, and I got it wrong, out loud, in front of the room." She said it lightly, and her hands on the cover were not light at all. "I corrected it in about two minutes. Nobody remembers that part. They remember the wrong one. People I've never spoken to still bring it up as if it were yesterday."
 
-"That's an extremely diplomatic way of saying you like him now."
+"I'm sorry."
 
-"I don't like him. I've simply run out of specific reasons not to clap."
+"I didn't tell you so you'd be sorry." She looked at him directly. It was the first time she'd ever done it. "I told you because I don't think you understand yet that it happened to you too. On your first day. Before you'd said a word. You walked into a room with that hair and those eyes and no story to put on either, and that was your mistake, as far as this place is concerned. You arrived as a question nobody could answer."
 
-"That's the same thing with extra words."
+He sat with that longer than he meant to. The arena crowd came faint over two courtyards of stone, like weather happening to someone else.
 
-"It really isn't."
+"That's not a mistake," said Aldric. "That's just how I look."
 
-"It really is, and you know it, and that's why you've gone that specific color you go when you've caught yourself doing something you didn't plan on."
+"It doesn't matter what it is. It matters what people decided it was." She stood, with the book under one arm. "I don't think winning tomorrow makes it go away. I think it gives them a second thing to wonder about, on top of the first."
 
-"I haven't gone any color."
+"That isn't encouraging."
 
-"You've gone the color. I've catalogued your colors extensively, this is a documented one." Rynn grinned, entirely too pleased with himself, and Solen, on Aldric's other side, made a small sound that might, on a more demonstrative man, have qualified as a laugh.
+"I didn't come here to encourage you."
 
-"He's not wrong," Solen said. "You have a face for this. It's subtle. Most people wouldn't catch it. I count things for a living, so I catch it."
+She was already moving toward the gap in the wall, and he stood, before he'd decided to.
 
-"I hate that you two have a shared hobby now."
+"Essa."
 
-"We've had it for a while," Rynn said. "You're just the subject of it, so you notice it more."
+She stopped, half-turned.
 
-Crest walked off the sand, and for a moment — just a moment, barely long enough to register before it was gone — his eyes moved across the crowd, past Milo's grin, past Seya's already-calculating nod, past the noble box where his own family sat with the particular stillness of people who expected excellence and rarely troubled themselves to reward it out loud, and found Aldric's face specifically, in a crowd of several hundred people, in less time than it should have taken to find anyone.
+"I wanted to ask—"
 
-He didn't smile. He didn't gloat. He looked, for exactly as long as it takes to confirm something, and then looked away again, already turning toward Milo's approaching shoulder-clap and Seya's already-arriving commentary on his footwork in the third exchange.
+"Nobody forgot yours," she said, before he'd finished. "Whatever you were about to say. I know the question. Nobody forgot yours. Neither did I."
 
-Aldric stood very still for a moment, turning that over.
+---
 
-It wasn't triumph. It wasn't even acknowledgment, exactly — there'd been no nod, no gesture, nothing a stranger watching would have caught at all. It was something closer to checking. As though some part of Crest had wanted, specifically, for Aldric to have seen this — not Milo's approval, not Seya's arithmetic, not his own House's cool, expected pride. His.
+She'd gone three paces when she stopped again.
 
-"That was strange," Aldric said, mostly to himself.
+Aldric had expected her to keep going. She stood in the gap, with the noise of the arena beyond her, and she didn't turn round, and he saw her shoulders do something. A small gathering, like someone drawing breath at the edge of cold water.
 
-"What was?" Rynn had already half-turned toward the refreshment stall two rows back, distracted by the promise of something involving honey that a second-year was selling out of a covered basket, and hadn't caught it at all.
+"The tickets," said Essa.
 
-"Nothing. Never mind."
+"What?"
 
-Solen, though, had caught it. Solen caught most things. He didn't say anything about it directly — just filed a small, unhurried glance between Crest's retreating back and Aldric's face, the specific kind of look that meant a note had gone into some private ledger Aldric would probably never be shown, filed alongside the four-second pause and the eleven-second thread and every other thing Solen had ever counted without being asked.
+"The boy. I was in the passage when he stopped you. I heard." She still wasn't facing him. "You said give them to the waiting list."
 
-Aldric didn't have a way to explain what he'd felt that wouldn't sound like more than it was, and wasn't entirely sure, standing there in the noise and the settling dust, that it *wasn't* more than it looked. Two years of a rivalry with a shape he'd understood perfectly well — Crest cruel, Aldric enduring, both of them keeping score in a ledger that never balanced — and now, apparently, something had shifted its terms without telling him, and he had no idea, yet, what the new ones were going to cost.
+"I've nobody to give them to."
 
-He didn't know what to do with that. So, for now, he did the only thing that had ever reliably worked for him: he filed it, carefully, in the place he kept things he wasn't ready to look at directly, and let Rynn's noise — now fully committed to the question of whether the honey stall took barter — carry him toward the next match instead.
+"I know." A pause. "My mother's coming."
+
+Aldric said nothing.
+
+"She's walked three days. She got a lift on a hay cart for one of them." Essa's voice was flat and careful and entirely level, the voice of a girl who had rehearsed a sentence in a gap between buildings and was now delivering it to a wall. "She doesn't know about the diagram. I never told her. I've written home every week for a year and I've told her I'm doing well, and I am, and she's very proud. She wants to see the Final. She wants to see a Greyveil first-year, from a village, in front of a *king.*" A breath. "I can't afford a ticket. I've been working it out for a month. I haven't got there."
+
+"Take them."
+
+"I only need one."
+
+"Take all four."
+
+"I don't need—" She did turn then. Her face was very composed and very pale, and her eyes, which she'd kept on a book for a year, were quite bright. "I don't need three. That's absurd. I don't know four people."
+
+"Then give two to Rynn. He's got a sister." He held out his hand. "And one to anyone who won't expect you to be grateful."
+
+She looked at the wax-sealed form on the wall beside him. She hadn't seen him pick it up. He'd taken it from the boy's hand without thinking, and the boy had let him, out of sheer shock.
+
+She took it.
+
+She held it very still, looking down at it, as though it were something easily broken.
+
+"I'm not going to say thank you," said Essa.
+
+"I wouldn't expect it."
+
+"Good." The corner of her mouth moved. It was, perhaps, a smile; it had been out of practice for a long time. "She's got a green shawl. If you look up from the sand tomorrow and see a woman in a green shawl who's trying very hard not to wave, that's her."
+
+"I'll look."
+
+"Don't *wave.*"
+
+"I won't."
+
+"She'll cry," said Essa, almost to herself. "She's told everyone in the village. She's *made a banner.*"
+
+She was gone before he could answer.
+
+---
+
+Solen was waiting on the arena's outer stair, with a stack of folded pages and a lamp, the way a man waits in a doorway who has already been waiting a long time.
+
+"You've been giving away tickets," he said.
+
+"News travels."
+
+"It has a rate. Seven minutes, from Essa to the east dormitory to me." He didn't look up from his pages. "Sit. We have an hour of light and no more."
+
+He had Ardell on four pages. Aldric had seen the shape of Solen's work before: the lamp-bracket counts, the shell-hold times, a whole academy turned into a ledger. These were different. Every line had been rubbed out and rewritten. Whatever Solen had been counting this time, it had taken him three nights, and none of it had come out the way he wanted.
+
+"Crest," said Solen. "I watched his semifinal. All of it. I'd advise against asking him about it, but I think you should know what happened, because it's the only thing I've seen that tells me anything about *him.*" He unfolded a page. "Crest tried to wait him out."
+
+"Wait him out?"
+
+"Two patient men. A fight with nobody throwing anything. Crest decided that if the ward couldn't be broken, it could at least be outlasted. He stood there, and Ardell stood there. They stood for nine minutes." A pause. "I timed it. It was the longest bout of the tournament. Nobody moved. People in the stands started to leave."
+
+"And?"
+
+"At nine minutes, Crest broke. Not badly. He threw one bolt, a good one, because he'd decided that nine minutes of nothing was costing him more than six bolts of something. Ardell banked it. And he released at five, and Crest was in the sand." Solen turned the page face down. "I don't know what Ardell does at ten. Nobody's made him wait that long. But I'd say his patience is probably the thing he trusts the most."
+
+Aldric thought of a quiet boy at the back of Doven's room with a perfect collar, bowing his head very slightly to a girl he was about to defeat.
+
+*He doesn't get emotional. He waits exactly as long as it takes.*
+
+"What are the numbers?" said Aldric.
+
+"Ardell is a C. Most likely. Water, with a ward he's been practising since he was six." Solen's voice was dry. "A D has about nine bolts in him on a good day. Six of them feed the ward. After six, if you've fed it that far, you're standing on an empty bucket, and he releases, and the match is over."
+
+"So I don't feed it."
+
+"Then he waits. And you wait. And in nine minutes, if you're Crest, you break." He looked up at last. "Or, if you're not, if you've got a better plan than being patient, then I would very much like to know what it is."
+
+Aldric said nothing.
+
+Down in the dusk, men were taking the last of the scaffolding off the royal box. Torches were being lit along the rim. In the high tiers, pale and ghostly in the fading light, a hundred House banners hung limp on their poles, and in the middle of the Council tier, one pole stood bare.
+
+"I've been through every spell on the curriculum," said Solen, very quietly. "Every one. Bolt, shell, lance, lattice, the whole Elemental list. There isn't one of them that breaks a Tideguard. Not one. Not for a D. Not even for a C. It's a ward built to take everything ordinary and give it back."
+
+"I know."
+
+"It can only bank what it can categorise," said Solen. "That's the thing I found in the end. Three nights. It's in a footnote in a book on House Ardell, from when the family had more of a name. It banks *ordinary impact.* Anything it understands." He folded the page. "And what it can't understand, it can't hold. That's the only gap I could find."
+
+He didn't say any more. He didn't look at Aldric's hands. He was far too careful for that.
+
+But Aldric could feel him not looking at them. As he'd felt, in the Records corridor, in a yard, on a stair, a boy with a folded page not asking a question.
+
+"I'm not going to ask," said Solen.
+
+"No."
+
+"I'd like it noted that I'm not asking."
+
+"It's noted."
+
+They sat on the cold stone as the last light went. The torches along the rim were lit, one after another, until the arena stood in the dark like a bowl of fire, and somewhere out of sight a woman in a green shawl was walking up a road toward it, with a banner folded under her arm.
+
+Aldric looked at his hands. They were quite still. They'd been still all day.
+
+He hadn't told anyone what he'd done at eight seconds. He hadn't told anyone what he thought he might be able to do at ten.
+
+He wasn't sure that he wanted to know.
+
+---
+
+*End of Chapter 40*

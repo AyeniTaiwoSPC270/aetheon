@@ -1,6 +1,6 @@
 ---
 chapter: 18
-arc: 4
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,244 +8,175 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2030
+word_count: 2003
 ---
 
-# Chapter 18: The Pressure Distortion
+# Chapter 18: What the Forest Does
 
-### Saga 1, Arc 4
+### Saga 1, Arc 2
 
 ---
+
 — Aldric Vane —
 
-Crest had been arguing for eleven minutes that every rule holds, and Aldric was beginning to suspect he meant it personally.
+The staircase ended in a wall.
 
-"Water puts out fire," said Crest. He sat straight-backed on the bench with his hands folded, like a man dictating his will. "It always has. Nobody has ever found the exception. That is what makes it a rule."
+Not a door. Not a landing. A wall, solid stone, at the top of nineteen steps that had clearly been going somewhere once and had changed their mind.
 
-"Nobody's looked hard," said Aldric.
+Aldric stood on the last step and looked at it.
 
-"That's your side. Argue it properly." Crest smiled. "Doven's orders."
+"Ah," said a voice below him. "You've found the Liar."
 
-Doven stood at the far end of the long table, holding a book he was not reading. It was upside down. Aldric had begun to suspect that was a technique.
+He turned. Instructor Doven was coming up the stair with a stack of books under one arm and chalk on both cuffs, breathing like a man who climbed a great many stairs for a living and resented each one personally.
 
-He tried again. "Take a forge. Throw a cup of water on it. The forge doesn't go out. The cup does."
+"The Liar?"
 
-"That isn't beating the rule," said Crest. "That's arithmetic."
+"That's what the third-years call it. Goes up, promises a great deal, delivers masonry." Doven arrived on the step below and looked at the wall with something close to affection. "There used to be a gallery. Some principal two hundred years ago had it bricked over because the students were using it to drop things on the faculty. I've taken this stair by mistake roughly once a week for as long as I've taught here." He shifted the books. "And you, Mr. Vane, are not lost. You have the look of someone who came up here on purpose."
 
-"Most rules are arithmetic in a good coat."
+"I was looking for you."
 
-Somebody two benches over choked on a laugh. Crest's smile stayed exactly where it was. It had been built to.
+"Then you've found me, though I can't think how. I'm never where I'm meant to be. It's the only thing I'm consistent about." He lowered himself onto the step with a small grunt and set the books beside him. "Sit. If we're going to talk in a dead end, we may as well be comfortable."
 
-"Swap," called Doven, still studying the underside of his book. "Halvon, the exception. Vane, defend the water."
+Aldric sat two steps down, on stone cold enough to feel through his coat.
 
-Aldric took the side he was handed. "Water puts out fire. It has for as long as there's been anyone to complain about it. If that changes, we'll all hear."
+He'd rehearsed this. He'd rehearsed it in the Records queue, and at the yard gate, and in bed for most of the night after the clerk said *come back in about a year*. He had a sensible question and a sensible reason for it. He was going to sound like any curious first-year.
 
-"Thin," said Crest pleasantly. He leaned forward on his elbows. "The exception is never a bigger fire, Vane. A bigger fire is only arithmetic, as you say. The exception is a smaller one, put in exactly the right place."
+"Greybacks," he said. "I'd like to know about them."
 
-His voice dropped, courteous, almost kind.
+Doven's eyebrows went up. "Not one of mine, I'm afraid. Beasts of the north is a third-year field module. And the man who teaches it would want to know why a first-year was asking, and then he'd want to know why I'd answered, and then I'd be in a meeting." He said *meeting* the way other people said *plague*. "Why do you want to know?"
 
-"Push less. Then watch where it goes."
+The sensible reason came up to his mouth, ready.
 
-The room went on around them. Aldric did not hear it.
+"One came into my village," Aldric said instead.
 
-He had given those words to Nessa Croft for free. He had not thought about who else was sitting in the room.
+He hadn't meant to. It was Doven. It was something about the man — the chalk, the mismatched coat, the way he'd said *the back row* as if it were the good china. Lying to Doven felt like kicking a dog that had brought you its ball.
 
-"Bavel does shells on Thursday," said Crest, in the same gentle voice. "Do try to hold."
+Doven's face changed.
 
-"Time," said Doven, and turned his book the right way up with a flourish. "A draw. You both lost to the clock. Beautifully, though."
+Not to alarm. To attention. All of it, at once, the way a lamp is either lit or it isn't.
 
----
+"Ashford," he said quietly. "Before the intake?"
 
-Bavel raised a shell without a word, and the whole yard stopped talking.
+"A week before."
 
-It stood a long stride out from him in the flat morning light, faint and glassy, like a bubble blown from a window. He did not lean on it. He did not look at it. He turned to the cohort with his slate against his chest.
+"Was anyone hurt?"
 
-"Shell. Stand inside it. Don't lean on it." He let it drop, and the air went back to being air. "Your partner fires three, eleven seconds apart. Then you swap. If it cracks, you'll feel it before you see it. If it goes, it goes." His eyes went along the line. "Same pairs. Same posts."
+"My father. Two ribs." Aldric looked at his hands. "He hit it in the face with an axe."
 
-Aldric looked at post six.
+Doven didn't laugh. Most people laughed at that. Doven just nodded slowly, as though a carpenter hitting a Greyback in the face with an axe were a serious and sensible thing for a man to have done, which, Aldric thought, it had been.
 
-Crest looked back, all courtesy, and inclined his head an inch.
-
-"Same pairs," Rynn breathed beside him. "That's the universe being personal."
-
-"It's a slate," said Aldric.
-
-"It's *personal*." Rynn jerked his chin at post eleven. The boy there had come with his hood up and was watching Rynn's hands like weather. "He asked to be moved. Bavel said the board had heard it before."
-
-"Thirty-three seconds of holding," said Solen from post nine, squaring nothing. "Plus the raise. Call it forty."
-
-"Comforting," said Aldric.
-
-"It wasn't meant to be."
-
-At the far post, Lirien had raised her shell before Bavel finished the word *go*. It stood round her without a seam. Her partner fired the first bolt, watched it slide off, and looked at her own hand as though it had let her down personally.
-
-Aldric looked away. It was a habit he was developing. It was not working either.
-
-Aldric had a plan, and for once it was a good one. Nothing showy. A fat, sensible, ordinary shell, held for forty seconds, and a line on Bavel's slate that said *held* and nothing else. He already had a board and a notebook with his name on them. He was not collecting a third.
-
-"Halvon fires," said Bavel. "Vane holds. Go."
+"Good man," said Doven. "Tell me about the beast."
 
 ---
 
-Aldric raised the shell.
+So Aldric told him.
 
-It came out the way everything came out of him. Fine, bright and stretched, a skin instead of a wall. At an arm's length it was like blowing a bubble around himself with one long, careful breath. He could feel the seams. Mana leaked through them like water through a sieve, and the pressure of it sat behind his teeth.
+Not the end. Not the silver, or the flash on the hide, or the way it had stopped. He'd had a lifetime of practice at telling the true parts of a story and leaving out the true parts that would hurt someone, and he did it now without having to think. *Beast felled.* The rest of it, he gave Doven straight.
 
-It shimmered, faintly, glassily. A window someone had talked into being round.
+The size. The scars. The back ridged like a ploughed field. The way it had walked through the market.
 
-*Thicker,* he told it.
+"Walked," said Doven.
 
-His hand did what it had always done. Thin, tight, small. The habit stood between him and the fix like a man guarding a door he'd been told to leave.
+"It wasn't hunting. It went past everything. There were chickens loose all over the lane and it didn't look at them."
 
-Crest raised his hand.
+Doven was quiet a moment. He'd picked up a stub of chalk from his pocket and was turning it over between his fingers without seeming to notice.
 
-Aldric braced for a splash, the wide weak slap from the last drill. He'd have taken a dinner plate.
+"Let me tell you what a Greyback is," he said, "and you tell me where your one doesn't fit." He drew a long line on the stone step between them with the chalk. "That's the northern tree line. Up past the farms, past everything, where the forests start and don't stop. Greybacks live there. They're Feral — the lowest of the tiers the field men use. Nothing magical about them. Just a very large, very old kind of animal that the world forgot to make smaller."
 
-The bolt was the size of a coin.
+"Feral," Aldric repeated.
 
-It struck the shell at chest height with a flat, dry crack, and the whole skin shivered. A line ran out from the point like a scratch on glass. Aldric felt it in his teeth.
+"Feral. Means *wild*, and *dangerous*, and *exactly as nature made it*. No glowing eyes. No extra legs. Just teeth, and a great deal of patience." Doven tapped the line. "And they hold to the trees. That's the thing everyone up north knows. A Greyback hunts from cover. It waits in the dark under the branches and lets the deer come to it. Open ground is death to an animal that size — nowhere to hide, nothing to ambush, every farmer for a mile with a pitchfork and an opinion. So it doesn't go there." He looked up. "The forest isn't its home, Mr. Vane. It's its *wall*."
 
-Crest lowered his hand. His face gave nothing away. He began, very visibly, to count.
+"Wyla said that," Aldric said. "A woman in my village. Her family farmed up north. She said they'd look at you from the trees and never come out."
 
-"Eleven," said Solen, holding his own shell perfectly, to nobody at all.
+"Your Wyla's right."
 
-*He practised,* Aldric thought. *He heard the answer, and he took it home, and he practised until his hand stopped shaking.*
+"Then why did this one come out?"
 
-Somewhere in there was the worst part. Crest had built a weapon out of something Aldric had given away, and it was a good weapon. Aldric would have been proud of it if it had been anyone else's.
+Doven didn't answer straight away. He drew a second mark on the step, far below the line. A small cross.
 
-Crest's second bolt hit the same spot.
-
-The line branched. Two hairlines crept off it, then a third, spidering across the shimmer. The shell wasn't holding now so much as arguing.
-
-Aldric reached for thick a second time and got the same answer.
-
-*Pressure doesn't go to the nearest wall. It goes to the weakest one.*
-
-He had said that to an entire room. Crest had been in that room.
-
-"Your shell's going, Vane," Crest said, conversationally, across six paces of sand. "You can feel it, can't you? That's the sort of thing they tell you about."
-
-"Ten seconds," said Solen.
-
-"Nine," said Crest.
-
-"You're supposed to be counting eleven," said Aldric.
-
-"I'm supposed to be thorough."
-
-Bavel, forty feet off, was watching the shell. Not the bolt. The shell.
-
-Crest raised his hand.
-
-Aldric knew where it would go. He knew the way you know which step is missing on a dark stair. It would go where the lines met, into the widest crack, and it would go through.
-
-Something arrived behind his ribs.
-
-It didn't come like the old pressure, quiet and patient, at the edge of sleep. It came like a hand between his shoulder blades. It came like being shoved, and it had a shape, and the shape was *no.*
-
-"Sorry," said Crest gently, and pushed.
-
-The air around Aldric went wrong.
-
-It bent, all at once, like heat haze that had learned to be cold. A shimmer of silver-white ran out from his feet in every direction. A low note filled the yard, felt in the chest more than heard, like a breath held until it hurt.
-
-Crest's bolt came in bright and went flat. It smeared against nothing, a stroke of pale light pressed thin as a coin on a road, and was gone.
-
-The sand leaped away from Aldric in one clean pulse.
-
-It ran outward and flattened. It smoothed itself into a ring four paces wide, its edge as crisp as a line drawn with a compass. The posts groaned on their bases. Dust that should have risen lay down instead.
-
-Crest's boots went out from under him. He sat in the sand with his mouth slightly open.
-
-Four seconds. Perhaps five.
-
-Then it stopped, the way a hand lets go.
-
-The shimmer was gone. So was the shell. The yard was silent. Aldric stood in the centre of a perfect ring, and his hands were shaking so badly he put them behind his back.
-
-His mouth was dry as chalk.
-
-He knew the shape of it. He had felt it once before, in Ashford, with a Greyback turning toward his father. That time, it had killed something. This time it had only moved sand.
-
-That was smaller. It was not nearly small enough.
-
-*That's not supposed to do that.* It was what Rynn had said about a bolt, days ago, and it had been funny then.
+"That's Ashford," he said. "Roughly. Four days of open farmland between it and the nearest tree a Greyback would call home. Fields, roads, villages, rivers. Sheep." He looked at the space between the cross and the line as if it had insulted him. "Four days of everything a Greyback hates, Mr. Vane. That's not a stroll. That's a pilgrimage."
 
 ---
 
-"Nobody move."
+"Tell me about its feet," Doven said.
 
-Bavel crossed the sand at an ordinary walk. He reached the edge of the ring and stopped with his toes on the line, like a man at a chalk mark. He looked at the flattened sand. He looked at Crest, sitting in it. He looked at Aldric.
+Aldric blinked. "Its feet?"
 
-He took the rag from his belt and wiped his hands. Then he wiped them again. The second time, there was nothing on them.
+"Humour me. You'll have seen the carcass."
 
-"Ambient discharge," Bavel told the yard, in the voice he used for reading the drill order. "Shell overload against old sand. It happens in this yard. Nobody touches the ring until it settles. The rest of you, continue."
+He had. He'd stood at the edge of the ring of villagers that night, while they argued over how to burn something that size, and he'd made himself look at it, because not looking at things had never once made them go away. And he'd seen —
 
-Nobody continued. The whole cohort stood exactly where it was.
+"The pads were torn," Aldric said slowly. "All four. Raw. I thought it was from the market, from the stones. But there was dried blood under the — it was old. It had been like that for days."
 
-"*Continue,*" said Bavel.
+Doven closed his eyes for a moment.
 
-They did, badly.
+"Yes," he said. "A Greyback's feet are made for forest floor. Moss and leaf-litter and soft earth. Put one on a road for four days and you'd wear it to the bone." He opened his eyes. "And the chickens. You said it walked past food."
 
-"Sir," said Aldric. "I—"
+"Past everything."
 
-"Bench." Bavel had already turned his back. "Water."
+"Then it wasn't starving." Doven's voice had gone very quiet and very precise, the voice he used for the bit of the lesson where everyone had to stop arguing and listen. "A starving animal leaves its range because it's hungry, and the first thing it does in a village is eat. Yours didn't. It walked four days on ruined feet, past sheep, past chickens, past every easy meal between the forest and your market, and it didn't stop for any of them." He put the chalk down. "Animals do that for one reason. They're not hunting. They're *travelling*. They're trying to get somewhere."
 
-Aldric sat. It was a long bench, and nobody else was on it.
+Aldric sat very still on the step.
 
-Rynn arrived with a tin cup and a face like a man who had run through a fire. "I brought you water," he whispered, at a volume that carried to the gate. "It might be damp."
+He had thought — when Tam wrote *stray*, when Wyla said *not for nothing*, when the orientation woman said *wait a year* — that he was asking a question nobody else cared about. That he was the only one who'd looked at a dead Greyback in a village market and thought *wrong*.
 
-"Rynn," said Aldric.
+He had expected Doven to tell him it was nothing. That strays happened. That animals were strange and the world was large.
 
-"I'm *whispering.*"
+Doven was not telling him that.
 
-"You're not."
+"So something drove it out," Aldric said. "A fire. Something bigger."
 
-Rynn tried again, visibly pulling the sound down through his chest. "Was it the sand? Bavel says it was the sand."
+"That's the first thing I'd think, too." Doven nodded. "Fire, flood, something larger moving into its ground. It happens. A chased animal leaves its range all the time." He held up one finger. "But a chased animal *runs*, Mr. Vane. It's terrified. It goes in straight lines, it goes fast, it doesn't care what's in its way, it runs until its heart gives out. You'd have had a Greyback coming through your village at a gallop with its eyes rolling, not ambling through the market looking at nothing."
 
-"I'd like to blame the sand," said Aldric.
+"It wasn't frightened," Aldric said. "It wasn't anything."
 
-"It's damp," Rynn offered.
+"No."
 
-"It's sand. It doesn't get damp."
+The word sat between them on the dead-end stair.
 
-"Then it's the yard," said Rynn.
+Somewhere far below, a bell went. Neither of them moved.
 
-"Then it's the yard," Aldric agreed. He drank. His hands shook so hard that the water shivered.
+"Then what was it?" Aldric asked.
 
-Solen, whose partner had stopped firing some time ago, sat down at the far end of the bench. He had a page in his hand, folded, and didn't square it.
+Doven looked at him for a long moment. It wasn't a teacher's look. It was the look of a man who had been asked something honest and was deciding whether he owed an honest answer back, and finding that he did.
 
-"Four seconds," he said quietly. "The sand took eleven to stop moving."
+"I sat in this academy six years as a student, and I've taught in it a good while since," Doven said. "In between I spent some years on the northern farms, and before *that* I was a boy who read every book on beasts he could steal. And I'll tell you plainly, Mr. Vane, because I think you'd know if I didn't." He picked up the chalk again and drew one more line on the step — from the tree line down to the small cross. Not wavering. Straight. "I've never heard of anything that could make a Greyback do what yours did."
 
-"You counted."
+"But—"
 
-"It's a habit." A pause that wasn't quite his usual pause. "I would not tell anyone what I counted."
+"But that doesn't mean nothing did." He set the chalk down beside the line. "There are two ways an animal ends up a long way from where it belongs. Something behind it, chasing. Or something in front of it, pulling."
 
-He left before Aldric could reply.
+He looked at the line. Straight, steady, unhurried. Four days.
 
-Crest was getting up. He did it alone, because Milo had held out a hand and Crest had looked at it as if it were an insult. He brushed sand from his knees. He looked at the ring, and at his own hand, and at Aldric.
+"Chased things run," Doven said. "Yours walked."
 
-He wasn't smiling. Aldric almost wished he were.
+---
 
-Seya wasn't looking at Aldric at all. She was looking at the ring, and her eyes went across it edge to edge, measuring.
+He gave Aldric the books in the end. Two of them, off the top of the stack, battered field texts with notes in three different hands down the margins. They smelled of damp paper and somebody else's pipe smoke, and one of them used a pressed oak leaf as a bookmark that was very probably older than Aldric.
 
-At post eight, Nessa Croft had lowered her hand mid-cast and not raised it again. She studied the ring the way she had studied the diagram: as a mildly inconvenient fence.
+"Third-year reading," he said. "I've no idea how you got hold of them, and if anyone asks, you found them on the Liar. People leave things up here all the time. It's practically a library." He got up, knees cracking, and gathered the rest of his stack. "And Mr. Vane."
 
-Aldric put the cup down. Nobody was looking at him, and that lasted about a second. Then he saw why.
+Aldric looked up from the books.
 
-Every face in the yard was turned to the ring. The posts, the sand, the ragged tide of first-years pretending to drill. Every one of them.
+"Your father," said Doven. "With the axe. You tell him an instructor at Greyveil thinks he's a very brave man." A pause, and then, wryly: "And a very *lucky* one. He'll know what I mean."
 
-Except one.
+He went off down the stair, and from two landings below Aldric heard him say, quite cheerfully, "No — *wrong* way — " and then the sound of a door.
 
-At the far post, Lirien stood inside a shell that hadn't a single crack in it. She was not looking at the ring. She was not looking at Aldric. She had turned her head toward the gate, and she held it there, perfectly still, at the exact angle of someone who has already seen what she needed to.
+Aldric stayed on the step.
 
-Aldric followed her eyes.
+He looked at the chalk marks. The long line of the tree line. The small cross. And the straight line between them, drawn in one steady stroke by a man who had been explaining, very kindly and very carefully, that it should never have been drawn at all.
 
-Instructor Maret stood inside the gate.
+*Beast felled. Stray.*
 
-He had not been there at the start. Aldric was certain of it. He would have catalogued a man in a coat like that. He had come in during the shell, unannounced, and nobody had looked up.
+That was what the kingdom had written down. A stray. A sad accident, an animal that had wandered, a village too poor for a crystal.
 
-The big ledger was tucked under his arm.
+Animals that wander don't walk in straight lines.
 
-The small notebook was open in his hand, and the pen had already begun to move.
+Something had pointed the Greyback at Ashford. Something had walked it four days south on its ruined feet, past every meal in Valdris, into a market where a carpenter was standing with an axe and a boy was standing by a stall post.
+
+And then somebody had written *stray*.
+
+---
+
+*End of Chapter 18*

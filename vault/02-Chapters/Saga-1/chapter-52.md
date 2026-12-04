@@ -1,88 +1,188 @@
 ---
 chapter: 52
-arc: 7
+arc: 5
 saga: 1
-pov: [Aldric Vane]
+pov: [Orin Vael]
 status: approved
-characters: [Aldric Vane]
+characters: [Orin Vael]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2359
+word_count: 2259
 ---
 
-# Chapter 52: Outside the Walls
+# Chapter 52: Orin Vael
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
-— Aldric Vane —
+— Orin Vael —
 
-The letter had been sitting half-finished in his trunk for eleven days, which was, Aldric privately conceded, a fairly poor showing for a piece of correspondence that opened with the words *I'm still alive, which I realize is not the most reassuring first line, but it's true and I'd rather lead with the good news.*
+The prisoner didn't fight, which was, in Orin's considerable experience, the detail that told you more than any amount of fighting would have.
 
-He had written it the night after the tournament, in the specific, over-bright clarity that arrives after a day too large to process properly, and had then done nothing further with it for the better part of two weeks — not out of any particular reluctance, he told himself, but because a letter to Maren and Josse deserved better than something dashed off at midnight with his hands still faintly unsteady. That was the story he'd been telling himself, at any rate. The truer version, which he examined only briefly and only once, was that a letter home meant deciding how much of the last fortnight to actually put in it, and he had not yet worked out an honest answer that wouldn't frighten them both considerably more than the truth deserved.
+He stood at the edge of the hollow while the Stormwake detachment finished securing the man. Competent work, economical, the kind of clean operation that would read in tomorrow's report as though it had never been in doubt. It had been in doubt. Orin had spent enough years learning the difference between an operation that had gone well and one that had simply avoided going badly to know which this was, and the man kneeling in the flattened grass, hands bound, shoulders loose with something much nearer to relief than defeat, was the reason it had landed on the better side of the line.
 
-He finished it that morning, in the end, with the specific stubborn discipline of a man who has decided a thing will get done today or continue not getting done indefinitely. *We won the tournament,* he wrote, and then crossed out *we* and wrote *I* instead, because Rynn and Solen would have opinions about being erased from the sentence and Maren would notice the plural regardless. *There was some trouble afterward. Nobody I care about was hurt, including me, and I mean that plainly rather than as a thing people say. I think about the two of you more than I say out loud, which isn't news to either of you, but I wanted it written down somewhere for once instead of just carried.*
+"Secured, sir." Captain Aris, the young woman who led the detachment, competent and ambitious in the way that made her useful rather than tiresome, had come to his shoulder with the brisk energy of someone who'd done her job well and wished it noted. "No resistance. He knelt before we'd finished forming the ring."
 
-He read it back twice, decided it was as honest as he was currently capable of being on paper, and folded it away before Rynn could ask to read it over his shoulder, which he had already tried twice that morning with the subtlety of a man attempting to pick a lock in full view of its owner.
+"I saw."
 
-"You could just tell me what it says," Rynn pointed out, entirely unashamed. "I'd nod at the appropriate places. I'm an excellent audience."
+"He hasn't given a name. Not a denial, nothing." She said it as soldiers said whatever puzzled them: a fact first, an opinion only if pressed. "I've never handled one who looked so pleased to be caught."
 
-"It's addressed to my parents, not a performance review."
+"You will again." Orin didn't elaborate. Elaborating would have meant explaining twelve years in a sentence too short to hold them. A man who had carried something heavier than a crime for long enough sometimes greeted the end of it as a mercy, whatever waited on the other side. Relief didn't require a happy ending. It only required the thing stopping.
 
-"Some of us contain multitudes." Rynn considered the sealed letter with the frank, undisguised interest of a man who had never once in his life kept a secret successfully and saw no reason to start respecting other people's. "Tell them I said hello. Tell them the goat story. It reflects well on me."
+He crossed the grass at his own pace and looked about him.
 
-"There is no version of the goat story that reflects well on you."
+---
 
-"Then tell them your version. I trust your judgment completely, right up until it involves my reputation."
+It was the hollow that bothered him.
 
-Solen, from the window seat where he'd been squaring the corners of something for the better part of ten minutes without once looking up from it, offered only: "Give my regards to whoever's shelf that root oil is currently sitting on." It took Aldric a beat longer than it should have to place the reference — Doven's mother, the ten good years, a line dropped so casually two years ago that Aldric had half-forgotten Solen had been in the room to hear it — and by the time he'd placed it, Solen had already gone back to his page, entirely satisfied with having landed it.
+They'd seen the start of it from the south road, a quarter-mile off: a hedgerow along the ridge going flat, quite suddenly, in a ring, like a hand pressing down on a cloth. And a light. Not fire, nor lightning. A shimmer in the air, silver and cold, like heat haze that had learned to run the wrong way. It had lasted perhaps ten breaths, and then it had stopped, and the whole detachment, forty hard men and women who'd seen worse than that, had gone quiet for an instant before the order to advance.
 
-He tucked the letter into his coat, safely out of Rynn's reach, and went to request the leave to send it.
+He stood now in the middle of what it had left.
 
-Personal correspondence leave was, by Greyveil's own unglamorous standards, one of the easier permissions a first-year could obtain — a short form, a modest fee for the courier's book, and a walk down to the post house in the town below the academy grounds, a route students took often enough that the guards at the lower gate barely glanced up from their dice game when Aldric presented his slip. He had made the walk exactly twice before in two years, both times in his first term, both times before the distance from Ashford had settled into something he'd stopped measuring daily. It felt strange, walking it again now — not sad, exactly, just strange, the way any road felt strange once enough time had passed that you noticed yourself noticing it.
+The hawthorn lay flat in every direction from a point near the centre, as neatly as combed hair. The dry grass lay down in a ring. And at the ring's heart, on its side with its great head on the earth, was a Greyback.
 
-The morning was bright and unseasonably warm, the kind of day that made the end of a term feel closer than the calendar actually placed it, and Aldric let himself enjoy the walk in the uncomplicated way he rarely allowed himself to enjoy anything — no errand attached beyond the letter in his pocket, no faculty conversation to decode, no fragment of overheard sentence sitting at the back of his thinking demanding attention it hadn't earned. The road wound down through open pasture and scattered treeline before it reached the town proper, the academy's towers receding behind him at an angle that still, occasionally, caught him by surprise with how large they'd become in his life without his fully noticing.
+It was dead. He crouched to be sure. There wasn't a mark on it. No wound, no burn, no spent bolt, no blood. The heavy ribs were quite still. The pads of its feet, he saw, had split to the bone, crusted black with old blood, as if it had walked a very long way on a very hard road.
 
-He was perhaps two-thirds of the way down when he saw the riders.
+*Four days,* he thought. *Open country.*
 
-There were a great many of them — more than any ordinary patrol, moving with the particular disciplined quiet of soldiers who had somewhere specific to be and no interest in announcing it. They crossed the road below him at a diagonal, cutting off toward a stand of trees at the valley's edge that Aldric had walked past twice before without ever once wondering what lay beyond it. He slowed without deciding to, the way he'd slowed in a corridor two days ago at the sound of Bavel's voice gone flat and careful, some old, unnamed part of him recognizing the shape of something before the rest of him had caught up to why.
+He put his bare hand flat on the grey neck, and found it still faintly warm.
 
-He told himself, for exactly as long as it took to keep walking another twenty paces, that it was none of his business, that the kingdom's soldiers went about the kingdom's business every day without requiring a first-year's commentary on it, and that the sensible thing — the thing Rynn would have told him to do, the thing his own better judgment was telling him to do — was to continue down to the post house, send his letter, and be back inside the walls well before curfew.
+It had not been killed. It had been *stopped.* The way you might stop a clock by laying a palm over the swinging weight. Orin had hunted Ferals for twenty years, and he had never seen anything fall like this.
 
-He stopped walking instead, at the edge of a low rise that gave an unobstructed view down into the valley's shallow bowl, and watched.
+---
 
-It took him a moment to understand what he was looking at. The soldiers had ringed a stretch of open ground near the treeline, loose but complete, the particular formation of people who expected trouble and had planned for it rather than people simply passing through. At the center of the ring, kneeling in the trampled grass with his hands bound in front of him, was a man.
+"Sir." Aris had crouched beside him, and her voice had dropped. "There's something you ought to see. From the gate."
 
-Aldric had expected, without quite admitting he'd expected anything, something closer to a monster — some proof, however small, that the effort arrayed against it was proportionate to the danger it represented. What he saw instead was ordinary in a way that unsettled him considerably more than a monster would have. A lean man, weathered, dark-skinned, dressed in the practical layers of someone who worked outdoors for a living, kneeling with the specific stillness of a man who had already decided not to fight and was now simply waiting to see what came next. He did not look dangerous. He looked tired, and something else besides — an expression Aldric couldn't fully place from this distance, but which read, unmistakably, as relief.
+She held out a folded sheet.
 
-He was still turning that over when he saw the second figure, and it was the second figure that held his attention considerably longer than the first.
+It was a map. Four pasted sheets, drawn in ink, quite beautifully, from three atlases and a road-book, of all of Central Valdris. There was a neat black wheel at the northern edge and a tiny pin-prick at the south. Three thin lines ran across it, dead straight.
 
-The man stood apart from the ring of soldiers, near enough to be plainly in command and far enough to suggest he didn't especially need the proximity to prove it. He wore armor unlike anything Aldric had seen on the academy grounds or in any of the Grand Arena's ceremonial parades — white, unornamented, with a trim of dark iron-grey that caught none of the morning light the way gold or silver would have, as though the metal itself had made a deliberate choice not to be noticed. He carried a sword at his hip that looked, even from this distance, wrong in some way Aldric couldn't name — too plain for its evident importance, the specific unshowy plainness of a thing that had never once needed to prove what it was.
+"A boy brought it to the gate," said Aris. "At a dead run. He was out of breath, and he'd been sick on the way, and he gave it to the sergeant of the guard as if it were a summons." She hesitated. "He said: *There are three of them. Two have already walked. The third ends here.* And then he put his finger on the south road, just outside the ring of white stones, and said, *Please, there's another boy. He's gone up the ridge. He's going to be killed.*"
 
-He did nothing dramatic. He simply stood, watching the kneeling man with an expression Aldric couldn't read at this range, radiating an authority that needed no gesture to announce itself — the stillness of someone who had done this exact thing enough times before that it no longer required performance.
+"A boy."
 
-Aldric watched, unmoving, for longer than he could later account for.
+"Tall. Thin. Very neat. Greyveil collar. He wouldn't give a name. He said, *it's in the margin.*"
 
-He understood, distantly, that he was seeing something he wasn't meant to see — not forbidden, exactly, nothing about the scene suggested secrecy so much as simple distance, the ordinary privacy of an operation that had never expected an audience of one first-year on an errand. He understood, with the same distant clarity, that whatever this was connected, somehow, to the fragment he'd caught in a corridor two days ago — *capture operation, outside Valdris Prime, concluded as of this morning* — though the connection sat just beyond where he could actually reach it, a shape glimpsed through fog rather than a fact he could hold.
+Orin looked at the margin. In a small, flat, careful hand, someone had written: *Ashford (summer). East road (winter, closed in 9 days). This week. Closures at 6 and 9 days: someone was WAITING.* And, underneath, in the same hand, quite unadorned: *I've only counted.*
 
-What he understood most clearly, and what he would turn over considerably longer than either of the other two things, was the man's face. Not the armored figure's — the kneeling man's. Ordinary. Frightened, in the specific, worn-down way of someone who had been frightened for a long time rather than newly, and underneath the fear, unmistakably, that same relief Aldric had clocked from the first moment — the relief of a man for whom capture was not the worst thing that could have happened, but very possibly the best available ending to whatever he'd been living through.
+He read it twice.
 
-Aldric did not know his name. He would not learn it for some time yet. But he understood, watching from a hillside he had no business watching from, that whatever the kingdom believed it had just caught, it was not the kind of thing that belonged in the same category as a Greyback, or the vague, monstrous shape his own imagination had supplied before he'd actually seen it. It was a man. A frightened, ordinary, relieved man, kneeling in trampled grass while soldiers who did not seem to hate him did their duty regardless.
+The Crown's investigators had taken the better part of a year to put a name to the pattern: a Greyback redirected to a village without a crystal; two smaller sightings since, monsters nudged toward trouble they wouldn't have found; a hand that moved too fast to close the files. They had needed commissions, and clerks, and a very great deal of patient interviewing in the dull rooms of the Crown District.
 
-The operation concluded with no more drama than it had shown throughout. The soldiers formed up around the kneeling man and began the walk back toward wherever they'd come from; the armored figure watched them go for a long moment before turning, once, in a slow and unhurried arc that swept the treeline, the road, the rise where Aldric stood.
+And a schoolboy with a pen, three atlases and a library card had done it in a month.
 
-Aldric did not move. He was too far to be truly seen, he told himself — a single figure on a hillside, indistinguishable at this range from any other student out walking the lower road on a bright morning. The armored man's gaze passed over his position and did not stop there, continuing its slow sweep before the man turned away entirely and followed his soldiers into the trees, unhurried, exactly as unshowy in his leaving as he had been in everything else.
+*I've only counted,* thought Orin, and, for the first time in some weeks, felt something very like admiration.
 
-Aldric let out a breath he hadn't noticed holding.
+---
 
-He stood on the rise for a while longer, after the valley had emptied back into its ordinary morning quiet, turning over what he'd seen with the specific, unproductive thoroughness of a mind that knew it didn't yet have enough pieces to make anything of them. He thought of Daran, unbidden — of a promise made at a village crossroads two years and a lifetime ago, of a sword path that had once looked, from where Aldric stood, like the lesser of two roads. He thought that the man in white and iron-grey had not needed magic to make an entire valley go quiet around him, and that this, whatever else it meant, meant something about the shape of the world that Aldric hadn't fully accounted for before this morning.
+He crouched in front of the prisoner at a distance that put them roughly eye to eye.
 
-He did not have the rest of the thought yet. He suspected, standing there, that he wouldn't have it for some time.
+"Drel Voss," he said. Not a question. The Crown had matched the name to a face three weeks ago, from a description given by a farmer near Corvane after a sick mule recovered too fast and too completely to be anything natural. It had taken this long to close the distance, which told its own story about how carefully the man had been running and how little he'd wanted to be caught, right up until, evidently, this morning.
 
-Eventually he continued down the road, because the letter in his pocket had not stopped being real just because the morning had gotten considerably larger than he'd planned for, and because Maren and Josse were owed their news regardless of what else had happened on the way to delivering it. The post house was exactly as unremarkable as he remembered it — a narrow, crowded room smelling of wax and old paper, a clerk who took his coin and his letter without any particular interest in either, a courier's book that would carry his few honest sentences toward Ashford at whatever pace the kingdom's roads allowed.
+The man looked up. His eyes were an odd pale amber, striking even red-rimmed, and Orin understood, as he understood most things about people in the first few seconds of really looking, that whatever this man had done, he had not enjoyed doing it.
 
-He watched the clerk seal the letter into the outgoing pouch, and felt, for one unguarded moment, the specific relief of having finally said a true thing to the two people who'd earned the truth more than anyone else alive.
+"I'm glad it's over," said Voss.
 
-Then he turned back toward the road, and the academy, and the walk uphill that would take considerably longer than the walk down had, and found that the valley behind him — empty now, ordinary, giving away nothing of what it had held an hour before — had left him with something he hadn't expected to carry home: the specific, settled certainty that whatever he'd just watched from a hillside was not a story that had finished. It was a story that had simply moved somewhere he couldn't currently follow it, and would, sooner or later, come looking for him instead.
+He said nothing else. Not then, and not for the better part of an hour afterwards, no matter what Orin asked.
+
+It was, in its way, the whole case in miniature. Orin had read the file three times on the ride out. What it did not contain, and what he had privately suspected it never would, was any account of *why*. Why a man whom every witness described as a gentler of frightened animals would, again and again, at the moments it did most harm, begin to do the reverse.
+
+He asked, in the end, the only question that mattered.
+
+"Who told you to do it?"
+
+Voss's face did something complicated. Not evasion. Closer to grief. "I don't know."
+
+"You don't know, or you won't say?"
+
+"I don't know." A long pause, the weighted silence of a man deciding whether a sentence was worth the effort of saying to someone who'd probably never believe it. "I never saw a face. Never heard a name. I'd feel it arrive, and then I'd feel myself do the thing, and there was no one standing there to blame."
+
+Orin had questioned enough men to know which were lying, and Voss did not read as lying. He read as a man who had turned the same question over more often than Orin ever would, and arrived each time at the same unsatisfying place. That troubled Orin far more than a confession. A named enemy could be hunted. A hand with no face to it was a different problem altogether.
+
+"You'll be asked a great many more times before this is finished."
+
+"I know." Voss didn't look troubled by the prospect. "I'll give the same answer every time. It has the considerable advantage of being true." A faint, exhausted ghost of a smile. "You'll forgive me if I don't apologise for how unsatisfying that is to write in a report."
+
+"I've written less satisfying reports than this one will be."
+
+"Now *that,*" said Voss, "I believe without reservation."
+
+It was almost a joke. Orin found he didn't dislike the man for it. Twenty years in the Crown's service had taught him that villains came in far fewer kinds than victims did, and that the line between them was, more often than the Council's language liked to admit, a matter of which hand had reached in first.
+
+---
+
+He thought, going back across the grass, about the boy.
+
+He hadn't meant to. He had given the order, *go home,* and watched the young soldier lead the lad down through the hedge, with his coat torn and his chin red and his face a bleached, rigid, furious white. A white-haired boy. Greyveil grey. He'd seemed barely sixteen.
+
+*There was a man behind it,* the boy had said. His voice had cracked. *There was someone looking through the—*
+
+And Orin had said *Boy,* in the voice he used for ending things, and the boy had stopped.
+
+He wished now that he hadn't.
+
+Not because it had been unkind. It had been, by any measure he used, a perfectly proper way to speak to a child in the middle of an operation. But the boy had been about to say *looking through the eyes.* Orin was nearly certain of it. And in all the weeks the Crown's investigators had spent fitting a name and a motive to a man who gentled beasts, not one of them had put forward the shape of what Voss himself described. *I'd feel it arrive.* A presence in the animal. In the man. Someone, sitting a long way off, looking through a window that wasn't theirs.
+
+A boy of sixteen had found it standing in a hollow with his shell in ruins.
+
+*What did you see, lad?*
+
+The Greyback lay at his feet with its split pads and its quiet ribs. The hedge lay flat in a ring. And Orin Vael, who had read a great many battlefields, found that he could not make the thing fit. The prisoner had *not* done it, had been as far from the doing as a man could stand. Somebody had *called* it, and then somebody had let go, and between the calling and the letting go a child had stood his ground in front of a ton of muscle and ended it without lifting a visible hand.
+
+*No wound.*
+
+*A ring.*
+
+*And a boy with blood on his chin who didn't run.*
+
+---
+
+The ride back to the garrison took the better part of the afternoon, and he spent most of it in the unproductive silence of a man turning a problem he doesn't expect to solve. Aris rode beside him, tactful enough not to fill it.
+
+"The Crown will want this closed quickly," she said eventually. "Clean capture. A near-confession. It reads well."
+
+"It reads well because it's being read by people who want it to."
+
+"You don't think it's closed."
+
+"I think we've caught the hand and not the arm." He said it flatly, as he said anything he'd turned over enough times to stop dressing for an audience. "A man who can't say who controlled him isn't a resolution. He's a loose end that happens to be standing still long enough to look tied off."
+
+She didn't argue. He took that as agreement. "The Council will want you at the reading tomorrow. In the armour. They like the armour."
+
+"They like the armour because it paints well and doesn't ask follow-up questions."
+
+"You could try improving your conversation."
+
+"I've considered it. The armour's cheaper."
+
+It wasn't much of a joke, and Aris huffed something that was almost a laugh anyway, which he counted a fair exchange. A captain's small tired laugh at the end of a long ride was its own kind of currency. He had learned, in two decades of rooms where people addressed him with a great deal more formality than warmth, not to spend it carelessly.
+
+---
+
+He signed the closure himself that evening, in a garrison office too small for the number of candles it needed, because someone of sufficient rank had to, and because he trusted his own signature on the document more than whichever clerk might otherwise have been handed it.
+
+*Investigation concluded. Subject in custody. No further threat identified at this time.*
+
+It was, every word, accurate. It was also, in the way only a soldier who'd spent a career reading between those lines could tell, not remotely the same thing as true.
+
+He folded the tall thin boy's map along its creases and did not put it in the file.
+
+He put it in his coat.
+
+There was a name on it, in the corner. It wasn't a name, only an initial, in a small flat hand, as though its author had been about to write more and had thought better of it. *S.*
+
+Orin looked at it for a long moment by the candle.
+
+*Greyveil,* he thought. *A tall thin boy. A white-haired one.*
+
+*A map that says* someone was waiting.
+
+He set his pen down. The investigation was closed. He had signed it himself.
+
+He did not, sealing the report and setting it in the tray for the morning courier, believe for one moment that it was.
+
+---
+
+*End of Chapter 52*

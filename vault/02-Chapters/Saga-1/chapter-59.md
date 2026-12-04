@@ -1,6 +1,6 @@
 ---
 chapter: 59
-arc: 7
+arc: 5
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,135 +8,215 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2039
+word_count: 2180
 ---
 
-# Chapter 59: What the Year Made of Him
+# Chapter 59: Ashford
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
 — Aldric Vane —
 
-"Closed," said the man at the arena arch, without looking up from the broom he was leaning on.
+Solen was sitting on the dormitory steps in the dark, alone, with a folded page on his knee that he wasn't looking at.
 
-"I know."
+He didn't look up as Aldric came across the court. He didn't say anything. He moved his boots six inches to the left, so that there was a place on the third step, and went on not looking at the page.
 
-"Then why are you standing there?"
+Aldric sat down.
 
-"Because I'm hoping you'll say *open* if I stand here long enough," Aldric said. "It's a technique. It doesn't work very often."
+For a while neither of them spoke. The courtyard was black and cold. The window across the way was dark. Somewhere above them Rynn was asleep, noisily, with his door open, and the sound came down the stair like a small contented animal.
 
-The man looked up. He was a stonemason, by the dust on his sleeves, sixty or thereabouts, with the ruined patience of a person who had spent forty years being asked to move things that were already exactly where they belonged. He gave Aldric a slow, unimpressed once-over that began at the white hair and finished, without hurry, at the boots.
+"You've been to the arena," said Solen.
 
-"You're the boy who won it."
+"How do you know?"
 
-"I'm afraid so."
+"You've got sand on your collar. It's the east side. It's a very specific grey." A pause. "And you've the look of someone who's done a thing on purpose."
 
-"Hm." The broom shifted from one hand to the other. "I've got an hour before I lock up. Bunting's coming down tomorrow and I'll not have you fiddling with it. Don't touch the ropes, don't touch the boxes, and if you fall off something I never saw you."
+"I made a list."
 
-"That's very generous."
+"Of?"
 
-"It's very insured. There's a difference." He went back to sweeping. "Mind the sand on the east side. It's got opinions, and no one to share them with but me."
+"Everything I've been putting off." He looked at his hands. "I've been putting off one more."
 
-Aldric went in.
+"I'm aware."
 
-It was the last evening of the term. Tomorrow the carts came, and the trunks would go down the hill like a slow, cheerful avalanche, and the academy would empty itself into the roads and villages and great houses of the kingdom until the bell called it back. A letter was on its way to Ashford. Whatever came back would find him changed, in some way he could not yet describe, from the person who had written it.
+"You said you'd rather be told late than never."
 
-He had an hour. He wanted to spend it honestly, which was a slightly alarming thing to want, since it meant he would have to start by finding out what that looked like.
+"I said it on a lawn," said Solen, "while a boy lied to me. I thought it was the sort of remark that ought to be made once, and then not referred to again, out of consideration."
 
----
+"The man in the trees," said Aldric. "The night of the attack. He stopped. He looked at me. And he put two fingers on his chest. Here." He pressed them to his breastbone, and felt it, the old banked place under the bone, quiet. "Twice. Like he was greeting me."
 
-The Grand Arena, empty, was much smaller than it had been.
+Solen said nothing.
 
-He hadn't expected that. It had been a mountain, all spring. It had loomed over the whole of his year, in a shape that seemed to grow every time he looked at it, and now, at dusk, with the crowd gone and the banners stripped from the rim and only a few sagging ropes of bunting left to stir in the wind, it was just tiers of stone around a yard of trodden sand. A very good yard. A large one. But a place. Something you could walk across in a minute and a half.
+"That's where it lives. The thing. It starts there. It always has. I've never told anyone, not even you, not Lirien. And a stranger in a catering apron knew."
 
-He walked across it anyway. The sand gave slightly under his boots, and on the east side, as promised, it had opinions.
+He had expected a long silence. He'd expected Solen's eyes going over him like a ledger, looking for the line that didn't add.
 
-He stopped near the center, where he had stood for the last exchange of the Final, and looked up.
+What he hadn't expected was that Solen would put down the page.
 
-*All right,* he thought. *Let's do this properly.*
+"Thank you," said Solen.
 
-He had a list. He had had one for months, in the way a person has a room in his house he doesn't go into: not written down, never once opened, but known in every detail by the way he walked around it. He had been so careful about it. Every time it came near he had picked up something else, a class or a rumor or a bolt drill or a friend's joke, and filed the whole business under *later.* He had been very good at *later.* It was the best skill he'd brought to Greyveil, and he'd sharpened it every day.
+It was a very small thing to say. It was said with no weight at all. But there was a crack in it, down the centre, that Aldric had heard once before, on a stubble field, when a boy said *I've only just got used to you.*
 
-He opened the door.
+"It's late," said Aldric.
 
-*The promise.*
+"It is." Solen's hands, which had never once in a year been anything but exact, lay open on his knees. "I'd like it noted that I've worked out most of it. The door. The camp. I haven't the shape, but I've the edge of it. I knew when you lied, on the lawn, that it wasn't a small thing you were keeping. I didn't know how large."
 
-That one came first. It always did. *We'll both get in.* A boy in a field at dusk, saying it like a fact. And a hall, and a list read out, and another boy walking out before it was finished. He looked at it. It hurt. It was supposed to. But it didn't hurt in the old way, in the flat, sour, guilty way it had when he was a first-year with something to prove. It was more like a bruise: a real thing, in a real place, with edges he could feel and a size he could measure. *I made a promise and it broke.* It was true. It didn't need to be anything else.
+"I'm sorry."
 
-*Ashford.*
+"Don't be. I wasn't asking for an apology. I was asking to be one of the people who's told." He looked at the dark window. "That's all. It's an extremely embarrassing thing to want. I'm aware."
 
-The place, and the sensation, and the thing in the road. He let it come up. He didn't deflect it or make a joke. A village he loved, a night he couldn't explain, a pressure at the center of his chest that had answered him when nobody had asked it to. He had spent a year assuming it was a mistake to be managed. He turned it over, slowly, and for the first time it did not look like a mistake. It looked like a fact. A large, strange, unpleasant fact, that would have to be understood someday, and that wasn't going away because he'd stopped looking at it.
+Aldric told him the rest.
 
-*What he was.*
+He told him about the camp, and the thread, and the man at the end of it, and the watcher in a Greyback's eyes. About a window, and a pen, and *measuring.* About Ashford. He told him what he thought a Greyback in a market had been for. He said it plainly, as he'd have said a sum, and it came out of him without any of the shaking he'd braced for.
 
-He didn't have a word for that one. He didn't know what would go there. White hair. Red eyes. A thing that woke when he stopped holding it down, and had, in front of half the kingdom and a king, done something Tavish Ardell had called *not a spell.* He had no name for it. He was not sure anyone did.
+*Ashford wasn't an accident. It was sent. And I was what it was sent for.*
 
-*What they thought he was.*
+Solen listened to the whole of it without interrupting. When it was done, he sat very still for a long moment.
 
-*Just showing up looking like a question nobody could answer.*
+"I thought," he said at last, "that it was the closures."
 
-It was a good line. Essa had given it to him without meaning to, and it was correct, and he had been carrying it around all term like a coin he couldn't spend. They had thought he was a pamphlet, and then a fluke, and then a threat, and then a story. They had decided what he was in the first week and had spent every week since revising the verdict. He'd been so tired of it. He had thought that if he could only be *forgettable,* the whole apparatus would just wind down, like a clock nobody had the heart to fix.
+"What?"
 
-It hadn't. It wasn't going to.
+"Six days. Nine. I thought it was a hand that expected the spill." His voice was level. "I didn't think of it as a hand that had *arranged* it. I was counting the wrong end." He breathed out. "I'd like to apologise for that."
 
-There was a fifth thing on the list that he hadn't put there.
+"You couldn't have—"
 
-It came up unbidden, a little embarrassed by its own presence, like a guest arriving at the wrong door. Rynn's very large ears and nothing much in them. Solen at the foot of the stairs, reporting a broken hinge in the tone of a man handing over a key. A chair in a library corner, moved four inches by a person who had never once said a thing she didn't mean. None of them was a problem. None of them belonged with the others. He had no idea where to put them, and he suspected that was the entire point.
+"I could. It's the one thing I'm for." He picked up the page again and folded it along a crease it already had. "I've no map any more. I gave it away. There is a very large man with a plain sword who is currently holding my handwriting and who, I think, can read." A faint, dry, entirely unexpected sound. "I find that I'm glad."
 
-He decided, for once, not to put them anywhere.
+"Solen."
 
-He stood in the middle of the sand with the whole list open in front of him, all doors wide, and waited for the floor to go out from under him.
+"Yes."
 
----
+"The slips are gone from my folder. Dross wrote. Both of them."
 
-It didn't.
+Solen was quiet.
 
-He waited a good while, to be certain. The wind moved the bunting. Somewhere beyond the wall, a horse was being led to a stable. A single bell rang the third quarter of the hour and stopped.
+"Then somebody wants it forgotten," he said, "and somebody else wants it remembered, and we've got to be the second person." He stood. "Write your letter, Aldric. I'll be on the stair. I'll make sure nobody interrupts."
 
-*Huh,* Aldric thought.
+"You don't have to."
 
-It seemed, if he was honest, slightly rude of the world not to have made a bigger occasion of it. He had prepared a whole face for the moment. He put it away again, unused, with the faint disappointment of a man who has dressed for a storm and been handed a pleasant afternoon.
-
-He'd been so sure. He'd braced for it all year. He had expected the honest accounting to be like opening a cellar and finding a flood: cold, black, and rising fast. Instead it was quiet. It was just a list. Four things, with edges, that he'd finally looked at squarely, and none of them, now that they were in the open, was as large as the thing he'd built to keep them out.
-
-That was the strange part. It wasn't that anything had been solved. The promise was still broken, and Ashford was still a question, and what he was remained a blank and a rumor. It was only that the *fear* of them had gone. He'd spent so long bracing for the impact that he'd forgotten the impact was a thing that happened once, and could be borne.
-
-It wasn't peace, exactly. It was closer to what a person feels when a tooth that has ached for a year finally comes out. A gap. A raw place. And an unexpected, almost embarrassing lightness.
-
-He laughed, once, out loud, in the empty arena, and the echo came back to him from the stone with a slight delay, as though the building were checking his reaction.
-
-*The boy who left Ashford,* he thought, quite calmly, *is gone.*
-
-It wasn't dramatic. It didn't hurt, either. It was simply a fact, the way a bridge you've already crossed is a fact. He had come into this place in a borrowed coat with a letter in his pocket and a plan to be unnoticeable. He had wanted, above all things, to blend in. And that boy, with his careful diagrams and his careful filing and his careful, cowardly *fine,* had not survived the year. Not because anything had killed him. He had just turned into somebody else a little at a time, like water finding its way under a door. It would have been rude to mourn him. He had done his job.
-
-Aldric stood there a while longer, and let himself be a person who had arrived.
+"I know," said Solen. "I'd like to."
 
 ---
 
-The stonemason's hour had nearly run down when he climbed to the tier.
+He wrote it at the table under the window, by a lamp turned low.
 
-He went up without a plan, taking the stairs two at a time, as far as the Council rows, and the wind found him there, cool and clean, the way it does in high places. The rows were empty. The blue cushions were gone. The whole curve of the tier lay bare and pale in the dusk, a great stone smile with the teeth taken out.
+It took until the lamp was nearly dry. He crossed out the first line four times. In the end it said:
 
-He counted the rows, and then the seats, without meaning to, and stopped in front of the ninth.
+*Maren, Josse,*
 
-It was bare stone. It looked like every other bare stone seat in the tier, now that the cushions had come off, which was precisely the thing about it. No mark. No line through a name. Just a seat, and a view.
+*I have told you I'm well for a year. It was true. It was not the truth, and I think you both knew that, and were kind enough not to say.*
 
-He sat.
+*I'm going to say it now.*
 
-It was colder than he'd expected. He put his hands on his knees and looked down, at the yard, at the place where he'd stood, and then out, over the wall, at the whole of the academy lying spread out in the last of the light: the towers, the dormitory roofs, the long grey ridge of the east wing, and, small and perfectly clear, a window on the third floor where a lamp had just come on. His.
+*The Greyback at Ashford was not a stray. I think somebody sent it. I think they walked it four days from the forest on a road it should never have crossed, and put it in the market on the one day I'd be there. I think it was a test, and I think the test was me.*
 
-It was a very good seat. From here, a person could see everything.
+*I can't prove it. I have a ranger's note and a map and a man's face. A week ago I stood in a ditch and watched another one being steered by someone I couldn't see. The man at the end of the rope has been caught. His name is Drel Voss. He couldn't say a true word to me, and he cried the whole time. The Crown has written a notice that says Ashford was his. It says it very quietly. Nobody has told you.*
 
-He'd been so afraid, all year, of being seen. He thought of it now, from the watcher's chair, with a curious calm. It seemed to him that being watched was no longer the worst thing that could happen. It was just a condition, like the weather. Let them look. Let them draw whatever conclusions they liked. He had a list, and he'd read it, and it hadn't destroyed him. If there was a man in expensive grey who had sat here and thought of him, well, that man could think what he pleased.
+*The thing that happened in the market was not the only time. It's been happening all year. It's something I carry, and I'm learning how to hold it, and I'm not frightened of it now. I thought you should know that, in case you were frightened for me. Maren, you said "Good." I've thought about that more than anything anyone's said to me. I think I understand it better now.*
 
-He was, for the first time since he had left the village, not afraid of anything at all.
+*Josse. I'm sorry about your ribs. I know you'd do it again.*
 
-He sat until the light went, and then stood, and stretched, and went down the long stair to the sand. He nodded to the stonemason on his way out. The stonemason, sweeping, did not look up. It was the friendliest thing he could have done.
+*Please be careful. Please keep off the north road at night. Ashford has no crystal, and I want you to know it's not because nobody cared. People have talked and talked. I'll go on asking until somebody does something.*
 
-Aldric walked back to the dormitory in the last of the dusk, lighter than he'd been all year, with the peculiar bright certainty of a man who had finally looked at every threat he could name.
+*I love you. I should have written this a year ago.*
 
-It did not occur to him that the ones worth fearing were the ones he hadn't yet learned to name.
+*Aldric*
 
-It would be some time before it did.
+He read it through twice. He found that he didn't want to change a word. He folded it, and sealed it, and wrote their names on the outside in the hand he'd used for a hundred labels on a hundred jars.
+
+Then he sat for a while with his hands flat on the table and let himself feel what he had done.
+
+It felt like putting down a very heavy sack. It felt like a thing that couldn't be taken back.
+
+---
+
+The Crown's fast post left the lower gate at first light, and the clerk in the little stone office took his letter, and his nine silver, without a flicker.
+
+"Ashford," he said. "South road. Two days to the district, a day to the village, if the relay's kind. You'll not have an answer for a week."
+
+"I'll wait."
+
+"They all say that." He stamped it, and dropped it into a leather bag. "Most don't."
+
+The academy emptied over the next four days.
+
+It went the way a tide goes out, slowly and then all at once. The carriages first, with their crests, rolling down the hill in a line. Then the carts, the tall ones with the families' painted names. Rynn went on the second morning, arm and all, with his sister, who turned out to be a tall serious girl of twelve who looked at Aldric as if she'd heard a great deal and meant to check. Rynn hugged him very hard with one arm and said, *I'm not saying goodbye, it's a rude word,* and left at a dead run to catch the cart, and could be heard for a quarter of a mile.
+
+Solen left on the third. He shook Aldric's hand, with some formality, and put a folded page into it, and went.
+
+It said, in his small flat print: *A dozen things I have counted that have no explanation. I'd like to have them back in the autumn. —S.*
+
+Aldric put it in his pocket with his mother's letter.
+
+On the fifth day, the south carts went last.
+
+---
+
+The reply came to the lower gate as the last wagon was being loaded.
+
+He'd stopped expecting it. He was standing in the dust with his trunk at his feet and his coat over his arm, watching the carter heave a sack of beans up onto the tailboard, when a rider in Crown blue came up the hill at a trot and swung down in front of him.
+
+"Vane?"
+
+"Yes."
+
+"Fast post." The man held out a small, battered packet, wrapped in oiled cloth and tied with a knot you couldn't undo without a knife. "The woman who gave it me wouldn't let go till I'd sworn on my horse. She said you'd know."
+
+Aldric's hands were not quite steady.
+
+He took it. He stood in the road, with a cart waiting and a carter shouting something about the light, and worked the knot open with his thumbnail, and found a single sheet, in a small upright hand, quite as economical as a label on a jar.
+
+*Aldric,*
+
+*Your letter came on Thursday. The rider would not take a glass of water. I took that as a bad sign, and I was right.*
+
+*Josse read it twice. He then went out to the workshop and did not plane anything for an hour. I have not known him do that.*
+
+*A man came from the Crown on Tuesday with a cart and a ward crystal wrapped in sacking. They set it on a post by the well on Thursday, with a great deal of ceremony and a clerk. Wyla wept. Tam Orvish says it is the ugliest thing in the district. It is the first thing the Crown has ever sent us that was not a tax. I have said I will believe in it when it has been here a winter.*
+
+*Josse asks me to tell you this, and I'll put it down as he said it.*
+
+*The morning after the beast, he walked the north road, as he does after any bad night. The beast's tracks came down the road itself, in the dust, not out of the woods. A mile behind them were a second set. A man's. Boots, with the left heel dragging. He has told no one but me, and now you. He says you are old enough to be told, and that he wishes you weren't.*
+
+*I am very proud of the letter. I'll not say more, because I'd say it badly.*
+
+*You asked, in a way you didn't know you were asking, what we knew.*
+
+*I won't put it on paper.*
+
+*Come home when the carts come. We'll talk in the shed, where we decided it. We have said "later" for sixteen years. I think later is over.*
+
+*M.*
+
+He read it to the end.
+
+Then he read the last three lines again, slowly, as you read a thing that has changed shape in your hands.
+
+*In the shed.*
+
+*Where we decided it.*
+
+The cold-storage shed at the edge of the village, where Maren hung the winter roots. He'd played in it as a child and hated the smell. He had never once wondered why the door had a second lock.
+
+He folded the letter along its creases and put it in his pocket over his heart.
+
+"You coming, lad?" shouted the carter. "Light's going!"
+
+"Yes," said Aldric.
+
+He picked up his trunk, and found it was easier to carry than it had been. He climbed up onto the tailboard of the last cart on the south road, with his coat in his lap and his back to the mountain, and looked down the long pale road toward a village he had been running from and toward for sixteen years.
+
+The cart began to move.
+
+Behind him, high on the mountainside, the towers of Greyveil were catching the first of the sun. He didn't look back.
+
+He was thinking about a cold storage shed, at the edge of a village, in a winter he couldn't remember. And two people standing in it, who had made a decision in about the time it takes to draw a breath.
+
+*What did they decide?*
+
+---
+
+*End of Chapter 59*

@@ -1,132 +1,298 @@
 ---
 chapter: 13
-arc: 3
+arc: 2
 saga: 1
-pov: [Aldric Vane, Rynn]
+pov: [Aldric Vane]
 status: approved
-characters: [Aldric Vane, Rynn]
+characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1911
+word_count: 2283
 ---
 
-# Chapter 13 — Ten Words
-### Saga 1, Arc 4
+# Chapter 13: Bavel's Yard
+
+### Saga 1, Arc 2
 
 ---
-
 — Aldric Vane —
 
-The Combat Application session ended at the second morning bell and the cohort filtered back into the main building with the specific energy of people who had been doing something physical for an hour and had not yet transitioned back into the register of people who sat in rooms. The common space received them at near capacity — louder than it had been at orientation, the furniture already carrying the early territorial markings of a cohort that had been here long enough to have preferred positions.
+Bavel read the drill order aloud, and Aldric's name came right after Crest's.
 
-Aldric had a position near the notice board.
+Either that was chance, or Instructor Bavel had a sense of humour. Aldric had watched the man through two mornings of stance drills and wall laps and had seen no evidence of one.
 
-This was not sentiment — the notice board was at the edge of the room with a wall behind it, which gave him a sightline to the full space without requiring him to orient toward the centre. He stood with his back three inches from the stone, letting the room assemble around him, and catalogued it in the lower register of the filing instinct: the version that ran passively in the background when there was no new geography to acquire and people were the primary available information.
+"Halvon, post six. Vane, seven." Bavel didn't look up from his slate. "Croft, eight. Solen, nine. Rynn, ten, and you'll stay on your feet or I'll have you carried."
 
-Crest's cluster had reformed at the front-centre, same coordinates as every other time. Milo to the right, slightly further back than yesterday — a distance of perhaps six inches, which was not six inches, it was the morning's accumulated data about what standing next to Crest cost. Seya to the left, one step back, watching the room rather than contributing to the conversation. This was her consistent position. He had noted it.
+"I'm fine," said Rynn.
 
-Rynn was standing in the middle of the common space.
+He was not fine. He hung at Aldric's shoulder like a wet coat on a hook. Evening lamp duty had already sanded the edges off him, and he'd told Aldric over breakfast that he was sleeping "in the gaps between brackets."
 
-Not near a wall, not at a table — just standing, in the specific way of someone who had never learned to orbit the edges of rooms because it had never occurred to them that edges were the safe option. He was running warm from the session in the visible way of people whose output ran hot — a slight flush, a restlessness in the way he held himself that was not aggression but its precondition. Aldric had clocked him twice now: the assembly hall, the staging area. Both times the same quality — more present than the room required, attention distributed outward rather than inward, the specific alertness of someone who was always slightly ready for the next thing.
+"You've got that face," Aldric murmured.
 
-He had not assigned significance to this. He assigned it now.
+"What face?"
 
----
+"The one that says the post is going to be sorry."
 
-The second move came seven minutes into the break.
+"The post," Rynn said, with great dignity, "has no idea."
 
-Crest was not looking at Aldric when he started talking. He was looking at Milo, which was the same technique as yesterday — the oblique address, the comment structured as general observation rather than directed statement. But the calibration was different. Yesterday's move had the quality of a precisely placed stone — the contempt was the subtext and the surface was curious, almost reasonable. Today the surface was thinner.
+Beyond the gate, the yard was flagstone at the threshold and sand past it, with two long rows of timber posts standing in the sand like a very patient audience. Someone had chalked a white square on the face of every one.
 
-"The session was instructive," Crest said, at carrying volume. "You can see where the gaps are early. Some students have real foundations — the work done before arriving here. You can feel it in how they move." He paused, the deliberate pause of someone constructing a sentence they have pre-built. "And then there are students who have been working from something self-taught. No real grounding. Whatever they managed to put together from pamphlets and guesswork in whatever village they came from." Another pause, slightly longer. "The academy will correct for that, I suppose. If there's enough to work with. Which isn't always the case."
+Bavel didn't make a speech. That was the first thing Aldric had learned about him. He walked to the nearest post, pointed one hand at it, and said, "Watch."
 
-The contempt was not subtext this time. It was text, dressed in one thin layer of plausible deniability that was insufficient for its function — visible to everyone in the room, including Crest, including Crest's own assessment of the move, which was that the first move not landing had produced something in him that was slightly less controlled than yesterday.
+The air cracked.
 
-The response from his orbit was the same as yesterday — Milo's laugh, a couple of others. But it was a beat slower, and the people who had done the social calculus yesterday and landed on *agree* were doing it again with slightly less certainty, because the room remembered what happened yesterday and the calculation now included that variable.
+A pale blue-white flash, a flat dry snap like a plank breaking over a knee, and the post rocked on its base. When the dust settled, the chalk square had a bare disc knocked out of its middle. It was about the size of a fist.
 
-Aldric was already assembling his response.
+"That's a bolt," Bavel said. "It's a fist. It doesn't burn, it doesn't freeze, and it doesn't cut. If anyone tells you it's a fireball with the fire taken out, they're selling something. Point. Push. Don't throw."
 
-He did not get to deliver it.
+A boy in the second row raised a hand. "What's the difference between push and throw?"
 
----
+"You'll find out."
 
-There was a sound — not a voice, just the sound of someone moving fast — and Rynn crossed the common space in three steps and swung.
+Somebody laughed and then stopped, as though the laugh had been confiscated.
 
-It was not a clean punch. It was the swing of someone who had moved before the decision to move had fully completed — more momentum than technique, the kind of hit that came from having a very short gap between *this is wrong* and *I will stop it.* It caught Crest across the jaw-cheekbone line with the flat of the knuckles rather than the full force of a proper hit, which was why Crest went back one step instead of down. The sound it made was the specific sharp crack of a hit landing in a room that had gone completely silent at the speed of a held breath.
+"Pairs go up together and stay up until both have fired three times," said Bavel. "Twelve seconds between casts, not ten. Your hand needs the time even if you don't. Best print counts. Your print goes on the board by the gate, in order, and everyone reads the board. Nobody argues with the board." He looked down the line. "Some of you have been told your whole lives where you stand. The board doesn't know that."
 
-Crest's head snapped to the side.
+Three places down, Crest's jaw did something small and tight.
 
-He did not go down.
+Aldric looked at the post and did the sums.
 
-For one second — a full second, which was a long time for a room to stay silent — nothing happened. The common space held the specific quality of a space that has just witnessed something that has changed the social temperature permanently and is recalibrating around the new fact of it. Then three things happened at once: voices, the sound of chairs moving, and Milo taking two rapid steps backward in the direction of away.
+The board was the problem.
 
-Rynn was still standing where he had stopped, forward in his stance, both hands half-raised in the posture of someone who had thrown one punch and had not yet decided if the situation required more. His face said: it probably does not require more but he was leaving the option available.
+He'd spent his life being looked past. It was a skill, and he was good at it. Too low, and Bavel would take an interest in the boy who couldn't do what any village kid with one battered book ought to manage. Too high, and he thought of a small notebook, and a pen that had stopped at his desk for exactly four seconds.
 
-Crest straightened. His lip was split — the bottom edge, where the knuckles had caught it on the way past. He brought one hand up and touched it, looked at his fingers, looked at Rynn with an expression that was doing a great deal of work simultaneously: the genuine shock of someone who had not assessed this particular variable, the social machinery of recovery operating in parallel, and underneath both of those, in a register he was successfully suppressing, something that was closer to anger than composure.
+Middle, then. The exact, dull, forgettable middle.
 
-He did not go for Rynn.
-
-"You've just—" he started.
-
-"I know," Rynn said. His voice was too loud for the room, which was its normal volume. "I know what I've done."
-
-Crest's recovery was good. Aldric watched it happen in real time — the straightening, the deliberate lowering of the hand, the shift into the register of someone who was not rattled, who was simply dealing with an unfortunate and predictable outcome of associating with people below a certain standard. He opened his mouth.
-
-Aldric stepped into the space between them.
-
-Not heroically — not with the posture or performance of someone placing themselves at physical risk, because the risk was low and performing it would have been wrong. He just stepped into the gap, which was approximately four feet, and said:
-
-"The administrative office is going to want a very specific account of where everyone was standing."
-
-He said it in the tone of someone making a practical observation about weather. Not to Crest, not to Rynn — to the general space, which contained both of them and about twenty other students who were now acutely aware that whatever they said next was going to form part of someone's official record.
-
-The room did not go quiet — it had already been quiet. What happened was that the specific quality of the quiet changed. The escalation in Crest's posture lost one degree of temperature. Not because of anything Aldric had done that was impressive — because the observation was accurate, and accuracy in that register at that moment was the most disorienting possible response to the situation, and confusion was a gap, and gaps were what authority walked through.
-
-Seya, from her position one step back, produced a sound that was not quite a laugh — something shorter and more involuntary, quickly suppressed. Her expression, when Aldric glanced at it, was the expression of someone who had not expected that specific move and was filing the new data.
-
-Crest looked at Aldric for a moment.
-
-"You're going to regret being associated with this," he said, at the volume of someone delivering a clear and final statement. Then he turned away, straightening his collar, performing the complete recovery with sufficient quality that a person watching from a distance might have believed it.
-
-The door to the common space opened.
+He had never aimed anything at anything. What had happened in Ashford hadn't been aimed. He rolled his shoulders, told himself it was a fist, and decided he'd be a slightly disappointing one.
 
 ---
 
-The staff member who entered was not Bavel — a junior administrator by the look of him, mid-twenties, with the expression of someone who had been told that the first-year common space required attention and had arrived to find the specific situation that phrase had been covering for. He assessed the room in two seconds: split lip on one student, stance on another, twenty witnesses doing their best to appear uninvolved.
+"Halvon. Vane. Up."
 
-"You." He pointed at Rynn without apparent surprise. "Administrative office. Now."
+Crest went first, left post before right, as the order said.
 
-He looked at the room. "Everyone else. Next module."
+He raised his hand with a flourish, like a man greeting a crowd. The post stood three paces off. The bolt left his fingers a fist and arrived as a slap, a wide, weak splash of light that smeared chalk across half the post and knocked nothing loose at all.
 
-The common space emptied with the speed of people who were profoundly grateful to have somewhere to be.
+The silence lasted about a second.
+
+"Post's damp," said Crest.
+
+"It's chalk," said Bavel. "It doesn't get damp. Again."
+
+The second was better and still wide. On the third, Crest shoved with his whole body, and the print came out the size of a dinner plate. Any of his classmates would have been proud of it. Crest looked at it as if it had said something about his mother.
+
+Then he turned his head and looked at Aldric.
+
+It wasn't anger, exactly. It was the look of someone who has already decided how a thing will go and is waiting for it to start. Since the pamphlet business, Crest had stopped talking to him and started watching instead.
+
+Aldric preferred the talking.
+
+"Vane," said Bavel.
+
+"Fist," hissed Rynn, from post ten. "You've got it. Fist, fist, fist."
+
+"Are you coaching me or praying?" Aldric asked.
+
+"*Both,*" said Rynn.
+
+Aldric raised his hand.
+
+He'd planned it. He would let the hand drop half an inch. He would let the thread go thick and lazy, the way Rynn's did, and push. Sloppy, but not stupid.
+
+He pushed.
+
+Pale blue-white. A flat, dry crack.
+
+In the middle of the chalk square was a mark the size of a thumb. Clean-edged. Neat as a stamp.
+
+Nobody said anything. Somewhere down the line, someone let out a breath they'd been saving.
+
+"That's not supposed to do that," said Rynn.
+
+"It's a fist," Aldric said. "It hit the post."
+
+"It hit the post *politely,*" Rynn said.
+
+"Tighter than the demonstration," said Solen from post nine, without looking up from his own hand. "By a margin."
+
+Aldric looked at the print. Bavel's had been the size of a fist and had rocked the post on its base. This one hadn't even shivered it. It was the difference between a slap and a signature.
+
+He had tried to be sloppy and had arrived, from the wrong direction, at good.
+
+That was, he supposed, a talent.
+
+"Two more, Vane," said Bavel. His face gave away nothing whatsoever.
 
 ---
 
-— Rynn —
+Crest had crossed the sand. Nobody had called him.
 
-In the thirty seconds between *you, come with me* and *everyone else, module,* Aldric was standing two feet to his left.
+He stood at post seven with his hands behind his back like a man at a museum, studying the print with great courtesy.
 
-Rynn was still coming down from the hit — not the physical part, which was already fading, but the specific heat of the decision that had produced it, which took longer to metabolise. He was aware of several things simultaneously: the administrative office was going to be a conversation he was not going to enjoy, his hand hurt in the specific way of hands that had hit something harder than expected, and the boy with the white hair had just said the strangest thing he had ever heard anyone say in the middle of a brawl.
+"Lucky," he said.
 
-He looked at him.
+"Probably," said Aldric.
 
-"That was a weird thing to say," he said. It came out at his normal volume, which was slightly too loud. He did not adjust it.
+"Beginner's luck is very common. In the self-taught." He said the word gently, as if handling something that might stain. "You wouldn't know the difference." He leaned in. "It's so small. It's almost, ah, delicate."
 
-The boy looked back at him with the expression of someone who was deciding something. "It worked," he said.
+"I'm told it's fragile," Aldric agreed. "Luck usually is."
 
-Rynn considered this for a moment. It had, actually, worked. He was not certain that made it less weird. "You're the one from Ashford," he said. "With the hair."
+Crest lifted one finger toward the chalk.
 
-"Still yes to both."
+"Bavel's already marked it," said Solen mildly, not turning around.
 
-The staff member was waiting with the particular patience of someone who was going to stop being patient in approximately four seconds.
+He had. Aldric hadn't seen it happen. Bavel stood forty feet away with the slate against his chest, and the chalk in his other hand hadn't stopped moving.
 
-Rynn went.
+"Halvon," Bavel said, without raising his voice. "Post."
 
-Down the corridor, following two steps behind the administrator's efficient pace, he turned the last thirty seconds over in the part of his mind that was not occupied with the impending administrative unpleasantness. The white-haired boy from Ashford had stepped into the middle of a situation that was not his, said something that had no right to work, and then confirmed it had worked with the flat certainty of someone reporting a fact.
+Crest's hand dropped. He went back to six. He walked like a man who'd won an argument nobody else had noticed, which was a lie, and the whole line knew it.
 
-He had not planned to have a friend today.
+At post eight, Nessa Croft glanced at Aldric's print, then at her own, then at Aldric again. Her expression was pleasant and unbothered, and it was exactly the expression of someone taking notes.
 
-He was not entirely certain that was still true.
+Aldric fired twice more.
+
+He did his level best.
+
+The second, he flinched on purpose, jerking his hand like a man swatting a wasp. He let his stance sag. He thought about lamp brackets, about pamphlets, about anything at all that might make him lose the thread.
+
+The print was the size of a thumb. Very slightly off-centre, in a generous sort of way.
+
+The third, he fired with his eyes half closed, in a spirit of pure sabotage.
+
+It landed in the same spot. Marginally neater.
+
+*You can't,* he thought, with real dismay. *You can't un-learn it on request.* He had taught himself to hold a thread thin, in a village where the only teacher was one book. He'd assumed the habit was something he owned.
+
+It turned out it owned him. It had come to the academy in his bag.
+
+"I hate this," he said quietly.
+
+"It's going badly?" Rynn asked hopefully.
+
+"It's going *well.* In the wrong direction."
+
+---
+
+The rest of the line took its turns, pair by pair, and the yard filled with the flat dry cracks of a whole cohort learning to punch the air with their minds.
+
+Pell's print came out small and tidy, and he huffed through his nose at it as if it had disappointed him personally. Lira Quillane fired with the expression of someone who'd been asked to represent all elves to a target. Milo's bolt scattered, and Milo looked instantly, visibly relieved that Crest was busy looking elsewhere.
+
+Rynn's first shot was so wide it clipped post eleven and took the chalk square clean off some poor boy's post.
+
+"SORRY!"
+
+"Volume," said Bavel.
+
+"*Sorry,*" said Rynn, in a whisper that could still be heard from the gate.
+
+By his second shot, Rynn's hands were shaking. He braced his wrist with his free hand like a man holding a hot cup. His bolt came out pale blue-white, like everyone's, with no fire in it at all. He looked faintly betrayed by this.
+
+"Nine seconds between casts," Solen murmured. "You're rushing. Bavel said twelve."
+
+"I'm tired, not rushing," Rynn muttered.
+
+"You're tired *and* rushing. Twelve," said Solen.
+
+Rynn glared at him. "Do you count *everything?*"
+
+"Yes."
+
+Rynn's third bolt was a lopsided fist. It was still a fist. He made a noise of quiet triumph, and Aldric found he was grinning, which was inconvenient, because he had a reputation to not-have.
+
+Then his eyes drifted down the far row, and the grin slipped.
+
+At the end of the far row, one shot at a time, a girl was firing.
+
+She stood a little apart from the rest. The yard had arranged itself around her without anyone quite deciding to. There was a gap on either side of her post, the sort of gap that opens when people know who's standing there.
+
+She raised a hand. A pale flash, a flat crack.
+
+The chalk took one clean mark, dead centre.
+
+A pause. Another mark, in exactly the same place. Then a third.
+
+She never looked at her post. She never looked at the yard. She never looked at Aldric, and in a yard that had spent ten minutes looking at nothing else, that was almost a kind of statement.
+
+"Lirien," Solen said quietly, following his eyes. "Twelve seconds between each, to the breath. I checked twice."
+
+"You timed her?" Aldric asked.
+
+"I time everyone," said Solen. A beat. "She's the only one who hasn't noticed."
+
+---
+
+When it was over, Bavel wrote the board up on the wall by the gate, names in chalk, in order of print. The cohort drifted past it in a slow, pretending-not-to-look tide.
+
+Aldric read it, because there was no way not to.
+
+His name was at the top.
+
+He read it again in case it was a different name. It was not.
+
+One line under it, in the same squared chalk, was the name of the girl who hadn't looked at him. Crest was in the middle. Rynn was near the bottom, with a small tick beside him that might have been mercy.
+
+"Near the bottom?" said Rynn, reading it. "That's — Solen, is that *good?*"
+
+"You hit two posts," Solen said. "You're on the board."
+
+"That's not the same as good!" Rynn protested.
+
+"It's not the same as bad," said Solen.
+
+Aldric had aimed for the middle and had, by some cruelty of arithmetic, hit the top. The middle would've been so much nicer. You could stand in the middle for a year without anyone turning you into anything.
+
+Crest stood in front of the board a long moment. Seya, beside him, read it twice. Then, for the first time all morning, she looked at Aldric as if he'd changed shape. Milo stood a step behind them both and had the good sense to study his boots.
+
+"Enjoy it," Crest said, quietly, to the board.
+
+"I'm trying to be forgettable," said Aldric. "It isn't working."
+
+A few paces off, Lirien read the board once. Top to bottom, at the pace of someone reading a receipt. Nothing moved in her face. Then she turned and left the yard the way she'd entered it, and the gap around her went with her.
+
+Aldric couldn't tell what she'd concluded. He was annoyed at how much he wanted to know.
+
+"Dismissed," said Bavel. "Vane. Seven."
+
+Rynn mouthed *run.* Solen hesitated, squared nothing, and left. The cohort trickled out through the gate in twos and threes, talking in low voices, and did not look back with great effort.
+
+Then the yard was empty, except for one post and two people.
+
+---
+
+Bavel walked to post seven. He took a rag from his belt and wiped the print away, slowly, with the flat of his hand, until the chalk square was blank. Then he re-chalked it himself, one careful stroke at a time, until it was white and new.
+
+He stepped back.
+
+"Again," he said.
+
+"I've had my three," said Aldric.
+
+"Again," said Bavel.
+
+Aldric raised his hand.
+
+"Worse," said Bavel.
+
+Aldric's hand stopped in the air.
+
+"Sir?" Aldric said.
+
+"Worse," Bavel said again, quietly, the way you'd tell someone their shoelace was undone. "Go on."
+
+He didn't explain. His face didn't do anything at all. He stood there with the rag in his hand and waited, and Aldric understood two things at once, and neither was comfortable.
+
+The first was that Bavel had watched every single shot.
+
+The second was that he had watched the two Aldric had tried to ruin.
+
+It wasn't a pause, like the one in the lecture hall. It wasn't four seconds of a pen. It was a decision. Bavel had already made up his mind about something and was only waiting to see what Aldric would do next.
+
+Aldric had tried to be worse twice already. He knew exactly how that went.
+
+Bavel waited.
+
+Aldric raised his hand.
 
 ---
 

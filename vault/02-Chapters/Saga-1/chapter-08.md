@@ -1,6 +1,6 @@
 ---
 chapter: 8
-arc: 3
+arc: 1
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,163 +8,212 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2035
+word_count: 2289
 ---
 
-# Chapter 8 — The City That Didn't Notice
-### Saga 1, Arc 3
+# Chapter 8: Greyveil
+
+### Saga 1, Arc 1
 
 ---
 
 — Aldric Vane —
 
-The wall had been visible for the better part of an hour before they reached it.
+The carriages left in one hour, and Aldric spent the first twenty minutes of it running.
 
-That was the first thing. Not the city — the wall. A pale stone line across the horizon that Aldric had taken, initially, for a ridge. Then it had kept not getting smaller, and he had understood. You could see Ashford from its own south road. You could see all of it — the grain store, the guild hall roof, the smoke from Presswick's chimney distinguishable from Wyla's if you knew which was which. Valdris Prime was visible from an hour away and showed you nothing except that it continued.
+Back across the border road. Down into the Common Ring, where the packed earth gave him something familiar to put his feet on. Left at the forge. Right at the stall that smelled too good. The inn with the weather-beaten bird.
 
-He filed that and walked.
+He took the stairs two at a time. The door to their room was open.
 
-The south gate was busy in the specific way of late afternoon — the working day not quite finished, the evening not quite started, everyone in the gap between moving with a kind of compressed efficiency. A post rider cut through the queue ahead of them and the queue reorganised itself around the gap he left without comment, without disruption, the way water moves around a dropped stone. Carts. Travellers in pairs and small groups. A woman with a covered basket who argued briefly with one of the gate guards and then didn't. The guards themselves — two of them, checking documents with the mechanical thoroughness of people who had checked documents a thousand times before and expected the thousand and first to be identical.
+Daran's bed was made. Tightly, the blanket squared at the corners, the way Daran made beds when he wanted a room to know he'd been there and wasn't any longer. His pack was gone. The pamphlet was gone. There was nothing on the table but the candle.
 
-Daran had the travel correspondence. Of course he did. He had packed it in the outer pocket of his bag four days ago and had not moved it since.
+Aldric stood in the doorway and breathed.
 
-The guard read it. Read it again. Looked at Aldric — the hair, the eyes, a second's additional processing — and then looked at the document again as if confirming they matched. They did.
+"Your friend settled up," said the innkeeper, from the foot of the stairs. He sounded like a man who'd seen a lot of doorways with a lot of people standing in them. "Both beds. Both nights."
 
-"Purpose of visit?"
+"Both?"
 
-"Academy examination," Daran said.
+"Paid for yours as well." The innkeeper shrugged. "Didn't leave a message. Didn't look like the message sort."
 
-The guard handed the correspondence back and stepped aside.
+Aldric came back down the stairs slowly.
 
-That was it. The city didn't care about them at all, and Aldric found this, walking through the gate into the noise and the press and the smell of four hundred thousand people living their lives, a genuine relief.
+Daran had three coins from his father and nothing else in the world. He had spent one of them so that Aldric wouldn't owe a stranger money. And then he'd walked out into a city of four hundred thousand people without telling anyone where.
 
----
+That was Daran all over. He'd keep the score even if it ruined him.
 
-The Common Ring was packed earth underfoot, same as Ashford. He noticed this first, which probably said something. The same material — the same basic composition of compacted soil and years of foot traffic — but different in kind, the way a word changes meaning when you say it too many times in a row. This earth had been walked into itself by an order of magnitude more feet than Ashford's south road had seen in its entire existence. It was harder. It had given up.
+"If he comes back," Aldric said, "tell him—"
 
-Above it: everything else.
+He stopped. He didn't know what came after *tell him*. Every version of it sounded like something you'd say to a person's grave.
 
-Market stalls in the process of closing — vendors covering their goods with practised efficiency, not bothering to call out to the end-of-day foot traffic because the end-of-day foot traffic had somewhere to be and wasn't stopping. The street opened into a wider thoroughfare that branched twice before he lost track of it, each branch busy, each branch leading somewhere that presumably mattered to the people going there. Buildings packed close enough that the upper storeys nearly touched overhead, the evening light arriving in the gaps between them at an angle that made everything look slightly more deliberate than it was. Somewhere to his left, something that might have been a forge. Somewhere ahead, a food stall that had not yet closed and was doing significant business.
-
-A woman passing in the other direction glanced at his hair. A single second. Then she was gone, replaced by the back of a man in a grey coat who was replaced by two boys about their age who were replaced by a cart pulling slowly toward a side street.
-
-"You looked at a map," Aldric said.
-
-"Before we left."
-
-"Of course you did."
-
-"The assessment hall is in the Mage Quarter adjacent." Daran was navigating by something internal — he had the look of a person cross-referencing the street against a memorised diagram. "There are inns in the Common Ring near the district border. Cheaper than the Quarter, close enough to walk."
-
-"Walk," Aldric said. "My feet are thrilled."
-
-"Your feet have had four days to adjust."
-
-"My feet have had four days to develop opinions. That's different."
-
-Daran didn't respond to this, which was not quite the same as not hearing it. He turned left at the first branch, and Aldric followed, and the wider thoroughfare gave way to a street that was narrower and quieter and smelled considerably less of the forge and considerably more of something cooking that he couldn't identify but didn't object to.
+"I'll tell him you came," the innkeeper said, and went back to his barrels.
 
 ---
 
-The inn was called something with a bird in it — a painted wooden sign above the door, the paint worn enough that the bird in question had lost most of its specificity and become simply a bird, brown-ish, mid-air. The kind of inn that existed to provide a room and a meal and a pillow and did not have opinions about anything beyond that.
+He made the carriages with nine minutes to spare.
 
-The innkeeper was a broad man with the manner of someone who had answered the same five questions for twenty years and would answer them for twenty more without finding them any more interesting. He looked at them. He named a price. Daran didn't negotiate — the price was fair — and counted coin onto the counter with the same efficiency he brought to everything. The innkeeper took the coin, turned, produced a key from a board of identical keys, set it down.
+There were four of them in a courtyard behind the assessment hall: plain dark wood, no crests, the kind of transport that said *an institution is paying for this* rather than *someone important is inside*. An official with grey in her hair read names off a list in the voice of a woman reading out a shopping order.
 
-"Stairs, second floor, end of the hall."
+"Successful candidates for same-day transfer to Greyveil Academy."
 
-They took the stairs.
+Aldric's name was on this list too. That made two lists in one afternoon. He was starting to feel like a chair being carried between rooms.
 
-The room was small. Two beds — narrow, practical — a window that looked onto the street below, and a table that held a candle and nothing else. Aldric set his pack down on the nearest bed and looked at the window. The city was audible through it in a continuous low register: voices, cart wheels on packed earth, something metallic at irregular intervals that he could not source. He had never slept with that much noise outside a window. He noted this the way he noted the room — dimensions, contents, exits — and filed it.
+He took the window seat in the second carriage, on the left, with his back half to the wall and a clear line to the door. He didn't decide to. He just did it.
 
-"Good map," he said.
+There were five others inside. Three nobles — two boys and a girl, the girl talking, the boys nodding in the way of people who had agreed with her before she started. A dark-haired boy reading a small book with such fierce concentration that the book was clearly a wall. And a red-haired girl with her hands folded in her lap, looking out of the other window as if the other window had promised her something.
 
-Daran sat on his bed and began unlacing his boots with the methodical attention he brought to tasks that needed doing. "It was a reasonable inference from the district layout."
+"I'd expected private transfers," one of the noble boys said, to the carriage in general. "My father took a private carriage to his intake."
+
+"That was forty years ago," said the girl, without looking at him.
 
 "Still."
 
-Daran didn't say anything, but the set of his mouth changed fractionally. It was the closest he came to acknowledging a compliment.
+*Your father's carriage probably smelled better,* Aldric thought, and didn't say, and looked out at the city getting smaller.
 
 ---
 
-They ate downstairs — inn food, functional, hot — at a table near the back wall where the noise from the front room was present but not intrusive. Daran ate quickly and without much attention, the way he always did when something else was occupying the part of his mind that would otherwise be used for meals. He had the examination correspondence out on the table. Not open — he had read it enough times to have it indexed. Just out.
+The road climbed.
 
-"Written theory first," he said. "Circuit fundamentals, elemental classification, historical applications. They've published the general framework but not the specific questions. I've covered the likely distributions."
+The city fell away behind them and the treelines thickened and the air through the cracked window changed — cooler, drier, smelling of pine and stone. The mountain had been ahead of them, and then it was beside them, and then they were inside its shadow on a road cut into its flank.
 
-"How likely?"
+Greyveil came out of the trees as a shape before it was a building.
 
-"Likely enough." He paused. "The practical assessment is weighted higher than written. Three to two, roughly."
+Stone against stone. Walls that hadn't been built in front of the mountain so much as grown out of it, the lower levels darker where they'd been carved straight from the rock. Above them, towers and halls and walkways, added over centuries by people who had clearly not always been on speaking terms with each other. The place was older than anything Aldric had ever seen. It was larger than the correspondence had made it sound, and the correspondence had used the word *prestigious* three times.
 
-"Roughly."
+He'd built it in his head from a single line of text. What he'd built was wrong. Not in the details — in the size. Like a map that's accurate and still doesn't prepare you for the road.
 
-"Based on the historical pass rates and what I could find in the academy's published intake criteria. The weighting isn't stated explicitly. But the pass rate for written-only strong candidates is lower than for practical-strong candidates, which implies the practical carries more."
+The gates were open. Two figures in grey uniforms stood beside them in the stillness of people whose job was to look like they weren't waiting.
 
-Aldric ate. "You got all that from the intake criteria."
+He didn't have a word for what he felt.
 
-"I read carefully."
-
-"You read like you're looking for weaknesses."
-
-Daran looked up. Something in his expression acknowledged the accuracy of this without finding it worth commenting on. "The combat application is third. That's the one with the most variance — it depends on who's proctoring and what they decide to test. Last year they used paired sparring. The year before, solo assessment against a training construct."
-
-"What did you decide to prepare for?"
-
-"Both."
-
-Of course. Aldric reached across the table for the bread — he'd been at it already and had worked through most of what remained — and tore a piece. Downstairs, someone near the front said something that made three other people laugh. The sound landed briefly and then the ordinary noise of the inn absorbed it.
-
-"And after?" Aldric said.
-
-Daran looked at him.
-
-"After the exam. When we're in." He kept his voice even. When, not if. "What's the first thing?"
-
-Daran considered this with genuine seriousness, the way he considered everything. "The dormitory allocation. Find where we are. Get oriented before the first day." He paused. "You'll want to find the training rooms before anyone tells you where they are. You're better when you've already walked the space."
-
-Aldric looked at him.
-
-"I'm noting patterns," Daran said. "Not a compliment."
-
-"Sure." He ate the bread. "First thing I'm doing is finding somewhere quiet. The dormitory's going to be—" He thought about four hundred thousand people and the noise through the inn window. "There are a lot of people in this city."
-
-"There are a lot of people at the academy."
-
-"You know what I mean."
-
-Daran did, probably. He didn't say so. He folded the examination correspondence — once, along its existing crease — and put it back in his pack's outer pocket, a motion so habitual it barely qualified as deliberate. He finished what was left of his meal. Pushed back from the table.
-
-"Exam is morning registration," he said. "We should be there early."
-
-"We'll be there early."
-
-"I'll wake you."
-
-"I'll be awake."
-
-Daran looked at him with the expression of someone who had been woken up by Aldric's failure to be awake at least once and had indexed the data. "I'll wake you."
+He kept the picture instead.
 
 ---
 
-The room was dark except for the street light through the window, which was not much light but was more than none. Daran had been quiet for long enough that his breathing had changed — slower, more deliberate, either asleep or so close to it that the distinction didn't matter. He slept the way he did everything else: efficiently, without waste.
+The intake hall was high, cold, and run with ruthless efficiency.
 
-The city kept going.
+Two long tables. Staff behind them. Students forming a queue without being told, which said something about the kind of people who passed the glass. Aldric mapped the room while he waited — two doors, east and west, besides the entrance; a gallery above that nobody was using — and stopped himself halfway, because he'd done three rooms today already and a fourth wasn't going to bring anyone back.
 
-Aldric lay on his back and listened to it — the low continuous register of four hundred thousand people who didn't know he was here and didn't need to. Somewhere below, a door opened and closed. Somewhere further, voices at a volume that suggested the gap between conversation and argument without committing to either. The irregular metallic sound was still happening. He still couldn't source it.
+"Vane, Aldric." The man behind the table had a beard he'd clearly decided to stop shaving and then partly reconsidered. "Foundation track. Block C, third floor, room fourteen. Orientation tomorrow at first bell. Curfew is second night bell, and the block curfew is a quarter-bell earlier. It's on the card." He slid a card across. "Next."
 
-He was not thinking about the exam.
+Fourteen.
 
-He was not thinking about the written theory weighting or the practical assessment or whether the combat stage would use paired sparring or a construct, and he was not thinking about what it would feel like to hear his name called, and he was not thinking about what it would feel like if it wasn't. He was not thinking about Daran's face across the table, already slightly ahead of himself, already in a room that was one day away. He was not thinking about a line delivered on a south road four days ago and not repeated since. He was not thinking about Ashford. He was not thinking about a workroom with herbs on the ceiling beams, or a doorframe, or two fingers pressed briefly below a dried cut.
+Aldric looked at the number on the card. Then at his hand, where for most of the afternoon he'd been holding a wooden tile with the same number burnt into it.
 
-The drawer was closed.
+The universe, he decided, was not subtle.
 
-Something moved at the edge of what he was not thinking about — formless, not quite arriving, a pressure that wasn't the pressure he knew, or was the same pressure wearing a different face. He waited for it the way he had learned to wait for it: still, not engaging. It came to the edge and did not cross.
+---
 
-He set it aside.
+Room fourteen was small and clean.
 
-The city kept going. The window held its pale rectangle of light on the floor. Daran's breathing was steady and even and took up no more space than it needed.
+One window, facing north into the mountain. One desk under it. One hook by the door. One bunk.
 
-Aldric closed his eyes.
+He set his pack down and sat on the edge of the bunk.
 
-He went to sleep.
+One bunk. He'd known it would be one. He had known since the inn, since the bench, since the thumb went down the sheet and didn't come back up. Knowing hadn't helped. The room was exactly the size of the gap where another bed should have been.
+
+He let that be there for a while.
+
+Then, through the wall, someone started singing.
+
+Badly. Loudly. A song Aldric half-knew, a carters' song from the south roads with more verses than anyone needed, delivered with total commitment and no regard for the tune's feelings. It got through the stone without any trouble at all. The stone appeared to have given up.
+
+The singing stopped mid-line. There was a thump, as of someone walking into a desk.
+
+"*Sorry,*" said the voice, at the same volume, to nobody, to the room, possibly to the desk.
+
+The singing resumed.
+
+Aldric lay down on the bunk with his boots on. He looked at the ceiling, which was stone and had nothing to say. And somewhere in the middle of the fourth verse, without meaning to, he smiled.
+
+---
+
+He was up before the bell, because he always was.
+
+He used the quiet to walk the route from his room to the main building and back, twice, the way you test a knot you've already tested. Then he went to the assembly hall and sat on the left side near the aisle, where he could see both the platform and the door, and let the first-years fill in around him.
+
+They sorted themselves without being asked. The good coats in the middle. Everyone else round the edges, each commoner alone rather than together, because standing next to another commoner didn't make you safer; it only made the category easier to see.
+
+His hair drew looks. It always did. In Ashford people had stopped noticing it years ago; here it was new, and he could feel each look land and slide off and be replaced by the next.
+
+So much for unseen.
+
+In the front row, a boy with a dark blue collar and the posture of someone told since birth that posture was character turned round and looked at him. Held it two full seconds. Turned back.
+
+The orientation was delivered by a woman who had delivered it many times and no longer found it either interesting or boring. It simply was the information. Curfews by bell. Areas forbidden without permission: the faculty wing, the principal's building, the lower levels. Conduct: *honour* and *distinction*, said in the same tone as the curfew times, as if they were also administered by bell. Four modules for the foundation year — Mana Theory and Circuit Fundamentals with Instructor Maret, Combat Application with Instructor Bavel, Elemental Foundations, and physical conditioning folded into combat. Assessments each term. A ranking review at the end of the year. Remediation for those who fell short. Review of enrolment for those who fell shorter.
+
+Then she asked for questions.
+
+Nobody had any. Aldric waited until the hall began to empty and then went up to the platform, where she was gathering papers.
+
+"A question," he said. "If there's an incident in a student's home district — something reported to the kingdom. Where does that report go?"
+
+She looked at him properly for the first time. At his hair, briefly, and then past it, which he appreciated.
+
+"District office first," she said. "Then the capital. Whichever office the matter belongs to." She tapped her papers square. "The academy keeps copies of anything that touches a student's file. Those are held in Records."
+
+"Can I see them?"
+
+"Records," she said, "is not open to first-years." She tucked the papers under her arm. "Why?"
+
+"A Greyback came into my village," he said. "Six days ago. I'd like to know what the kingdom thinks it was doing there."
+
+Something moved in her face. Then it was gone, put away wherever staff put things.
+
+"Then you'll have to wait until you're not a first-year," she said, and left.
+
+---
+
+The common space was a room furnished in the spirit of *it will do*. Tables. Chairs of mismatched age. A notice board on the far wall. A window onto an inner courtyard.
+
+The sorting happened again. Nobles in the centre. The rest at the rim.
+
+By the window, a large boy with grey-brown hair and the long jaw and pointed ears of a lupine demi-human had taken a chair and was looking out at the courtyard with the air of someone who had made a decision about this room and wasn't going to revisit it. Quietly enormous, he sat like someone who'd been told his size was a problem and had decided it wasn't his.
+
+An elf walked from the door to a table by the notice board in a perfectly straight line, sat down, and opened a small book. She had the calm of someone who had been the only elf in a great many rooms and had built a system for it. Someone near Aldric said her name, low: *Quillane.* Another said *Pell*, about the boy at the window.
+
+Aldric went to the notice board, because a notice board was a wall with information on it, and he liked both.
+
+A girl stopped beside him. Noble, by her clothes. Brown hair pulled back. About his height. She was reading the board, not looking at him.
+
+"The block curfew," she said. No preamble. "Is it separate from the main bell, or does the main bell cover it?"
+
+"Separate," Aldric said. "A quarter-bell earlier. It's on the intake card. Bottom edge, small print."
+
+She thought about this. "A quarter-bell earlier."
+
+"Yes."
+
+She nodded, the nod of someone who had got what she came for, and went back to the board. She didn't ask about his hair. She didn't ask where he was from or how he'd got in. She'd had a question, asked the nearest person, got an answer. Done.
+
+He stood there a moment longer than he needed to.
+
+The first person in this building to speak to him without an angle. He wasn't going to call it warmth. But he noticed it.
+
+---
+
+He was on his way to the courtyard door when he heard his own name.
+
+Not called. Spoken. Low, from behind him, near the centre tables.
+
+He didn't turn round. He didn't need to. There was a window in the courtyard door, and in the window the room was reflected back to him faint and grey, as if it were underwater.
+
+The boy with the dark blue collar was sitting at the centre table. Three others sat with him: a dark-haired boy laughing at something a beat too readily, a red-haired girl who wasn't laughing at anything, and a fourth who didn't matter yet.
+
+The boy in the blue collar wasn't looking at Aldric. He was looking at the dark-haired one.
+
+"*Vane*," he said again, in the tone of someone tasting a word and finding it under-seasoned. "There's no House Vane. I know every House on the register." A pause. "Find out where he's from, Milo. And what he did to get here." Another pause. "Nobody gets in from nowhere."
+
+"Yes, Crest," said the dark-haired boy.
+
+The red-haired girl looked up from the table, straight at the courtyard door, straight into the glass. For half a second her eyes met Aldric's reflected ones.
+
+Then she looked away, as if she had seen nothing at all.
+
+Aldric opened the door and walked out into the sun.
+
+Six days ago, Tam Orvish had written *beast felled* on a writing board, and Josse had stood in a doorway and said *what happened in that market is ours.*
+
+And on his second day at Greyveil, someone had decided to go looking for exactly that.
 
 ---
 

@@ -2,223 +2,258 @@
 chapter: 4
 arc: 1
 saga: 1
-pov: [Aldric Vane]
+pov: [Maren Vane, Aldric Vane]
 status: approved
-characters: [Aldric Vane]
+characters: [Maren Vane, Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2002
+word_count: 2060
 ---
 
-# Chapter 4 — The Last Ordinary Day
+# Chapter 4: Too Far South
+
 ### Saga 1, Arc 1
+
+---
+
+— Maren Vane —
+
+Josse was at the table in the dark, which was where she'd told him not to be.
+
+He'd slept sitting up, as instructed, in the chair by the cot, and at some point before dawn he had decided that if he was going to sit up anyway he might as well do it at his own table. Both hands flat on the wood. Back very straight, because a straight back hurt less. His face had the stillness it took on when he was working through a joint that wouldn't close.
+
+Maren lit the lamp. She sat down across from him.
+
+"Ribs," she said.
+
+"Manageable."
+
+He wasn't lying, which didn't mean she was satisfied.
+
+Outside, the village was making its earliest sounds. A door. A bucket. Somewhere at the market end, the guards' voices, low and tired; they'd sat up with the fire.
+
+"He didn't know it was coming," she said.
+
+It wasn't a question. She'd spent twenty years watching faces at the moment something moved through a body without asking. Pain. Fits. Grief. She knew the difference between a thing done and a thing that happened. She'd seen it on Aldric's face in the doorway, before he'd stopped showing her his face.
+
+"No," Josse said.
+
+"Tam's writing the report this morning. It goes out with the district post."
+
+"Then it says what everyone saw." Josse's hands didn't move on the table. "A beast in the market. Wyla's pole. My axe. The guards. It went down."
+
+"And the rest of it?"
+
+He looked up at her then, one look, steady as a plumb line.
+
+"Same as the shed," he said.
+
+Maren held his eyes. Fifteen winters ago they had stood in a cold storage shed at the edge of the village with the snow coming in under the door, and they had made a decision in about the time it takes to draw a breath. They had never once revisited it.
+
+"Same as the shed," she agreed.
+
+She got up and checked his bindings. Then she put the water on.
+
+When Aldric came down, the kitchen was already running.
 
 ---
 
 — Aldric Vane —
 
-The letter wasn't there in the morning.
+He wanted to know why.
 
-Aldric checked without meaning to — a glance at the small table by the door where Maren left anything that came through the kingdom post, which was almost never anything, which was why he glanced at it, which was why he immediately looked away and went to find his boots.
+He'd woken with the question already sitting on his chest, heavier than the blanket. Not *what was that* — he couldn't get near that one, it was like reaching into a fire — but the one beside it, which seemed smaller and safer and had teeth anyway.
 
-The morning was the kind that late summer produced when it was being generous: warm light coming in at a low angle, cooler air underneath it that suggested the season knew it was almost done and was making an effort. He pulled the door shut behind him and stood on the step for a moment, for no reason, just standing.
+*Why was there a Greyback in Ashford?*
 
-Daran was waiting at the south end of the road.
+He ate what Maren put in front of him. Josse was at the table with a cup, ribs and all, looking like a man who'd had a long day yesterday and intended to have a short one today. He caught Aldric looking and lifted his chin a half-inch: *yes, I know about my own ribs, thank you.*
 
-This was not unusual. Daran was always slightly earlier than agreed and slightly impatient about it, which Aldric had long since stopped apologising for because the impatience never lasted more than thirty seconds and then they were just walking.
+"Pack's by the door," Maren said.
 
-"You're late," Daran said.
+It was. He hadn't packed it. There were two wrapped parcels of road food wedged against its side.
 
-"I'm exactly on time."
+"When did you—"
 
-"I've been here for ten minutes."
+"Eat."
 
-"That's a you problem."
+He ate. Then he went to the market.
 
-Daran looked at him with the specific expression he reserved for things that weren't worth responding to, which was one of his more useful expressions because it covered a lot of ground. They fell into step without discussion, the way you do when you have walked the same routes with the same person enough times that your feet remember the direction before your head does.
+---
 
-The errand was nothing — a bundle of dried cuttings Maren had set aside for old Presswick on the eastern row, who had bad knees and didn't come to the market anymore. Aldric had the bundle under his arm. It smelled like the workroom: green and dry and faintly medicinal. He had been smelling it his whole life and had never once thought to name it until this moment, which was strange and which he didn't examine.
+The Greyback was mostly gone. They'd burnt what they could and dragged the rest beyond the east ditch, and what was left in the market was a scorched patch of earth, a smell, and a lot of people pretending they weren't looking at it.
 
-They went the long way without deciding to.
+Tam Orvish, the senior of the village's two guards, was sitting on an upturned barrel with a writing board across his knees. He was not a man built for writing. He held the pen like it might go off.
 
-The village looked exactly like itself. Wyla had her stall open, the root oil and dry goods arranged the same way they always were, and she gave Aldric a short nod as they passed that meant *tell your mother I'll settle the account Thursday.* He nodded back. He didn't know how he knew that was what the nod meant. He just did.
+"Vane," he said, without enthusiasm.
 
-"Did you look at the positions again last night?" Daran asked.
+"Is that the report?"
 
-"The pamphlet positions?"
+"It is the report." Tam wrote a word, looked at it, and visibly disagreed with it. "Goes with the district post this morning. Two weeks for an acknowledgement. Three, more like. Longer if they're busy, and they're always busy."
 
-"No, a different set of positions I invented in my sleep. Yes, the pamphlet."
+"Where did it come from?"
 
-Aldric considered this. "I looked at them."
+Tam looked up. "The beast?"
 
-"And?"
+"Yes."
 
-"And I looked at them."
+"North." He went back to the board. "Stray. I'm writing it as a stray."
 
-Daran made a short sound that was not quite a sigh. "The written portion of the formal exam has a theory component. The pamphlet covers two of the seven basic channel-opening frameworks. If you know those two, you know how the other five are structured."
+"A stray from where?"
+
+"From wherever strays come from, lad." Tam's pen scratched. "Somewhere it shouldn't have left, I'd imagine. Your mother'd be the one to ask about Josse's ribs, not me."
+
+Aldric stood where he could read the board upside down. He was good at that. He'd been reading Maren's ledgers upside down since he was seven.
+
+*Feral beast (Greyback) entered village by north lane at approx. midday. Damage to market stalls (6), grain store wall, one cart. Beast engaged by villagers incl. the trader Wyla (pole), both village guards, and J. Vane (axe). J. Vane injured (ribs). Beast felled. No other injuries. Carcass burnt.*
+
+He read it again.
+
+*Beast felled.*
+
+That was it. That was the whole sentence. No boy by a stall post. No silver flash. No nosebleed. Ten people had been close enough to feel it in their teeth, and the kingdom was going to hear that a carpenter and a shopkeeper had brought down a Greyback with an axe and a stick.
+
+"Your father hit it in the face," Tam said, misreading his expression. "With the flat. Wanted that in. I'm putting it in."
+
+"That's — fine."
+
+"Brave man. Daft, but brave." Tam signed his name with the care of a man signing for a loan. "Off you go. Exam's the exam."
+
+Aldric went.
+
+He walked back up the lane with the feeling of someone who has braced for a blow and had it not land. He'd been ready for questions. Men from the district, maybe. A mage sent down from the capital with an instrument. People pointing.
+
+Instead, somebody had folded him up very small and put him in a drawer, and the somebody was his own father.
+
+He didn't know whether he was grateful or frightened. He suspected both, and that they were going to share the room for a while.
+
+---
+
+Wyla was outside the post-house, loading the outgoing sack onto the rider's saddle with her enormous hands. She saw him coming and finished the knot before she spoke, because Wyla never let a conversation get between her and a knot.
+
+"Vane boy."
+
+"Morning, Wyla."
+
+She studied him the way she studied the sky over the north fields. Assessing. Not especially surprised by what it was doing.
+
+"The Greyback was three yards from the Cossel little one," she said. "You know that?"
+
+"Yes."
+
+"She's four." Wyla tugged the knot once more. It didn't need it. "That's all. I'm not going to say anything else about it, because I don't know what to say, and I'm too old to start saying things I haven't thought through."
+
+"You've never thought anything through," said the post-rider, from the saddle.
+
+"I've thought *you* through, Hob, and I wasn't impressed." She slapped the horse's flank, and the rider and the report and *beast felled* went off up the road together.
+
+Aldric watched them go.
+
+"Wyla," he said. "Where do Greybacks live?"
+
+She turned back to him. Something in her face sharpened.
+
+"North," she said. "The forests up past the tree line. My mother's people farmed the edge of them, way up. You'd see Greybacks in the trees some evenings. Big shadows that didn't move right." She wiped her hands on her apron. "They don't leave the forest. That's the thing my mother always said. A Greyback holds to the trees like the trees are a wall. You could stand in a field ten yards off the tree line and it'd look at you and not come out."
+
+"Then how did one get here?"
+
+"That," Wyla said, "is the question, isn't it."
+
+"Tam says it was a stray."
+
+"Tam says a lot of things, slowly." She looked north up the lane, toward the fields and the long brown road and the four days of open farmland between Ashford and anything with trees in it. "Greybacks don't come this far south, boy. Not on their own. Not for nothing. I've lived here forty years and never seen one closer than the stories."
+
+"So what brought it?"
+
+Wyla opened her mouth. Shut it. Her eyes flicked to the post-house, to the road where the rider had gone, and back.
+
+"Ask me when you've passed your exam," she said. "Go on. You'll be late, and then Daran will tell the whole capital whose fault it was."
+
+---
+
+Maren was drying her hands when he came in. She looked at him in the doorway, his pack on his shoulder, the questions all over him like dust.
+
+She crossed the room and pressed two fingers below his nose, where the blood had been, as if checking it hadn't come back. Then she stepped away.
+
+"At the exam," she said, "they'll measure what they measure."
 
 "I know."
 
-"You don't practice."
+"You don't offer them anything else." Her eyes held his. "Do you understand me?"
 
-"I know the positions."
+He understood her. He understood that it was the first time in his life his mother had told him to hide something, and that she had done it in the same voice she used for *take the paper anyway*.
 
-"Knowing and practicing are different."
+"Yes," he said.
 
-"Daran."
-
-"What."
+"Eat when you stop. Not after."
 
 "I know."
 
-Daran was quiet for a moment. Then: "Fine."
+"You always say that."
 
-It wasn't fine in the sense of resolved. It was fine in the sense of *I've made my point and you've acknowledged receiving it and I'll return to this later.* Aldric had learned to distinguish between these early on.
+"I always know it."
 
-They delivered the cuttings. Old Presswick opened the door approximately six seconds after they knocked, which meant he had been watching the road, and thanked them with the particular thoroughness of someone who did not get many visitors and was going to make the most of the ones he had. Aldric stayed for the full length of it. Daran lasted four minutes before he drifted to the doorstep and stood there doing a very convincing impression of someone simply getting some air.
+Josse was standing in the front door.
 
-Walking back, the sun had shifted. Still warm. The air underneath it was cooler than the morning.
+He hadn't been there a moment ago. He'd got himself up from the table and across the room, ribs and all, and now he was standing in the doorway, not leaning on the frame, which must have hurt more than leaning. He looked at Aldric. Aldric looked back.
 
-"Six weeks," Daran said.
+Josse put one hand on his shoulder. The weight of it was exact.
 
-Aldric didn't ask what he meant. "Give or take."
+"You'll hear people talk," Josse said. "On the road. In the city. Let them. What happened in that market is ours."
 
-"The assessor said six to eight. Six weeks is the low end. We're at six weeks."
-
-"I know what six weeks means."
-
-"I'm just noting that it could come today."
-
-"It could come today," Aldric agreed.
-
-Daran nodded once, satisfied, and didn't say anything else about it. But Aldric noticed he walked slightly faster on the way back. Not urgently. Just — faster.
+Then he stepped aside and let him through.
 
 ---
 
-The letter wasn't there at midday either.
+They walked.
 
-Aldric stopped checking after that. Or he stopped checking intentionally, which wasn't quite the same thing, but was close enough that he could tell himself it was.
+The south road was pale in the early light, the treelines on either side still holding the night's shadow. Daran set the pace, half a step ahead, as he always had.
 
-Maren was in the workroom. The smell of it reached him before he reached the door — green and dry and warm from the sun coming through the south window. She was at the drying rack, turning stems with the automatic efficiency of someone whose hands knew the task well enough that her attention could be elsewhere.
+The silence between them had edges. Not hostile; nothing between them had ever been hostile. But chosen. They were both choosing it, and they both knew the other one was choosing it, and neither of them said so.
 
-"Presswick?" she said, without looking up.
+They passed the place where the mare had gone lame. Daran glanced at it and kept walking. They passed the first wayfarer's marker. The second.
 
-"Grateful. Thorough about it."
+By midday the edges had worn down a little, the way edges do when you walk on them long enough.
 
-"He's lonely."
+"Your boots," Daran said.
 
-"He mentioned his nephew three times."
+"What about them?"
 
-"He always mentions the nephew." She turned another stem. "The nephew never comes."
+"They're new."
 
-Aldric leaned in the doorway. The workroom was the smallest room in the house and the most full — herbs hanging from the ceiling beams in rough-dried bunches, jars on the lower shelf arranged by frequency of use in an order that looked arbitrary and wasn't, the shallow rack under the window holding whatever was mid-process. He had grown up ducking the ceiling bunches. He did it without thinking.
+"Josse."
 
-"Daran thinks the letter comes today," he said.
+"Josse made you boots in a week, and slept in a chair with two broken ribs, and walked to the door to see you off." Daran shook his head at the road. "My father gave me a coin and told me not to embarrass him."
 
-"Daran has thought that for two weeks."
+"Did you?"
 
-"He's more confident about it today."
+"Not yet. The day's young."
 
-Maren set down the stem she was turning and looked at him. Not with alarm. Not with anything that could be named grief. With the specific quality of attention she gave to things she had already thought through — complete and present and without urgency.
+Aldric laughed. He hadn't meant to. It came out of him before he'd decided anything about it, and Daran heard it and turned his head, and something in Daran's face loosened, and he laughed too — short and surprised, the first time since the market.
 
-"Are you ready for it?" she asked.
+And the pressure rose.
 
-Aldric considered lying. Not from dishonesty — from the old habit of not making things heavier than they needed to be. He looked at the jars on the lower shelf instead of at her.
+Fast. Out of nowhere. Not a coal-shift, not a slow tide — a surge, straight up through the middle of his chest like water up a well. The road went bright at its edges.
 
-"I think so," he said.
+Aldric clamped down.
 
-She nodded once. Picked up the stem again. "Then it doesn't matter when it comes."
+He didn't know how. He just did it, the way you hold in a sneeze at a funeral, every muscle in his chest locking around the thing that was trying to climb out of him. His teeth were set. His hands were fists. He tasted iron at the back of his throat.
 
-He stayed in the doorway another moment. She had already returned her attention to the rack. Both of them understood that the conversation was complete.
+It hung there. One breath. Two.
 
----
+It sank.
 
-The letter came in the mid-afternoon.
+Daran was still laughing, a few steps ahead, looking at the road. He hadn't seen. He was saying something about his father and the coin and how he planned to spend it on a better pamphlet.
 
-Two envelopes. Kingdom seal — not red wax, which was for official decrees, but the plain brown that the assessment office used for correspondence. One addressed to Aldric Vane. One addressed to Daran, care of the Vane household, because Daran had been here when the preliminary review dates were filed and Aldric had listed this address without thinking and no one had corrected it.
+Aldric unclenched his hands. His palms had four small red crescents in each of them.
 
-Josse brought them in from the post. He set them on the table by the door — the same table Aldric had glanced at that morning — and said: "Post came."
+It hadn't needed a Greyback.
 
-Aldric looked at the envelopes.
+It hadn't needed Josse on the ground, or the Cossel child, or anything at all. Daran had *laughed*, and it had come up to meet the sound like it had been waiting at the door.
 
-Daran, who had materialised in the Vane household sometime in the past hour in the way he occasionally did, picked up his envelope before Aldric picked up his. He broke the seal cleanly, read the contents once, and set it down.
+In four days he would stand in front of the best instrument in the kingdom, with an examiner watching, and put both hands on a plate that read what was there.
 
-"Confirmed," he said.
-
-Aldric opened his.
-
-The language was formal and impersonal — standard kingdom administration, the kind of prose that existed to transmit information without wasting either party's time. His name. The date of the formal examination. The location: Valdris Prime, the Greyveil assessment hall. Reporting instructions. What to bring. A brief line about accommodation for travelling candidates from outer settlements.
-
-He read it twice. Not because he needed to. Because once felt insufficient for something that was apparently real now.
-
-Maren appeared in the doorway from the workroom. She looked at his face, not the letter.
-
-"Good," she said. One word, quiet, certain — not *congratulations,* not *I'm proud,* just *good,* in the tone that meant *this is what was supposed to happen and it has happened and that is enough.*
-
-Josse, who had not left, looked at Aldric with the direct patience that was simply his way of paying attention. He said: "Four days to the capital, if the road's clear."
-
-Aldric looked at him.
-
-"Start thinking about your boots," Josse said. "Yours won't make it."
-
-He went back outside.
-
-Aldric looked at the letter again. He was aware that Daran was already at the table with the pamphlet open, cross-referencing something. He was aware of the specific quality of afternoon light coming through the front window — the way it fell across the table, the envelopes, the ordinary grain of the wood.
-
-He folded the letter and put it in his pocket.
-
----
-
-They ended up in the field.
-
-Not by decision — it was simply where they went, in the way that a thing you have done enough times stops requiring a decision and becomes the thing you do. The back fence. The open field beyond it going golden in the evening light. The treeline at the far edge, already catching shadow.
-
-Aldric sat on the fence. Daran stood beside him, forearms on the top rail, looking at nothing in particular.
-
-The village behind them was doing what it always did at this hour. Smoke from the evening fires. Someone's dog making a brief complaint about something and stopping. The low movement of ordinary life settling into itself for the night.
-
-"I've been thinking about the combat portion," Daran said.
-
-"Of course you have."
-
-"The preliminary review was just assessment. The formal exam has a combat application component. It's not graded on output — it's graded on technique and adaptability. Which means it's not just about what you can do, it's about whether you can adjust when what you're doing isn't working."
-
-"Mm."
-
-"Which you're better at than me."
-
-Aldric looked at him. This was not the kind of thing Daran said.
-
-Daran was still looking at the field. His expression was the same — level, forward, giving nothing away. "I'm faster on written comprehension. You read situations better than I do. We're different." He said it like a notation. Like something he had assessed and filed. "It's fine."
-
-Aldric was quiet for a moment. "When did you start keeping score like that?"
-
-"I've always kept score like that."
-
-"I know. I just wondered when you'd say it out loud."
-
-Daran looked at him then. A brief, sideways look — the kind that carried more than it showed. Then he looked back at the field.
-
-The light was going. The first stars were not quite visible yet — that threshold moment where the sky had lost the day but not yet committed to the night. The treeline at the far edge of the field was deep shadow now.
-
-"We should go in," Daran said. He didn't move.
-
-"Probably," Aldric agreed. He didn't move either.
-
-They stayed there another few minutes. The village continued its evening around them, indifferent and continuous. Somewhere behind them a window lit up — Maren, probably, starting the lamp in the front room. The smell of the field was different in the evening: cooler, damper, the green smell of it releasing into the air.
-
-Daran pushed off the fence first. "Tomorrow," he said, without specifying what about tomorrow.
-
-"Tomorrow," Aldric said.
-
-They went in.
-
-The letter sat on the Vane table where Aldric had left it. The village outside was quiet and continuous and exactly itself. The last star appeared above the treeline at the edge of the field, and then another, and the night came down over Ashford the same way it always had, over everything unchanged, over a table with a folded letter on it that had made something real that used to be a direction.
-
-Aldric went to sleep.
-
-He did not dream.
+And he had no idea what would be there.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 chapter: 42
-arc: 6
+arc: 4
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,143 +8,189 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2416
+word_count: 2187
 ---
 
-# Chapter 42: The Semifinal
+# Chapter 42: The Names
 
-### Saga 1, Arc 6
+### Saga 1, Arc 4
 
 ---
+
 — Aldric Vane —
 
+"It's the *names,*" muttered Rynn, out of the side of his mouth, in the sort of whisper that carried further than most people's shouting. "Nobody warned us it was going to be the names. I thought we just stood here and they gave us a medal."
 
-The draw for the semifinal went up before Aldric had finished chewing his breakfast, which meant he heard the result twice — once from the board, and once from Rynn, who arrived at a dead sprint with his mouth already three words ahead of his feet.
+"There is a medal. After the names."
 
-"You've got Torval," Rynn said, skidding to a stop hard enough that he had to catch himself on the table. "You've got — Aldric, you've got *Torval.*"
+"I hate the names already, and we haven't got to them."
 
-"I heard the first time."
+They stood in a line on the sand of the Grand Arena, the eight who had made it to the quarter-finals, with the roar of the Final still ringing in the stone and a long scroll being unrolled at the front of the royal box by a herald with an enormous voice. Aldric's legs hadn't forgotten what they'd done. Every time he moved, the world swung a little to one side and came back. A healer had dabbed something cold on his lip and told him not to sit, because if he sat he wouldn't stand again.
 
-"You didn't hear it from *me* the first time, and I ran the whole way, so you're going to let me have this." Rynn dropped into the seat across from him, still catching his breath, and reached for a piece of toast off Aldric's plate with the casual entitlement of two years' friendship. "This is the one. This is the real one. Everybody's saying it. Even Bavel said something that might have been approval, which for Bavel is basically a parade."
+Rynn, on his left, was in clean linen to the elbow and a state of high, trembling joy. On his right, Torval stood like a hill at the end of a day. Beyond Torval, Crest Halvon stood with his hands folded and his face arranged. Beyond Crest, at the very end, a girl in a grey coat stood with her hands folded and her face arranged exactly the same way, and the two of them were careful not to look at each other.
 
-"What did he say?"
+The herald cleared his throat, and the whole arena settled.
 
-"He said 'Hn.' But it was a specific kind of 'Hn.' I've catalogued his Hns. This was the good one."
+---
 
-Solen arrived a beat later with none of Rynn's velocity and all of his information, and set down a folded paper beside Aldric's cup without comment. "Half the bracket held the way I said it would. Ardell's through on the other side — beat Milne in four exchanges, none of them close. Crest lost his semifinal an hour ago." A pause, the smallest concession to something like regret. "Cleanly. No shame in it. He'll tell you himself if you ask, though I wouldn't recommend asking today."
+He read them in reverse, eighth to first. Each name was followed by a House, a lineage, and sometimes a flourish of ancestry that drew a ripple of recognition from the noble tiers.
 
-Aldric turned that over — Crest, out, an hour before he'd even known his own draw — and found, to his mild surprise, that the flat coldness he'd have expected from himself two years ago didn't arrive. What arrived instead was something closer to sympathy, awkward and unfamiliar, like a coat that fit someone else better.
+"Eighth: Rynn. Of no House."
 
-"That's..." he started, and didn't finish it, because he didn't actually know what he meant to say.
+It was the formula. It was said without malice, a plain procedural phrase for a commoner. But Rynn, beside him, drew himself up to his full height with his bandaged arm held out in front of him, and bowed to the royal box with enormous and ruinous dignity.
 
-"Unexpected," Solen supplied. "I know. I've stopped trying to predict how you'll feel about Halvon. It's the one variable I can't model."
+"*House Dignity,*" he whispered.
 
-Rynn, mouth full of stolen toast, pointed the crust at Aldric with the gravity of a man delivering a verdict. "That leaves you and Ardell in the final, if you get through today. Which — no offense — is going to be considerably harder than not offending you about it."
+"Stop it," said Aldric.
 
-"None taken. I'm aware."
+"I'm *not* stopping it, I'm *founding* it."
 
-"Are you, though. Because you've got the face. The one where you're doing arithmetic and don't like the number."
+Seventh: Bryn Aldous, of House Aldous. Sixth: Corwin Bale, of House Bale, who bowed to Aldric across the line with his short correct bow, and whose House proved to be old, quiet and very small. Fifth: Lirien. The herald read her House in a long, old-fashioned phrase that drew a murmur from the whole of the noble section and that she received without moving a muscle.
 
-He was. He didn't say so.
+Fourth was Crest Halvon, of House Halvon, and the herald's voice rang a little longer on it. In the Council tier, a lean grey man in a plain coat did not applaud. Crest stood very straight.
 
-The walk to the arena took them past the same stretch of tiered stone where, a week ago, a man in expensive grey had told a woman beside him that Aldric's seed was somebody's idea of a story. Aldric spotted him again by accident, further along the terrace, mid-conversation with a different companion, his voice pitched lower than it had been the first time.
+Then the herald reached third place.
 
-"—admit I hadn't accounted for the boy having any actual output," the man was saying, not quite loud enough to carry, though it carried anyway, the way things did in a crowd this attentive. "One good match against a nobody with a grudge doesn't—"
+---
 
-"He beat Bale outright," his companion said. "That's not nothing."
+"Torval," the herald read, "of House Ashwynne."
 
-"No," the man admitted, with the particular reluctance of someone revising an opinion he'd stated too confidently in public the first time. "It isn't."
+The noble section went still.
 
-Aldric didn't slow down to hear more. He didn't need to. It was, he thought, walking on, a small and entirely unglamorous kind of victory — not proving the man definitively wrong yet, just watching him stop being entirely certain — and it would have to be enough for today.
+It was something Aldric hadn't heard it do all week. Not a hush. A complete, sudden stop, as though every person in the tiers had been about to speak and had remembered, in the same instant, something they'd been told long ago not to say.
 
-Torval was already in the yard when Aldric arrived, standing at the ring's edge with the same unhurried stillness he brought to everything, watching the crowd fill in without appearing to watch it at all. He didn't warm up. He never did. Aldric had come to understand, across two terms, that whatever Torval spent in a fight, none of it was spent early.
+It lasted perhaps two seconds. Then it broke into a low fast murmur that ran backward through the boxes like something spilled.
 
-"You're not nervous," Torval said, when Aldric reached the ring. Not a question.
+"*Ashwynne,*" said somebody, quite clearly. "They're *extinct.*"
 
-"I'm extremely nervous. I'm just quiet about it."
+"They withdrew. They didn't die."
 
-"Good. Nervous is honest." Torval considered him for a moment with the specific weight he gave everything. "I watched your match against Bale. You won by making yourself unreadable. That won't work today."
+"Two generations. I thought—"
 
-"Why not?"
+Aldric turned his head. He didn't need to. Solen was already leaning in from the far side of Rynn, speaking very low, delivering the explanation before Aldric had finished forming the question.
 
-"Because I'm not reading you the way he was. I'm not reading anything. I just wait, and answer what actually happens." A pause, unhurried as ever. "You can't out-think a strategy that doesn't require thinking about you specifically."
+"Old House. Very old. The kind that hasn't sent anyone to court in two generations, and everyone assumed had died out quietly, on purpose, the way old money sometimes prefers." His voice was thin. "I've been through every heraldry roll I could reach for three weeks. That badge on his collar wasn't in any of them. It was too old to be listed."
 
-It was, Aldric thought, possibly the most words Torval had ever said to him in one sitting, and every one of them landed like a small, correctly placed stone. He didn't have an answer for it. The judge called the ring open before he needed one.
+*My grandfather used to say a House that has to be seen isn't much of a House,* Torval had said, on the sand, in a voice with no weight at all. *He was the last one anyone saw.*
 
-Torval opened with nothing — no bolt, no shell, just a step forward that closed distance Aldric hadn't accounted for, and Aldric's first Mana Bolt went wide because his feet were still deciding whether the match had actually started. Torval didn't press the advantage. He simply reset, unhurried, the way he reset everything, and waited for Aldric to catch up to his own reflexes.
+Torval, three places down, didn't move. He stood with the same unhurried stillness he'd brought to every fight, applied now to several hundred people rapidly recalculating who he was.
 
-"You're better than that," Torval said. It wasn't an insult. It barely sounded like commentary at all — more like a man reading a gauge.
+Aldric understood something he hadn't pieced together before. Whatever Torval's circuits had hidden from a reading, his name had been doing much the same thing for two generations. Quietly. On purpose. And a boy that unreadable might have had a great deal of practice.
 
-"Give me a moment. I was still hoping you'd go easy on me."
+Torval turned his head. He looked along the line, at Aldric, at Rynn, and for a moment the broad slow face was entirely without guard.
 
-"I don't do that anymore. You'll understand why by the end of this."
+*I'd rather they hadn't read it,* it said.
 
-He meant Rynn. Aldric understood that immediately and filed the shape of it — Torval's genuine respect expressed as its opposite, a full effort instead of a kindness — and used the half-second of thinking about it to actually set his stance properly, which was, he suspected, exactly the gift Torval had just handed him disguised as a threat.
+Then it closed again, and he looked at the royal box.
 
-The middle of the match went the way Aldric had expected, in the sense that it was long, and the way he hadn't, in the sense that it never once felt like it was going anywhere. Torval absorbed two clean bolts without so much as resetting his footing differently, moved through a shell hold at an angle that made it look less like defense and more like an inconvenience he was choosing to acknowledge, and answered every third or fourth exchange with something precise and economical that Aldric only avoided because he'd started, somewhere around the fourth minute, to genuinely stop thinking and start reacting.
+---
 
-"I hate this," Aldric said, mostly to himself, ducking under a return he hadn't quite seen coming. "It's going *well.* In the wrong direction."
+"Second," read the herald, "Tavish Ardell. Of House Ardell."
 
-Torval didn't answer that. Torval rarely answered things that didn't require an answer.
+The murmur it drew was a different one. The ripple of people who'd have preferred, on balance, to keep not noticing a minor branch, and had just been made to. In a box near the front of the tier, a heavy man in House blue folded his hands over his stomach and smiled a small, fixed, satisfied smile. Beside him, a boy with an easy open face and one arm along the back of the chair was not smiling at all.
 
-That was when it started to slip.
+*Varen,* thought Aldric, and then the herald unrolled the last stretch of the scroll.
 
-He felt it low first — not the drawer, not the pressure building toward a decision, just a kind of heat behind his sternum that had nothing to do with exertion, arriving the way it always arrived, uninvited and entirely indifferent to whether this was a convenient moment. He knew this feeling now. He'd spent two years learning its exact texture, the specific quality of wrongness that meant something in him was about to happen whether he agreed to it or not.
+"First," said the herald. "Aldric Vane."
 
-*Not now. Not in front of the King's envoy. Not in front of anyone.*
+He stopped.
 
-He set it down the way he always set it down — both hands, deliberately, the old discipline from Ashford dressed up in academy clothes — except this time it didn't go quietly. This time it pushed back, low and insistent, like a held breath that had decided two years was long enough to wait for permission.
+It was a small stop, half a second, the kind anyone might make while their eye found the next line down. Aldric heard it the way he heard everything that mattered, arriving ahead of the thought.
 
-Torval's next bolt caught him a half-second late, glancing off a shell that had gone thin without his noticing, and the impact rattled up his arm and into the same place the heat was already sitting, and for one full second — long enough that he heard, distantly, someone in the crowd say something sharp and worried — Aldric's vision narrowed to a single silver-white edge at the border of everything he could see.
+On every other name, there had been a formula. *Of House so-and-so. Of no House.* A phrase for every person in the line, even Rynn. The herald's finger had gone down the scroll and found the next entry, and under *Aldric Vane*, in the column where a House or a sponsor should have been, there was nothing at all.
 
-He did not let it go.
+A blank. A clerk's neat ruled column, with a name above it and no word below.
 
-It cost him. It cost him more than Bale had, more than the half-second of stillness Solen had clocked in the quarterfinal — this was longer, deeper, a full-body effort of *no* directed at something that had no ears to hear it with, and by the time he'd forced it back down into whatever place it lived when it wasn't testing the door, his hands were shaking and his shell had failed completely and Torval was standing three feet away, having chosen, very deliberately, not to close the distance while Aldric was somewhere else.
+The herald looked at it. He looked up. Four thousand people waited, and for a moment, a very long moment, he did what a herald is never supposed to do. He improvised.
 
-"You went somewhere," Torval said. Not urgent. Just accurate.
+"Aldric Vane," he said, "of Ashford."
 
-"I'm back now."
+It was a decent save. It was a kind one. It wasn't the thing the scroll should have said, and the whole of the arena knew it.
 
-"I noticed." A pause, weighing something. "I'm not going to ask what that was. I don't think you'd tell me, and I don't think it's mine to ask."
+The applause came late. It came warm, and loud, and wholehearted, from every tier of the commoners and a surprising number of the nobles. But it came after a silence that had gone on slightly too long, and the shape of the gap was still in it when it arrived.
 
-It was, from Torval, an almost extravagant kindness, and Aldric didn't have room in the moment to properly receive it, because the match wasn't over and his legs were unsteady and the crowd's noise had gone from background to something with edges.
+*You arrived as a question nobody could answer,* Essa had said.
 
-He won it the only way he had left — not by out-thinking Torval, who wasn't playing a game that could be out-thought, and not by out-lasting him, which the last minute had already proven he couldn't do. He won it by refusing, one more time, to let the thing in his chest make the decision for him, and putting everything that was left — actual mana, actual effort, nothing borrowed from the place he wasn't looking at — into a single Mana Bolt thrown not at Torval's guard but at the ground three feet in front of him, at an angle Torval's unhurried economy hadn't accounted for because nobody sane aimed for the ground on purpose. The impact threw sand and force sideways instead of forward, caught Torval's ankle at an angle his footing hadn't planned for, and put him down — not hurt, not humiliated, just briefly, genuinely surprised, which was, Aldric suspected, rarer for Torval than losing.
+He thought: *That was the mistake, as far as this place is concerned.*
 
-The judge called it before Torval had finished getting back to one knee.
+And, a little behind it: *They have just made it public.*
 
-"That," Torval said, once he was upright and the crowd noise had started to settle into something recognizable as cheering, "was not a technique I've seen before."
+---
 
-"It's not a technique. It's a man running out of better ideas."
+The King shook his hand.
 
-"Running out of better ideas and still winning is its own kind of skill." Torval offered a hand — not to help him up, since Aldric was already standing, but the same gesture he gave everyone, an acknowledgment rather than a courtesy. "You went somewhere in the middle of that. I meant what I said. I'm not going to ask."
+It was a thin dry hand and it held on a moment longer than protocol allowed. The King looked at him with a face that had been bored all week and was, for the moment, not. He said something warm and brief about talent finding its own level wherever it began. It was the sort of sentence a man had said a hundred times. He appeared, nonetheless, to mean it.
 
-"Thank you."
+At his shoulder, the boy who'd leaned over the royal rail was looking at Aldric with open, unguarded curiosity that had nothing performed in it. The look of someone who spent his life being watched, and had once, for a day, been allowed to watch.
 
-"Don't thank me for minding my own business. It's not generosity. It's just correct." Torval's mouth did the small, private thing it did instead of smiling, and he turned to go, then paused. "Ardell, in the final. You'll want to actually rest before that one. I mean that as information, not concern."
+Below the dais, in his protocol position, Principal Solm didn't smile. He did what he always did, gave away almost nothing. But his eyes found Aldric's once, for perhaps two seconds, and something moved behind them that had no public register at all: something private and warm and very tired, shared with nobody. Then he looked away, and was only the Principal again.
 
-"I'll take it as both."
+Aldric took the medal. It was a small plain disc on a ribbon, a good deal less than four days of anticipation had built it up to be. He held it in his hand and it weighed almost nothing.
 
-"That's your business."
+Near the rail, in the third tier above the commoner benches, a woman in a green shawl had both hands pressed over her mouth and a painted banner wound about her wrist. At her side, a girl in a grey coat looked straight at him with a face that had absolutely nothing on it, and, very slightly, nodded.
 
-Rynn arrived at a dead run, as he did after every match Aldric had ever won, already loud, already three sentences into a thought Aldric had missed the beginning of — "—and I don't even care that I lost to him now, because if *that's* what he had left over after beating me, I feel considerably better about my whole week—" — and Solen arrived a half-step behind him, quieter, watching Aldric's hands with the specific attention of a man counting something he wasn't going to mention today.
+*Don't wave,* her whole body said.
 
-"You're shaking," Solen said, low, under Rynn's noise.
+He didn't.
 
-"I know."
+---
 
-"I'm not going to ask what happened either. Everyone's decided that's the game today, apparently." Something in Solen's flat register shifted, just slightly — not warmth, exactly, but its nearest functional cousin. "You're through to the final. Ardell tomorrow. I'd suggest sleeping, if your body will let you, which given the last five minutes I have some doubts about."
+The herald went on to the Council's attending dignitaries. A flat, procedural list of names and titles that drew no reaction from anyone. Aldric was barely listening. He was thinking about a bare pole in the middle of the tier, and what the herald had not read.
 
-"I'm always pleased with myself," Aldric said. "It's a low bar and I clear it constantly. Today it's a lower bar than usual."
+"Lord Berrin Halvon. Lady Isolde Croft." A long way down the list: "Lord Cassian Veyra, of House Veyra, southern river trade."
 
-"That's the most honest thing you've said all week."
+A man in a good coat, three rows back, on the left, rose a hand an inch in acknowledgement and sat. A pleasant face. Nothing at all in it.
 
-Aldric let Rynn's noise and Solen's quiet count carry him toward the edge of the yard, away from the crowd still settling back into its seats for the next match, and it was there, at the rail, catching his breath properly for the first time since the bolt had left his hand, that he noticed the man.
+It meant nothing to Aldric. He let it pass, and never noticed that something in the shape of the name snagged, faintly, at a place he couldn't have pointed to.
 
-He was seated in the tier reserved for the Noble Council, three rows back from the royal envoy's box, dressed in the kind of understated grey that cost considerably more than it looked like it did, and he was not watching the yard the way everyone else in that tier was watching the yard — not tracking the next match, not murmuring to the woman beside him about odds or Houses. He was watching Aldric. Directly, openly, with an expression that held no hostility in it at all, and no warmth either — something closer to a man reading a book he'd been looking forward to for a long time and had just reached an interesting page in.
+And one pole, in the middle of the tier, stood bare. The herald didn't read a name for it. He didn't skip one, either. The list simply went from one seat to the next as though the bare one weren't there at all.
 
-Aldric held the look for exactly as long as it took to be certain it wasn't accidental, and the man did not look away first. He simply inclined his head, very slightly, the way one might acknowledge a stranger across a crowded room without any particular claim on the gesture meaning anything at all, and returned his attention to the yard as though nothing had happened.
+---
 
-Aldric didn't know him. He was fairly certain, standing there with his pulse still not entirely settled, that he'd have remembered if he did.
+It was nearly over. Aldric was beginning to believe it. The medal had been given, and the King had risen, and the nobles in their boxes had begun the slow shift of people preparing to be seen leaving.
 
-He filed it — not urgently, not yet — and let Rynn's noise close back over the moment, and told himself, without quite believing it, that a stranger's interest in the tournament's surprising fourth seed was, after everything else this week had already thrown at him, the least strange thing that had happened today.
+Then a man in grey stepped out onto the sand.
+
+He was not tall. He wore the plain uniform of a Crown clerk, with a narrow sash of dull silver across his chest, and he carried a long rolled paper sealed with a flat disc of grey wax. He crossed the open ground to the foot of the dais at a measured walk, and bowed, exactly low enough, to the Principal.
+
+"Principal Solm."
+
+"Clerk." Solm's voice was level. It was a voice that had never in its life needed to be raised. "This is a surprising hour."
+
+"I regret it. It is a matter of procedure." The clerk had a dry, quiet, careful voice, a voice that had spent a great deal of time reading things aloud to rooms that didn't want to hear them. He broke the wax with a thumbnail. "On behalf of the Assessment Bureau of the Crown. In view of what the Crown has witnessed this day, the registry entry for the victor of this tournament is found to be incomplete."
+
+The arena was very quiet.
+
+"In accordance with Statute, the Bureau requires that the whole of the victor's assessment record be re-read, and his capacities reviewed under supervision, in the presence of an envoy of the Crown." He lifted his eyes from the page for the first time, and they were small and pale and quite without expression. "The Bureau proposes five days from now. At the Bureau's chambers. The Principal's attendance is requested."
+
+Nobody in the arena moved.
+
+In the high box under the Crown-blue awning, the envoy bent his head toward a clerk, and murmured, and the clerk made a mark on a sheet.
+
+"I see," said Solm.
+
+He didn't look at Aldric. He looked at the roll in the clerk's hand, and his face was perfectly calm, and on the edge of the dais his hand, at his side, had closed.
+
+"The Principal will attend," said Solm. "The Bureau is most prompt."
+
+"The Bureau is," said the clerk, "most thorough."
+
+He bowed again, turned, and held the unrolled sheet a moment to the light, as though to check that it still said what it had said, and Aldric, from forty feet away, saw what was at the bottom.
+
+A seal in grey wax.
+
+And beside it, in black ink, a single looped initial.
+
+The same letter. The same loop. It was pinned in the back of his own folder in a Records office behind a hundred grey shelves, and it was written under *No follow-up indicated* and under *Stray Feral, out of range.* It had been written to close things, and he was looking at it now, in front of four thousand people and a Crown envoy, written to open one.
+
+*The hand that buried me,* thought Aldric, *wants to look.*
+
+From somewhere to his left, very quietly, a boy with a folded page said:
+
+"Five days."
+
+Solen's face was entirely without expression. But his hand, round the page, had closed so hard that the paper creased along every fold.
+
+---
+
+*End of Chapter 42*

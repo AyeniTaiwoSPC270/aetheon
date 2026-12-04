@@ -8,225 +8,224 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2197
+word_count: 2015
 ---
 
-# Chapter 2 — What the Village Knows
+# Chapter 2: The Road Back
+
 ### Saga 1, Arc 1
 
 ---
 
 — Aldric Vane —
 
-The herbs came in bundles.
+There was a pair of boots by the door that hadn't been there last night.
 
-That was the thing nobody told you about healing work — not the smell, not the early hours, not the neighbours who arrived at the door with something wrong and left it on the threshold like an offering. The thing nobody told you was the sheer quantity of bundling. Maren Vane had been tying dried stems together since before Aldric was old enough to hold a knife, and she showed no signs of stopping.
+New leather. Thick soles. Laces still stiff, in the bow of somebody who tied knots for a living and had no patience for loose ones. They were sitting exactly where Aldric's old boots had been, and his old boots were nowhere.
 
-"Hold it tighter," she said, without looking up.
+"Josse," he said.
 
-"I am holding it tighter."
+From the workshop, the plane went on in long, even strokes. It did not pause. It did not answer. As far as the plane was concerned, this was a normal morning.
 
-"You're holding it like it insulted you."
+"Wear them," Maren said, coming in from the workroom with a cloth bundle. She set it on the table beside his pack. "Road food. Nothing that'll turn."
 
-"It's scratching my hands."
+"I know how to eat."
 
-"Everything scratches your hands. You've complained about rope, about bark, about the handle on the good bucket." She finally looked up. Something in her expression suggested she found this deeply funny and had decided not to show it. "Hold it tighter."
+"You know how to forget to eat. I've watched you do it for fifteen years. You're very good at it."
 
-Aldric held it tighter.
+He put the boots on. They fit. Of course they fit. Josse had probably measured his old ones while he slept and had been building toward this since the guild hall, and would deny every part of it under oath.
 
-The workroom was the smallest room in the house and somehow the fullest — bundles hanging from the ceiling beams, jars arranged along the lower shelf in an order that looked random and was not, a shallow drying rack under the south window where three varieties of something pale and threadlike had been laid out since yesterday. It smelled like the inside of a forest that had been pressed flat and stored. Aldric had grown up in this smell. He could no longer tell whether he found it pleasant or simply familiar, which he suspected was the same thing after long enough.
+The plane stopped. Josse came through, wiping his hands on a rag that was mostly sawdust, and looked at the boots on Aldric's feet. Something in his face settled, as if a joint had closed cleanly.
 
-Maren worked the way she did everything — without wasted movement. Her hands knew the bundles the way his hands knew the grip of a practice sword. She didn't have to think about the knot.
+"Keep them dry the first day," he said. "Start wet, you stay wet."
 
-"Wyla sent the root oil," Aldric said. "She says the account's settled through to the end of the month."
+"It hasn't rained in three weeks."
 
-"She always says that."
+"Rule holds."
 
-"Is it true this time?"
+There was nothing to say to that which improved on it. Josse put one hand on his shoulder, briefly, the weight of it exact, and went back to the workshop. The plane started again before the door had finished closing.
 
-"Probably." Maren set down a finished bundle and reached for the next. "She's a good woman. She just loses track."
+Maren had already turned back to her bench. Her hands were busy with something that didn't need doing.
 
-"Of money she owes people."
+"Maren."
 
-"Of time. It's different." A pause. "How was Daran yesterday?"
+She looked at him. Fully, as she always had — not past him, not around him.
 
-"Fine. We practiced."
+"Travel well," she said.
 
-"Mmm."
-
-There was an entire conversation in that sound and none of it was spoken. Aldric had grown up fluent in his mother's *mmm*. This one meant: *I know what you were doing, I'm not stopping you, I simply want it noted that I know.* He had been hearing variations of it his whole life and had never once figured out how to respond to it, so he tied the bundle tighter and said nothing.
-
-The morning moved the way mornings did in Ashford — without hurry, and with the specific texture of a place that had been doing the same things for a long time. Through the workroom window he could see the lane: Tam Orvish crossing toward the well with his dog at his heels, the Birret girl chasing something small and fast through the gap between the houses, the light falling at the angle it always fell in late summer, long and yellow and a little hazy at the edges.
-
-He had looked at this lane his whole life. He could not have said whether he loved it or was simply used to it.
+He went.
 
 ---
 
-The neighbour was a woman from the far end of the village — Aldric didn't know her name well enough to be sure of it, which meant she wasn't one of Maren's regulars. She had something wrong with her wrist. She held it at the angle people held things when they were trying not to acknowledge how much it hurt.
+Daran was at the south marker, the old cracked stone where the village track met the kingdom's road, with his pack on and his eyes on the horizon like he'd been there long enough to start the journey without anyone.
 
-Maren took one look and brought her inside.
+"You're slow," he said.
 
-Aldric made himself small against the far shelf. This was the protocol — he had learned it early. Healing work was private work. You kept your eyes on something else and your ears to yourself and you did not ask questions after.
+"I live further from the road than you do."
 
-What he did notice, without meaning to: the way Maren's voice changed when she worked. Outside, in the lane, she was direct and a little dry and occasionally sharp in the way that made people feel they'd received something useful rather than something gentle. In here, with the wrist laid carefully across her palm and the examination beginning, her voice dropped a register and slowed. She asked about the pain without making the pain the point. She told the woman what she was doing before she did it.
+"I'm not saying it's your fault. I'm saying it's on the record."
 
-The woman left with a wrapped wrist and a small jar of something from the second shelf and the expression of someone who had arrived carrying a weight and was trying to remember what it felt like without it.
+"There's no record."
 
-Maren watched her go, then turned back to the workroom bench.
+"I keep it."
 
-"You can stop staring at the jars," she said.
+Bren's cart was waiting a few yards on, the carter on the box and his brown mare in the traces. Bren made the run to the southern markets twice a month and had offered them the first day's miles for nothing, on the grounds that Maren had set his wrist two winters back and he still wrote with it. The mare eyed the two boys like a moneylender eyeing a bad debt.
 
-"I wasn't."
+They climbed onto the flatboard. Bren clicked his tongue. The mare thought about it, reached a private agreement with herself about how much effort the day deserved, and walked.
 
-"Your ears were."
+Ashford slid away behind them. Aldric didn't look back. He noticed himself not looking back, which was almost the same thing.
 
-Aldric said nothing to this, which she accepted as a reasonable response. They went back to the bundling.
+"We're losing time," Daran said, about forty minutes in.
 
-After a while she said, without preamble: "You're going to get in."
+"We're gaining rest."
 
-He looked up.
+"The exam is in—"
 
-She was tying a knot and not looking at him. "The academy. You're going to get in. I want you to know I know that, so you don't spend the next year pretending I'm worried."
+"Five days. We have been on this cart for forty minutes. The exam is still in five days. It isn't moving."
 
-"I wasn't going to—"
+Daran had a stub of pencil and was doing something on the inside cover of the pamphlet. Aldric leaned over. Numbers. Columns.
 
-"You were calculating how to tell me. You've been doing it since the harvest market." She finished the knot. Set the bundle down. "I'm not worried. I am going to miss you terribly, but that's not the same thing."
+"Is that the weighting?"
 
-He didn't have anything to say to that either.
+"If the plate's worth forty and the combat's thirty—"
 
-She picked up the next bundle. "Now hold this properly. You're strangling it."
+"Then the written's thirty, yes. I can also take things away from a hundred."
 
----
+"You can," Daran said, "but you never *do*."
 
-Josse came back from the yard around midday, carrying sawdust and the particular silence of a man who had been working in it for several hours and was not yet ready to leave it behind entirely. He set his tools by the door — in the specific order he always set them, which Aldric had once tried to disrupt as a child and deeply regretted — and came to find where Aldric was sitting in the kitchen with a bowl of something Maren had left on the table.
+The road ran south between gold fields, the first harvest cut and the stubble already greening. A hawk worked the air over the far trees. The mare's ears turned at every sound and her feet ignored all of them.
 
-He looked at the bowl. He looked at Aldric.
+It was a good morning. Aldric thought so at the time, which was rare. Usually he only knew afterward.
 
-"What is it?" he said.
+Then the mare stopped.
 
-"Lentils."
+Not slowed. Stopped — one hard brace of the forelegs in the packed road that threw both boys against the side board. Bren was already murmuring to her, low and level, the voice of a man who had been doing this long enough that the voice did half the work.
 
-"Good."
+"Easy. Easy, girl."
 
-He sat down across the table, poured water from the jug, and drank most of it. Then he looked at Aldric again in the way he looked at things — steadily, without performance, like a man reading the grain in a piece of wood.
+Her right foreleg came up, just off the ground.
 
-"You practice yesterday?" he said.
+Bren climbed down. He took the hoof in his hands, bent to it, grunted.
 
-"Yeah."
+"Stone," he said, and worked it free with his thumb. He pressed the frog of the hoof in two places. The mare shifted her weight and refused to put it down.
 
-"Any different?"
+Bren straightened. He looked at the road ahead, which was long, and then the road behind, which wasn't.
 
-Aldric thought about the pressure sensation — the two flickers, unnamed, already filed under *strange and set aside.* "Not really," he said.
+"She'll need resting," he said. "Not pushing her on that. I'm sorry, lads. You're closer to back than you are to forward."
 
-Josse nodded slowly. This was not disappointment. It was simply acknowledgment that the answer had been received.
+Daran looked at the road ahead too. Aldric watched him do the arithmetic, and watched the arithmetic come out wrong.
 
-"You'll know when it changes," he said.
-
-"How?"
-
-Josse considered this with the same steadiness he considered everything. "Because you won't be able to set it aside," he said. Then he reached over and took a piece of bread from beside the bowl — not asking, because he was Josse and this was his kitchen — and stood up. "I've got the Harrel job until sundown. Tell your mother I'll be back after."
-
-"She knows."
-
-"She always does." He picked up his tools on the way out, in the correct order, and was gone.
-
-Aldric ate his lentils.
-
-*You'll know when it changes. Because you won't be able to set it aside.*
-
-He thought about that for a while. Then he finished eating and went to wait for Daran.
+"Right," Daran said, and climbed down.
 
 ---
 
-Daran arrived the way Daran arrived — without announcement, already mid-thought, as if the conversation had started somewhere around the corner and he'd simply brought it with him.
+They had walked back for twenty minutes when Daran stopped mid-sentence.
 
-"—because the left hand position in the third diagram is wrong," he said, coming through the gate. "Or not wrong. Incomplete. Look." He had the pamphlet. He had clearly had it out since this morning. He held it up before Aldric had managed to stand fully.
+It had been a good twenty minutes, as these things went. Daran had recovered from the mare inside the first five and was now explaining that a lost morning didn't matter if they left again at dawn and pushed the second day, which he had already worked out, with figures.
 
-"Hello to you too," Aldric said.
+"We'll be in the capital the evening before," he said. "We'll sleep. We'll eat. We'll be early. Early is better than on time."
 
-"The index finger. It says align to the second knuckle but if you look at the actual drawing the alignment is past the second knuckle. Someone drew it wrong or wrote it wrong. Either way it doesn't match."
+"Early is just on time with more waiting."
 
-Aldric looked at the diagram. He could not immediately tell what Daran was seeing. He had learned over many years that this did not mean Daran was wrong. "Okay," he said.
+"Early is on time with *preparation*." He kicked a stone off the road. "Did you sleep last night?"
 
-"So I've been doing the left hand position wrong this entire time."
+"No."
 
-"Or the drawing is wrong and you've been doing it right."
+"Good." Daran didn't look at him. "Neither did I."
 
-Daran stopped. Appeared to consider this. Appeared, faintly, to be annoyed that he had not considered it himself. "That's also possible," he said.
+Aldric thought about telling him. The hand in the dark, the fingers making the pamphlet's shape on their own. *Two fingers, thumb under.* It would have been easy. Daran would have had a theory by the next milestone and three by the capital.
 
-"Fifty-fifty."
+He opened his mouth to say it.
 
-"I don't like fifty-fifty."
+Daran stopped mid-sentence — he'd started another one, something about the second day's distance — and turned his head toward Ashford.
 
-"Nobody does."
+Aldric listened.
 
-They sat on the fence at the edge of the yard — the back fence, the one facing the field and not the lane, which was their default position for conversations that didn't need an audience. The afternoon was warm and the field beyond the fence was doing its late-summer thing of looking very slightly golden at the edges. Aldric had looked at this field his whole life too.
+There was a noise in the village. Not the market's ordinary weave of voices. Something with edges. Something going in one direction, fast, and underneath it a deeper sound he didn't have a name for, though his legs seemed to know it, because they were already running.
 
-Daran put the pamphlet away with the care he always gave to things he was using. His hands were already rougher than they should have been for fifteen — he'd been doing this, the drilling, the repetition, long enough to mark him. Aldric had noticed this before without fully examining it.
+They ran.
 
-"Wyla had a new batch of firestone candy," Aldric said.
+Ashford was a long way from the northern forests. That was the whole of its protection, and everyone knew it, as surely as you know a roof is a roof until the night it isn't.
 
-"I know. I already bought some." He did not offer to share.
+The market end of the village was in pieces.
 
-"Obviously."
+Stalls on their sides. A water barrel rolling slowly down the lane, leaking. Someone's chickens in the road, outraged. And in the middle of it, moving through the wreckage as if the wreckage were weather, a thing the size of a cart.
 
-"You had all morning to go."
+A Greyback.
 
-"I was bundling herbs."
+He knew the word from stories. The stories had been wrong about the size.
 
-"Then that's a you problem."
+It was low and broad, all its weight in the chest and the shoulders, its hide grey-black and seamed with old scars, a back ridged like a ploughed field. It wasn't charging. It wasn't hunting. That was the worst of it. It moved through the market at a walk, and the stalls and posts and people in its way were all the same to it: things in the way.
 
-Aldric looked at the sky. "You're a terrible person."
+Wyla was there.
 
-"I'm an efficient person." But Daran reached into his pocket and held out three pieces without looking at him, the way he always did when he was pretending not to be generous. Aldric took them.
+Of course Wyla was there. Broad and red-faced and furious, she drove a cart pole into the creature's flank with her whole weight behind it. The pole struck. The Greyback turned its heavy head, looked at her with mild interest, and kept walking. The pole snapped in her hands.
 
-They sat in the good silence of people who had been in each other's company long enough that silence wasn't a problem. A bird moved through the high grass at the field's edge. The Birret girl went past on the lane side, shouting something at someone out of view.
+Two village guards circled from the far side with polearms better suited to hay. Everyone could see that. They circled anyway.
 
-Ordinary afternoon. The kind that doesn't announce itself.
+By the grain store, the Cossel children were pressed against the wall. The eldest had the youngest — four years old, round-faced, very quiet — held behind her skirt. The Greyback had no interest in them. Its eyes were on nothing at all. But it was between them and every way out.
 
-After a while Daran said: "My father spoke to the assessor."
+And Josse was in front of it.
 
-Aldric looked at him.
+He had his woodcutting axe. He stood at the edge of the open ground at the angle of a man who has put himself between one thing and another and does not intend to move. He wasn't big enough. He wasn't fast enough. The axe was for logs. All of that was obvious, and none of it seemed to be the point.
 
-"He comes through again in the spring. Before the academy applications." Daran was watching the field. His voice was level. "He said there's a preliminary review you can request. Just to know where you stand before the formal exam."
+Aldric knew that stance. He had seen it pointed at much smaller problems — a fox at the hen-run, a debtor at the gate.
 
-"Are you going to?"
+Josse stepped into the creature's eyeline and struck it across the snout with the flat of the axe.
 
-"Probably." A beat. "You should too."
+Not a killing blow. A direction. *Here. Me. Not them.*
 
-"Yeah," Aldric said.
+The Greyback looked at him.
 
-It wasn't really a question, and it wasn't really an answer. It was just two boys acknowledging that the horizon was closer than it used to be, and neither of them wanted to be the one who looked away first.
+Then it swung one foreleg, almost lazily, as a big animal brushes off a fly, and caught Josse across the ribs. The sound was wrong. Josse left the ground and came down in a heap, the way legs only fold when they haven't chosen to.
 
-Daran left when the shadows started getting long. No drama in it — just a *see you tomorrow* over his shoulder and the gate swinging shut, and then Aldric was alone in the yard with the late afternoon going amber around him.
+Aldric was already running.
 
 ---
 
-The village had its evening sound.
+Daran got there first. He always did over short ground.
 
-Aldric sat on the back step for a while after dinner and listened to it — the Harrel yard going quiet across the way, someone somewhere doing something with a bucket, the low exchange of voices from the lane that meant the Orvish family were out in the cooling air after the day's heat. It was a sound he had listened to his whole life. He wondered, not for the first time, what it would sound like from somewhere else.
+He dropped beside Josse in one movement, hands going to his chest, his throat, his side. His face had nothing in it but work.
 
-Not badly. He didn't wonder about it badly. Just — with curiosity. The way you wondered about a door you hadn't opened.
+"He's breathing," Daran said, to himself, to the air. "He's breathing, he's—"
 
-Later, in his room, he lay in the dark with the window open and the village settling into its nighttime quiet and thought about nothing in particular for a while.
+The Greyback turned.
 
-Then the pressure came.
+It turned slowly, the whole heavy front of it coming round like a door on a hinge, and now its attention had somewhere to land. Josse on the ground. Daran crouched over him. Two small soft things in its way.
 
-Not the flicker from practice — this was longer. A slow building sensation in his chest and his hands, spreading outward, like something trying to fill its own shape and not yet knowing what that shape was. It was not painful. It was not comfortable. It was the feeling of something present that had no name attached to it yet.
+Aldric was ten strides out. Then five.
 
-He lay still.
+He did not decide anything.
 
-It moved through him and past him the way a sound passes through a room — there, fully there, and then diminishing, and then gone. He waited a moment after it ended to make sure it was finished.
+The pressure came up from the middle of him all at once, the way a held breath leaves a body that has been holding it for years. No coal-shift this time. No slow tide. It *rose*. It filled his chest and his arms and the backs of his eyes, and the edges of the world went silver-white and very quiet. Inside the quiet he was aware of his right hand coming up, though he hadn't asked it to.
 
-It was.
+There was no spell in it. He didn't know any spells.
 
-He turned onto his side.
+Something left him.
 
-In the lane outside, something small moved through the dark — an animal, or just the wind in the hedge. The night was warm and very still.
+It didn't feel like throwing. It felt like being emptied, like a bucket upended, like everything he'd been carrying since the field and the guild hall and the hand moving in the dark poured out through a door he hadn't known was there. The air between him and the Greyback flexed. Something crossed the gap without needing the air to carry it.
 
-*You'll know when it changes,* his father had said. *Because you won't be able to set it aside.*
+Where it met the creature, the hide lit — a cold, pale flash, a breath long.
 
-He set it aside. He went to sleep.
+And the Greyback simply stopped.
+
+It didn't stagger. It didn't roar or reel or retreat. It went from moving to not moving like a dropped stone going from falling to fallen, and its great weight folded into the dirt of the market and lay there. Every line of it had gone slack. It wasn't going to get up. Aldric knew that as surely as he knew a snuffed candle was out.
+
+Then the sound came back.
+
+All of it, at once. Voices. Feet. The chickens. Somebody somewhere screaming for Maren. The water barrel finally reaching the bottom of the lane and stopping against a wall.
+
+Aldric stood where he had stopped. His right hand was still half-raised. He looked at it, and it looked like a hand again. Something warm was running over his upper lip.
+
+He lowered the hand.
+
+The Greyback lay in the market, dead, the size of a cart.
+
+And beside it, on his knees in the dirt with his hands still pressed to Josse's side, Daran had turned his head and was looking at him.
+
+Not at the beast. At him.
+
+Like he had never seen him before in his life.
 
 ---
 

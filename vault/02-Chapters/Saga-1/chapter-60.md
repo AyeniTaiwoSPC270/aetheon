@@ -1,6 +1,6 @@
 ---
 chapter: 60
-arc: 7
+arc: 5
 saga: 1
 pov: [Daran]
 status: approved
@@ -8,12 +8,12 @@ characters: [Daran]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2040
+word_count: 2494
 ---
 
-# Chapter 60: The Decision, Acted On
+# Chapter 60: Forgehall
 
-### Saga 1, Arc 7
+### Saga 1, Arc 5
 
 ---
 
@@ -21,118 +21,202 @@ word_count: 2040
 
 Hask said a full sentence.
 
-It happened a little after the sun cleared the stable roof, in the ordinary middle of the ordinary morning, with the slops bucket in one hand and two fingers half-lifted for the usual greeting. Daran had already begun the second form. He had his back to the yard and his weight on the wrong foot, and for a moment he honestly believed he'd misheard.
+It happened a little after the sun cleared the stable roof, in the ordinary middle of an ordinary morning, with the slops bucket in one hand and two fingers half-lifted for the usual greeting. Daran had already begun the second form. He had his back to the yard and his weight on the wrong foot, and for a moment he honestly believed he had misheard.
 
-"Cousin's cart goes south Thursday," Hask said.
+"Cousin's cart goes east Thursday," said Hask.
 
-The two fingers came down. The bucket swung. Hask, having discharged the whole of his correspondence for the year, continued across the yard toward the hogs at the same pace, without a glance back, and Daran stood with the blade still extended, completing a turn that had gone entirely out of his head.
+The two fingers came down. The bucket swung. Hask, having discharged the whole of his correspondence for the year, went on across the yard toward the hogs at the same pace, without a glance back, and Daran stood with the blade still extended, completing a turn that had gone entirely out of his head.
 
-Five words, about a cart. He had known this man the better part of a year, and had never once heard him string more than three together in the presence of a living creature.
+Five words, about a cart. He had known this man the better part of a year and had never once heard him string more than three together in the presence of a living creature.
 
-*He's been counting too,* Daran thought. It was an uncomfortable idea. It suggested there had been an audience.
+*He's been counting too,* thought Daran. It was an uncomfortable idea. It suggested there had been an audience.
 
-He reset. Did the turn again. It came out fine.
-
-He did not say *thank you.* Hask would have hated it. He lifted two fingers instead, at the man's back, and the man, without turning, lifted his own in reply, and that was the whole of the conversation, and it was, Daran reflected, the most generous thing anyone had done for him since a village he no longer named.
+He did not say *thank you.* Hask would have hated it. He lifted two fingers at the man's back, and the man, without turning, lifted his own in reply, and that was the whole of the conversation, and it was, Daran reflected, the most generous thing anyone had done for him since a village he no longer named.
 
 ---
 
 He had woken without the number.
 
-That was the odd part. Every morning of the last year, in the grey before the light was worth anything, it had been there behind his eyes like a coin held under the tongue. It had told him how far he'd come, and how far he had left, and had never once asked his opinion. He had never said it aloud. He had promised himself, somewhere around the fortieth day, that he'd never say it aloud, and he never had, not to Hask, not to a horse, not to the ceiling.
-
-This morning it hadn't been there.
-
-He had lain on the cot, listening to the stable shift and breathe below him, and waited for it. It didn't come. Not a hollow, not an ache where it had been. It was simply gone, the way a sound is gone when you notice, only afterward, that the clock has stopped.
+That was the odd part. Every morning for a year, in the grey before the light was worth anything, it had been behind his eyes like a coin held under the tongue. He had never said it aloud. This morning it hadn't been there, and he had lain on the cot, listening to the stable breathe below him, and waited, and it hadn't come. It was gone, the way a sound is gone when you notice only afterwards that the clock has stopped.
 
 *Ah,* he'd thought.
 
-That was all. *Ah.* He'd rolled out of bed and pulled on his boots and gone down to the yard, and it was only when Hask had said his sentence that he'd understood the arithmetic. The count had run out. Sometime in the night, while he slept, the last day of a year he'd built out of nothing but stubbornness had quietly turned over and become the first day of whatever came next.
+That was all. The count had run out sometime in the night. He'd been braced for a bell. There was no bell. There was a yard, and cold hands, and a cheap sword, and a Wednesday.
 
-It hadn't felt like anything. That was what he'd been braced for, all those mornings: some kind of bell. And there was no bell. There was a yard, and cold hands, and a cheap sword, and a Wednesday.
+He took stock, before going down, the way a man does before a journey. A sword with a hilt wrapped twice more than it needed. A coat with a repair he'd done himself, badly, and a second he'd had done better. The last of his coin in a tin under the tack-room board. A cot he'd been given for nothing and never been asked to explain. It was not a great deal. It was, by his own careful accounting, exactly enough.
 
-He was, on balance, fine with that.
+And a right wrist that ached in the wet.
 
-Before going down he had taken stock, the way a man does before a journey, sitting on the edge of the cot with his boots half laced. A cheap sword. A hilt wrapped twice more than it needed. A coat with a repair he'd done himself, badly, and a second he'd had done better. The last of his coin under the tack-room board. The cot itself, which he'd been given for nothing and had never once been asked to explain. It was not a great deal. It was, by his own careful accounting, exactly enough.
-
----
-
-The forms went well, and then they didn't, in the manner of forms.
-
-He worked through the first six the way he always did, before the day had time to give him reasons not to. They ran without asking permission. His feet knew the ground. The wrap on the hilt, which he'd redone twice more than the job required, sat in his palm like a hand he'd been shaking for months. Somewhere in the fourth, a horse behind the stable wall blew out through its nose at something only it could smell, and it sounded so much like disgust that Daran nodded at it, one professional to another.
-
-Then the seventh, and the seventh did what it had done every day for the better part of a year.
-
-It was a low, awkward thing, a reverse cut out of a crouch, meant to open a man's guard from below while the wrist did most of the lying. The book had a diagram for it, with the weight marked in tidy percentages. He had followed them for two months and fallen over on schedule. He had burned the diagram, metaphorically, and gone on falling over off the page. He'd come, somewhere around the middle of spring, to think of it less as a form than as a person who disliked him.
-
-*Good morning,* he thought, dropping into the crouch. *Shall we?*
-
-The cut came out an inch shy of the line. The weight went wrong in the follow-through. His left knee took the blame, as it always did.
-
-He reset. He did it again.
-
-It was wrong, and a little different from yesterday's wrong. He noted it. That had been the whole method, in the end: get up, be wrong, get up, be wrong more interestingly. Nobody had ever shown up at the edge of the yard to tell him he was doing it right. He had stopped waiting for the man some time in the summer. He had decided that the grizzled figure who spoke nine words and changed a life was a story told by people who'd never had to do it alone, and that the real instructor was just the morning, over and over, which was patient in a way no human being had ever managed.
-
-*I trained myself into a sword school,* he thought, rising out of the crouch. *The alternative was waiting for one to be handed to me.* It was still a good joke. He had nobody to tell it to, but it kept well, like a coin in a boot.
-
-He did the seventh again. And again. And again.
+It had mended crooked, a little, in the three weeks Hask had insisted on, and mended thick, and it would tell him about rain for the rest of his life. He didn't mind. It was, he'd come to think, the best instructor he'd ever had.
 
 ---
 
-The afternoon was long.
+The break had taught him what the book couldn't.
 
-Hask came out twice more, once for the well, once for a horse with a stone in its shoe, and neither time said anything at all, which Daran found he was grateful for. The light moved across the yard, and the shadows of the stable roof crept slowly toward the well and away from it. His shoulders began to complain at a reasonable hour. His hands, which had thickened and broken and reset themselves so many times this year that he thought of them as a work in progress, did what they were told.
+He'd spent those three weeks with his right arm in a splint against his chest and a sword in his left hand, which could do nothing, and so had been made to start again from the feet. He'd had no wrist to haul the turn round. He'd had no shoulder to force it. Hip, then; hip first; the weight going round the back foot before the blade, because there was nothing else to move it. He had done it a thousand times in the hayloft with a stick, wrong and wrong and wrong, and then, on the eleventh day, so quietly that he nearly missed it, right.
 
-He did not think about the road east.
+The hips had been waiting for him the whole year. He'd been dragging the blade round with his arms and calling it effort.
 
-He noticed, somewhere in the fifth hour, that he hadn't. It was a strange thing to notice: an absence, sharp as a missing tooth. For months the road had been a presence, a place his eyes did not go, and the not-going had cost something every time. Now it just lay there, past the tree line, running toward a hall and a city and the boy he had once promised to follow into both. It wasn't guarded. It wasn't avoided. It was only a road, going somewhere he wasn't.
+The diagram in the book had marked the weight in tidy percentages. It had been correct from the start. It had simply never occurred to him, in all those mornings, to put the shoulders *last.*
 
-*A field at dusk,* he thought, testing it the way you test a bruise. *We'll both get in.*
+*I trained myself into a sword school,* he'd thought, in the dark, on the eleventh night, with a stick in his good hand and a splint on his bad one. *And a broken wrist did the last part.*
 
-It was a memory. It was a good one. It didn't hurt at all.
-
-That was the thing that surprised him, in the end. Not that it was gone, but that it was *finished.* The way a good tool is finished: complete, useful, and no longer required for the job at hand. He set it down carefully, the way you set down something that has been carried a long way, and did not pick it up again.
-
-He drew the sword. The seventh, once more, before the light went.
+It was still a good joke. He had nobody to tell it to, but it kept well, like a coin in a boot.
 
 ---
 
-It came in the last hour, and it came so quietly that he almost missed it.
+They left on Thursday, as promised.
 
-He dropped into the crouch. He set his weight, his hand, his eyes. The cut went out low and fast, on a line he could not have drawn if you'd paid him, and the wrist did its lie, and the follow-through carried the blade up through the imagined guard, and his weight came round behind it in a single, seamless motion that had no seam in it anywhere.
+The cousin was a younger Hask: shorter, broader, with the same face, shaved, and a cart with two oxen and a load of tallow. He asked nothing. He moved over on the bench, and Daran climbed up beside him with his pack on his knees, and the cart rolled out of the south gate's lane and turned, at the first fork, east.
 
-It landed.
+It took sixteen days.
 
-He stayed exactly where he was, in the crouch, sword high, waiting for the feeling.
+He didn't count them. He knew it all the same, as you know the length of a song you've stopped listening to. Fields, and then forest, and then fields again. A river with a toll. An inn where he slept in a barn in return for splitting wood. The cousin said nine words in the first week, six of them to the oxen. By the second, the country had begun to climb, grey-green and stony, and the wind had a different edge in it, like a blade's.
 
-Nothing arrived.
+And on the sixteenth morning the land fell away on his right, and there was a city.
 
-He'd expected as much. He had learned, in the stable yard on a grey morning long ago, what the day a thing finally works looks like: the flat, unremarkable click of a bolt sliding home. There was no light. No music. Just the plain, complete sense of a cup set down, and a body that would now simply expect this of itself, forever, without ceremony. The floor had risen an inch. Tomorrow he would stand on it and not notice.
+Ironmark was not beautiful. It sat on the border like a clenched fist, a long low sprawl of dark stone and slate, with smoke going up from a hundred forges and the sound of hammering carried a mile on the wind. It had no towers. It had walls the colour of old iron and a great many chimneys.
 
-He rose slowly out of the crouch, and he waited for the old unease. The dread of the new floor. The knowledge that he would have to find a new failure to measure himself against, or the whole apparatus of getting up would stop making sense.
+And on a rise at its eastern edge, behind a wall of its own, there was a yard.
 
-It didn't come, either.
+He knew it before anyone told him. It had a gate: a plain stone arch, neither tall nor grand, with a single word cut across its lintel in letters worn by weather and a great many hands.
 
-*Oh,* Daran thought. *I've stopped needing one.*
-
-He stood there a while, in the long gold light, with the sword in his hand and the horse behind the wall blowing gently through its nose, and turned it over. It was such a small thing. A year ago he would have said that finishing the seventh was the whole point. It wasn't. It had never been the point. The point was that a man could get up every morning and be wrong until it worked, and that he had done that, and would go on doing it, whether or not anyone was watching or a hall had a name on a list.
-
-He sheathed the sword. It took a moment to find the mouth of the scabbard. His hands were tired, and quite steady.
+*FORGE.*
 
 ---
 
-The sun went down behind the stable, and the yard filled slowly with blue.
+There were perhaps three hundred of them.
 
-He stood at the well and drank, and washed his face, and looked at his hands in the last light: the thickened palm, the two knuckles that no longer closed, the scar along the thumb. They were not a boy's hands. He had a vague, distant sense that he ought to feel something about that, and found he didn't, particularly. They were good hands. They would do.
+They stood in the broad flagged space before the arch in loose, uneasy clumps. Boys of his age and older. A few men. A girl or two, grim and square-shouldered. Sons of smiths in good boots, and boys with no boots, and one very large young man in a farmer's smock, weeping quietly into his sleeve for reasons nobody asked. They had that look of people who've walked a very long way toward something and are now, at the end of the road, quite sure it was a mistake.
 
-He was not thinking about the academy. He was not thinking about the promise, or the hall, or the field, or anyone in either place. He noticed that he was not, and did not take it for a victory. It was only a fact, like the weather.
+Daran stood at the back, with his pack, and looked at the arch.
 
-He was thinking about tomorrow.
+Under it, in the shade, three people sat on stools at a long plain table. Two men and a woman, in grey leather, with their hands in their laps. They had no instruments. No crystals, no calibrated steel, no tall glass column with a scratch a third of the way up.
 
-The cart went south on Thursday, Hask had said. Two days. He would need boots that would last, and a coat, and the last of the coin under the loose board in the tack room, and something to say at the door of a yard three towns away, in front of a man who would look at him once and decide. He'd worked on the something for months. It was still not good. He would work on it some more.
+Instead, from the keystone of the arch, on a chain as thick as a man's wrist, hung a bar of black iron the length of a forearm.
 
-He looked south.
+A plain bar. It swung a little in the wind and didn't make a sound.
 
-Past the tree line, past the last of the blue, the road bent out of sight toward a place he had never seen. He didn't know what the man there would ask him first. He didn't know what he'd say. He didn't know if he was good enough, or whether good enough was even the question, or what a person did the day after he'd finally, quietly, stopped counting.
+At the end of the table, with his arms folded and his scarred face expressionless, stood a lean, grey-stubbled man in the tabard of the King's sword. He didn't look at Daran. He didn't look at anyone. He was, Daran understood, standing exactly where he'd said he'd be, which was in the one place on the whole border where a man who had been told *under* could watch other men be told something else.
 
-He found, standing there in the dark, with a stable at his back and a road ahead of him, that he was curious to hear it.
+*You turn up anyway,* the captain had said, in an inn, over a cup, *if you're waiting to feel ready, lad, you'll be waiting at the gate when they shut it.*
+
+Daran found he didn't feel ready. It didn't seem to matter.
+
+---
+
+They went through one at a time.
+
+It was very simple. A candidate walked up under the arch, and one of the three in grey said *Strike it,* and handed him a short blunt practice-blade with no edge. The candidate struck the bar, once, with whatever he had.
+
+Most of the time it made a dull, heavy, flat clunk, like a hammer on a bucket of sand.
+
+*Next,* said the woman.
+
+A boy in good boots swung with a roar and a flourish and hit it so hard he nearly broke his wrist. The bar swung and thudded. *Next.* A girl with square shoulders struck it clean, with great skill, with the economy of someone who'd trained since she could stand. It gave a duller clunk than the boy's. *Next.*
+
+The farmer's son went up, still weeping. He struck it as a man swats a wasp. And the bar *sang.*
+
+Daran heard it from fifty yards back. One note, low, round, and clear, like a bell heard across a valley. It went out under the arch and rolled over the whole flagged yard, and three hundred people fell silent.
+
+The three in grey did not look surprised.
+
+"Stay," said the woman, to the weeping boy, quite gently. "Stand to the left."
+
+He stood to the left. He was still weeping. He looked bewildered.
+
+*That's it,* thought Daran. *That's the glass.*
+
+He had been stared at all year by an instrument that measured one thing and called it the whole. This one measured a different thing, in a different way, and it didn't care at all what a man's name was, or how far a column of light had risen in a hall in Valdris Prime. It rang, or it didn't. A man found out in the yard, or he didn't find out.
+
+*Next,* said the man at the table.
+
+It was a long afternoon. The sun moved. Of three hundred, perhaps a dozen heard the note, and stood to the left. The rest were told, courteously, to go home, and most of them did, in ones and twos, out of the gate and down the hill into the smoke.
+
+Daran waited.
+
+---
+
+"Next."
+
+He walked up under the arch.
+
+It was cooler in the shade. The stone was worn smooth underfoot. The woman looked at him with grey tired eyes. She looked at his hands: the thickened palms, the two knuckles that wouldn't close, the white scar along the thumb. She looked at the wrist.
+
+"Strike it," she said.
+
+He took the practice-blade. It had no edge, and was too light, and had a hilt wrapped in cheap leather.
+
+Not the glass, not a hall or a list or a field at dusk, not the number, which was gone: none of it came with him. He set his back foot, and his weight, and let his hips go round first, as they'd learned to in a hayloft, and the blade came after, low and fast, on a line he could not have drawn if you'd paid him, and struck the bar dead centre.
+
+It didn't make a sound.
+
+He stood there. The bar swung, a little, on its chain. He waited for the dull clunk: the flat, heavy, final sound of a thing that isn't there. He had waited for it all year.
+
+*Of course,* he thought, quite calmly. *Of course. It's the glass again. I knew it would be.*
+
+And then it came.
+
+Not from the bar. From him.
+
+It rose up his arm like warmth into cold hands: a slow, enormous, unfamiliar thing, from somewhere under the breastbone, and ran down through the wrist that ached in the rain, and through the hilt, and into the iron. For one long second he felt the whole of it: the blade and the bar and the chain and the arch, all of it humming at one pitch, a single stretched chord.
+
+And the bar rang.
+
+Not the farmer's note. Lower. Two tones, one under the other, like a bell with a second bell inside it. It went out under the arch and across the yard and down the hill, and somewhere in the smoke of Ironmark a dog started barking at it.
+
+It rang for a very long time.
+
+---
+
+Nobody said anything.
+
+The man at the table had stopped writing. The woman had put down her stool's edge and half-risen, and was looking at him with an expression he'd seen once before, on a different face, in a combat yard in Valdris Prime, when a construct had gone black and every examiner at the table had stopped writing at once.
+
+That time, it hadn't counted.
+
+This time it did.
+
+At the end of the table, the grey-stubbled captain in the King's tabard had not moved. But the very corner of his mouth, the left, where the scar ran up into his collar, had moved a fraction of an inch.
+
+"Again," said the woman.
+
+Her voice was not quite level.
+
+Daran raised the practice-blade.
+
+He found that his hands were steady. He found, with a faint astonished clarity, that he was not afraid, and was not hoping, and was not waiting for anything, and that for the first time in a year something had arrived, and it was *his.* No diagram. No scratch on a glass. Not a point scored against a boy who had walked into a different building. A bell. A bell, after all.
+
+He didn't know what it was. He had no name for it. A master with a plain face would tell him, some day, in a yard, and he'd forget the word the instant he heard it.
+
+He set his weight.
+
+"Name?" said the man at the table, and pulled a fresh sheet toward him.
+
+"Daran."
+
+"Family?"
+
+He'd rehearsed this. He'd rehearsed it for a year, in a hayloft and a stable yard and the back of an oxcart, and it had never once come out right.
+
+He opened his mouth. And what came out, to his considerable surprise, wasn't any of it.
+
+"Nobody sent me," said Daran. "I walked."
+
+The man looked up.
+
+He looked at him for a long, even moment: at the thin brown face, and the cheap sword, and the wrist. Something in his plain, tired, unreadable expression turned over, slowly, like a coin.
+
+"Yes," he said. "I rather thought you had."
+
+Behind Daran, down the hill, the gate stood open, and the road ran back through the smoke toward a village he'd stopped naming. Ahead of him the iron bar was still very faintly humming on its chain. And the man at the table dipped his pen, and did not write anything down, and said, in a voice no louder than the wind in the arch:
+
+"Strike it again."
+
+He struck it again, and waited, with the whole yard waiting behind him, to find out what he was.
+
+---
+
+*End of Chapter 60*
+*End of Arc 5 — The Tamer*
+*End of Saga 1 — Origin & Awakening*

@@ -1,65 +1,254 @@
 ---
 chapter: 27
-arc: 5
+arc: 3
 saga: 1
-pov: [Instructor Maret]
+pov: [Aldric Vane]
 status: approved
-characters: [Instructor Maret]
+characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2129
+word_count: 2015
 ---
 
-# Chapter 27: What Maret Does Not Say
+# Chapter 27: Eight
 
-### Saga 1, Arc 5
+### Saga 1, Arc 3
 
 ---
-— Instructor Maret —
 
-The mark on the ceiling was still there at the end of the day, which meant either the maintenance staff hadn't been informed or had been informed and had decided, wisely, that a plaster scuff two feet above an ordinary desk did not constitute an emergency. Maret had looked at it four times since the incident — once during the class itself, briefly, the way he looked at everything; once while the room emptied; once alone, standing on a bench with a candle, close enough to see that the scorch pattern radiated outward from a single point rather than spreading from an impact, which told him things an impact mark would not have. And once now, at the end of the day, from his desk, out of habit rather than need, because he had already recorded everything the mark had to tell him and was looking at it the way a man looks at a locked door he has already tried the handle on.
+— Aldric Vane —
 
-He opened the small notebook and read back through it, which he did rarely and only when the ledger's own flat chronology stopped being sufficient on its own.
+"You're late," said Lirien.
 
-*First entry — four seconds at his desk. Longer than any other pause given that hour. The thread held thin without visible effort — not caution, habit. Compared against the room's average hold, an outlier by a margin worth noting.*
+It was past the half-bell, and the yard was dark, and Aldric had not told anyone he was coming. He had not, strictly, told himself. He'd simply found his feet carrying him down the east stair and across the courtyard toward the one place in Greyveil where Bavel had arranged for him to be left alone.
 
-*Second — the yard. Arrived unannounced, timing coincidental only in the sense that all useful timing looks coincidental until examined. Four-pace ring, flattened sand, consistent radiating pattern. Bavel's explanation offered before being asked, which is itself worth noting — a man does not rehearse an excuse for something ordinary.*
+She was standing at post seven. His post.
 
-*Third — the file. Examiner's doubled reading, closed by the Bureau as instrument variance. Closed too cleanly, by a hand that did not want the matter reopened, which is a different thing entirely from a hand that had simply finished with it.*
+"I didn't know I was expected," he said.
 
-And now, beneath that, in the same flat unhurried script he used for everything, the fourth line, written not twenty minutes after the class had ended: *Today — no provocation. No partner, no bolt, no memory to point to. A held stone struck the ceiling from a seated position, a radiating pattern matching the yard's, smaller in scale, and the boy's face, when I allowed myself one look at it, wore the particular blankness of someone who had genuinely expected nothing to happen and had no ready story prepared for when it did. That absence of a prepared story is, on its own, more informative than the event.*
+"You've been thinking about the number for three days. People who think about a number for three days come to the yard." She didn't turn round. "Shell."
 
-He set the pen down and considered, for a moment, the specific shape of what he now had. A colleague more inclined toward humor than he was — Doven, say, or Bavel on a rare unguarded day — might have observed that a plaster ceiling now bore roughly the same expression Maret's own face did most mornings: cracked in one small, precise place, and giving nothing else away. Maret permitted himself the thought once, privately, and did not write it down. Some observations were not evidence. They were simply true, and true was not, on its own, useful to him.
+"What?"
 
-Three data points, as of the Records office and the closed file, had already been more than instrument variance could plausibly explain twice over — he had told himself as much, alone, with the year-end review still comfortably distant, and had spent every week since watching that distance close with the particular grim satisfaction of a man watching an hourglass he had personally set. Considerably less distant now. He had allowed himself no illusions about how quickly a term moved once it had somewhere specific to go, and he permitted himself, briefly, the mildly unwelcome observation that a shrinking clock had a way of feeling both very long and entirely insufficient at once, depending on which part of the problem he was looking at when he thought about it.
+"Raise a shell. You wanted to know what changes before the next second. I can't tell you. You have to feel it. I can make you feel it." She turned then, and looked at him with the same flat patience she'd given his attention problem by post seven. "Or you can go back to bed and wait for it to find a worse room than a ceiling."
 
-A fourth point changed the shape of the problem in a way that troubled him more than he expected it to. Three data points described a pattern. A pattern could, if one wished to be uncharitable to one's own conclusions, still be argued as coincidence stacked upon coincidence — a doubled reading here, an unusual pause there, a training accident somewhere else, each individually explicable by someone determined enough to explain it away, the way the Bureau's own hand had explained away the first of them with four words about a Q3 recalibration error. But a pattern with no external trigger on its fourth occurrence was not a pattern anymore. It was a mechanism. Something with its own internal schedule, running whether or not the boy provoked it, whether or not anyone in the room provoked him. That was not a student with an unusual gift he hadn't yet learned to manage. That was something operating on him, independent of intention, and Maret had spent enough years watching students fail to control ordinary spells to know the difference between *has not yet learned* and *cannot yet be reached.*
+Aldric stood at the edge of the sand.
 
-He thought, briefly and without much hope, of simply walking to Bavel's office and laying all four points on the man's desk together — the pause, the yard, the file, the stone — and asking, plainly, whether two independent instructors comparing four independent observations amounted, finally, to something worth taking upstairs. He had considered this before, in the quieter hours after he had first confronted Bavel over the file, and had talked himself out of it each time for the same reason, which he now turned over again to be sure it still held.
+"Why?" he said.
 
-A single report, closed once, could be dismissed as an overcautious examiner double-checking a calibrated instrument. That was what the Bureau had done, cleanly, with a stamp and four words, and the file had gone back on its shelf no heavier than it had come off. But a *second* report — two instructors, independently arrived at the same conclusion, formally submitted together, four data points instead of one anomalous reading — that was not the kind of thing a Q3 recalibration note could plausibly explain a second time. Whoever had signed the first closure would have to either let this one stand, which meant an actual, unavoidable investigation with the boy's name at the center of it, or close it too, which would require a signature bold enough to ignore two faculty members' formal, joint observation of a repeated, unprovoked, physically destructive event. Maret did not believe, on balance, that the second closure was less likely than the first. He believed, if anything, that it was more likely — because whoever had closed the file the first time had shown, by doing so, exactly how much authority they were prepared to spend keeping this quiet, and a joint report from two instructors was precisely the sort of escalation that authority existed to be spent against.
+"Ask the real one."
 
-And if it were closed a second time, formally, in writing, with both his name and Bavel's attached to the request that got buried — then the two of them would no longer be two quiet men independently watching. They would be two men on record as having asked the wrong question of the wrong office, which was, Maret had come to understand over a long enough career, the single fastest way to ensure that neither of them would ever be permitted to ask it again. A door closed once could, in principle, be reopened by someone with better proof and better timing. A door closed twice, on the same evidence, by the same two hands, tended to stay closed for good — not because the matter inside it had been resolved, but because the people asking about it had been quietly filed, themselves, under *handled.*
+"Why would *you* help *me*?"
 
-He would not hand anyone that satisfaction. Not yet. Not on four data points that, however compelling to him personally, still amounted to nothing he could put in front of a reasonable stranger and expect to be believed without an argument.
+"Better." She considered him for a moment. "I'm not helping you. I'm making a trade. I'll teach you to feel it coming. And in return, when I ask, you'll stand inside something I cast and keep your feet."
 
-So: not Bavel. Not the Bureau, not yet, not with anything less than proof strong enough to survive being closed a second time. That left him precisely where he had left himself when the clock had still felt generous — alone, watching, writing lines in a notebook that answered no one and would answer no one until he decided what, exactly, he intended it to answer.
+"What do you cast?"
 
-He thought, unbidden, of the conversation he had had with Bavel in the yard, some while past now, the two of them standing over the same flattened ring of sand with their two private accounts contradicting their two public ones. *Write what you saw,* he had said. *I wrote what I needed the yard to believe. Those don't have to match, Instructor. Yet.* The word had stayed with him longer than he cared to admit — that single, deliberate *yet*, offered by a man who did not waste words on hope he didn't privately hold. Bavel believed, evidently, that a day was coming when the two documents would have to match, and had said as much without saying it, in the careful, sideways way faculty who had both learned the same lesson about the Bureau tended to speak to one another. Maret was not certain he shared the belief. He was not certain he didn't. That uncertainty, more than any of his four recorded points, was the thing that kept him at his desk longer than the hour required.
+"You'll find out when I ask." She raised one hand. "Shell."
 
-*Compare,* he had written, weeks ago now, in the hour after he'd first confirmed the Bureau's closure note, without knowing yet what he meant to compare it to. He allowed himself, now, the small private indulgence of noting that the word had aged rather well for something written in a moment of genuine uncertainty — the kind of accidental precision a man got perhaps once a decade, and was entitled to be quietly pleased about, provided he told no one and let the pleasure cost him nothing in vigilance.
+He raised a shell.
 
-The real question — the one his four points did not answer, and could not answer on their own, however carefully arranged beside one another — was simpler to state than to solve. Data described a pattern. It did not constitute proof. Proof required something a closed file and a stamped note could not simply wave away with four words about a recalibrated instrument: a demonstration, witnessed by someone with the standing to make it matter, of the thing itself, on the record, undeniable, in a form specific enough that no authority above him could close it a second time without the closing itself becoming the story.
+---
 
-He did not yet know what such a demonstration would look like. He did not know whether it could be engineered, or would have to be waited for, the way this fourth point had simply arrived, uninvited, on an ordinary morning over a grey stone and thirty students who would talk about the ceiling for a week and forget it within a month. He did not know how many more data points he would be permitted to collect, quietly, before something forced his hand — the boy's control failing worse, in a room with fewer sympathetic witnesses; the Bureau's original signatory noticing a second set of eyes had started watching the same file; the year-end review, closer than it had been, which would compare every recorded answer in his ledger against every other and ask him, formally, to explain patterns he had spent a term deliberately not explaining to anyone at all.
+The first night was a disaster, and she told him so.
 
-He closed the notebook. He did not write *Compare* again — that word had done its work, and repeating it now would be sentiment, not method, and he had no patience for sentiment in his own hand.
+The rules were simple. He held the shell. She fired Mana Bolts at it — not hard, not fast, one at a time, at a rhythm so even you could have set a clock by it. He counted aloud from the moment the shell went up. She watched.
 
-Instead, beneath the fourth entry, in the same unhurried script, he wrote a single line and underlined it once, which he almost never did.
+Not the shell. Him.
 
-*What would proof look like, for a thing with no name?*
+"Seven," he said. "Eight. Nine—"
 
-He did not know. He put the notebook away, banked the candle, and left the mark on the ceiling for the maintenance staff to find in their own time, thinking that whatever time remained was not very much of it at all, and that he had, as of this morning, precisely one thing he had not had yesterday, which was a question worth spending it on.
+The pressure leaned. He felt it lean, the way you feel a cart start to tip, and clamped down on it with everything he had, and the shell flickered and went thin and her next bolt went straight through it and slapped him in the shoulder hard enough to sit him down in the sand.
 
-It was not much. A single underlined line, unanswered, in a notebook no one but him would ever read. But he had built entire terms of careful, patient teaching out of less than that, and he saw no particular reason a term of careful, patient watching should require any more.
+"Again," said Lirien.
+
+"That *hurt*."
+
+"It was supposed to. It was a bolt." She didn't lower her hand. "You were watching the shell. Watch *you*."
+
+He got up. He raised it again.
+
+He made it to nine twice more and to ten once, and every time the lean came he clamped, and every time he clamped the shell went to tissue and her bolt came through it. By the time the bell went he had sand down his collar and a shoulder that was going to be purple by morning, and Lirien had not changed expression once.
+
+"Same time tomorrow," she said, and left.
+
+"Was that *good*?" he asked her back.
+
+She didn't answer, which he decided, after some thought, was the answer.
+
+---
+
+The second night he tried to be clever.
+
+He'd lain awake working it out. If the lean came around nine or ten, and clamping it wrecked the shell, then the answer was obvious: drop the shell *first*. Get ahead of it. Drop it at eight, before anything had a chance to lean, and nothing would come through.
+
+He explained this to her. She listened to the whole thing.
+
+"That's not feeling it," she said. "That's guessing a number."
+
+"It's guessing a *good* number."
+
+"Raise it."
+
+He raised it, and counted, and dropped it at eight, and nothing happened. He grinned at her.
+
+She fired a bolt straight into his chest.
+
+He sat down in the sand again, hard.
+
+"You dropped your guard," she said, "at a moment you chose in advance. Anyone watching you for two nights would know when. I've watched you for two nights." She looked down at him. "In the tournament, people will watch you for longer than that."
+
+"That's—" He stopped. *Accurate*, said the honest end of the sentence, and he wasn't going to give it to her.
+
+"Say it," said Lirien.
+
+"Annoying."
+
+"That wasn't the word."
+
+He lay in the sand and looked up at the stars over the yard wall and decided she was the most irritating person he had met in his life, and found that he didn't mind nearly as much as he should have.
+
+"It's not a number," she said, above him. "If it were a number, it would be the same every time. It isn't. In the yard with Halvon it took longer. With the stone it was shorter. The number moves. Something underneath it doesn't." She held a hand out. He looked at it. She didn't lower it. He took it, and her fingers were cold — properly cold, like a stone from a river — and she pulled him up without effort and let go at once.
+
+"Feel the thing underneath," she said. "Not the clock."
+
+---
+
+"Why are you walking like that?" said Rynn at breakfast.
+
+"Like what?"
+
+"Like a man who's been kicked by a horse and is trying to keep it from the horse."
+
+"I slept badly."
+
+"You slept on a *staircase*," said Rynn. "That's the only explanation for that shoulder. Is that a *bruise*? That's a bruise. That's a bruise the shape of a *fist*."
+
+"It's the shape of a bolt."
+
+Rynn put his spoon down. "Who's *bolting* you?"
+
+Aldric ate his porridge and said nothing. Across the table, Solen looked at Aldric's shoulder, and then — briefly, without moving his head — at the far end of the hall, where Lirien sat alone reading, with no mark on her anywhere and nothing in her face but the page.
+
+Then he looked back at his tea.
+
+"Interesting," said Solen, to no one, and declined to elaborate for the rest of the day.
+
+---
+
+The third night he didn't try to be clever. He was too tired.
+
+He raised the shell, and counted, and stopped trying to watch anything at all. He stood in the sand with his arms aching and a bolt coming every few heartbeats and let the count run out of his mouth on its own, *four, five, six*, and paid attention to nothing but the inside of his own chest.
+
+It was very quiet in there.
+
+That surprised him. He'd expected it to feel like the road, or the common room — water climbing a well, a door being leaned on. But between the bolts, inside the count, it was quiet. A held breath. A room with someone standing in it.
+
+*Seven.*
+
+Something shifted.
+
+Not a lean. Smaller than that. Smaller than anything he had a word for. As if, somewhere in the dark at the very back of him, someone standing very still had moved their weight from one foot to the other.
+
+*Eight.*
+
+He dropped the shell.
+
+He didn't decide to. It went before the decision did, the way your hand comes off a hot pan before you know it's hot.
+
+Lirien's bolt was already in the air. It hit him in the stomach and folded him over, and he stood bent double in the sand, gasping, with his hands on his knees.
+
+And the pressure — the thing in the back room that had been about to lean on the door — stood where it was.
+
+It didn't come.
+
+He felt it, very clearly, stand there in the dark with its weight on the other foot, and then, slowly, as if it had forgotten what it had got up for, settle back.
+
+He stayed bent over for a long time, breathing.
+
+"What happened," said Lirien.
+
+It wasn't a question. It was an instruction to tell her.
+
+"Eight," he said into the sand. "Something — at eight. It moved. Before it leaned. I felt it *move*."
+
+She didn't say anything.
+
+He straightened up. She was standing exactly where she'd been, one hand still half-raised, and for once she wasn't looking at him with the flat patience of someone looking at a diagram. She was looking at him with a small, very still attention that he didn't have a name for.
+
+"Again," she said.
+
+He raised the shell and let the count start.
+
+It wasn't at eight this time. It was at six — he almost missed it, the weight shifting so quietly in the back of the dark that it was gone before it was there. But he felt it. And the shell went, and the bolt hit him in the shoulder, the bad one, and he swore. But the thing in the back of him stood still and settled.
+
+"Six," he said, through his teeth.
+
+"The number moves."
+
+"The number moves," he agreed. "But I *felt* it."
+
+"Again."
+
+He did it four more times. Eight. Seven. Eight. Nine. Every time he felt the shift, and every time he dropped the shell, and every time Lirien hit him with a bolt, and every time the door stayed shut.
+
+By the bell he could barely lift his arms. There was sand in places he'd previously believed sand couldn't reach. His shoulder had stopped hurting and started simply *being* — a large, throbbing fact he'd have to live alongside for a few days.
+
+He had never felt better in his life.
+
+"I can't stop it," he said. "Not yet. But I can feel it getting up."
+
+"That's the first thing," said Lirien. "You can't close a door you don't know is opening."
+
+---
+
+She was gathering her bag by the gate when he asked her.
+
+He'd been waiting all night to ask it. He'd been waiting three nights.
+
+"The trade," he said. "What do you cast?"
+
+She stopped with the strap halfway up her shoulder.
+
+For a moment he thought she wasn't going to answer, the same way she hadn't answered *was that good*. Then she let the strap go back down.
+
+"Frost Lattice," she said. "It spreads from my hand across the ground. Six strides out. It binds footing. When I cast it at full, people go down. They can't help it. The ice comes up through their boots and their feet stop belonging to them." Her voice didn't change. "I need someone who can stand inside it at full and keep their feet."
+
+"Why?"
+
+"Because everyone I've tried goes down in three seconds. My House has paid two second-years to try. They went down in three seconds. One of them cried." She looked at him. "You hold a shell thinner than anyone in this year and you don't fall over when I hit you. You get up and say *again* before I do."
+
+"I say *that hurt* first."
+
+"You say it once." The barest pause. "Then you say *again*."
+
+He thought about that. It was, he suspected, the nicest thing anyone at Greyveil had ever said about him, and she'd said it in exactly the voice she used to describe a shell failing at the seams.
+
+"Why do you need someone who can take it at full?" he said. "Practice partners don't have to take it at full. You'd go easy—"
+
+"I don't go easy."
+
+"For *practice*—"
+
+"I don't," said Lirien, "go easy." Something moved in her face then, very far down, like a fish under ice. Gone. "There's someone I'm going to have to cast it at, at full. And I need to know, before I do, what it looks like when someone stands up in it. Because he will."
+
+"Who?"
+
+She picked up her bag.
+
+"Same time tomorrow," she said. "We'll do eight again. Until you can feel it at the *start* of the shift, not the end."
+
+"Lirien. *Who?*"
+
+She'd already gone through the gate. He heard her steps on the courtyard stones, unhurried, never hurrying, until the dark took them.
+
+Aldric stood alone in the yard with his arms like wet rope and sand in his teeth, by the post that was his.
+
+He'd come down here to learn to close a door.
+
+He'd just found out there was someone in this building Lirien meant to hit with everything she had — and that, for the first time since he'd known her, she wasn't certain it would be enough.
+
+---
+
+*End of Chapter 27*

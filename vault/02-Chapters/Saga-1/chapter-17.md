@@ -1,6 +1,6 @@
 ---
 chapter: 17
-arc: 4
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,234 +8,183 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2553
+word_count: 2002
 ---
 
-# Chapter 17: Nessa Croft's Question
+# Chapter 17: The Night Yard
 
-### Saga 1, Arc 4
+### Saga 1, Arc 2
 
 ---
+
 — Aldric Vane —
 
-The seat by the wall was taken.
+The trick to breaking curfew was to walk like you had every right to be doing it.
 
-Aldric stopped in the doorway with his bag half off his shoulder. He had chosen that seat from the corridor, by elimination: back row, farthest from the front, no window behind it, a clear line to every face in the room. He would have sworn it was empty.
+Aldric had been walking like that since he was nine and stealing apples from Presswick's tree, so the first two corridors were almost boring. It was the yard gate that worried him. Not because it was guarded — it was always guarded, that was the point of a gate — but because he had no idea what happened to a first-year caught on the wrong side of it after block curfew, and he would have preferred to find out some other night.
 
-It had a girl in it.
+Tonight he had a question that wouldn't wait.
 
-She didn't look up. Her hands lay folded in her lap, and she watched the bare table as if it might be about to say something. Aldric knew that posture. He'd seen it against the back wall of the assembly hall on his first day: the careful stillness of someone who had learned that stillness drew less attention than movement.
+Four nights ago, four paces of sand had lain down flat around him and Crest Halvon had sat in it with his mouth open. Aldric wanted to know if he could make it happen again. On purpose. With nobody watching and nobody to protect.
 
-He had catalogued the posture. He had never caught the name.
+If he could make it come, maybe he could make it *stay*.
 
-That was twice now that the catalogue had been wrong about an empty seat. He was starting to feel it owed him an apology.
+He hadn't told Rynn. Rynn would have called it a plan and insisted on coming along to be caught too, on principle. He hadn't told Solen. Solen would have asked three questions Aldric couldn't answer and then come anyway, silently, to time it.
 
-He took the next seat along. It was that or the floor.
+This felt like something that needed to happen without anyone who would worry. He was aware, even as he thought it, that this was exactly the sort of decision that earned people written reprimands.
 
-The room was long and low, and it had plainly been furnished by someone who expected things to be spilled. One long table ran down the middle, with a stone trough of water at one end, a tray of sand at the other, and an unlit brazier squatting between them like a suspicious guest. A strip of paper hung from a hook over the window, turning slowly on a draught nobody had asked for. The benches climbed in three ragged rows.
+---
 
-Elemental Foundations. The one module he had walked into blind. Maret had his ledger. Bavel had his board. Nobody had told Aldric what Doven kept.
+The yard at night wasn't the yard he knew. Same posts, chalk-white under starlight instead of sun. Same sand, still holding a little of the day's warmth. He picked post seven, Bavel's post, the one that had been wiped and re-chalked and told to be *worse*. It felt right in a way he didn't look at too closely.
 
-His plan was small. Sit where he could watch a teacher work before the teacher started watching him. Take a mark in the exact, dull middle of the page. He already had a board and a notebook with his name in them, and he did not need a third thing.
+He started with what he knew.
 
-Yesterday hadn't helped. Bavel had made him fire one more after the others left, and *ragged* had turned out to be work. It had taken every scrap of concentration to make a bolt that ugly, like walking down a dark stair on purpose. Bavel had studied the smeared print for a long time.
+Mana Bolt, three casts, evenly spaced. Point, push, don't throw. Each one landed exactly where he put it: tight, small, a thumbprint in the chalk. It told him nothing. Of course it told him nothing. A bolt came out of the ordinary part of him, the part everyone else had too. The thing he was hunting hadn't come from there.
 
-"Better."
+"Come on, then," he said to the dark.
 
-That was all he'd said before sending Aldric away. Aldric had spent the night working out whether it was an insult.
+Saying it aloud to a phenomenon with no ears was foolish. He knew that. He said it again anyway.
 
-The room filled by degrees. Crest took the middle of the front bench as if it had been carved to his measurements, with Milo a careful half-step behind and Seya on his far side. Nessa Croft sat at the far end of the same bench, as far from Crest as the wood allowed, which wasn't as far as she'd have liked. Pell took the end of the second row by the window and looked at everyone in turn. His eyes stopped on Aldric a moment longer than on the rest. Then he looked at the brazier.
+Nothing came on.
 
-The door opened backwards.
+He raised a shell, and held it, and kept holding it until his arms burned and the seams leaked and he could feel the strain behind his teeth — waiting for the give, the shove between the shoulder blades, the *no* that had come up through him when Crest's third bolt was already in the air.
 
-A man came through it hip-first with a wooden crate in his arms, saying, "Sorry, sorry, sorry, the stairs in this building are a conspiracy—" and something small and loud slid in under his elbow.
+The shell held. It leaked at the edges the way it always did. It gave him nothing he hadn't had four days ago.
 
-"I'M SORRY," said Rynn. "I'M NOT LATE, I'M—"
+He dropped it and swore, quietly and with real feeling, in a way Maren would have had views on.
 
-"Slightly late," said the man. "As am I. Sit, Mr. Rynn, before we start a tradition."
+Then, with no dignity whatsoever, he stood in the dark and glared at his own right hand, as if eye contact alone might persuade it to remember what it had done. His hand did not dignify this with a response. He decided that standing alone in an empty yard at midnight, interrogating his own fingers, was possibly the least impressive thing he'd done since arriving at Greyveil. It was a crowded field. The field included losing an argument to a jar.
 
-Rynn sat. He landed in the second row beside Solen, who did not look at him and squared a page.
+So he did the thing he had been not doing for weeks.
 
-The man set the crate on the long table and stood getting his breath back with his whole face, not embarrassed in the least. His sleeves were shoved to the elbow. There was chalk on both hands and one cuff, and his coat did not match his trousers.
+He thought about the market.
 
-"Doven," he said. "Elemental Foundations. Apologies for the delay. There are eleven staircases between the supply room and this door, and I have been taking the wrong one for years. I've started calling it exercise."
+On purpose, all of it. Josse on the ground. The sound his ribs had made. The Greyback's head turning, slow as a door on a hinge, toward the two soft things in its way. The certainty — total, cold — that something was about to end that could not be allowed to end.
 
-Somebody laughed. It was a real laugh, short and surprised out of them. Aldric felt his own mouth move and stopped it.
+He held that like he'd held the shell. He waited for it to answer.
 
-Doven's eyes went along the benches and reached the back row, and he smiled like a man spotting friends.
+It didn't.
 
-"Ah. Good. The back row." He said it the way other men said *the good china.* "Best seats in the room. You can see everyone, and nobody's craning to see you. I sat there for six years."
+It only made him feel sick, and cold, and fifteen, and a very long way from home.
 
-Aldric had chosen the seat to hide in. Being told it was the best seat in the room turned out to be a remarkably efficient way to stop feeling like he was hiding.
+He tried the other times. The road, when Daran laughed. The common room, when Crest put his parents in his mouth. The pressure had come up both times like water up a well, all on its own, and both times he'd had to clamp down with everything he had to keep it in.
 
-"Roll," said Doven, pulling a sheet from his coat, "because I like to learn names before I learn anything else. Names are the one part of a person that's never wrong."
+And that was when he understood. Not all at once. Slowly, the way you understand you've been pushing a door marked *pull*.
 
-He read them with one small word for each, never the same shape twice. Aldric watched for the trick and was annoyed to find there wasn't one. The man simply liked them.
+Every time, *he* had been the one holding the door shut. The thing on the other side had been the one pushing.
 
-"Croft."
+He had never once opened it. He didn't know how. He wasn't sure the door had a handle on his side at all.
 
-"Present," said Nessa.
+He sat down in the sand.
 
-"You've the look of someone who asks the useful question," said Doven. "I'll want those."
+There was nobody here who had known him before. Nobody who had seen the silver in his eyes in the market and could tell him whether what happened in the yard four nights ago looked the same. Rynn would ask questions. Solen would count something and refuse to say what. Neither of them had been in Ashford.
 
-"Halvon."
+The one person who had been was somewhere in a city of four hundred thousand people, and hadn't left a message.
 
-"Here, sir," said Crest.
+Aldric let himself have one full minute of that. He was strict about it. One minute, completely.
 
-"I'm told you're very good at the answer, Mr. Halvon," said Doven. "I hope you'll get good at the question."
+Then he got up and went back to post seven, because a minute was what he allowed.
 
-Crest's smile stayed exactly where it was. It just stopped reaching anything.
+---
 
-Doven read "Pell," and Pell lifted one hand. "Good," said Doven, and moved on without a single remark about anything. Aldric noticed that, and noticed Pell noticing.
-
-"Essa."
-
-"Here," said the girl beside Aldric, so quietly it barely made the distance.
-
-"You sat where I'd have sat," said Doven. "Good instincts."
-
-She nodded at her hands.
+He didn't hear the warden until the warden wanted to be heard.
 
 "Vane."
 
-"Here," said Aldric, raising two fingers.
+Aldric did not jump. He would later count that among his finest achievements at Greyveil, given that his whole body had spent the past hour expecting that exact word.
 
-"Ashford." Doven looked at the sheet, then up. "They make a root oil there that gave my mother's knees ten good years. I've been meaning to thank someone from Ashford ever since. It seems to be you."
+The night warden was an old man, broad through the shoulders in the way of someone who used to be broad everywhere. He carried an unlit lantern, which meant he'd been standing in the dark watching Aldric fail for longer than Aldric wanted to think about.
 
-It was Maren's oil, on Wyla's shelf. It was the strangest thing anyone had said to him since he'd arrived, and the kindest, and he hadn't seen it coming.
+"I can explain," said Aldric, in the tone of someone who had never once had an explanation ready when he said that.
 
-"I'll pass it on," said Aldric.
+"Don't need one." The warden set the lantern down on the flagstones. "Bavel said you'd come. Said not to stop you."
 
-"Do," said Doven, and went on down the sheet.
+Aldric's mouth was open for several seconds before anything useful came out of it. "He said *what*?"
 
-Aldric liked him. That was inconvenient. He had a system for teachers, and it did not have a slot for this.
+"Word for word, if you want it. *Vane. Yard. Let him.*" The warden lowered himself onto the bench by the gate with the care of a man negotiating with his knees. "So I'm not stopping you. I am going to sit here and watch you, because I'm not paid to pretend I didn't see a first-year out past curfew, whatever an instructor tells me privately."
 
-"Before the bell there'll be an exercise," said Doven, putting the roll away. "It'll be in pairs, and I'll be taking no requests. But first. Nobody tell me what you are. I have that on paper. Tell me what you'd like to be able to do by winter."
+"That's—" Aldric considered several words. "Efficient."
 
-Forty minutes, then. Aldric could be forgettable for forty minutes.
+"He's an efficient man. Four words is practically a speech from Bavel. I've had whole conversations with him shorter than the one we're not having about you." The warden settled his coat around himself. "Get on with it. I've got all night, and I'd rather you finished before my knees do."
 
-The front row answered like people filling in forms. "Whatever the curriculum permits, sir," said Crest.
+Aldric got on with it.
 
-"A fine answer for a form," said Doven. "Try it again next month."
+The thing on the other side of the door did not care that he had an audience now. He tried the shell again. He tried standing perfectly still and thinking about nothing, which failed at once, because a boy who has just learned that an instructor *arranged* his curfew violation cannot, in fact, think about nothing. He tried anger. Easy to find, useless once found. He tried fear, made out of nothing — and it didn't work either. His body, it turned out, had firm opinions about which kinds of fear were real and which were a performance, and it wasn't going to be fooled by the second kind.
 
-A boy wanted to light a candle without the smoke. A girl wanted her father to stop asking. Doven wrote each answer down without comment. His pen came up the benches to the back.
+Somewhere past the middle of the night, he asked. He couldn't help it.
 
-"Essa, you may keep yours," said Doven, and she did. "Vane."
+"Did Bavel say why?"
 
-Aldric could have said anything. He had a dozen sensible answers, and every one of them was forgettable.
+"Bavel," said the warden, with the patience of a man who had known Bavel longer than Aldric had been alive, "does not explain himself to me. He tells me what I need to do my job. Tonight that was four words, and not one more."
 
-"Be average," said Aldric. "On purpose. Reliably."
+"That sounds like him."
 
-The silence lasted one breath. Then Doven laughed, a short bark that made the front row jump.
+"It generally is." The warden looked at him for a while. "You're not the only name I've had this week. If that helps."
 
-"Ambitious," said Doven. "Most of this room wants to be terrifying, and half of them are lying about it. Yours is the first I believe outright." He wrote it down, still grinning. "Try it and report back."
+Aldric went very still. "What does that mean?"
 
-It was the truest thing Aldric had said aloud since Ashford. He hadn't planned to say it. Doven had made it so easy.
+"Means what it means."
 
-"Talk among yourselves for a minute," said Doven, patting his coat and finding it empty in a way that visibly displeased him. "I've left my text on the far stair. I'd blame the staircases again, but I should own it."
+And that, Aldric understood — from a lifetime of reading what people chose not to say — was as far as that sentence was ever going to go.
 
-He went out. The door closed behind him, front-first this time.
+He gave it another twenty minutes for form's sake. He got sore arms and sandy boots for his trouble, and called it a night before the warden's knees could outvote him.
 
-The room breathed out and began to talk. Then a bench scraped.
+At the gate he looked up, out of the same habit that mapped every room he'd ever stood in. The theory wing across the courtyard was dark.
 
-Nessa Croft had stood up.
+Almost. One window on the third floor was lit.
 
-She picked up her bag. She didn't look at anyone. She walked the full width of the front of the room, past the trough, past the brazier, past the middle of the front bench, and she neither hurried nor slowed. Every head in the room turned to follow her, like sunflowers if sunflowers gossiped.
+It was too late for that window to be lit. Late enough that only the desperate or the careful would choose it, and Aldric had been at Greyveil long enough to suspect those were often the same people. As he watched, something behind the glass moved — a shape, very slightly, as if whoever stood there had just decided not to be seen standing there.
 
-"Nineteen paces," said Solen from the second row, not turning his head. "Halvon watched fourteen."
+Then the lamp went out.
 
-"Miss Croft," said Crest pleasantly. "The light is better at the front."
+---
 
-Nessa paused exactly as long as it took to answer him. "I'm not here for the light."
+The Records office opened at first bell. Aldric was at the counter at first bell and a half, which was as long as he'd been able to make himself wait.
 
-She climbed the aisle. Aldric watched her come the way you watch a wave from a long way off, with time to understand what it is and none to move. She sat down in the empty seat on his other side. He was now wedged between a silent girl and a Croft, in the exact centre of the room's attention.
+If he couldn't open the door in his chest, he could at least find out what the rest of the world had written down about what came through it. *A Greyback came into my village. I'd like to know what the kingdom thinks it was doing there.* He had asked the orientation woman that, his first morning, and she'd told him to wait until he wasn't a first-year.
 
-His hiding place had become the stage.
+He had decided not to wait.
 
-"Vane," said Nessa, setting her bag between her feet. "How do you keep the bolt that small?"
+The morning clerk was a narrow young man with ink on his cuff who looked at Aldric over the counter the way a man looks at weather he'd been warned about.
 
-Aldric opened his mouth.
+"Name?"
 
-"I've watched three times," said Nessa. "Yours, mine, yours. Mine's a splash. Yours is a stamp. I'd like to know how."
+"Vane. First-year." Aldric kept his voice dull and reasonable. "There's an incident report from my home district. Ashford. I was told the academy keeps copies of anything that touches a student's file, and I'd like to—"
 
-"You crossed the room in front of him," said Aldric. "You could have asked me in the corridor."
+"No."
 
-"I could have," said Nessa. "Then it would have been a favour in private, and I didn't want one of those. I wanted the answer." Her glance at the front bench was brief and had no heat in it. "That'll be in a letter to my mother by Thursday."
+"I haven't finished."
 
-"What will she say?" asked Aldric.
+"You'd finished at *first-year*." The clerk didn't say it unkindly. He said it the way you'd tell someone the river was cold. "Records is closed to first-years. Not with a reason, not with a chit, not with a nice face. Second-years with an instructor's signature. Third-years on their own."
 
-"She'll ask whether it was worth it," said Nessa.
+"It's my village."
 
-"Was it?" said Aldric.
+"It's the kingdom's paper."
 
-"Ask me after you answer."
+"I could wait here. Very politely."
 
-He looked at her. She wasn't performing anything. She wasn't taking a favour or offering one. It was a question, asked plainly, in front of an audience, by someone who had known exactly what it would cost.
+"People do. I had a boy wait at this counter three days running, once. Brought his own stool." The clerk turned a page. "He's a second-year now. It worked out for him in the end."
 
-*Luck,* said the useful voice in his head. *Say luck.* It was the easiest lie he owned. Crest had left it lying on his post yesterday.
+The clerk paused. Something went across his face, very quick, and Aldric caught the edge of it: not suspicion. Interest. "You're the Ashford boy."
 
-He didn't. He had told the truth about a diagram, and the sky had stayed up.
+"Yes."
 
-"Nobody taught me to make it bigger," said Aldric. "There was one book, in a village with no teacher, and every exercise in it was thin. So I got good at one thing. I don't let it get away."
+"Hm." The clerk looked, very briefly, toward the shelves behind him. Toward one shelf in particular. Then he looked back, and his face was a counter again. "Then you'll want to come back," he said, "in about a year."
 
-"That's all?" said Nessa.
+He returned to his ledger.
 
-"I think that's all. Everyone here pushes to make it more. I've only ever pushed to make it stay." He looked for the plainest way to say the rest, and said it. "Push less. Then watch where it goes."
+Aldric stood there for a moment longer than he needed to.
 
-Nessa repeated it under her breath, like a sum she was checking twice. "Push less. Watch where it goes."
+He'd come down here with two locked doors behind him and one he thought he could open. Now there were three.
 
-"It isn't a secret," said Aldric. "It's just what I had."
+The one in his chest, which only opened from the other side.
 
-"Those are the best kind," said Nessa, and turned to the front as if the matter were closed. She had paid a Croft's price for a sentence, and she seemed entirely satisfied with the rate.
+The one to the Records shelves, which only opened in a year.
 
-Aldric became aware of the room.
+And the one in the clerk's face, which had opened for half a second when he heard the word *Ashford* — and looked, for that half second, at a shelf. As if he knew exactly which folder Aldric meant.
 
-Crest's back had gone very straight. Milo was studying the trough. Seya had turned all the way round on the front bench and did not pretend otherwise. She looked at Aldric, then at Nessa, then at the space between them, adding lines to a list that had just gotten longer. In the second row, Rynn had twisted so far around he looked like a corkscrew. *What did you DO?* he mouthed, with volume. By the window, Pell had turned as well. He studied the back row (Nessa, the girl by the wall, Aldric) like a man reading a notice he had no intention of signing.
+As if someone else had already asked for it.
 
-Beside Aldric, the girl by the wall stirred for the first time since he had sat down.
+---
 
-She didn't look up. Her hands stayed folded, her eyes on the table, her voice as low as a page turning.
-
-"Nobody here forgets a first mistake."
-
-Aldric turned his head.
-
-Six words. No inflection, no glance. She might have meant Nessa, who had just crossed the room. She might have meant him, who had just answered. She might have meant whoever made the day's real mistake, in a room Aldric didn't yet know how to read. She might even have meant herself, who had just spoken.
-
-He opened his mouth. The girl's shoulders made the smallest movement, the shape of a door being pulled shut.
-
-He closed his mouth.
-
-The door opened backwards again.
-
-"It was in my coat," announced Doven, holding up a thin, battered book. "It was in my coat the entire time. We will never speak of it."
-
-His gaze went down the benches, reached the back row, paused on Nessa, and moved on. There was nothing in it but the smallest nod, the kind you give someone who has done a thing you once did yourself.
-
-He set the book on the table and picked up the crate.
-
-"Elemental Foundations," said Doven, "is mostly arguments. You all know the rules. Water puts out fire. Earth swallows lightning. Wind scatters smoke. Hard counters, the academies call them, and you've recited them since you could talk. Then there are the soft counters: the stories of the mage with enough skill to make the rule blink." He lifted a plain clay jar out of the crate and shook it. Small wooden tokens rattled inside. "So. Pairs. One of you argues the rule holds. One of you argues it can be beaten. Then you swap. No casting, no showing off. Only the argument, and whether you can find the crack in it."
-
-"Sir," said Crest, with perfect courtesy. "Is there any provision for choosing?"
-
-"There is," said Doven. "I've decided not to have it. The point is that you don't get to choose your disagreement. And before anyone panics: this exercise only. Next time, a new lot. Nobody in this room is stuck with anybody for a term. I'm not that cruel."
-
-Aldric felt the shape of the room settle. Nessa on his left, the wall on his right. A Croft who had paid for a sentence and would now, by the plain arithmetic of the day, get to argue about it. The lot would have to be spiteful.
-
-Doven put his hand into the jar and drew one token. He held it up to the light from the window.
-
-"Vane."
-
-Every head turned to Nessa. She gave Aldric half a nod, the nod of someone being sensible.
-
-Doven's hand went back into the jar. It came out with a second token, and he read it with plain, uncomplicated pleasure.
-
-"And Halvon."
-
-Nobody moved.
-
-"I'd like to appeal," said Aldric.
-
-"Denied," said Doven, delighted. "Lots don't take appeals. It's what keeps them honest."
-
-At the front, Crest turned all the way round on his bench. He looked at Aldric. He looked at Nessa, still seated at Aldric's side. Then he smiled, slowly and completely, the way a man smiles at a gift he intends to open in private.
+*End of Chapter 17*

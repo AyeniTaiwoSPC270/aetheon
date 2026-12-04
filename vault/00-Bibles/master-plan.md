@@ -79,7 +79,7 @@ Master Varek Noss. Former Phasite researcher. Leader of The Unbound. Half-Dragon
 
 ## SAGA 1 — ORIGIN & AWAKENING
 *(Working Title: "Blood and Beginnings")*
-*Arcs: 7 · Estimated Chapters: 55–75*
+*Arcs: 5 · Chapters: 60 (written)*
 *Primary Setting: The Village → The Road → The Academy → Valdris Prime*
 *Primary POV: Aldric (with occasional Daran POV)*
 
@@ -89,21 +89,18 @@ The story opens in Ashford — a small agricultural village four days from Valdr
 
 ### Arc Breakdown
 
-**▸ Arc 1 — The Village Years.** Life in Ashford. Aldric grows up as a commoner — unusual intelligence, hunger for magic, a pressure sensation he cannot explain. Adoptive parents Maren & Josse Vane. Friendship with Daran established. Arc ends with exam correspondence confirming both boys for Valdris Prime.
+*Rewritten 2026-12-04 (author-approved Saga 1 rewrite): 5 arcs, 60 chapters. The old 7-arc breakdown is in git history.*
 
-**▸ Arc 2 — The Incident.** Turned back on the road, Aldric and Daran return to find a Greyback (Feral-class) already in the village. Josse is on the ground when Aldric arrives. The awakening: a raw, uncontrolled Force Manipulation burst kills the Greyback outright. Daran witnesses it inches away — the look he gives Aldric is the first seed of what's coming.
+**▸ Arc 1 — The Greyback (Ch. 1–10).** Ashford; the assessor's ledger line; the Greyback in the market and Aldric's first burst; Maren's "Good."; the exam at Valdris Prime (the glass answers twice); Daran falls under the line and leaves; Daran at Hask's stable and the Forgehall plan; Aldric at Greyveil, Crest's first move, Rynn's punch.
 
-**▸ Arc 3 — The Academy Application.** Three-stage entrance exam at Greyveil. Aldric qualifies; Daran's mana channel is assessed sub-threshold. The promise breaks the moment Daran's name isn't called.
+**▸ Arc 2 — Circuits (Ch. 11–22).** Solen, Maret, Bavel, Doven and Nessa; the shell drill and the sand ring; Maret finds the buried Ashford file; the Liar stair ("chased or pulled"); Records and the two slips with the same looped initial; Lirien's frost leak; Rynn's Review Board notice.
 
-**▸ Arc 4 — Early Academy Adjustment.** Aldric arrives at Greyveil as a commoner in an institution built for the privileged. Crest Halvon's opening move. Rynn and Solen become his first friends. A practical session produces something unexpected that Instructor Bavel controls professionally and Instructor Maret quietly documents. Lirien is watching.
+**▸ Arc 3 — The Log and the Threshold (Ch. 23–34).** The failed fix and Crest's public lie; the stone and the eleven-second threshold; night training with Lirien; Torval; Varen and Sable; Dross; the east-road notice; Daran's wrist; Lirien's mother's letter; the bracket.
 
-**▸ Arc 5 — Escalating Conflict.** Crest moves from contempt to active interference. Aldric's Phasite ability surfaces further in a controlled setting. Lirien and Aldric's first real exchange.
+**▸ Arc 4 — The Grand Tournament (Ch. 35–46).** Bale; Lirien's quarter-final against Ardell (Tideguard); Rynn and Torval; Crest and his father; the semifinal and the bannerless seat; Essa's mother; the Final (Aldric holds to ten, permits, shuts it); the Bureau's writ; the attack and the breastbone gesture; Solm's unsent letter; the §41 inquiry.
 
-**▸ Arc 6 — The Grand Tournament.** Aldric wins the first-years tournament. A small Unbound unit attacks the academy targeting Principal Edrath Solm over a personal grievance; the attack is repelled, Solm survives. One attacker looks directly at Aldric before fleeing.
-
-**▸ Arc 7 — The Tamer.** The kingdom's investigation into coordinated monster appearances concludes: Drel Voss, a Beast Resonance mage coerced by unknown means, is captured outside Valdris Prime. Orin Vael (Paladin III) oversees from a distance. Aldric witnesses the aftermath — Voss's expression, and Orin Vael in white-and-iron-grey armor, proof the sword path isn't a dead end.
-
-**⚡ CLOSING HOOK:** The tamer is taken; the investigation is declared resolved. But Voss could not explain the method of The Unbound's control over him. Saga 1 ends not with a battle but with a question.
+**▸ Arc 5 — The Tamer (Ch. 47–60).** Drel Voss, steered north; the pattern on the map; the south-gate Greyback and the pull; Orin Vael takes Drel; the Crown notice; the last ordinary week; the warm seat; Ashford and the shed; Daran at Forgehall.
+**⚡ CLOSING HOOK:** The tamer is taken and the investigation is declared closed, but the Bureau's slips are gone, the seat behind the whole year was warm, and Aldric is going home to ask what was decided in the shed. Daran, meanwhile, rings the bar at Forgehall. Saga 1 ends on an answer that opens a bigger question.
 
 ---
 

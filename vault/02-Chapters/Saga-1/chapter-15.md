@@ -1,6 +1,6 @@
 ---
 chapter: 15
-arc: 4
+arc: 2
 saga: 1
 pov: [Aldric Vane]
 status: approved
@@ -8,248 +8,248 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1964
+word_count: 2024
 ---
 
-# Chapter 15: Circuit Fundamentals
+# Chapter 15: The Pressure Distortion
 
-### Saga 1, Arc 4
+### Saga 1, Arc 2
 
 ---
 — Aldric Vane —
 
-"This diagram is wrong," said Instructor Maret. "Find out why."
+Crest had been arguing for nine minutes that every rule holds, and Aldric was beginning to suspect he meant it personally.
 
-He hadn't said good morning. He hadn't said his name. He sat down at the desk at the front of the room, opened a large ledger, uncapped a pen, and waited.
+"Water puts out fire," said Crest. He sat straight-backed on the bench with his hands folded, like a man dictating his will. "It always has. Nobody has ever found the exception. That is what makes it a rule."
 
-Aldric looked at the board.
+"Nobody's looked hard," said Aldric.
 
-Someone had drawn a circuit diagram on it before they arrived. A thick trunk line ran up from the bottom, split into three branches, and each branch split again into knots and fine lines. The whole thing looked finished. It looked like something a textbook would print without embarrassment.
+"That's your side. Argue it properly." Crest smiled. "Doven's orders."
 
-That was the trap. He could feel it, the way you feel a step that isn't where your foot expects it.
+Doven stood at the far end of the long table, holding a book he was not reading, upside down. Aldric had begun to suspect that was a technique.
 
-Mana Theory ran on a different rotation from Combat, which meant this was the first time since he'd arrived that someone had put Aldric in a room and expected him to *know things*. The room itself was a steep half-bowl of benches, worn smooth by decades of students trying not to be called on.
+He tried again. "Take a forge. Throw a cup of water on it. The forge doesn't go out. The cup does."
 
-"Answers are given aloud, in seating order, starting at the front," Maret said, without looking up. "Each answer is recorded. Nothing is corrected today. At the year-end review, your answers are compared."
+"That isn't beating the rule," said Crest. "That's arithmetic."
 
-Nobody breathed.
+"Most rules are arithmetic in a good coat."
 
-"Recorded," whispered Rynn, next to Aldric. "*Compared.* I was up until midnight polishing lamp brackets, and now I'm being *compared.*"
+Somebody two benches over choked on a laugh. Crest's smile stayed exactly where it was. It had been built to.
 
-He looked as though he'd been hit by a cart and then asked to recite poetry. He had slid onto the bench four seconds before Maret started talking, and his hair still stuck out on one side.
+"Swap," called Doven, still studying the underside of his book. "Halvon, the exception. Vane, defend the water."
 
-"Forty-one brackets," he muttered. "On the east stair. I counted them."
+Aldric took the side he was handed. "Water puts out fire. It has for as long as there's been anyone to complain about it. If that changes, we'll all hear."
 
-"Forty-three," said Solen.
+"Thin," said Crest pleasantly. He leaned forward on his elbows. "The exception is never a bigger fire, Vane. A bigger fire is only arithmetic, as you say. The exception is a smaller one, put in exactly the right place."
 
-Aldric turned his head. Solen sat on his other side, neat as ever, a folded page squared to the edge of the bench in front of him.
+His voice dropped, courteous, almost kind.
 
-"Two are behind the pillar," Solen said. "You can only see them from the landing."
+"Push less. Then watch where it goes."
 
-"How do you know that?" Rynn hissed.
+The room went on around them. Aldric did not hear it.
 
-"I walked past them yesterday."
+He had given those words to Nessa Croft for free. He had not thought about who else was sitting in the room.
 
-"You *counted lamp brackets*?"
+"Bavel does shells on Thursday," said Crest, in the same gentle voice. "Do try to hold."
 
-"It took eleven seconds."
-
-Aldric decided he was going to enjoy this friendship, or whatever it was going to turn out to be. Provided he survived the morning.
-
-At the front, Maret's pen touched the ledger. "Mr. Halvon."
+"Time," said Doven, and turned his book the right way up with a flourish. "A draw. You both lost to the clock. Beautifully, though."
 
 ---
 
-Crest stood up as though the room had been built around him.
+Bavel raised a shell without a word, and the whole yard stopped talking.
 
-The lip had healed almost completely. Only a slight shadow remained, and he carried it like a medal he refused to acknowledge. He didn't glance at Aldric. He'd made a point of not glancing at Aldric since yesterday, which Aldric found more interesting than being glared at.
+It stood a long stride out from him in the flat morning light, faint and glassy, like a bubble blown from a window. He did not lean on it. He did not look at it. He turned to the cohort with his slate against his chest.
 
-"The diagram violates return continuity," Crest said. "The terminal at the third branch has no closing loop. In sustained flow the mana would accumulate against the terminus with no route back to the trunk."
+"Shell. Stand inside it. Don't lean on it." He let it drop, and the air went back to being air. "Your partner fires three, twelve seconds apart. Then you swap. If it cracks, you'll feel it before you see it. If it goes, it goes." His eyes went along the line. "Same pairs. Same posts."
 
-Every word was correct. Every word had also been polished on someone's tongue for years.
+Aldric looked at post six.
 
-"Recorded," said Maret. His pen scratched. "Miss Seya."
+Crest looked back, all courtesy, and inclined his head an inch.
 
-"Missing return path, third branch, as Halvon said," said Seya. She had the air of a girl who had never lost an argument by agreeing.
+"Same pairs," Rynn breathed beside him. "That's the universe being personal."
 
-"Recorded. Miss Croft."
+"It's a slate," said Aldric.
 
-Nessa Croft, the noble girl who had asked him about curfew on the first day, stood up. She wasn't nervous. She wasn't showing off either. She looked at the board for a moment as if it were a mildly inconvenient fence.
+"It's *personal*." Rynn jerked his chin at post eleven. The boy there had come with his hood up and was watching Rynn's hands like weather. "He asked to be moved. Bavel said the board had heard it before."
 
-"It doesn't go back anywhere," she said. "The last part is a dead end. Stuff would get stuck."
+"Twenty-four seconds of holding," said Solen from post nine, squaring nothing. "Plus the raise. Call it thirty."
 
-Someone near the front snickered. Nessa waited, looking politely uninterested, until they stopped.
+"Comforting," said Aldric.
 
-"Recorded," said Maret, and Aldric thought the pen moved more slowly than it had for Crest.
+"It wasn't meant to be."
 
-"Mr. Halvon's phrasing is loose," a voice added from the second row. It was the elf, Lira Voss, dry as paper. "Not continuity. Loop closure. The flow continues just fine. It just has nowhere to *end*."
+At the far post, Lirien had raised her shell before Bavel finished the word *go*. It stood round her without a seam. Her partner fired the first bolt, watched it slide off, and looked at her own hand as though it had let her down personally.
 
-"Miss Voss, you were not called on." Maret's pen kept moving. "Recorded regardless."
+Aldric looked away. It was a habit he was developing. It was not working either.
 
-Aldric's stomach did something complicated.
+Aldric had a plan, and for once it was a good one. Nothing showy. A fat, sensible, ordinary shell, held for thirty seconds, and a line on Bavel's slate that said *held* and nothing else. He already had a board and a notebook with his name on them. He was not collecting a third.
 
-The diagram wasn't the problem. He could see the problem. There was a dead end at the far tip of the third branch, drawn as neatly as everything else, and any flow that went in would simply stay there. But he'd learned this from the inside. He knew what it *felt* like when a line went nowhere. He didn't know a single one of the words the others had just used.
-
-*Return continuity. Loop closure. Terminus.* They fell out of these people's mouths like coins.
-
-He had a pamphlet. He'd had *one* pamphlet, and Daran had paid a week of lunches for it.
-
-The thought landed harder than he'd expected. He shoved it away.
-
-"Mr. Solen."
-
-Solen stood. He did it without any fuss, the way he did everything.
-
-"Node six is drawn as a terminal," he said. "A terminal can hold flow but not release it. Sustained input would saturate the upstream branch. The fix is a return path from six to the trunk."
-
-Two sentences. No wasted words. Aldric saw Crest's shoulders tighten.
-
-"Recorded," said Maret. "Mr. Vane."
-
-Aldric stood.
-
-He was very aware of his own hands. He was very aware of the room, and of the exact number of people who would enjoy watching him fail. Crest, Milo, Seya. A couple of nobles near the back who'd been eyeing his hair since the assembly hall.
-
-*Bluff,* said a small useful voice in his head. *Pick one of their words and use it.*
-
-He didn't like it. It would work for about a sentence. Then Maret would ask a follow-up, and the whole thing would collapse in front of everyone, and Crest would get exactly what he'd been denied since he'd arrived.
-
-So he didn't.
-
-"I don't know the word for it," Aldric said.
-
-Someone snickered. Crest's mouth curved.
-
-"Can I say what it does instead?"
-
-Maret's pen paused. It didn't stop. It just hesitated, the way a hand does over a step it hasn't seen before. "Go on."
-
-"The last knot is a dead end." Aldric pointed at it. "If you push anything through, it has nowhere to go. So it piles up, and then it pushes back the way it came."
-
-"That's what Mr. Solen said," Crest said, without turning around.
-
-"Mostly." Aldric kept his eyes on the board. "But it wouldn't fail at the dead end."
-
-The room went quiet in a different way.
-
-"It'd fail *here.*" He stepped closer and put a finger on the branch just before the terminal, where the lines pinched to almost nothing. "This part. It's thin. Pressure doesn't go to the nearest wall. It goes to the weakest one. So that's where it'd tear."
-
-He stopped. He realised he'd said all of it without a single formal word.
-
-Nobody moved.
-
-Maret's pen had stopped. Not paused. *Stopped*, hovering just above the ledger, and it stayed there for a count of two.
-
-Then it moved on again and wrote.
-
-"Recorded," said Maret.
-
-That was all. His face hadn't changed at all. Aldric thought he'd probably have seen more emotion on the board.
-
-Crest turned around at last. It was the first thing he had said to Aldric all morning.
-
-"Read that in a pamphlet, did you, Vane?" he said, lazily.
-
-It was a *good* line. It had exactly the right amount of contempt, and half the room laughed. It would have landed perfectly, a few days ago.
-
-"One," said Aldric. "I read it until it fell apart. Then I read the pieces."
-
-There was a beat.
-
-Then Rynn snorted so violently that he had to bury his face in his sleeve, and the laughter that followed wasn't the same laughter. Even Pell, the lupine boy by the window, huffed through his nose. Crest sat down more slowly than he'd stood up.
-
-Aldric sat too. His knees weren't quite steady.
-
-"That," Solen murmured beside him, without moving his lips, "was not what I expected."
-
-"Neither was I," Aldric muttered.
-
-"Good. I dislike being right about people too early."
+"Halvon fires," said Bavel. "Vane holds. Go."
 
 ---
 
-The rest of the round passed in a blur. The remaining students repeated versions of the same three terms. Maret recorded them all in the same even hand, and none of them earned a stopped pen.
+Aldric raised the shell.
 
-Then he closed the ledger and stood.
+It came out the way everything came out of him. Fine, bright and stretched, a skin instead of a wall. At an arm's length it was like blowing a bubble around himself with one long, careful breath. He could feel the seams. Mana leaked through them like water through a sieve, and the pressure of it sat behind his teeth.
 
-"Exercise," he said. "Right hand, palm up. Draw a thread of mana across the palm. One thread, no thicker than a hair. Hold it for sixty seconds."
+It shimmered, faintly, glassily. A window someone had talked into being round.
 
-"Sixty seconds," Rynn whispered in horror. "Of *thin*."
+*Thicker,* he told it.
 
-"Thin is the whole point, Mr. Rynn."
+His hand did what it had always done. Thin, tight, small. The habit stood between him and the fix like a man guarding a door he'd been told to leave.
 
-Aldric put his hand out and thought about not doing anything.
+Crest raised his hand.
 
-That was the trick. Everything he'd been taught by accident, and everything he'd kept from being taught at all, said the same thing: go small. Keep it small. Whatever you have, don't hand it over all at once. Ashford had made him careful long before this room had.
+Aldric braced for a splash, the wide weak slap from the last drill. He'd have taken a dinner plate.
 
-He drew the thread.
+The bolt was the size of a coin.
 
-It came easily. It always did. A fine bright line across his palm, thin as a hair, steady as a taut string. He held it and did not push. He kept his breathing level and his face bored.
+It struck the shell at chest height with a flat, dry crack, and the whole skin shivered. A line ran out from the point like a scratch on glass. Aldric felt it in his teeth.
 
-Around him the room hummed with small effortful sounds. Someone's thread frayed and snapped. Crest's, three benches up, was perfect. Rynn's kept flaring and jumping at the edges, and he swore under his breath every time.
+Crest lowered his hand. His face gave nothing away. He began, very visibly, to count.
 
-Maret walked the rows.
+"Twelve," said Solen, holding his own shell perfectly, to nobody at all.
 
-He didn't hurry. He passed along each bench and looked at each hand for a moment, the way a tailor might look at cloth. Aldric counted his steps without meaning to. Nine, ten, eleven.
+*He practised,* Aldric thought. *He heard the answer, and he took it home, and he practised until his hand stopped shaking.*
 
-Maret stopped at his desk.
+Somewhere in there was the worst part. Crest had built a weapon out of something Aldric had given away, and it was a good weapon. Aldric would have been proud of it if it had been anyone else's.
 
-Aldric kept his eyes forward. He kept the thread thin. He kept his breathing exactly where it had been.
+Crest's second bolt hit the same spot.
 
-*One.*
+The line branched. Two hairlines crept off it, then a third, spidering across the shimmer. The shell wasn't holding now so much as arguing.
 
-Maret didn't say anything.
+Aldric reached for thick a second time and got the same answer.
 
-*Two.*
+*Pressure doesn't go to the nearest wall. It goes to the weakest one.*
 
-Aldric's thread didn't waver. He had the strangest feeling he was being read.
+He had said that to an entire room. Crest had been in that room.
 
-He'd had it once before. In the Ashford guild hall, when the assessor had checked his result twice and said nothing at all. It was the same pause. It even had the same shape.
+"Your shell's going, Vane," Crest said, conversationally, across six paces of sand. "You can feel it, can't you? That's the sort of thing they tell you about."
 
-*Three.*
+"Ten seconds," said Solen.
 
-*Four.*
+"Nine," said Crest.
 
-Maret took a small notebook out of his coat, a different notebook from the ledger, and wrote a single line. It took no time at all. Then he put it away and moved on to the next bench.
+"You're supposed to be counting twelve," said Aldric.
 
-Aldric held the thread for another thirty-one seconds.
+"I'm supposed to be thorough."
 
-"Time," said Maret.
+Bavel, forty feet off, was watching the shell. Not the bolt. The shell.
+
+Crest raised his hand.
+
+Aldric knew where it would go. He knew the way you know which step is missing on a dark stair. It would go where the lines met, into the widest crack, and it would go through.
+
+Something arrived behind his ribs.
+
+It didn't come like the old pressure, quiet and patient, at the edge of sleep. It came like a hand between his shoulder blades. It came like being shoved, and it had a shape, and the shape was *no.*
+
+"Sorry," said Crest gently, and pushed.
+
+The air around Aldric went wrong.
+
+It bent, all at once, like heat haze that had learned to be cold. A shimmer of silver-white ran out from his feet in every direction. A low note filled the yard, felt in the chest more than heard, like a breath held until it hurt.
+
+Crest's bolt came in bright and went flat. It smeared against nothing, a stroke of pale light pressed thin as a coin on a road, and was gone.
+
+The sand leaped away from Aldric in one clean pulse.
+
+It ran outward and flattened. It smoothed itself into a ring four paces wide, its edge as crisp as a line drawn with a compass. The posts groaned on their bases. Dust that should have risen lay down instead.
+
+Crest's boots went out from under him. He sat in the sand with his mouth slightly open.
+
+Four seconds. Perhaps five.
+
+Then it stopped, the way a hand lets go.
+
+The shimmer was gone. So was the shell. The yard was silent. Aldric stood in the centre of a perfect ring, and his hands were shaking so badly he put them behind his back.
+
+His mouth was dry as chalk.
+
+He knew the shape of it. He had felt it once before, in Ashford, with a Greyback turning toward his father. That time, it had killed something. This time it had only moved sand.
+
+That was smaller. It was not nearly small enough.
+
+*That's not supposed to do that.* It was what Rynn had said about a bolt, days ago, and it had been funny then.
 
 ---
 
-"Read chapters two through four of the foundation text before the next session," said Maret, at the door. "That is all."
+"Nobody move."
 
-The room emptied noisily, like a bucket tipped over. Rynn stumbled out first, muttering about lamps. Crest went past without a glance. Seya glanced at him, briefly, in the way of someone adding a line to a very long list.
+Bavel crossed the sand at an ordinary walk. He reached the edge of the ring and stopped with his toes on the line, like a man at a chalk mark. He looked at the flattened sand. He looked at Crest, sitting in it. He looked at Aldric.
 
-Aldric took his time packing his things.
+He took the rag from his belt and wiped his hands. Then he wiped them again. The second time, there was nothing on them.
 
-"Don't turn around," said Solen quietly.
+"Ambient discharge," Bavel told the yard, in the voice he used for reading the drill order. "Shell overload against old sand. It happens in this yard. Nobody touches the ring until it settles. The rest of you, continue."
 
-Aldric didn't. He put a book into his bag very slowly.
+Nobody continued. The whole cohort stood exactly where it was.
 
-"He stopped at your desk for four seconds," Solen said. He was squaring the corners of a page, and he did it perfectly. "He stopped at nobody else's."
+"*Continue,*" said Bavel.
 
-Aldric's hand paused on the strap.
+They did, badly.
 
-"Maybe he liked my thread."
+"Sir," said Aldric. "I—"
 
-"Maybe."
+"Bench." Bavel had already turned his back. "Water."
 
-"You counted," Aldric said.
+Aldric sat. It was a long bench, and nobody else was on it.
 
-"It's a habit." Solen tucked the page away.
+Rynn arrived with a tin cup and a face like a man who had run through a fire. "I brought you water," he whispered, at a volume that carried to the gate. "It might be damp."
 
-He left before Aldric could reply. That was becoming a habit too.
+"Rynn," said Aldric.
 
-Aldric stood alone at the bench for a moment. Then he turned, very casually, as if he were looking for something he'd dropped.
+"I'm *whispering.*"
 
-Instructor Maret was back at the front desk.
+"You're not."
 
-The big ledger lay open in front of him, every answer from the morning laid out in careful ink, for anyone to read. He wasn't looking at it. He was standing very still, facing the window, one hand resting on the pocket of his coat.
+Rynn tried again, visibly pulling the sound down through his chest. "Was it the sand? Bavel says it was the sand."
 
-The one with the small notebook in it.
+"I'd like to blame the sand," said Aldric.
 
-The ledger stayed on the desk, open.
+"It's damp," Rynn offered.
 
-The notebook did not.
+"It's sand. It doesn't get damp."
+
+"Then it's the yard," said Rynn.
+
+"Then it's the yard," Aldric agreed. He drank. His hands shook so hard that the water shivered.
+
+Solen, whose partner had stopped firing some time ago, sat down at the far end of the bench. He had a page in his hand, folded, and didn't square it.
+
+"Four seconds," he said quietly. "The sand took nine to stop moving."
+
+"You timed it."
+
+"It's a habit." A pause that wasn't quite his usual pause. "I would not tell anyone what I counted."
+
+He left before Aldric could reply.
+
+Crest was getting up. He did it alone, because Milo had held out a hand and Crest had looked at it as if it were an insult. He brushed sand from his knees. He looked at the ring, and at his own hand, and at Aldric.
+
+He wasn't smiling. Aldric almost wished he were.
+
+Seya wasn't looking at Aldric at all. She was looking at the ring, and her eyes went across it edge to edge, measuring.
+
+At post eight, Nessa Croft had lowered her hand mid-cast and not raised it again. She studied the ring the way she had studied the diagram: as a mildly inconvenient fence.
+
+Aldric put the cup down. Nobody was looking at him, and that lasted about a second. Then he saw why.
+
+Every face in the yard was turned to the ring. The posts, the sand, the ragged tide of first-years pretending to drill. Every one of them.
+
+Except one.
+
+At the far post, Lirien stood inside a shell that hadn't a single crack in it. She was not looking at the ring. She was not looking at Aldric. She had turned her head toward the gate, and she held it there, perfectly still, at the exact angle of someone who has already seen what she needed to.
+
+Aldric followed her eyes.
+
+Instructor Maret stood inside the gate.
+
+He had not been there at the start. Aldric was certain of it. He would have catalogued a man in a coat like that. He had come in during the shell, unannounced, and nobody had looked up.
+
+The big ledger was tucked under his arm.
+
+The small notebook was open in his hand, and the pen had already begun to move.
+
+---
+
+*End of Chapter 15*

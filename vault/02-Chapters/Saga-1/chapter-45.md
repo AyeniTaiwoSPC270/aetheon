@@ -1,94 +1,138 @@
 ---
 chapter: 45
-arc: 6
+arc: 4
 saga: 1
-pov: [Aldric Vane]
+pov: [Edrath Solm]
 status: approved
-characters: [Aldric Vane]
+characters: [Edrath Solm]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 1740
+word_count: 2086
 ---
 
-# Chapter 45: The Name Called
+# Chapter 45: Edrath Solm's Office
 
-### Saga 1, Arc 6
+### Saga 1, Arc 4
 
 ---
-— Aldric Vane —
 
+— Edrath Solm —
 
-Aldric had assumed, going into the closing ceremony, that the hard part of the day was already over. He'd fought the final. He'd won it. Standing in a line of eight remaining competitors while a herald with an enormous voice worked slowly down a scroll reading out House names, he discovered this assumption had been wrong in a way that mattered.
+The blank incident report had been in front of him for the better part of an hour, and in that hour Edrath had managed exactly one sentence.
 
-"It's the *names,*" Rynn muttered beside him, out of the side of his mouth, in the specific whisper that carried further than his normal speaking voice. "Nobody warned us it was going to be the names. I thought we just stood here and got a medal."
+*At approximately the ninth bell, during the closing gathering following the first-year tournament, five individuals disguised as tournament staff attempted an assault on my person.*
 
-"There is a medal. Later. Apparently after the names."
+It was accurate. It was also the least useful sentence he had written in more than two decades of reports that mattered, and he crossed it out. Not because it was wrong. Because the moment he tried to write the second sentence, the one that would have to say *why*, his pen stopped, as a man's feet stop at the edge of a drop he hadn't known was there.
 
-"I hate the names already, and we haven't even gotten to them."
+He sat with the crossed-out line and listened to the quiet of his own office, at an hour when even the corridor lamps had been trimmed low. A man who could face five attackers without his pulse changing, he reflected, with the small tired humour he allowed himself only when entirely alone, was apparently no match for a sheet of official stationery.
 
-The herald was working down the placements in reverse order — eighth through first — each name followed by a House, a lineage, sometimes a small flourish of ancestry that drew a ripple of polite recognition from the noble tiers. Nessa Croft's name landed to a warm, familiar murmur; her mother's presence in the front terrace was, Aldric suspected, at least half the reason for it. Lira Voss drew a longer silence than most, the specific quiet reserved for the only elf in the year, watched by people deciding what to make of that fact all over again.
+At his elbow, beside the report, lay a roll of heavy paper with a broken disc of grey wax on it.
 
-Then the herald reached third place, and the whole noble section did something Aldric hadn't heard it do all week — it went, briefly, completely still.
+He had not unrolled it again. He didn't need to. *In view of what the Crown has witnessed this day, the registry entry for the victor is found to be incomplete.* Five days. The Bureau's chambers. The envoy, with his two clerks. He knew the hand at the bottom, the looped initial, and he knew what it had closed over the years and how quietly. He had never once seen it open anything.
 
-"Torval," the herald read, "of House Ashwynne."
+A junior steward appeared with a tray of tea he hadn't ordered, set it down with the over-formality of someone told to check on the Principal and not why, and retreated before he could thank her or send her away. Whoever had decided a pot of tea was the proper institutional response to an assassination attempt, he thought, had never had to write the report afterwards.
 
-The stillness lasted almost two full seconds before the murmuring started, low and fast, rippling backward through the tiers like something spilled. Aldric didn't know the name. He turned, without quite meaning to, and found Solen already leaning in, delivering the explanation before Aldric had finished forming the question.
+A knock came before he'd found a second attempt worth crossing out.
 
-"Old House," Solen murmured. "Very old. The kind that hasn't sent anyone to court in two generations and everyone assumed had died out quietly, on purpose, the way old money sometimes prefers to. I didn't know either, or I'd have told you before now — I don't like being surprised by information that's just sitting in a public record."
+"Come."
 
-Torval himself, three places down the line, gave no visible reaction at all — the same unhurried stillness he brought to a fight, applied now to several hundred people rapidly recalculating who he actually was. Aldric understood, watching him, something he hadn't quite pieced together before: whatever Torval's circuits hid from a Mana Sense reading, his family name had apparently been doing something similar for two generations, quietly, on purpose, and nobody until this exact moment had thought to ask why a boy that unreadable might have practice at being unreadable.
+---
 
-Second place went to Tavish Ardell — House Ardell, the announcement drawing the same complicated ripple it had at the bracket posting, the specific murmur of a minor branch being noticed by people who'd have preferred, on balance, to keep not noticing it.
+Bavel let himself in without waiting for the invitation to finish, which was about the right amount of formality for a night like this. He looked considerably worse than an hour ago. The adrenaline was gone and the exhaustion had arrived to collect what it was owed.
 
-Then the herald turned to the final name on the scroll, and Aldric felt the whole arena's attention arrive on him at once, the way it had at the bracket board a week ago, except heavier now, settled rather than curious.
+"Both secured," he said, dropping into the chair across the desk without being offered it. "Quietly, as you asked. They're not talking. I don't expect that to change quickly."
 
-"First place," the herald read. "Aldric Vane."
+"And the three who ran?"
 
-He paused.
+"Gone. The watch found nothing past the trees but footprints that stopped existing when they reached the road." Bavel's mouth twisted, not quite a smile. "Professional. Whoever trained them wasn't training amateurs, even if the amateurs didn't know much."
 
-It was a small pause — half a second, no more, the kind of pause anyone might make while their eye found the next line down — but Aldric heard it the way he heard everything that mattered, arriving ahead of any thought about it, and understood, before the herald spoke again, exactly what had caused it.
+"I'd expected as much." Edrath set his pen down, parallel to the blank sheet, a small ritual of order in a night that had offered none. "Thank you, Instructor. Go and rest."
 
-There was no House to read after his name. No lineage, no ancestral flourish, nothing to fill the space every other name on that scroll had been given as a matter of course. The herald simply moved on to the formal closing line — congratulations, achievement, the crown's recognition of merit regardless of birth — but the gap where a House name should have been sat there for the entire arena to notice, and notice it they did, in a silence that lasted just slightly longer than Torval's had, before the applause finally arrived, warm and genuine and unable to entirely erase the shape of what had come before it.
+Bavel didn't move. His eyes had found the grey wax.
 
-*Just showing up looking the way you do,* Essa had said, yesterday, in the quiet behind the library. *That was the mistake, as far as this place is concerned.*
+"They've sent you a summons," he said.
 
-He understood, standing in that gap in the applause, exactly what she'd meant.
+"The Bureau has been prompt."
 
-The King, at least, seemed entirely unbothered by it. He crossed the small ceremonial distance to shake Aldric's hand personally — an honor Aldric understood, distantly, was not standard for a first-year tournament, and which he suspected several noble families in the crowd were already composing letters home about — and said something warm and brief about talent finding its own level regardless of where it started, delivered with the specific, practiced sincerity of a man who'd said some version of this sentence many times before and had, nonetheless, apparently meant it.
+"The Bureau's never prompt about anything. It was posted before the Final finished." A pause. "That's not procedure, Principal. That's a writ that was drafted *before* the thing it's answering."
 
-Beside him, a boy close to Aldric's own age — the royal heir, unmistakably, by the specific quality of stillness the whole royal box arranged itself around — watched with open, unguarded interest that had nothing performed in it at all, the plain curiosity of someone who spent most of his life being watched and rarely got to do the watching instead.
+Edrath said nothing.
 
-Principal Solm stood a short distance back from the royal party, in the position protocol assigned him, and did not smile — not the way protocol would have permitted, not the way half the faculty around him were smiling. His face, in public, gave away exactly as much as it always gave away, which was almost nothing. But his eyes found Aldric once, directly, for perhaps two seconds, and something moved behind them that had no public register at all — private, warm, entirely unshared with the hundreds of people watching the same handshake — before he looked away again and became, once more, simply the Principal, standing where a Principal was meant to stand.
+"And you're writing the report."
 
-Aldric filed that too, the way he filed everything he didn't have time to examine properly. There would be time later. There was never time now.
+"I am attempting to."
 
-Somewhere in the long middle stretch of the ceremony, between the medal itself and the closing remarks nobody would remember by supper, the herald worked briefly through the Noble Council's own attending dignitaries — a flat, procedural list of names and titles that drew no particular reaction from anyone, least of all Aldric, who was still half-occupied with the ache in his own legs. "Lord Cassian Veyra," the herald read, somewhere in the middle of perhaps thirty names, "of House Veyra, southern river trade." It meant nothing to him. He filed it anyway, the way he filed nearly everything now, and didn't notice — because there was no reason yet to notice — that something about the shape of the name snagged, faintly and without explanation, at a memory he couldn't immediately place.
+"You've written one sentence in the time it took me to secure two men and walk here. That isn't like you." Not an accusation. From Bavel, it was close to concern, in the only register he owned.
 
-It was Solen, predictably, who noticed the thing in the second-year section — a small gesture, unremarkable to everyone except a person who made a habit of watching things other people didn't think to watch.
+"No," Edrath admitted. "It isn't."
 
-"Don't turn obviously," Solen said, low, while the ceremony moved on to lesser placements and the crowd's attention drifted elsewhere. "Second-year section, six rows up, slightly left of the aisle."
+He offered nothing more, and Bavel, to his credit, and after a pause that made clear he'd noticed the door being closed rather than opened, didn't press. He stood. He gave the smallest, least ironic nod Edrath had seen from him all year, and he left, closing the door with the care of a man who understood that whatever was happening on the other side of that desk wasn't his to witness.
 
-Aldric found it without turning obviously, the way he'd learned to find most things by now. Varen — still only a name and a shape at this distance, still not re-encountered properly since the window eighteen days before Solen had finally supplied it — leaned toward Sable and said something too quiet and too far away to carry, brief, unhurried, the kind of sentence that took no more than a few seconds to deliver and clearly needed no more than that.
+---
 
-Sable's face didn't change. She simply nodded, once, and looked away, toward the ceremony, as though nothing at all had passed between them.
+Alone, Edrath allowed himself, for the first time that night, the luxury of sitting still.
 
-"What did he say?" Aldric asked.
+The trouble with the report, the actual trouble, was that an honest account of tonight needed an honest account of *why*, and the honest account led somewhere he had spent twenty-odd years declining to write down.
 
-"I don't know. I'm good, not omniscient." Solen's eyes stayed on the pair a moment longer, cataloguing something Aldric couldn't follow. "I don't like that I don't know. I'll add it to the list."
+Five men had come for him. Not for the school. Not for the Crown's guests, nor any of the political currents that ran through a night like this one. For him. Which meant someone had decided that removing Edrath Solm from his post was worth the considerable risk of trying it in front of the King.
 
-"The list is getting long."
+He had a name for that someone. A name without proof, set down in a report to the Crown, was worth nothing except the danger of telling an enemy he was being watched before Edrath had anything real to watch with.
 
-"The list has always been long. You're just finally paying attention to how long."
+So the report would say what reports said. *An incident. Contained. Under investigation.* The bloodless language that let institutions go on functioning without ever admitting how near they'd come to not.
 
-The ceremony wound down the way these things always did — slower than it needed to, full of formal language nobody quite listened to, the actual medal itself a smaller and less dramatic object than four days of anticipation had built it up to be. Aldric stood through the last of it with Rynn's ongoing, half-audible commentary beside him and Solen's watchful quiet on the other side, and let himself, for the first time all week, feel something close to simple relief.
+Tomorrow would bring its own weather: the King's private, pointed questions before he'd finished his tea; a Council session that would spend two hours performing outrage and ten minutes on anything useful; at least one dignitary expressing concern for his welfare in a tone calibrated to sound like concern. He knew which of the thirty faces in that chamber would ask the loudest questions and mean the least by them. He had never before sat through one wondering whether the true author of the evening's trouble was among the people asking after his health, and he did not care for the novelty.
 
-It didn't last as long as he wanted it to.
+What the report would not say, what nothing he wrote for the Crown would say, was the other thing. The thing that had held his pen still for an hour, and had nothing to do with the report at all.
 
-He caught the movement at the edge of the grounds almost by accident — a flicker at the far treeline beyond the arena's outer wall, where the day's remaining staff should have been packing away the last of the vendor stalls and instead, for just a moment, weren't moving the way people packing away stalls moved. It was small. It was probably nothing. It had the specific, deliberate economy of motion that people used when they didn't want to be noticed moving at all, and Aldric had spent two years learning to notice exactly that kind of economy, in exactly that kind of place.
+*A first-year placed himself between me and a trained attacker, with no idea why anyone would want me hurt, and no idea what either of us is.*
 
-He looked for it again and it was gone — swallowed back into the ordinary chaos of a tournament ending, vendors and staff and departing families all moving in the same general direction at once — and told himself, without quite believing it, that a tired mind after the longest week of his life was seeing patterns in nothing at all.
+---
 
-He didn't mention it to Rynn. He didn't mention it to Solen either, though he suspected, from the brief, sharp look Solen gave the same stretch of treeline a moment later, that he hadn't been the only one to notice something and decide it was probably nothing.
+He drew a second sheet toward him, blank, and found, with the quiet alarm of a man watching his own hand go somewhere he hadn't sent it, that his pen had begun a greeting that had nothing to do with the Crown, the Council, or any office that required his signature.
 
-The celebration went on around them, warm and loud and entirely unaware of anything at all.
+*It has been some years since I last wrote to you, and I had hoped, when I did, that it would be to tell you the boy was simply thriving. Which, in fairness, he is. He is also, as of tonight, considerably more visible than either of us would have preferred him to be.*
+
+He stopped. He read it back. He felt the vertigo of watching a door open that he had spent a long time keeping shut. Not because he'd forgotten it was there. Because opening it had never once seemed the responsible choice.
+
+*He does not know what he did today. He did a thing in front of four thousand people and a king that I had thought we had a year or two more to prepare him for. I am not certain he is ready to know what it is. I am a good deal less certain, after this evening, that the choice of when he learns it is still mine to make.*
+
+It was, he thought, the most honest sentence he had written all night, and the one he was least prepared to send. A warning delivered too early might frighten a boy who had already carried more in a year than most carried in a life, and do it only to ease an old man's conscience. A warning delivered too late, and here was the thought that had truly stopped his pen the first time, might arrive when there was nothing left for it to protect.
+
+He thought of Aldric's face in the courtyard. *I wasn't planning to be. It happened faster than planning.* A boy who hadn't stopped to count the odds, because some older, better part of him had refused to let a gap stay a gap. It was precisely the instinct that got good people killed, and precisely the one he had no right to discourage. It was also the instinct that had made someone else choose, long ago, at real cost, to protect this child. Long before Edrath had been asked to carry any part of that promise forward.
+
+*Something out there already knows more about him than we have told him.* He had said as much to Bavel in the wreckage of the courtyard, as an observation. Sitting here now, it had curdled into something nearer an indictment. Not of whoever had sent the five. Of every year in which Edrath had decided that *not yet* was the same thing as *taking care of it.*
+
+---
+
+He read the unfinished letter through once more, weighing each line against the two futures it might make, and found he could not tell, tonight, which was the kinder.
+
+So he did not send it.
+
+He folded it. Not into the fire, which would have been the easier and in some ways the more honest gesture, but into the locked drawer where he kept the handful of things too dangerous to leave in an ordinary desk and too important to destroy. He told himself, with the practised calm that had carried him through every crisis this office had handed him, that there would be a better night for finishing it. A quieter one. A night when the decision wasn't still shaking with the adrenaline of having come so close to losing the chance to make it.
+
+He did not entirely believe himself. He rarely did, on nights like this.
+
+The incident report took less time than the letter. An hour's paralysis dissolved, once he stopped pretending the two documents belonged to the same part of his mind, into the flat procedural language he could have written asleep. *Contained. Under investigation. No further threat to students or staff at this time.* All of it true. None of it the truth that mattered.
+
+He signed it, sealed it, set it in the tray for the morning courier, and sat on in the low lamplight with the locked drawer at his elbow.
+
+Beside it lay the Bureau's roll with its broken grey seal, and he looked at the two of them together for a long time. A letter that must not be sent. A writ that could not be refused. Both written, in their way, about the same boy, by hands that wanted opposite things, and he stood in between with a pen.
+
+*Five days,* he thought.
+
+Five days to decide what a boy should be told before a room full of strangers asked it of him in front of the Crown. Five days to learn who had drafted the writ before the Final ended. Five days to find out whether anyone besides himself, in the whole of Valdenmere, had been writing letters they couldn't send.
+
+He wrote no name at the top of the unsent page. He never had. A name was a thing a wrong pair of eyes could read. But he thought, as he turned the key, that whoever had made that promise to carry the child, whoever it was who'd once stood where he was standing and chosen, would know in the first line precisely who it was for.
+
+Whether they were still alive to read it, he couldn't have said.
+
+The tea had gone cold. He drank it anyway, out of the stubborn practical habit that had got him through every long night this office had handed him, and found it exactly as unremarkable as he'd expected. Not every problem tonight had to be the large kind. Some were only cold tea, and a man could still choose, on a night like this, which sort of problem to let himself mind.
+
+He banked the fire low, and turned the key a second time out of habit, and did not go to bed for a long while after. Not because anything remained to be done. Because the quiet, once he let himself sit inside it with no report and no letter demanding to be written, was the first honest quiet he'd had all day.
+
+And some part of him knew it wouldn't last.
+
+---
+
+*End of Chapter 45*

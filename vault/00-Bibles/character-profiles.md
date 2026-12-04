@@ -247,7 +247,7 @@ Aldric arrives — earned it, not inherited it. Rivalry with Mireth
 predates his arrival.
 
 **Relationships:** Aldric (romance pacing across Sagas 1–8, per
-character-bible.md), Mireth (long-standing rivalry), Lira Voss (mutual
+character-bible.md), Mireth (long-standing rivalry), Lira Quillane (mutual
 respect — "not a small thing").
 
 **Personal Goal:** To keep the wall up for reasons that were once good
@@ -1417,13 +1417,12 @@ Bible), just cross-referenced here.
 
 ---
 
-## **LIRA VOSS**
+## **LIRA QUILLANE**
 
 **Age:** *Proposed — 15–16, Aldric's year* (accounting for elven
 lifespan, she reads as young by elf standards too).
 
-**Classification:** Elf. No relation to Calder or Drel Voss — common
-surname.
+**Classification:** Elf. Surname Quillane (renamed from Voss, 2026-12-04, to keep "Voss" for Drel Voss alone).
 
 **Ability:** *Proposed — not yet established.*
 

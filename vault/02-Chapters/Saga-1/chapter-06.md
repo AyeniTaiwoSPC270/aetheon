@@ -1,6 +1,6 @@
 ---
 chapter: 6
-arc: 2
+arc: 1
 saga: 1
 pov: [Aldric Vane, Daran]
 status: approved
@@ -8,231 +8,226 @@ characters: [Aldric Vane, Daran]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2984
+word_count: 2162
 ---
 
-# Chapter 6 — What He Carries
-### Saga 1, Arc 2
+# Chapter 6: The Name Not Called
+
+### Saga 1, Arc 1
 
 ---
 
 — Aldric Vane —
 
-The cart was not fast. This was the first problem.
+The man who came into the side room was large, slow, and visibly annoyed at having been fetched.
 
-The second problem was that Daran had noticed it too and was now sitting beside Aldric on the flatboard with the expression of a person doing arithmetic in his head that he had not been asked to do.
+He wore the same faculty grey as the examiner, but more of it, and with a silver clasp at the collar that the examiner didn't have. He was reading the folded note as he walked. When he reached the bench he stopped, finished reading, and looked down at Aldric like a man eyeing a cart that has stopped in the road: not angry yet, just working out whose fault it is.
 
-"We're losing time," Daran said.
+"Fourteen," he said.
 
-"We're gaining rest," Aldric said. "These are different things. Both true simultaneously."
+"Yes, sir."
 
-"The exam—"
+"Up."
 
-"Is in four days. We have been on this cart for forty minutes. The exam remains in four days."
+Aldric got up. The lead examiner — that was what the runner had called him, breathlessly, in the corridor — took him back into the plate room. The woman in grey stood by the instrument with her arms folded.
 
-Daran looked at him. Then he looked at the road. Then he looked at Bren's horse, which was moving at the specific pace of an animal that had made a private agreement with itself about how much effort the day was going to require.
+"Midpoint," she said. "Twice. Same height both times. I recalibrated between."
 
-"I worked out the exam weighting last night," Daran said.
+The lead examiner grunted. He looked at the column, which was dark now, just glass. He looked at the calibration screw. He did not look at Aldric at all.
 
-"Of course you did."
+"Hands," he said.
 
-"The practical component is worth more than the written."
+Aldric put his hands on the plates. He locked his chest so hard his ribs creaked.
 
-"I know."
+"Begin."
 
-"You don't study for practical."
+The column climbed. Past the scratch. To the middle. It stopped, and dropped, and climbed again to the same height.
 
-"I also don't stay up working out weighting percentages the night before a four-day road trip."
+The lead examiner watched it with no expression whatsoever. Then he reached past the examiner, picked up her stylus, and wrote one line at the bottom of her sheet in a small, heavy hand.
 
-Daran was quiet for a moment. On the box ahead of them, Bren worked the reins with the particular unhurried patience of a man who had been making this run for twenty years and had long since stopped being surprised by anything the road offered him, including two boys arguing about exam methodology on his flatboard.
+"Variance," he said. "Midpoint drift. The Quarter instruments do it in the heat." He gave her the stylus back. "Flag it. Send it up. Combat stage."
 
-The morning was clear. The tree line on either side of the south road was that specific autumn green — not fading yet, just thinking about it. Ashford had rounded its bend and disappeared a while back, somewhere in the middle of a sentence about circuit efficiency that Aldric could no longer remember the beginning of, and the world had become road and trees and the slow creak of Bren's cart.
+"Sir, it's not that warm—"
 
-Aldric stretched his legs out and looked at the sky.
+"Combat stage," the lead examiner said, in exactly the same voice, and left.
 
-This was, he thought, the part they had not talked about when they talked about leaving. The part that was just — being on the road. Moving toward something that had been theoretical for long enough that the actual movement felt strange. Not bad. Just strange.
+The examiner looked at the door for a moment after he'd gone. Then she looked at Aldric, and for the first time something crossed her face that wasn't professional. It was there and gone so fast he couldn't name it.
 
-He had not looked back when the village rounded the bend. He had noticed not looking back. He had filed that and kept walking.
+"You heard him," she said. "Out through the yard door. Wait behind the rope."
 
-Daran was still doing the arithmetic.
+He went.
 
-"If the practical component is weighted at forty percent and the combat application at thirty—"
+*Variance.* He turned the word over all the way down the corridor. A word for a mistake. A word that meant *the instrument was wrong*, and therefore *nothing happened*, and therefore *nobody has to ask*.
 
-"Then the written is thirty percent, yes, I can also do subtraction—"
+He should have been relieved.
 
-The horse stopped.
-
-Not slowing — stopped. A single hard pull-up, the animal's front legs bracing in the packed road, and Bren was already saying something low and calm that was directed at the horse and not at them. Aldric grabbed the side board. Daran, to his credit, had already braced.
-
-"Easy," Bren said, to the horse. "Easy, easy."
-
-The horse did not move. Its right foreleg was lifted, barely — not dramatically, just enough. Bren climbed down from the box with the slow economy of a man who had done this before and was already diagnosing before his boots hit the road.
-
-They watched him crouch. Pick up the hoof. Look.
-
-"Stone," he said. "Lodged."
-
-He worked at it for a moment. The horse stood and allowed this. The stone came free. Bren examined the hoof, pressed gently in two places, and the horse shifted its weight and did not want to take it.
-
-Bren stood. He looked at the boys with the expression of a man who was genuinely sorry about something he could not change.
-
-"She'll need to rest it," he said. "Can't push her on that. Not a long road." He looked at the distance behind them — Ashford, not yet far. "You're closer to back than you are to forward, lads. I'm sorry for it."
-
-Aldric looked at Daran.
-
-Daran looked at the road behind them, then the road ahead, then performed a brief internal calculation that his face made visible.
-
-"Right," Daran said, and climbed off the cart.
+He was relieved. He was also certain, in the same quiet place where he'd known the Greyback was dead before it finished falling, that a man who had been doing this for twenty years did not need to be told what the weather was in his own building.
 
 ---
 
-They had been walking back for twenty minutes when Daran heard it.
+The combat yard was walled and open to the sky, flagstoned, swept clean. A rope was strung across one end; candidates stood behind it. Two examiners sat at a table to the side with scoring sheets and the faces of people who had seen everything once and expected to see it again.
 
-Aldric knew he heard it before Aldric did because Daran stopped mid-sentence — something about the written component, the thread Aldric had lost track of entirely — and turned his head toward Ashford in the specific way of someone whose brain had received information that did not fit what it expected.
+In the middle of the yard stood the construct.
 
-Aldric stopped beside him. Listened.
+It was roughly the shape of a man from the waist up, set on a weighted post, its surface a dull iron-grey. When it was idle it looked like a very expensive coat stand. When a candidate stepped inside the rope, it woke: the grey darkened, the post settled into a stance, and something in the way it held itself turned from furniture into opponent.
 
-Noise. The wrong kind of noise — not the market's ordinary current but something with edges on it, something that had direction and urgency and underneath it a sound that Aldric did not have a name for but his body apparently did, because his body was already moving.
+"It adapts," the boy beside Aldric murmured, to no one. "Finds your ceiling. Tests you against it."
 
-They ran.
+Daran was already at the rope.
 
----
+He hadn't looked round when Aldric came out. He was standing very straight with his arms at his sides, watching each candidate go in, and he was watching the construct the way he'd watched the pamphlet's third diagram: like it had a weakness and he was going to find it before anyone else did.
 
-The Greyback was enormous.
+Aldric went and stood next to him. Not close. Next to.
 
-That was the thing Aldric had not been prepared for, though he could not have said what he had expected instead. Every piece of information he had about monsters was secondhand — stories from travellers, the assessor's mentions, the broad general knowledge that Ashford's distance from the northern forests was the closest thing the village had to protection. None of it had prepared him for the specific physical fact of something that size moving through the market end of the village as though the stalls and the posts and the people attempting to stop it were obstacles of roughly equal inconvenience.
+"The plate," Aldric said quietly.
 
-It was low and broad, the way large working animals were broad — mass concentrated in the chest and shoulders, the hide scarred and thick in a way that read as simply old, simply a creature that had been everything's problem long enough that the world had stopped being able to mark it cleanly. It moved without urgency. That was the worst thing. It did not appear to be hunting. It appeared to be passing through, and the things in its way were simply in its way.
+"Don't."
 
-Wyla was there. Aldric registered this with a specific jolt — Wyla, the village trader, broad and efficient and furious, driving at the Greyback's flank with a cart pole and putting real weight behind it. The pole connected with the creature's shoulder. The creature turned its head and looked at her with an expression that was not anger, not threat assessment, simply the mild attention of something that had registered an input. Then it moved on.
+"I saw the—"
 
-Two village guards — Josse's occasional colleagues, men Aldric had seen his entire life carrying the light polework of a village that never needed serious guarding — were circling from the other side. Their weapons were agricultural-weight at best. This was visible from thirty feet away. They knew it. They were circling anyway.
+"I know what you saw." Daran's voice was perfectly level. "I was in the room."
 
-Josse was in front of them.
+A tall noble boy in a grey coat went in. He'd clearly done this before — Daran had marked him in the queue that morning: *he's not looking at the building* — and his technique was tidy and rehearsed. Positions with names. A sequence. The construct pressed him and he held, cleanly, without anything surprising.
 
-He had his woodcutting axe. He was standing at the edge of the market's open space at the specific angle of a man who has positioned himself between something and something else, and who has no intention of moving, and who is also completely aware that he is not large enough, not fast enough, not armed correctly for what he is doing, and has decided that this is not actually the point.
+The examiners wrote. Nobody looked up.
 
-Aldric knew that posture. He had seen it aimed at things considerably smaller than a Greyback.
+Aldric watched the table. Watched the sheets.
 
-The creature had a villager cornered — a woman Aldric half-recognised, pressed against the grain store wall, entirely still in the way that prey goes still, both hands over her mouth. The Greyback was not looking at her. It was looking at something past her, or at nothing. But it was between her and every exit.
+He was thinking, absurdly, of sums. Of the weighting Daran had worked out on the cart. *If the plate's worth forty and the combat's thirty.* If the combat was weighted that heavily, then a good enough combat had to *count* for something. It had to. Nobody built a yard like this, with a construct like that, just to watch.
 
-Josse moved.
+"Six," called one of the examiners.
 
-Not a charge — a deliberate placement, getting into the creature's eyeline, dragging its attention from the woman with the specific focused intention of a man who has decided that the problem in front of him is one he is going to be the problem's problem. He hit it across the snout with the flat of the axe. Not a wounding blow — a direction. Here. This way. Not her.
-
-The creature looked at him.
-
-Then it hit him.
-
-Not its full weight — a sweep, one foreleg in a movement that was more dismissal than attack, the way something very large removes a smaller obstruction — but it caught Josse across his side and the sound was wrong and Josse went down in a way that legs do not go down when they choose to.
-
-Aldric was already running.
+Daran stepped inside the rope.
 
 ---
 
-Daran reached Josse first.
+The construct woke. Its surface darkened to the grey of wet slate.
 
-He was faster than Aldric over short ground — always had been, would be for a long time yet — and he dropped to his knees at Josse's side in one movement, hands already checking, the kind of efficient motion that had nothing in it except function.
+Daran didn't move. He stood still and let it come to him, which was not something Aldric had seen any of the others do. The construct pressed — a shove of force along its front, testing. Daran gave ground exactly one step, turned his shoulder, and the push went past him. The construct adjusted. It came again, harder.
 
-"He's breathing," Daran said. Not to Aldric. To the air, or to himself. "He's—"
+Daran adjusted faster.
 
-The Greyback turned.
+He didn't have the noble boy's named positions. He didn't need them. What he had was the field — every summer evening he'd spent drilling until his hands went raw, every argument with Aldric about angles, every forty lengths of the field because he'd heard examiners liked stamina. It had all gone into him and become something that wasn't a technique so much as a habit of being where the hit wasn't.
 
-Aldric arrived at a dead run to find his father on the ground and his best friend crouched over him and the Greyback between them and everything else, its attention coming around with the slow inevitability of something that could not be reasoned with or aimed or redirected — something that was simply present, and large, and here.
+The construct darkened again. Then again. Its surface went nearly black, straining toward whatever its ceiling was, and Daran simply went on, breathing evenly, giving it nothing.
 
-He did not decide anything.
+At the table, both examiners had stopped writing.
+
+The noble boy in the grey coat had stopped looking bored.
+
+Aldric watched his oldest friend do the best thing anyone had done in that yard all day, maybe all year, and felt a hope come up in his chest so fast and hard he had to lock it down like the pressure.
+
+*It has to count. It has to.*
+
+The construct's light went out. Time.
+
+Daran stepped back behind the rope. His breathing was steady. Down the line, two of the noble candidates looked at each other, and neither said anything.
+
+He didn't look at Aldric.
+
+"Fourteen."
+
+---
+
+Aldric's own turn passed like a cart passing: noisily, and then it was gone.
+
+He did what was needed. He didn't have Daran's habit of being elsewhere, so he did the next best thing, which was to watch. The construct telegraphed. It shifted its weight a fraction before it pushed, the way a horse drops its head before it bucks, and once he'd seen that he could move with it. He took a couple of hits he should have avoided. He avoided a couple he shouldn't have been able to.
+
+The pressure stayed where he'd put it. He kept his chest locked through all of it and came out with his teeth aching.
+
+"Adequate," one examiner said to the other, not quietly enough, and Aldric decided to take it as a compliment, since nobody else was offering one.
+
+---
+
+The results took forty minutes.
+
+They were herded back into the long waiting hall with its stone benches and its smell of lamp oil. Candidates sorted themselves without being asked: the good coats in the middle, the patched ones at the edges. Daran sat at the very end of a back bench. Aldric sat beside him.
+
+Neither of them spoke.
+
+Aldric lasted twenty minutes. Then he got up, crossed the hall to the side door where the lead examiner was talking to a clerk, and waited until the big man noticed him, which took a while, because the big man was not in the habit of noticing things below the height of his own shoulder.
+
+"Fourteen," the lead examiner said eventually. "What."
+
+"Can the combat stage carry someone under the line?"
+
+The lead examiner looked at him. Then past him, at the end of the back bench, where Daran sat looking at nothing.
+
+Something moved in the big man's face. It might have been sympathy. It might have been indigestion. It was gone before Aldric could decide.
+
+"No," the lead examiner said.
+
+"His combat was the best—"
+
+"I know what his combat was. I was at the window." The voice wasn't unkind. It was simply final, a door shutting in a house where doors had been shutting the same way for a hundred years. "The line isn't a score, boy. It's a floor. You can't build a second storey on ground that isn't there."
+
+He turned back to his clerk.
+
+Aldric stood there a moment longer, because his feet hadn't been told to move. Then he went back and sat down.
+
+Daran didn't ask where he'd been. Aldric didn't tell him.
+
+---
+
+The lead examiner came in with a single sheet of paper. The hall went quiet as if somebody had shut a lid on it.
+
+He read alphabetically, by family name. The noble houses came first, as they always seemed to in Valdenmere, and with each name a figure rose from the middle benches and went forward, and the middle thinned. A commoner name. Another. The hall emptied from the centre outward, like ice melting from a pond.
+
+Aldric kept his eyes on the sheet. He could see the examiner's thumb moving down it. He was counting letters in his head, he realised, working out where in the alphabet Daran's family would fall, and where it had already fallen, and how far the thumb had gone past it.
+
+He stopped doing that.
+
+He stopped, and he sat with his hands locked together between his knees, and he waited for the thumb to come back up the page, which it wasn't going to do.
+
+"Vane."
+
+He stood up.
+
+He turned.
+
+Daran was still sitting on the bench.
+
+One second. Two. Aldric looked down at his profile — the set jaw, the very straight back, the eyes fixed on some point in the middle distance where there was nothing at all. Someone pushed past Aldric's shoulder on their way to the front. The examiner kept reading.
+
+Daran didn't look at him.
+
+The last names went by. The sheet was folded. Around Aldric the successful candidates started moving and talking, relief finding its voice all at once, the noise of people who had got what they came for. Somebody to his left laughed at something. The sound was very loud.
+
+He looked back at the bench.
+
+Daran was gone.
+
+Not gone. Walking. Already at the far end of the hall, moving toward the street door at the unhurried pace of someone who'd decided where he was going before he stood up. He didn't look back. He went through the door and the door swung behind him and then there was only the door.
+
+Aldric stood in the space where they had both been sitting.
 
 ---
 
 — Daran —
 
-The air changed first.
+He'd known in the plate room.
 
-That was the thing Daran would not be able to explain later, even to himself — not the force itself, not the sound, but the moment before, when the space around Aldric Vane did something that had no mechanism Daran could point to. A shimmer. That was the closest word, and it was not close enough — silver-white, like heat haze but running the wrong direction, colder than the air around it, there and gone in the same breath.
+Not feared. Known. The column had climbed and climbed and stopped short of a scratch in the glass, and the examiner had made a small, kind mark and moved him on, and he had walked out and sat down and begun working out what to do with a fact that couldn't be undone.
 
-Then it happened.
+Then the yard. He'd known there too, and done it anyway, because he wasn't going to walk into that yard and give it less than everything just because everything didn't count. The construct had gone black. The examiners had stopped writing. It was the best thing he had ever done.
 
-He had no word for it. He would have no word for it for years. What he saw was Aldric's hand — slightly extended, no real intention in the gesture, more like something had moved through him than out from him — and then something that was not visible but was absolutely present moved across the space between Aldric and the Greyback like a translation of force that did not need the air to carry it. Where it hit the creature, the Greyback's hide lit briefly — pale white-silver, a cold flash at the point of contact, there for less than a second and then gone — and the full weight and momentum of something that size simply ended.
+It changed nothing. The world had a door, and the door wanted something he didn't have and couldn't train into existence and had never had.
 
-Not stumbled. Not retreated. Stopped. It was on the ground and then it was not a problem and Daran understood from the absolute cessation of its movement that it would not be a problem again.
+He'd stood up before his name wasn't called. He wasn't going to sit and listen to the end of a list he wasn't on.
 
-One second of total silence in Daran's head.
+Outside, the afternoon sat heavy and hot on the stone steps. The Mage Quarter went about its business — people who already were whatever they were going to be, moving through a city built to fit them.
 
-He looked at Aldric.
+The promise had been real. He needed to be clear about that, to himself, now, before anything else got to it. He wasn't going to decide afterwards that it had been stupid, or childish, or that he'd always known. They had stood at a fence and watched a mage walk down the south road and said *we'll both get in*, and they had both believed it completely.
 
-Aldric's hand was still slightly raised. His nose was bleeding — a thin line, not dramatic — and he appeared not to know it yet. His eyes were wrong. That was the second thing, arriving a half-beat after the shimmer: Aldric's red eyes had shifted, briefly, to something silver and deep and luminous that had no business being in a fifteen-year-old boy's face, and even as Daran registered it the colour was already bleeding back to red, the way embers cool when you stop looking directly at them.
+That was the part that couldn't be undone.
 
-Aldric's face was not triumphant, not frightened, not anything Daran had a clean name for. It was the face of someone who had just heard a sound they did not know they were capable of making, and had not yet decided what to do with that information.
+He went down the steps.
 
-Daran held the image for one full second.
+He turned away from the inn, because the inn was the way things had been, and that wasn't where he was going.
 
-Then the village noise crashed back in — voices, movement, someone calling for Maren — and Daran looked down at Josse and moved his hands back to checking and the image was filed in a place that Daran did not examine, not then, not immediately, but that would not stop working regardless.
+He didn't yet know which way he was going.
 
----
-
-— Aldric Vane —
-
-The noise came back all at once.
-
-He had not noticed it leaving. One moment the world had contracted to a single point — his father on the ground, Daran's hands, the creature turning — and the next it was all back, every sound Ashford contained arriving simultaneously: voices, feet on packed earth, the grain store woman somewhere behind him making a sound that was relief and shock in the same breath.
-
-His nose was bleeding. He discovered this when the warm line reached his upper lip.
-
-He stood where he was. The post of the nearest market stall was at his back and he put his hand against it without meaning to — not for support exactly, more like confirmation. The disorientation was not what he had expected. It was not dizziness. It was the sensation of something having moved through him that his body had not been designed to carry yet. Every circuit he had fired once at full output and was still vibrating with the resonance of it, like a bell that had been struck too hard. He waited for it to settle.
-
-It settled, gradually.
-
-Maren arrived.
-
-He watched her cross the market space at a pace he recognised — not running, but the fast walk that covered ground faster than running and left both hands free — and she went to Josse without looking at Aldric first, which was correct, and crouched at his side, and Daran made room without being asked, and her hands began their work.
-
-Daran moved to the edge of the space. He was nearby. He was not close. He had not looked at Aldric again since — since. He was watching Josse being moved, watching Maren's hands, and his face was the controlled face he put on when he was processing something he had not finished processing. Aldric noticed this. He did not process it yet either. They were even, in that way.
-
-The gossip began before Josse was carried inside.
-
-Aldric had expected it in the abstract. He had not expected the specific texture of it — two separate conversations happening simultaneously about twenty feet away from him, one with wonder in it and one without.
-
-Wyla's voice, carrying because it always did: *did you see what he did, did you actually see it, I felt it from here—*
-
-A voice he did not immediately identify, lower: *the Vane boy, the white hair one, what did he do, that was not — that was not anything I've seen from a trained mage—*
-
-Then another, somewhere in the middle distance, the practical anger of someone who had been frightened and needed somewhere to put it: *we should have had a ward crystal, any decent village has a ward crystal, this wouldn't have reached us if we'd had one—*
-
-And quieter, further, not meant for him but reaching anyway: *what is he, does anyone know, does Maren know what she took in—*
-
-He stood with his back against the post and let it pass over him. Filed it the way he filed everything. The wonder and the unease going into the same drawer, neither of them processed, because processing would require hands he did not have available yet.
-
-The post was solid. That was enough for the moment.
-
----
-
-The house was quieter than the village outside.
-
-Josse was on the cot they had moved into the main room — the bedroom was further from Maren's workroom than she wanted it tonight. Two cracked ribs, she said, in the specific tone she used for diagnoses, which stripped everything personal out and left only information. His side was dressed. He was awake. He had looked at Aldric once, from the cot, with an expression that contained several things and then closed into its usual steadiness, and he had not said anything. This was correct. This was Josse.
-
-Aldric stood in the doorway between the main room and the workroom. The village outside was still talking — he could hear the shape of it through the walls, the story already passing between houses, already changing as it went. By tomorrow it would have details he had not noticed. By next week it would have details that had not happened.
-
-Maren came to the doorway.
-
-She looked at him. The full look — the one she had been giving him occasionally since he was very small, the one that felt like a calculation started years ago and still running. He had never known exactly what the calculation was. He stood still and let her do it.
-
-She reached up and pressed two fingers briefly to the side of his face, just below the dried blood from the nosebleed. Not wiping it. Just — placing her hand there, for a moment, in the specific way of someone confirming something they could feel more reliably than they could see.
-
-Then she dropped her hand.
-
-"Eat something," she said. "Before it gets cold."
-
-She went back to Josse.
-
-Aldric stood in the doorway for one more moment. Outside the village was still talking. Inside the house it was quiet and warm and Josse was breathing and Maren's hands were doing what they did.
-
-He went to the table. He sat down. The bowl of food was there, pushed to the side of the table by whoever had put it out — he had not seen who — and it was still warm.
-
-He ate.
-
-He did not think about what had come out of him, or what it meant, or what Daran's face had looked like in the one second before the world had come back. He put it in the drawer with everything else. He ate his food and he listened to Ashford talk through the walls and he did not look at his hand.
-
-Not yet.
+He walked.
 
 ---
 

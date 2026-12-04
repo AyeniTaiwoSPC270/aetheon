@@ -1,224 +1,202 @@
 ---
 chapter: 9
-arc: 3
+arc: 1
 saga: 1
-pov: [Aldric Vane, Daran]
+pov: [Aldric Vane]
 status: approved
-characters: [Aldric Vane, Daran]
+characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2932
+word_count: 2052
 ---
 
-# Chapter 9 — The Weight of a Number
-### Saga 1, Arc 3
+# Chapter 9: The First Move
+
+### Saga 1, Arc 1
 
 ---
 
 — Aldric Vane —
 
-The assessment hall was on the Mage Quarter side of the border road, which meant the streets changed about ten minutes before they reached it.
+"The hair is new, though," Crest Halvon said, to nobody, to everybody. "Isn't it?"
 
-Aldric noticed it the way he noticed most things — without deciding to. The packed earth gave way to fitted stone. The buildings stopped leaning into each other and stood upright, properly spaced, with the specific confidence of structures that had never needed to make room. The people moving through these streets moved differently too — not faster, not more purposefully, just with the ease of people who had always belonged in spaces like this and had no reason to think about it.
+The staging area for Combat Application was a long flagstoned strip between the east wing and the yard wall, open to the sky and narrow enough that voices carried without trying. The whole first-year cohort stood in it, waiting for a gate that hadn't opened and an instructor who hadn't arrived.
 
-He kept walking.
+Aldric had come four minutes early, found a spot at the back right with a view of the gate and most of the cohort, and had been working on being furniture.
 
-The hall itself came into view around a gradual bend — stone-faced, three storeys, wider than anything in Ashford was wide. Not decorated. Just large, in the way of buildings that did not need to advertise what they were. A queue of applicants had already formed along the outer wall. Maybe thirty people. Mostly his age, a few older. The social gradient was visible before he was close enough to read anyone's face — in the cut of coats, the quality of boots, the particular ease of people who had been prepared for this specific day by tutors who had sat the same exam themselves.
+It had lasted a minute and a half.
 
-Aldric was wearing his best clothes. He had been aware of this in the abstract since he packed them. He was aware of it now in a different way. He did not adjust anything.
+Crest had been there before him. That was deliberate, Aldric thought; not the time, but being already settled and visible when everyone else came in, so it looked as though he'd chosen his ground instead of been given it. He stood front left with the blue collar and the excellent posture. Milo was on his right, laughing at things slightly before they finished being said. The red-haired girl was on his left, laughing at nothing, watching everything.
 
-Daran was already scanning the queue, cataloguing. "Mostly minor noble," he said, quietly. "A few from the outer districts. Two who look like they've had private instruction." He paused. "The one in the grey coat has been here before."
+And Crest was not looking at Aldric. He was looking at the gate. That was the technique: say it to the air and let the air deliver it.
 
-"How do you know?"
+"White hair at the academy usually means something," Crest went on, in the easy, carrying voice of a boy who had spent his life in rooms that went quiet when he talked. "An old line. Some great-grandmother who made an impression. You can generally place the family." A pause, judged to the half-second. "But *Vane*. I've been through the register. There's no House Vane. So it's either very new, or very old and very quiet, or—"
 
-"He's not looking at the building."
+He turned his head a few degrees. Not toward Aldric. Just enough that Aldric was inside the angle.
 
-Aldric looked. The boy in the grey coat was standing with his arms crossed, staring at the middle distance with the expression of someone waiting for something he had already done once to be over. Daran was probably right. Daran was usually right about things he had decided to pay attention to.
+"—or the hair is a coincidence," Crest said, "and there's no story behind it at all."
 
-They joined the queue. A woman near the front glanced back at the new arrivals, her eyes catching on Aldric's hair — a second, automatic, the same second he'd gotten at the city gate — and then she turned back around. Behind them, two boys in matching dark coats spoke to each other in low voices that carried anyway.
+Milo laughed. Two others near him laughed. It was a small, neat laugh, and it was a signal, not a reaction: *this is the reading. Agree or don't.*
 
-Aldric filed it and waited.
+The noble students in the middle did their sums. Most of them landed on the safe answer and smiled. The commoners at the edges had gone very still, the stillness of people who had seen this move before in other rooms and knew whose turn it usually was next.
+
+Aldric looked at the move.
+
+It was well built. He'd give it that. The hair was the most visible odd thing about him, so it was the right target. And the bloodline question was a lever that worked both ways: if he did have some notable blood, how had a commoner ended up with it? And if he didn't, the hair was just pretension. Get angry, and Crest had a posture to answer. Get embarrassed, and the frame was confirmed. Say nothing, and in this silence, nothing would read as yes.
+
+Ashford had its own Crest Halvons. Less polished, worse coats. The architecture was the same. You learned it young or you didn't get through childhood.
+
+"You're right," Aldric said. "There isn't a story."
+
+He said it at an ordinary volume. The staging area was quiet enough that ordinary was plenty.
+
+"I'm from Ashford. Four days south. About two hundred people, depending on the season and whether you count the Birret family's goats, which they do." He shrugged. "I spent most of my childhood running errands and failing to copy hand positions out of a pamphlet. The hair's been there the whole time. If it means something, it hasn't told me."
+
+The laugh that came this time was smaller than Crest's.
+
+But it came from a different place. It came from the middle of the crowd, scattered, unorganised, which meant nobody had arranged it in advance, which meant it was real. A sharp bark from somewhere on his left, hastily swallowed. A softer one on the right. Someone near the back, quite clearly, said "*goats*" to themselves in a tone of private delight.
+
+And then the silence was a different silence.
+
+Crest's whole move had rested on one idea: that the hair needed explaining, and having no explanation was shameful. Aldric had simply agreed with it, out loud, cheerfully, and left Crest holding a premise that now pointed at nothing.
+
+Crest didn't turn round. His back stayed perfectly straight.
+
+"I had someone ask about Ashford," he said.
+
+The silence tightened.
+
+Milo, at his side, straightened importantly, a dog bringing in a stick.
+
+"Charming place," Crest said. "No ward crystal. Two hundred people and a fence. And I'm told a Greyback walked straight through it last week, which I'd imagine was exciting." He let a beat go by. "So what did *you* do, Vane? While the monster was in the market?" Another beat. "Hide in a barrel?"
+
+Aldric's chest locked before he told it to.
+
+It was the only thing he'd been afraid of since the carriage. Not Crest. Not the hair. *This.* Someone pulling on the one thread in his whole life that he'd been told to keep in the house.
+
+*What happened in that market is ours.*
+
+Every eye in the staging area had come to him. He could feel them, the way you feel sun on the back of your neck.
+
+He thought about Tam's writing board. *Beast felled.* He thought about the truth, which was the most dangerous thing he owned, and how, if you held it carefully, there was one corner of it you could show to anyone.
+
+"No," Aldric said. "My father hit it in the face with an axe."
+
+A pause.
+
+"With the flat," he added.
+
+The staging area broke.
+
+It wasn't a polite laugh this time. It went right across the crowd, nobles and commoners together, the helpless kind that happens when a room has been holding its breath and gets handed something absurd and true at the same moment. The lupine boy by the far wall made a noise like a cough that had given up pretending. Even the elf, who had been studying the gate with academic detachment, put her hand over her mouth.
+
+Somewhere near the middle, a loud voice said, "*Ha!*" — and then, at exactly the same volume, to the person it had elbowed: "Sorry. *Sorry.* That was me."
+
+Aldric knew that voice. He'd heard it through his wall last night, losing a fight with a carters' song.
+
+He found it: a broad, sandy-haired boy, flushed red as if he'd run there, restless on his feet in a way that wasn't quite anger but lived next door to it. He was grinning at Aldric with uncomplicated delight, like a boy at a fair who has just seen a man swallow a sword.
+
+Crest had turned round now.
+
+He was looking straight at Aldric for the first time, and his face was very calm, and the calm was costing him something.
+
+"And you?" Crest said.
+
+"I watched," Aldric said. "It's mostly what I'm good at."
+
+That got another laugh, smaller, warmer. Crest's jaw moved.
+
+"A carpenter, then," Crest said. "Swinging an axe at monsters. And the mother — Milo, what was it? Weeds. Sells weeds in jars to the neighbours, I'm told. So: a weed-seller and a—"
+
+"*Halvon.*"
+
+The red-haired girl said it.
+
+Not loudly. Barely above a breath. She didn't look at Crest when she said it. She was looking at the side door in the east wing, the small one set into the wall by the yard gate.
+
+Crest stopped.
+
+Mid-sentence. Mouth half-open on the next word. For one second he looked almost young, and almost angry, a boy who had been stopped from saying something he'd very much wanted to say.
+
+Then the calm came back down over his face like a lid, and he turned to the gate.
+
+"Foundation year will sort it out," he said lightly. "It usually does."
+
+Milo laughed again. It was a fraction later than it should have been, and a fraction shorter.
+
+Aldric was paying attention. He noticed.
 
 ---
 
-Registration was brief. A clerk at a folding table checked their names against a list, confirmed their kingdom correspondence, and handed each of them a numbered tile. Aldric's was fourteen. Daran's was six — they would not be assessed in the same order. He had not thought about this. He noted it now and let it go.
+Instructor Bavel came through the side door in the east wing about ten heartbeats later.
 
-The waiting hall was long and ceilinged and smelled of old stone and lamp oil. Rows of benches. The thirty applicants distributed themselves with the instinct of people sorting themselves into the groups they already belonged to — commoners toward the back and sides, nobles in clusters at the centre, a few people who occupied the ambiguous middle ground between them standing near the walls. Aldric and Daran sat near the back. Daran was reading the examination correspondence for what was, by Aldric's count, the eleventh time.
+He was a spare, medium-sized man who moved like every unnecessary step had once cost him something. He crossed the staging area without looking at anyone, reached the yard gate, and turned round, and his eyes went over the cohort in one quick sweep that missed nothing.
 
-"You have that memorised," Aldric said.
+"Combat Application," he said. "Foundation year. My name is Bavel." He pulled the gate open. "In."
 
-"I know." He kept reading.
+There was no welcome. There was no speech. There was a gate, and a yard beyond it, and the clear impression that the lesson had started the moment he appeared and they could catch up or not.
 
-"You memorised it before we left Ashford."
+They went in.
 
-"Checking for things I might have missed."
+The yard was walled, flagstoned, swept. A rack of practice staves along one side, untouched. A chalk board on the far wall, empty. Bavel put them in three lines and had them stand.
 
-"In the document you have memorised."
+That was the lesson. Standing.
 
-Daran looked at him. It was not a hostile look. It was the look of someone who had decided this line of conversation was beneath engagement and was communicating that decision clearly and without malice.
+Feet apart. Knees soft. Weight forward. For the whole of the first bell. He walked the lines and stopped beside people, and occasionally put two fingers against a shoulder or the back of a knee, and pushed. Gently. Most people moved. He said one word to each of them as he passed — "*No*," usually, or once, devastatingly, "*Why*" — and went on.
 
-Aldric looked at the ceiling. Stone vaulted, functional, with a crack running from the east corner toward the centre that someone had filled and then ignored. He filed the crack and waited.
+He pushed Aldric's shoulder. Aldric moved.
 
----
+"No," said Bavel, and walked on.
 
-Stage one was a long room with rows of desks and a proctor who explained the rules in the tone of a man who had explained the same rules so many times that they had ceased to carry individual meaning and had become a single sound. The exam was distributed face-down. Turned on instruction.
+The sandy-haired boy, two places along, got pushed and didn't move at all, mostly because he'd braced so hard he'd gone the colour of a radish. Bavel looked at him for a moment.
 
-Aldric worked through it at a pace slightly faster than comfortable — circuit fundamentals first, which he knew, then elemental classification, which he had read everything he could find about and knew at the level of someone who had read everything they could find, which was not the same as knowing it the way the noble applicants knew it but was enough. Historical applications were the weakest section. He answered what he was confident about and made reasonable inferences for the rest.
+"You'll pull something," he said.
 
-He finished with time remaining. Sat back. Did not look at Daran.
+"*Sorry,*" said the boy, and pulled something.
 
-The proctor called time. Around him, the scratch of quills stopping.
+When Bavel had moved on down the line, the boy leaned over two places, wincing, and whispered at a volume that a quieter person would have used for normal speech.
 
-Daran's tile was face-down on the desk. He had finished earlier.
+"*With the flat.*"
 
----
+"He's very proud of that part," Aldric murmured.
 
-Stage two was individual. They were called by number into a smaller room off the main hall — a low-ceilinged space, practically furnished, with a measurement instrument on a stand at its centre. Crystal housing, calibrated steel frame, a glass indicator column that Aldric recognised as the same category of tool the travelling assessor had used in Ashford, built to a different standard. More precise. More expensive. The kind of instrument that did not guess.
+"He *should* be. That's the best thing I've ever heard. My father once hit a goose with a bucket and we still talk about it at—"
 
-He waited on the bench outside with the others, counting down the numbers ahead of him. The candidates who came out gave nothing — tight faces, or carefully neutral faces, or the flushed relief of people who had passed a threshold they had been afraid of. None of them said anything. The room ate the information and kept it.
+"You," said Bavel, from the far end of the yard, without turning round.
 
-Daran was number six. He went in. He came out four minutes later.
+The boy shut his mouth so fast his teeth clicked. Then, after a moment, quite unable to help himself: "*Sorry.*"
 
-Aldric looked at him.
+Bavel did turn round at that. He looked at the boy for a long, flat second, the look of a man adding a name to a list he kept in his head and had never once been seen to write down.
 
-Daran sat down. His face was the same face — controlled, sealed, jaw set. But there was something behind it now that had not been there in the inn, or on the road, or in the waiting hall. Not readable from the outside. Just present, in the way a change in air pressure was present before weather arrived.
+Then he went back to pushing shoulders.
 
-He did not say anything. Aldric did not ask.
+Aldric stood and kept his weight forward and watched the yard.
 
-Numbers seven through thirteen came and went. The bench emptied one seat at a time.
+He watched Crest, front row, standing like a statue of himself, who did not move when Bavel pushed him, and did not look pleased about it either, as if not moving were simply the expected outcome of being Crest. He watched Milo, who moved. He watched the red-haired girl, who moved exactly as much as she needed to and not one inch further.
 
-"Fourteen."
+She didn't look at him once. The whole hour.
 
-Aldric stood. He walked into the room.
+He thought about the side door.
 
----
+She'd said Crest's name and looked at the side door, and Crest had stopped, and ten heartbeats later Bavel had walked out of it. So: she'd seen something. The latch move, or a shadow under the frame. She'd seen a teacher coming, and she'd stopped her friend saying something ugly where a teacher could hear it.
 
-The examiner was a woman in faculty grey, middle-aged, with the economical attention of someone who had assessed several hundred candidates and had learned to see what mattered quickly. She did not look at his hair. She explained the procedure without inflection: approach the instrument, place both hands on the contact plates, channel output at a comfortable sustained level for five seconds on her count.
+That was the simple version. Aldric liked simple versions. They were usually wrong in ways you could learn from.
 
-He approached. The crystal housing came to about his chest height. He placed his hands on the plates — cool metal, worn smooth at the contact points by years of palms.
+Because Crest had *stopped*. Instantly. Not the way you stop when a friend nudges you. The way you stop when a friend reminds you of a plan.
 
-"When you're ready."
+*A weed-seller and a—*
 
-He had been ready. He channelled — or did what he understood channelling to be, which was to reach for the thing that was always present somewhere below his sternum and let it move outward at a measured pace. Not the pressure sensation. Not the thing from Chapter 6. The ordinary part of him, the part that had always been there and had responded to the preliminary assessor in Ashford and had been clean then and would be clean now.
+And a what?
 
-The indicator column in the crystal housing lit.
+There were a lot of ways to finish that sentence. Aldric had heard most of them in Ashford, over the years, from people who didn't think much of a herbalist and a carpenter raising a boy with white hair and red eyes in a village where everybody else had brown.
 
-The examiner watched it. Her expression did not change. The column climbed — past the lower gradations, past the midpoint, continuing. Her eyes moved to the instrument. Back to the column. She made a small adjustment to something on the frame — not a correction, a calibration check — and looked at the reading again.
+Crest hadn't finished it.
 
-She picked up her stylus. Made a notation on the sheet in front of her. The notation was longer than the ones she had been making.
+Crest had been *saving* it.
 
-"Thank you," she said. "You can step back."
-
-He stepped back. She did not look at him again. He walked out.
-
-He did not know what she had written. He had no frame for what the column's height meant in absolute terms — no reference point, nothing to compare it to. The preliminary assessor in Ashford had checked her instrument twice. This examiner had checked her calibration. The pattern was the same. He filed it in the same place he had filed it in Ashford and kept walking.
-
----
-
-Stage three was outside.
-
-A walled yard behind the main building, open to the sky, flagstoned and clean. A training construct stood at its centre — an enchanted practice form in the rough shape of a human torso mounted on a weighted post, its surface a dull iron-grey that shifted and darkened when active. One at a time. The others observed from behind a marked rope line. Two faculty examiners sat at a table to the side, scoring sheets in hand.
-
-The construct adapted. That was what the candidate ahead of him said, quietly, to no one in particular — it adjusts to your output, finds your ceiling, tests against it. Aldric filed this and watched.
-
-The noble boy in the grey coat went fourth. He had been here before — his technique showed it, clean and economical, a structured approach that produced solid scores without drama. He knew how to perform for an assessment. Aldric noted what he did and did not try to replicate it.
-
-His own turn. He stepped inside the rope. The construct activated — the iron-grey surface brightening, weight shifting, the post settling into a balanced stance that was not a fighting stance but was close to one.
-
-He worked. Not brilliantly — he did not have the formal vocabulary of technique the trained applicants had, the named positions and precise sequencing. What he had was adaptability and output, and the construct found both. It pushed. He adjusted. He produced what was asked of him without producing more than was necessary and without reaching for the pressure sensation, which was present and available and not something he was going to touch in a walled yard with faculty examiners six feet away.
-
-He stepped back. He could not read the scorers' faces.
-
-Then Daran.
-
-He stepped inside the rope and the construct activated and Aldric understood, watching, that the previous four candidates had been doing a different thing. Not worse. A different thing. Daran moved with the specific efficiency of someone who had not studied the problem but had become the answer to it — no excess, no adjustment, just clean and fast and absolutely certain in every motion. The construct adapted. Daran adapted faster. The faculty examiners stopped writing at one point, then resumed. The construct's surface went darker than it had for any previous candidate — straining toward whatever its ceiling was — and Daran simply continued.
-
-He finished. Stepped back. His breathing was even.
-
-Around the rope line, two or three of the noble applicants looked at each other. No one said anything.
-
-Aldric looked at Daran's face. Still sealed. Still carrying the thing from the practical room that he had not named and Aldric had not asked about.
-
-It does not matter, Aldric thought, without meaning to think it. And then, immediately, because the thought had already arrived and could not be unfiled: *it does not matter how well he did. The combat stage can't—*
-
-He stopped.
-
-He stopped, and he looked at the thing he had not been looking at, and he understood what Daran's face had been doing since he came out of the practical room.
-
-He said nothing. He walked back to the bench.
-
----
-
-The wait was forty minutes.
-
-The waiting hall again. The applicants distributed differently now — some clustered, some solitary, the specific topology of people who had done everything they could and were now purely subject to outcome. Aldric sat. Daran sat beside him and said nothing and Aldric said nothing and the forty minutes passed the way long silences pass, which is both quickly and not at all.
-
-He did not look at Daran. He looked at the cracked ceiling.
-
-He did not think about Ashford. He did not think about a field at dusk, or a pamphlet of hand positions, or two boys making a promise they both believed completely. He did not think about any of it. The drawer was closed and it was going to stay closed because if he opened it now he did not know what would come out and it was not the time and there was nothing to be done about any of it and he did not know for certain and there was still a chance, there was always still a chance until there wasn't—
-
-The lead examiner entered the hall with a sheet of paper.
-
-The room went quiet.
-
----
-
-He read alphabetically. The family names of Valdenmere's minor noble houses came first, and each name called produced a small movement — a figure rising, stepping forward, the cluster at the centre thinning. Aldric watched the sheet in the examiner's hand and counted without meaning to.
-
-A commoner name. Then another. The hall continued to thin.
-
-"Vane."
-
-He stood. He turned.
-
-Daran was still sitting on the bench.
-
-Aldric stood there for one second. Two. He looked at Daran's profile — the set of his jaw, the stillness of him, the way he was looking at the middle distance at nothing that was there. The examiner was still reading. Someone jostled past Aldric's shoulder, moving toward the front.
-
-Daran did not look at him.
-
-The last names were called. The examiner folded his sheet. Around Aldric, the successful candidates were beginning to move and talk — relief finding its voice, the ordinary noise of people who had gotten what they came for. Someone to his left laughed at something. The sound was very loud.
-
-He looked back at the bench.
-
-Daran was gone.
-
-Not gone — walking. Already at the far end of the hall, moving toward the exit with the unhurried, deliberate pace of someone who had decided where he was going before he stood up. He did not look back. He passed through the door and the door swung behind him and he was not there anymore.
-
-Aldric stood in the space where he had been sitting.
-
-The noise of the hall continued around him — conversations starting, names being exchanged, the bureaucratic continuation of the process, the clerk at his folding table already directing the successful candidates toward the next steps. All of it continuing. The world doing what it did, which was continue.
-
-He stood there.
-
----
-
-— Daran —
-
-He had known in the practical room.
-
-Not hoped against. Not calculated odds. Known — in the specific, quiet way of something you have always suspected becoming the thing you can no longer not know. The instrument's column had climbed and stopped and the examiner had noted it and moved him through and he had walked back to the bench and sat down and begun the process of deciding what to do with a fact that could not be undone.
-
-The combat yard had been — what. Real. Everything he had was real. The construct had found his ceiling and he had exceeded it and the faculty examiners had stopped writing and none of it counted for anything he needed it to count for, which was also real, and which confirmed the thing the instrument had already told him: the world had a system, and the system had a door, and the door required something he did not have and could not train into existence and had never had.
-
-His name was not called.
-
-He stood up while the examiner was still reading — while there were still three names left on the sheet — because he already knew and because staying to hear the end of a list he was not on was not something he was going to do. He walked to the door. He did not look at Aldric, who was standing in the middle of the hall holding his tile and not moving, white-haired and red-eyed and accepted, which was the thing they had both wanted and which was now only one of them's thing.
-
-He pushed through the door.
-
-Outside the air was different from inside — hotter, direct, the full weight of the afternoon on the stone. He stood on the steps for a moment and looked at the street. The Mage Quarter going about its business. People who were already whatever they had been going to become, moving through a city that had accommodated them.
-
-The promise had been real. He needed to be clear about that. He was not revising it, was not deciding retroactively that it had been naïve or foolish or that he had known it would break. It had been real. They had both believed it completely.
-
-That was the thing that could not be undone.
-
-He went down the steps. He turned away from the inn, because the inn was the direction things had been and that was not the direction he was going. He did not know yet what direction he was going. He would find out.
-
-He walked.
+Aldric stood in the yard with his weight forward and his knees soft and the sun on the back of his neck, and found that he would very much like to know what Crest Halvon was saving it for.
 
 ---
 
 *End of Chapter 9*
-*End of Arc 3 — The Academy Application*
