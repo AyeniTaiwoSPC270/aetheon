@@ -257,3 +257,38 @@ def test_build_book_pdf_page_count_unaffected_by_images(tmp_path):
 
     reader = PdfReader(io.BytesIO(result))
     assert len(reader.pages) == 6
+
+
+MARKDOWN_CHAPTER = (
+    "# Chapter 5: The Instrument\n\n### Saga 1, Arc 1\n\n---\n\n— Aldric Vane —\n\n"
+    "*Not now,* he thought, and kept walking.\n\n---\n\nThe next scene began.\n\n"
+    "---\n\n*End of Chapter 5*\n*End of Arc 1 — The Greyback*\n"
+)
+
+
+def test_chapter_pdf_renders_italics_without_asterisks():
+    text = _extract_text(build_chapter_pdf(5, "The Instrument", MARKDOWN_CHAPTER))
+
+    assert "Not now, he thought" in text
+    assert "*" not in text.replace("* * *", "")
+
+
+def test_chapter_pdf_turns_rules_into_scene_breaks_and_drops_markers():
+    text = _extract_text(build_chapter_pdf(5, "The Instrument", MARKDOWN_CHAPTER))
+
+    assert "---" not in text
+    assert "* * *" in text
+    assert "### Saga" not in text
+    assert "End of Chapter 5" not in text
+    assert "End of Arc 1" not in text
+    assert "The next scene began." in text
+
+
+def test_chapter_pdf_handles_rule_directly_above_pov_line():
+    text = "# Chapter 11: Kept\n\n### Saga 1, Arc 2\n\n---\n— Aldric Vane —\nBy noon, it began.\n\n---\n\nLater.\n"
+    extracted = _extract_text(build_chapter_pdf(11, "Kept", text))
+
+    assert "---" not in extracted
+    assert "Aldric Vane" in extracted
+    assert "By noon, it began." in extracted
+    assert "* * *" in extracted

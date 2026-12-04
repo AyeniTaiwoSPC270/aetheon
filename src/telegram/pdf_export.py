@@ -4,6 +4,7 @@ native/system dependencies."""
 from __future__ import annotations
 
 import io
+import re
 from collections.abc import Callable
 from datetime import date
 from pathlib import Path
@@ -47,6 +48,33 @@ def _strip_markdown_title(text: str) -> str:
     return text
 
 
+_SCENE_BREAK_RULE = "---"
+_ITALIC = re.compile(r"\*([^*\n]+)\*")
+_ARC_LABEL = re.compile(r"^### Saga .*$")
+_END_MARKER = re.compile(r"^\*End of .*\*$")
+
+
+def _clean_paragraphs(body: str) -> list[str]:
+    """Split a chapter body into paragraphs, dropping the arc label and the
+    *End of ...* markers, and trimming scene-break rules at the very start or
+    end of the chapter."""
+    kept: list[str] = []
+    body = re.sub(r"(?m)^---[ \t]*$", "\n---\n", body)
+    for para in re.split(r"\n\s*\n", body):
+        lines = [
+            ln for ln in para.strip().split("\n")
+            if not _ARC_LABEL.match(ln.strip()) and not _END_MARKER.match(ln.strip())
+        ]
+        cleaned = "\n".join(lines).strip()
+        if cleaned:
+            kept.append(cleaned)
+    while kept and kept[0] == _SCENE_BREAK_RULE:
+        kept.pop(0)
+    while kept and kept[-1] == _SCENE_BREAK_RULE:
+        kept.pop()
+    return kept
+
+
 def _chapter_heading_style(styles: StyleSheet1) -> ParagraphStyle:
     return ParagraphStyle(
         "ChapterHeading",
@@ -64,10 +92,14 @@ def _chapter_flowables(
         HRFlowable(width="30%", thickness=1, spaceBefore=6, spaceAfter=18, hAlign="CENTER"),
     ]
     body = _strip_markdown_title(text)
-    for para in body.split("\n\n"):
-        if para.strip():
-            story.append(Paragraph(escape(para).replace("\n", "<br/>"), styles["BodyText"]))
-            story.append(Spacer(1, 12))
+    scene_break = ParagraphStyle("SceneBreak", parent=styles["BodyText"], alignment=TA_CENTER)
+    for para in _clean_paragraphs(body):
+        if para == _SCENE_BREAK_RULE:
+            story.append(Paragraph("* * *", scene_break))
+        else:
+            html = _ITALIC.sub(r"<i>\1</i>", escape(para)).replace("\n", "<br/>")
+            story.append(Paragraph(html, styles["BodyText"]))
+        story.append(Spacer(1, 12))
     return story
 
 
