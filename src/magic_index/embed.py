@@ -91,7 +91,7 @@ def embed_bible_file(path: Path, client: ClientAPI | None = None) -> int:
 def embed_all_bibles(client: ClientAPI | None = None) -> dict[str, int]:
     client = client or get_client()
     counts: dict[str, int] = {}
-    for path in sorted(VAULT_BIBLES_DIR.glob("*.md")):
+    for path in sorted(VAULT_BIBLES_DIR.rglob("*.md")):  # includes staging/
         counts[path.stem] = embed_bible_file(path, client)
     return counts
 

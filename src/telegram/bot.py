@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+import yaml
 from dotenv import load_dotenv
 from telegram import BotCommand, InputFile, Message, Update
 from telegram.ext import (
@@ -32,6 +33,22 @@ from src.wrapper.halts import SETTLED_STATUSES
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 BOOK_ID = "aethon"
+
+INKOS_PAUSED_MESSAGE = (
+    "⏸️ InkOS is paused -- chapter generation, regeneration, revision and "
+    "review-approval actions are disabled. Read-only commands still work."
+)
+_READ_ONLY_COMMANDS = {"status", "chapter", "book", "query"}
+
+
+def _inkos_paused() -> bool:
+    """True when config.yaml sets inkos_paused: true (the author is writing
+    chapters directly, so nothing may call InkOS). Missing file/key = False."""
+    config_path = REPO_ROOT / "config.yaml"
+    if not config_path.exists():
+        return False
+    data = yaml.safe_load(config_path.read_text(encoding="utf-8")) or {}
+    return bool(data.get("inkos_paused", False))
 
 
 def require_config() -> tuple[str, str]:
@@ -206,6 +223,9 @@ async def _regen_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     message = update.effective_message
     if message is None:
         return
+    if _inkos_paused():
+        await message.reply_text(INKOS_PAUSED_MESSAGE)
+        return
     chapter_number = _latest_pending_chapter(REPO_ROOT, BOOK_ID)
     if chapter_number is None:
         await message.reply_text("Nothing pending review.")
@@ -239,6 +259,10 @@ async def _callback_query_handler(update: Update, context: ContextTypes.DEFAULT_
         return
     await query.answer()
     action, _, target = query.data.partition(":")
+
+    if action in ("approve_chapter", "revise_chapter", "regen_chapter") and _inkos_paused():
+        await query.edit_message_text(INKOS_PAUSED_MESSAGE)
+        return
 
     if action == "approve_chapter":
         actions.approve_chapter(REPO_ROOT, BOOK_ID, int(target))
@@ -305,8 +329,8 @@ async def _pending_note_handler(update: Update, context: ContextTypes.DEFAULT_TY
         await message.reply_text(f"Modified canon proposal: {action.target}.")
 
 
-def build_bot_commands() -> list[BotCommand]:
-    return [
+def build_bot_commands(inkos_paused: bool = False) -> list[BotCommand]:
+    commands = [
         BotCommand("status", "Show pipeline status"),
         BotCommand("chapter", "Get a chapter as PDF -- /chapter <n>"),
         BotCommand("book", "Get the full book so far as PDF"),
@@ -316,10 +340,13 @@ def build_bot_commands() -> list[BotCommand]:
         BotCommand("pause", "Pause nightly runs"),
         BotCommand("resume", "Resume nightly runs"),
     ]
+    if inkos_paused:
+        commands = [c for c in commands if c.command in _READ_ONLY_COMMANDS]
+    return commands
 
 
 async def _post_init(application: Application[Any, Any, Any, Any, Any, Any]) -> None:
-    await application.bot.set_my_commands(build_bot_commands())
+    await application.bot.set_my_commands(build_bot_commands(_inkos_paused()))
 
 
 def build_application(token: str) -> Application[Any, Any, Any, Any, Any, Any]:

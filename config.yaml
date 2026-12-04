@@ -8,3 +8,8 @@ current_arc: 1
 backpressure_max_unapproved: 2
 proposal_backlog_max: 5
 max_revision_loops: 3
+
+# 2026-09-29: the author writes chapters directly with Claude Code. While true,
+# the Telegram bot refuses every action that calls InkOS (/regen, revise,
+# approve buttons) and its command menu lists only /status /chapter /book /query.
+inkos_paused: true
