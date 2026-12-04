@@ -8,7 +8,7 @@ characters: [Orin Vael]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2259
+word_count: 2272
 ---
 
 # Chapter 52: Orin Vael
@@ -21,7 +21,7 @@ word_count: 2259
 
 The prisoner didn't fight, which was, in Orin's considerable experience, the detail that told you more than any amount of fighting would have.
 
-He stood at the edge of the hollow while the Stormwake detachment finished securing the man. Competent work, economical, the kind of clean operation that would read in tomorrow's report as though it had never been in doubt. It had been in doubt. Orin had spent enough years learning the difference between an operation that had gone well and one that had simply avoided going badly to know which this was, and the man kneeling in the flattened grass, hands bound, shoulders loose with something much nearer to relief than defeat, was the reason it had landed on the better side of the line.
+He stood at the edge of the hollow while the road detachment finished securing the man. Competent work, economical, the kind of clean operation that would read in tomorrow's report as though it had never been in doubt. It had been in doubt. Orin had spent enough years learning the difference between an operation that had gone well and one that had simply avoided going badly to know which this was, and the man kneeling in the flattened grass, hands bound, shoulders loose with something much nearer to relief than defeat, was the reason it had landed on the better side of the line.
 
 "Secured, sir." Captain Aris, the young woman who led the detachment, competent and ambitious in the way that made her useful rather than tiresome, had come to his shoulder with the brisk energy of someone who'd done her job well and wished it noted. "No resistance. He knelt before we'd finished forming the ring."
 
@@ -29,7 +29,7 @@ He stood at the edge of the hollow while the Stormwake detachment finished secur
 
 "He hasn't given a name. Not a denial, nothing." She said it as soldiers said whatever puzzled them: a fact first, an opinion only if pressed. "I've never handled one who looked so pleased to be caught."
 
-"You will again." Orin didn't elaborate. Elaborating would have meant explaining twelve years in a sentence too short to hold them. A man who had carried something heavier than a crime for long enough sometimes greeted the end of it as a mercy, whatever waited on the other side. Relief didn't require a happy ending. It only required the thing stopping.
+"You will again." Orin didn't elaborate. Elaborating would have meant explaining more than a sentence could hold. A man who had carried something heavier than a crime for long enough sometimes greeted the end of it as a mercy, whatever waited on the other side. Relief didn't require a happy ending. It only required the thing stopping.
 
 He crossed the grass at his own pace and looked about him.
 
@@ -65,11 +65,11 @@ It was a map. Four pasted sheets, drawn in ink, quite beautifully, from three at
 
 "Tall. Thin. Very neat. Greyveil collar. He wouldn't give a name. He said, *it's in the margin.*"
 
-Orin looked at the margin. In a small, flat, careful hand, someone had written: *Ashford (summer). East road (winter, closed in 9 days). This week. Closures at 6 and 9 days: someone was WAITING.* And, underneath, in the same hand, quite unadorned: *I've only counted.*
+Orin looked at the margin. In a small, flat, careful hand, someone had written: *East road (last winter, closed in 9 days). Ashford (this summer, closed in 6). This week. Closures at 9 and 6 days: someone was WAITING.* And, underneath, in the same hand, quite unadorned: *I've only counted.*
 
 He read it twice.
 
-The Crown's investigators had taken the better part of a year to put a name to the pattern: a Greyback redirected to a village without a crystal; two smaller sightings since, monsters nudged toward trouble they wouldn't have found; a hand that moved too fast to close the files. They had needed commissions, and clerks, and a very great deal of patient interviewing in the dull rooms of the Crown District.
+The Crown's investigators had taken the better part of a year to put a name to the pattern: a Feral walked west along the east road, then a Greyback redirected to a village without a crystal, then a third; monsters nudged toward trouble they wouldn't have found; a hand that moved too fast to close the files. They had needed commissions, and clerks, and a very great deal of patient interviewing in the dull rooms of the Crown District.
 
 And a schoolboy with a pen, three atlases and a library card had done it in a month.
 
@@ -115,17 +115,15 @@ It was almost a joke. Orin found he didn't dislike the man for it. Twenty years 
 
 He thought, going back across the grass, about the boy.
 
-He hadn't meant to. He had given the order, *go home,* and watched the young soldier lead the lad down through the hedge, with his coat torn and his chin red and his face a bleached, rigid, furious white. A white-haired boy. Greyveil grey. He'd seemed barely sixteen.
+He hadn't meant to. He had given the order, *go home,* and watched the young soldier lead the lad down through the hedge, with his coat torn and his chin red and his face a bleached, rigid, furious white. A white-haired boy. Greyveil grey. He'd seemed very young.
 
-*There was a man behind it,* the boy had said. His voice had cracked. *There was someone looking through the—*
+The boy had opened his mouth. Orin had watched a whole sentence cross his face, urgent and unfinished, and then watched him shut it again and nod, like someone who had decided that nobody would believe him.
 
-And Orin had said *Boy,* in the voice he used for ending things, and the boy had stopped.
+He wished now that he had waited for it.
 
-He wished now that he hadn't.
+Not because he had been unkind. It had been, by any measure he used, a perfectly proper way to speak to a child in the middle of an operation. But Orin was nearly certain the boy had been about to say something about the way the beast had looked at him. And in all the weeks the Crown's investigators had spent fitting a name and a motive to a man who gentled beasts, not one of them had put forward the shape of what Voss himself described. *I'd feel it arrive.* A presence in the animal. In the man. Someone, sitting a long way off, looking through a window that wasn't theirs.
 
-Not because it had been unkind. It had been, by any measure he used, a perfectly proper way to speak to a child in the middle of an operation. But the boy had been about to say *looking through the eyes.* Orin was nearly certain of it. And in all the weeks the Crown's investigators had spent fitting a name and a motive to a man who gentled beasts, not one of them had put forward the shape of what Voss himself described. *I'd feel it arrive.* A presence in the animal. In the man. Someone, sitting a long way off, looking through a window that wasn't theirs.
-
-A boy of sixteen had found it standing in a hollow with his shell in ruins.
+A boy had found it standing in a hollow with his shell in ruins.
 
 *What did you see, lad?*
 

@@ -38,7 +38,7 @@ Careful was what had put a purple stamp on Rynn's chit.
 
 Crest looked up.
 
-"When they ask him, I'm going to stand up," Aldric said. "And I'm going to tell them why he was there. All of it. Exactly. I'm going to tell them he was there because I asked him to be, and why I asked, and what I was doing in the back room while he was shouting at the clerk." He kept his voice level, uninflected, the voice he used for saying where a diagram would tear. "It'll finish me. I know that. Expulsion, probably. At the least my name in a ledger next to a word I'd rather it wasn't next to."
+"When they ask him, I'm going to stand up," Aldric said. "And I'm going to tell them why he was there. He was there because I asked him to be, and why I asked, and what I was doing in the back room while he was shouting at the clerk. That part is mine. Nobody else's name goes in it." He kept his voice level, uninflected, the voice he used for saying where a diagram would tear. "It'll finish me. I know that. Expulsion, probably. At the least my name in a ledger next to a word I'd rather it wasn't next to."
 
 "Then you're an idiot," said Crest. "That's not a threat. That's a confession with extra steps."
 
@@ -46,11 +46,11 @@ Crest looked up.
 
 ---
 
-"The duty clerk keeps a book," Aldric said. "Like the Records clerk. Every question asked at his window, every page he turns. And Solen — you know Solen. He doesn't forget dates. A Board slot six days out takes asking for. Someone asked for this one the day *before* the duty clerk turned the page and found the gap."
+"The duty clerk keeps a book," Aldric said. "Every question asked at his window, every page he turns. I heard you at it, the morning he found the gap. A Board slot six days out takes asking for, and you were the one asking."
 
 Crest's face didn't move. That was how Aldric knew.
 
-"So when I stand up in front of the Board and finish myself," he went on, "I'm going to finish one more sentence. I'm going to say: *and I'd like the Board to ask who booked this sitting, and on what day.* That's all. One question. I don't need proof. I just need it asked, out loud, in that room, in front of the people who sit on it."
+"So when I stand up in front of the Board and finish myself," he went on, "I'm going to finish one more sentence. I'm going to say: *and I'd like the Board to ask who requested this sitting, and how quickly.* That's all. One question. I don't need proof. I just need it asked, out loud, in that room, in front of the people who sit on it."
 
 Silence on the landing.
 
@@ -112,7 +112,11 @@ Crest came down the corridor with Milo half a step behind him and Seya at his si
 
 The duty clerk looked up. So did everyone else.
 
-"The Rynn matter. The second charge. He was at the Records office at the bell on the last night of his duty." Crest sighed — a lovely, rueful, aristocratic sigh, a sigh with good tailoring. "Because I sent him there. I'd asked him to fetch me the text of the conduct code, the section on duty records. I wanted to be quite sure his service was being recorded *properly*." He spread his hands. "I'd no idea I was sending him somewhere restricted. Entirely my fault. And having now read the steward's statement, I'm quite satisfied the duty was served. I withdraw my complaint, with apologies to the Board for its time."
+"The Rynn matter. The second charge. He was at the Records office at the bell on the last night of his duty." Crest sighed — a lovely, rueful, aristocratic sigh, a sigh with good tailoring. "Because I sent him there. I'd asked him to find out where a duty chit is filed, Admin or Records. I wanted to be quite sure his service was being recorded *properly*, and I had the wrong office." He spread his hands. "I'd no idea I was sending him somewhere restricted. Entirely my fault. And having now read the steward's statement, I'm quite satisfied the duty was served. I withdraw my complaint, with apologies to the Board for its time."
+
+The evening clerk, who had been fetched down from Records to confirm the stamp, nodded from beside the duty window. "That's so," he said. "Loud lad. Wanted to know where his chit went. I told him it was Admin's business and stamped it so he'd stop asking."
+
+It was, Aldric noticed, the exact truth, with one small thing left out.
 
 The corridor went very quiet.
 
@@ -128,7 +132,7 @@ The duty clerk was already writing. Aldric watched the pen move and the second c
 
 Rynn was standing very still beside him with the amended notice in his hand.
 
-"I didn't fetch him anything," Rynn whispered. "I've never fetched him anything in my *life*."
+"He never asked me to find anything," Rynn whispered. "He's never asked me for anything in my *life*."
 
 "I know."
 
@@ -164,7 +168,7 @@ He knew he'd won.
 
 He couldn't shake the feeling of having lost something too.
 
-Crest's lie had saved Rynn. It had also made the Records night Crest's story to tell — an errand, a fetched book — and as long as it stayed his story, nobody else would ever look at it twice.
+Crest's lie had saved Rynn. It had also made the Records night Crest's story to tell — an errand, a misdirected chit — and as long as it stayed his story, nobody else would ever look at it twice.
 
 As long as it stayed his.
 

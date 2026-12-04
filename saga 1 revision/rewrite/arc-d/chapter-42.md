@@ -14,7 +14,7 @@
 
 They stood in a line on the sand of the Grand Arena, the eight who had made it to the quarter-finals, with the roar of the Final still ringing in the stone and a long scroll being unrolled at the front of the royal box by a herald with an enormous voice. Aldric's legs hadn't forgotten what they'd done. Every time he moved, the world swung a little to one side and came back. A healer had dabbed something cold on his lip and told him not to sit, because if he sat he wouldn't stand again.
 
-Rynn, on his left, was in clean linen to the elbow and a state of high, trembling joy. On his right, Torval stood like a hill at the end of a day. Beyond Torval, Crest Halvon stood with his hands folded and his face arranged. Beyond Crest, at the very end, a girl in a grey coat stood with her hands folded and her face arranged exactly the same way, and the two of them were careful not to look at each other.
+Rynn, on his left, was in clean linen to the elbow and a state of high, trembling joy. On his right, Torval stood like a hill at the end of a day. Beyond Torval, Crest Halvon stood with his hands folded and his face arranged. Beyond Crest, at the very end, a girl in pale blue stood with her hands folded and her face arranged exactly the same way, and the two of them were careful not to look at each other.
 
 The herald cleared his throat, and the whole arena settled.
 

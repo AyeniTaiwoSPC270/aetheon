@@ -26,11 +26,11 @@ Then the notice had arrived. Every class, the order said, in every academy of th
 
 Maret broke the seal. He did not look at any of them.
 
-"By order of the Crown," he read, in the exact voice in which he read a diagram's title, "the investigation into the deliberate redirection of creatures within the southern provinces has concluded."
+"By order of the Crown," he read, in the exact voice in which he read a diagram's title, "a stray Feral beast has been destroyed near the southern approaches of Valdris Prime."
 
 Rynn's elbow found Aldric's ribs. He did not turn his head.
 
-"A single individual, one Drel Voss, formerly a handler of beasts, has been taken into custody. A stray Feral beast, discovered dead near the southern approaches of Valdris Prime, is held to have been under his influence. The Crown is satisfied that the individual responsible has been identified and apprehended, and that no further danger to the realm arises from him. Details of the offences and of the proceedings are sealed by order of the Crown and will not be released. The earliest of the offences in question predates the present academic session. The Crown thanks the investigating officers and the public for their patience. The matter is closed."
+"A handler of beasts, one Drel Voss, has been taken into custody. The matter is closed."
 
 Maret turned the page over. There was nothing on the back.
 
@@ -50,7 +50,7 @@ The man had had a name for the whole of the time. It had been sitting on the oth
 
 "That's it?" Rynn breathed.
 
-"That's it," said Solen, in a voice with nothing in it at all. "A hundred and thirty-nine words. I counted. Last year's harvest levy notice was four hundred."
+"That's it," said Solen, in a voice with nothing in it at all. "Thirty-five words. I counted. Last year's harvest levy notice was four hundred."
 
 "It's *shorter than a tax.*"
 
@@ -58,9 +58,23 @@ The man had had a name for the whole of the time. It had been sitting on the oth
 
 Nobody answered that.
 
+"*Destroyed,*" Rynn muttered, barely moving his lips. "It was lying down. It was practically *asleep.* I sang to a child about ten feet from it."
+
+"Notice the passive voice," Solen murmured. "Nobody destroyed it. It *was* destroyed. The sentence is very careful about who."
+
+"Is that bad?"
+
+"It's the sort of grammar people use when the verb has a name they'd rather not put in print."
+
+"*Handler,*" Rynn whispered. "That's what you call the man at the end of a goat."
+
+"It is not," said Solen.
+
 A hand went up two rows ahead, small and hesitant, belonging to a first-year Aldric only half knew. "Instructor? Does that mean we're safe?"
 
 Maret regarded the hand for a moment. "It means the Crown has stopped discussing it," he said. "That is a different claim. I do not answer questions the notice did not."
+
+It was, Aldric thought, quite possibly the most honest thing anyone had said all week.
 
 The hand went down slowly. Somewhere in the back a very small voice said *thank you,* and Maret, who did not respond to gratitude any more than to anything else, turned a page.
 
@@ -68,25 +82,13 @@ The hand went down slowly. Somewhere in the back a very small voice said *thank 
 
 Aldric read the three words again in his head, as you press on a bruise.
 
-It hadn't been a stray. It had walked four days on feet that split to the bone, past a hundred carters' oxen, and had been called off an ox by a hand on the end of a rope, in the middle of the kill. He had *felt* it. A stray. It was the same word on a different slip, and written, he was almost sure, by the same kind of person.
+It hadn't been a stray. It had walked a long way, past a hundred carters' oxen, and had been called off an ox by a hand on the end of a rope, in the middle of the kill. He had *felt* it. A stray. It was the same word on a different slip, and written, he was almost sure, by the same kind of person.
 
-And there was the other line.
+And then there was what the notice left out.
 
-*The earliest of the offences in question predates the present academic session.*
+It said nothing of a market, or a village with no crystal, or a man who had knelt weeping in a hollow while a creature was called off a kill. It gave no date. It said *stray* for the beast and *handler* for the man and *closed* for all of it, and a slip in the back of Aldric's own folder, pinned there in the week of his entry by a hand with a looped initial, still said, in the Bureau's neat black ink: *Stray Feral, out of range. Reviewed. No further action.*
 
-He'd gone over it twice before he saw what it said.
-
-*Present academic session.* A year of lessons and brackets and nights in the yard. What came before it? A summer. A market. A village with a fence and no crystal, and a Greyback walking past chickens.
-
-The Crown had written it down. In plain print, on good paper, with a wax mark in the corner, the Crown had said that the earliest of Drel Voss's offences was older than this year, and there was only one of those.
-
-*Ashford was his.*
-
-*They know.*
-
-They had a name, and a man, and a date; they had known for some time. And a slip in the back of Aldric's own folder, pinned there in the week of his entry by a hand with a looped initial, still said, in the Bureau's neat black ink: *Stray Feral, out of range. Reviewed. No further action.*
-
-*They filed it as a stray,* he thought. *And then they wrote it down as a crime. And nobody has told Ashford.*
+*Same word,* he thought. *Different office.*
 
 ---
 
@@ -118,6 +120,8 @@ Something landed on his desk. A folded scrap, of the sort Rynn believed undetect
 
 He passed it back without looking, with *no* and *pay him* added underneath in a very small hand.
 
+A moment later it came back with *HOW MANY STONES IS A STONE WORTH* scrawled below that, and Solen, without looking up, put out two fingers and removed it from circulation.
+
 "You've got a face on," said Solen, apparently to the diagram.
 
 "It's the same face."
@@ -134,15 +138,15 @@ Aldric considered how many things there were on a Crown notice to underline. He 
 
 Which meant either that Maret knew something the notice hadn't said, or that it had said something Aldric hadn't heard.
 
-He went back over the words as you go back over a tune. *Redirection of creatures.* *Southern provinces.* *Sealed.* *Predates the present session.*
+He went back over the words as you go back over a tune. *Stray.* *Handler.* *Closed.*
 
-He stopped on *redirection.*
+He stopped on *handler.*
 
-It was an odd word. Not *attack.* Not *summoning.* It described a thing that already existed, turned somewhere it hadn't meant to go.
+It was an odd word. Not *attacker.* Not *summoner.* It made the man sound like someone who had been careless with an animal.
 
-*A Greyback in a market. A Feral on a road. A creature at a camp. Turned.*
+*A Greyback in a market. A Feral on a road. A creature at a camp. And a man to blame for them.*
 
-*Turned toward what?*
+*Who needed someone to blame?*
 
 ---
 
@@ -170,13 +174,15 @@ Maret turned a page. It was over.
 
 Aldric stepped out into the corridor. Light lay across the flagstones in long bars, and somewhere down the hall Rynn was arguing with Solen about whether wool could technically be called a sale. An ordinary day. In an hour, an ordinary afternoon.
 
+He walked a little way down the corridor with one hand on the wall, the way you do on a ship, until the floor stopped moving.
+
 *Drel Voss.*
 
-The kingdom had a name for the man, and a date for the first crime. It had a notice with a wax seal, and a hundred and thirty-nine words, and the matter was closed.
+The kingdom had a name for the man. It had a notice with a wax seal, and thirty-five words, and the matter was closed.
 
 And in a village four days south, two hundred people and a fence were waiting on a report that had been closed in six days.
 
-Nobody in Ashford had been told. Nobody, he suspected, was going to be. They would learn it, if they learned it at all, from a boy with a half-written letter and not one word of it he could prove.
+Nobody in Ashford had been told anything. Nobody, he suspected, was going to be. They would learn it, if they learned it at all, from a boy with a half-written letter and not one word of it he could prove.
 
 *Tonight,* he thought.
 

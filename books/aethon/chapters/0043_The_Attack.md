@@ -80,7 +80,7 @@ It was a remarkably good crowd for this. A year of curfew drills had taught the 
 
 The five in staff uniforms did not chase the crowd. They had never been interested in the crowd.
 
-*Not the faction proper,* he thought. *Not their pattern. Someone smaller. Someone working alone, spending what they've no right to spend.*
+*Not anyone he knew,* he thought. *Whoever they were, they were spending what they had no right to spend.*
 
 He had no time to wonder who. He barely raised his ward before the first of them was on him.
 
@@ -88,7 +88,7 @@ He had no time to wonder who. He barely raised his ward before the first of them
 
 — Aldric Vane —
 
-Aldric reached the foot of the dais as Solm's ward went up: precise, shining, a good deal more refined than anything in Bavel's yard. He watched an A-rank mage meet a stranger's opening strike and hold it without visible effort.
+Aldric reached the foot of the dais as Solm's ward went up: precise, shining, a good deal more refined than anything in Bavel's yard. He watched a master mage meet a stranger's opening strike and hold it without visible effort.
 
 It wasn't enough. There were five of them, and Solm was one man.
 
@@ -156,7 +156,7 @@ Rynn lay on his side among the broken glass, with his bandaged arm tucked beneat
 
 Aldric knelt.
 
-He saw it at once, because there was nothing else to see. When the three had run, one had thrown a bolt behind him, wildly, without aiming, simply to put something between himself and pursuit. And a boy of fifteen with one burned hand and a bad habit of running toward noise, who had crossed the courtyard faster than Solen could shout, had thrown himself into the line of it.
+He saw it at once, because there was nothing else to see. When the three had run, one had thrown a bolt behind him, wildly, without aiming, simply to put something between himself and pursuit. And a boy with one burned hand and a bad habit of running toward noise, who had crossed the courtyard faster than Solen could shout, had thrown himself into the line of it.
 
 It had hit the bandaged forearm. The linen was dark, and the arm lay at an angle that arms don't lie at.
 

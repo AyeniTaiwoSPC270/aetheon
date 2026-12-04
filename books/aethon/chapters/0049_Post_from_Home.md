@@ -30,6 +30,8 @@ He'd looked up from his desk with his pen already moving. *Of course. Take the V
 
 "He once spent twenty minutes on a student's request for a second candle." Solen had folded the slip along its crease and handed it back. "It's very kind of him. I find it very strange."
 
+Aldric had thought about cancelling the whole visit, after Doven's folder. Solen had talked him out of it, on the grounds that an addendum was not an alarm, and had then, quite without being asked, carried a copy of it to the sergeant of the south gate that morning, in his flat exact hand, with the dates. The sergeant had thanked him gravely, in the tone of a man closing a drawer. Beasts were the Crown District's business, he'd said, and the Crown District had sent down no word of any beast. Until it did, he had a gate to keep.
+
 So here they were, the three of them, at the edge of the carters' camp outside the south gate of Valdris Prime, at noon on a hot and heavy Tuesday, with a woman in a leather apron bearing down on them like a ship.
 
 ---

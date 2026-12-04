@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2583
+word_count: 2553
 ---
 
 # Chapter 48: The Pattern
@@ -51,7 +51,7 @@ Solen knelt over it with a pen, and had said nothing for several minutes.
 
 "It walked," said Aldric.
 
-"It walked." Solen drew a second mark. "The Feral on the east road. Last winter. Posted in the Crown's notices, at the second waystone west of the Ironmark fork." Another line, short and straight, coming in from the east and pointing west. "Walking westward. It stopped when a merchant's escort killed it."
+"It walked." Solen drew a second mark. "The Feral on the east road. Last winter, the season before Ashford. Posted in the Crown's notices, at the second waystone west of the Ironmark fork." Another line, short and straight, coming in from the east and pointing west. "Walking westward. It stopped when a merchant's escort killed it."
 
 "Pointing at what?"
 
@@ -193,7 +193,7 @@ Doven looked at them. His face did something gentle. "You've had them a month," 
 
 "I'm so glad." He put down the glue. "Sit. I'd like to say I knew you'd be back. I suppose I hoped."
 
-They sat. Aldric told him the map. He didn't tell him all of it. He told him *a Feral on the east road, last winter, walking west. A report closed in nine days.* He told him that the Ashford one had been closed in six. He did not tell him about a boy who had pressed two fingers to his own chest, or an empty chair, or a girl who had said *ten.* It was the true part, and the part that could safely be said to a teacher, and he watched Doven's face as he said it.
+They sat. Aldric told him the map. He didn't tell him all of it. He told him *a Feral on the east road, last winter, walking west. A report closed in nine days.* He told him that the Ashford one had been closed in six. He did not tell him about a man in the trees who had looked at him as if he knew him, or an empty chair, or a girl who had said *ten.* It was the true part, and the part that could safely be said to a teacher, and he watched Doven's face as he said it.
 
 The cheerful man had gone quite still.
 
@@ -223,13 +223,13 @@ He got up, went to a cupboard, took out a flat leather folder, and laid it on th
 
 "Two," said Solen.
 
-"Ashford," said Aldric. "And the east road."
+"The east road," said Aldric. "And Ashford."
 
-"That's what I thought." Doven turned the sheet a quarter-turn. "But it's not the whole of it." His finger moved down to the margin. "There's a note. Written afterwards, in a different ink. It came down three days ago, with the Ranger's initials, by the Crown's fast post."
+"That's what I thought." Doven turned the sheet a quarter-turn. "But it's not the whole of it." His finger moved down to the margin. "There's a note. Written afterwards, in a different ink. It came down this morning, with the Ranger's initials, by the Crown's fast post."
 
 Aldric read it.
 
-*Addendum, by hand. A third adult male, from the northern den at the ridge, missing since last week. No carrion. Tracks of one beast, and, for the first miles, a second set: a man's boots, walking behind it. Both lead south.*
+*Addendum, by hand. A third adult male, from the northern den at the ridge, gone since yesterday. No carrion. Trail south.*
 
 Nobody spoke.
 
@@ -239,13 +239,11 @@ Aldric looked at it for a long time. He could feel the room go round him, the be
 
 *What's larger?*
 
-*A man's boots,* he thought. *Walking behind.*
-
 "Where does south go?" said Rynn, rather faintly.
 
 Nobody answered him. Doven looked at the leather folder. Solen looked at his folded hands. And Aldric, with a clear, terrible calm that he knew, absolutely, was the feeling of the thing at the back of him very quietly waking, turned the sheet over on the table, and found that it was blank on the back.
 
-Somewhere to the north, a creature the size of a cart had lifted its head, and a man in boots was walking behind it.
+Somewhere to the north, a creature the size of a cart was walking south.
 
 Aldric looked at the map. At the straight black lines. And at the biggest wheel on the page, a neat black circle at the northern edge, with a mountain at its shoulder and a school built into the mountain.
 

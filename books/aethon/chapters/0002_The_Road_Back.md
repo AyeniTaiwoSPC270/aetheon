@@ -44,7 +44,7 @@ He went.
 
 ---
 
-Daran was at the south marker, the old cracked stone where the village track met the kingdom's road, with his pack on and his eyes on the horizon like he'd been there long enough to start the journey without anyone.
+Daran was at the north marker, the old cracked stone where the village track met the kingdom's road, with his pack on and his eyes on the horizon like he'd been there long enough to start the journey without anyone.
 
 "You're slow," he said.
 
@@ -56,7 +56,7 @@ Daran was at the south marker, the old cracked stone where the village track met
 
 "I keep it."
 
-Bren's cart was waiting a few yards on, the carter on the box and his brown mare in the traces. Bren made the run to the southern markets twice a month and had offered them the first day's miles for nothing, on the grounds that Maren had set his wrist two winters back and he still wrote with it. The mare eyed the two boys like a moneylender eyeing a bad debt.
+Bren's cart was waiting a few yards on, the carter on the box and his brown mare in the traces. Bren made the run to the northern markets twice a month and had offered them the first day's miles for nothing, on the grounds that Maren had set his wrist two winters back and he still wrote with it. The mare eyed the two boys like a moneylender eyeing a bad debt.
 
 They climbed onto the flatboard. Bren clicked his tongue. The mare thought about it, reached a private agreement with herself about how much effort the day deserved, and walked.
 
@@ -80,7 +80,7 @@ Daran had a stub of pencil and was doing something on the inside cover of the pa
 
 "You can," Daran said, "but you never *do*."
 
-The road ran south between gold fields, the first harvest cut and the stubble already greening. A hawk worked the air over the far trees. The mare's ears turned at every sound and her feet ignored all of them.
+The road ran north between gold fields, the first harvest cut and the stubble already greening. A hawk worked the air over the far trees. The mare's ears turned at every sound and her feet ignored all of them.
 
 It was a good morning. Aldric thought so at the time, which was rare. Usually he only knew afterward.
 

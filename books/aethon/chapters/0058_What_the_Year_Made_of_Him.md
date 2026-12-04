@@ -56,7 +56,7 @@ That one came first. It always did. *We'll both get in.* A boy in a field at dus
 
 *Ashford.*
 
-He let it come up. He didn't make a joke of it. A village he loved. A summer morning, and a boy with a Greyback walking toward his father, and a Greyback that had been sent. *Sent.* He said the word to himself as you try a key in a lock. There was a man on the far end of a rope, and a hand behind the man, and a watcher at a window who had wanted to see what he'd do. They had done it to the people he loved to look at *him.* It was the worst thing he knew. He sat with it, and it did not get smaller, but it stopped being a fog.
+He let it come up. He didn't make a joke of it. A village he loved. A summer morning, and a boy with a Greyback walking toward his father, and a Greyback that might have been sent. *Sent?* He said the word to himself as you try a key in a lock, not sure it would turn. There was a man on the far end of a rope, and perhaps a hand behind the man, and something somewhere, looking on, that might have wanted to see what he'd do. If he was right, they had done it to the people he loved to look at *him.* It was the worst thing he knew. He sat with it, and it did not get smaller, but it stopped being a fog.
 
 *What he was.*
 
@@ -118,7 +118,7 @@ He sat.
 
 It was a very good seat. From here a person could see everything: the whole bowl of the arena, the trodden yard, the place where he'd stood. Beyond the wall, the long grey ridge of the east wing, and the road, and the pale arch of the south gate, small and clear in the last of the light.
 
-He'd been so afraid all year of being seen. He thought of it now from the watcher's chair, with a curious calm. Being watched wasn't the worst thing that could happen. Only a condition, like weather. Let them look. Let them draw whatever conclusions they pleased. He had a list, and he'd read it, and it hadn't destroyed him.
+He'd been so afraid all year of being seen. He thought of it now from the ninth seat, with a curious calm. Being watched wasn't the worst thing that could happen. Only a condition, like weather. Let them look. Let them draw whatever conclusions they pleased. He had a list, and he'd read it, and it hadn't destroyed him.
 
 He was, for the first time since he left the village, not afraid of anything at all.
 

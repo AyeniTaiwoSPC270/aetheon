@@ -28,6 +28,8 @@ Seventy yards.
 
 *Fifty.*
 
+He glanced back once at the gate, half a mile off. A sentry stood on the arch with a spear, small as a pin, looking the other way up the road. Nobody on that wall had been told it was real.
+
 "*Aldric,*" said Rynn.
 
 He had never heard Rynn's voice like that. It wasn't loud.

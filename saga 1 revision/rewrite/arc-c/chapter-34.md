@@ -198,4 +198,4 @@ About how anyone watching him for long enough would know when.
 
 *Anyone watching you for two nights would know,* Lirien had said. *I've watched you for two nights.*
 
-Corwin Bale had watched him for a year.
+Corwin Bale had watched him all year.

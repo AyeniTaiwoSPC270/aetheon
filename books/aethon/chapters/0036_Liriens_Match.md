@@ -216,8 +216,6 @@ Under her palm, the frost had stopped growing.
 
 "She wrote that she would be in the box," she said at last, in a voice so quiet he almost didn't catch it. "And that I wasn't to look for her." She stopped. "So I didn't. For three weeks I told myself I wouldn't. And then I knelt down and put my hand on the sand, and I looked."
 
-*Win,* her mother had written. He hadn't read it. He didn't have to.
-
 "She didn't come," said Aldric.
 
 "She couldn't be seen to." Lirien took her hand off the wall. A print of her palm remained in the frost, five fingers and a heel, perfect, already beginning to weep. "There are people on the Council she can't afford to be seen frightened in front of. So she sent a chair."

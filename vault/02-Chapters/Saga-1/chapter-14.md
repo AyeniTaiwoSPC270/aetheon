@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2551
+word_count: 2555
 ---
 
 # Chapter 14: Nessa Croft's Question
@@ -160,7 +160,7 @@ Aldric opened his mouth.
 
 "You crossed the room in front of him," said Aldric. "You could have asked me in the corridor."
 
-"I could have," said Nessa. "Then it would have been a favour in private, and I didn't want one of those. I wanted the answer." Her glance at the front bench was brief and had no heat in it. "That'll be in a letter to my mother by Thursday."
+"I could have," said Nessa. "Then it would have been a favour in private, and I didn't want one of those. I wanted the answer." Her glance at the front bench was brief and had no heat in it. "That'll be in a letter to my mother by the end of the week."
 
 "What will she say?" asked Aldric.
 

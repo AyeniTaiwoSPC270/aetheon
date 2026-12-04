@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2005
+word_count: 2026
 ---
 
 # Chapter 22: Rynn's Notice
@@ -87,7 +87,7 @@ He read the notice over Rynn's shoulder without asking. He read it twice. Then h
 
 "Six days," said Aldric.
 
-"That isn't a mistake's timeline." Solen's voice was the flat one he used for timing shells. "A mistake gets fixed in an afternoon, by whoever's embarrassed about it. A *Board* sits on a schedule. Slots fill weeks ahead. To get one six days out, someone had to request it — and had to know there'd be something to put in it." He handed the notice back between two fingers, as if it could still get worse by touch. "The duty clerk found the gap yesterday morning. This slot was booked before then."
+"That isn't a mistake's timeline." Solen's voice was the flat one he used for timing shells. "A mistake gets fixed in an afternoon, by whoever's embarrassed about it. A *Board* sits on a schedule. Slots fill weeks ahead. To get one six days out, someone had to ask for it, and ask well." He handed the notice back between two fingers, as if it could still get worse by touch. "The duty clerk found the gap this morning. The slot was booked, and this notice printed, before noon."
 
 Rynn stared at him. "You can tell all that from a date?"
 
@@ -97,7 +97,7 @@ Aldric looked at the notice again.
 
 Not at what it said. At what it didn't. No room for an explanation. No line for a correction. Just the original sentence, sitting there with the flat permanence of something already decided and only now being announced.
 
-He thought of Crest in the alcove. *The last night in particular. People in a hurry miss things.*
+He thought of Crest in the alcove. *A friend tells me he left in a hurry. People in a hurry miss things.*
 
 Crest hadn't forged anything. He hadn't lied. He hadn't done one thing that would ever show up as a fingerprint. He'd found a real gap — a tired boy, a bell, a window walked past — and he'd asked the right question of the right clerk, and then made sure the answer arrived in a room with witnesses, on a date he'd chosen, where the first version written down would be the only one that mattered.
 
@@ -105,17 +105,17 @@ Crest hadn't forged anything. He hadn't lied. He hadn't done one thing that woul
 
 Crest had said that to him across a table in Doven's room, arguing an exercise that meant nothing. It meant something now.
 
-"This isn't him being petty," Aldric said slowly. "Petty costs him nothing and buys him the look on your face. This cost him effort. He went looking for the gap. He booked the room before anyone else knew there was a gap to book it for. That's not spite." He set the notice down on his knee. "That's a plan."
+"This isn't him being petty," Aldric said slowly. "Petty costs him nothing and buys him the look on your face. This cost him effort. He heard there might be a gap, and he went and checked it before anyone else could. He booked the room the moment there was a gap to book it for. That's not spite." He set the notice down on his knee. "That's a plan."
 
 "A plan to do *what*?" Rynn's voice cracked straight down the middle. "I'm not — Aldric, I'm not *important.* I'm not you. Nobody builds a *plan* around *me*."
 
 "That's what I thought too," said Aldric.
 
-And it was. That was the whole of it. Yesterday on the staircase he'd laid out his careful case, every joint fitted, and told Rynn he could stop bracing. *He lost. It's too expensive for him.* He'd watched Rynn's shoulders come down for the first time in six weeks.
+And it was. That was the whole of it. Last night on the staircase he'd laid out his careful case, every joint fitted, and told Rynn he could stop bracing. *He lost. It's too expensive for him.* He'd watched Rynn's shoulders come down for the first time in six weeks.
 
 "I told you last night you could stop looking over your shoulder," he said.
 
-"You did." Rynn tried to smile. It didn't get very far. "It was really nice. For about a day."
+"You did." Rynn tried to smile. It didn't get very far. "It was really nice. For about a night."
 
 ---
 
@@ -133,7 +133,7 @@ Aldric looked down at the notice on his knee.
 
 He thought about the plan that had put Rynn at a counter instead of a duty window. About the case he'd built on the stair. About two locked doors he'd tried and failed to open since he got here, and a third one he'd opened, and what it had cost someone else.
 
-He was good at reading pages. He'd read this one wrong twice in two days.
+He was good at reading pages. He'd read this one wrong twice in two days. He had even told Rynn not to check the book.
 
 "I'm going to fix it," he said.
 

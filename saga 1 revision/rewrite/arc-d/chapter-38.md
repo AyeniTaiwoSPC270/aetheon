@@ -8,7 +8,7 @@
 
 Aldric wanted to want Crest to lose.
 
-He'd wanted it since autumn, steadily, like wanting rain to stay off a picnic: a small, standing preference that needed no daily upkeep. He'd taken it for granted. And now he sat on the commoner benches an hour into the afternoon, watching Crest Halvon warm up alone at the edge of the ring with the same economical precision he brought to everything, and discovered, with some irritation, that the preference had stopped holding.
+He'd wanted it since autumn, steadily, like wanting rain to stay off a picnic: a small, standing preference that needed no daily upkeep. He'd taken it for granted. And now he sat on the commoner benches, the herald's call still ringing, watching Crest Halvon walk out alone to the edge of the ring with the same economical precision he brought to everything, and discovered, with some irritation, that the preference had stopped holding.
 
 "You've gone quiet," said Solen.
 
@@ -114,7 +114,7 @@ A lamp seemed to have gone out in the passage, though the lamp was still burning
 
 Crest came in from the arch at the far end.
 
-He walked slowly. He was breathing a little hard, with his hair damp at the temples and a smear of sand on one cheek, and for a moment, before he saw who was waiting at the foot of the stair, he looked exactly like what he was. A boy of fifteen who'd just won a quarter-final.
+He walked slowly. He was breathing a little hard, with his hair damp at the temples and a smear of sand on one cheek, and for a moment, before he saw who was waiting at the foot of the stair, he looked exactly like what he was. A boy who'd just won a quarter-final.
 
 Then he saw his father.
 

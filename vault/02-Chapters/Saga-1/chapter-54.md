@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2033
+word_count: 2026
 ---
 
 # Chapter 54: Two Things
@@ -45,7 +45,7 @@ Pull, step, pull, step. A long grey ridge curled up behind the tines, and the ya
 
 He had two pieces.
 
-The first was the armour. White, with a grey trim the colour of a blade left out in the rain. A man standing apart from the rest, not calling orders, not moving, and yet somehow the axis on which the whole hollow turned. Twenty soldiers, trained and armed, and every one of them had kept a little of their attention pointed at him, as iron filings do toward a lodestone.
+The first was the armour. White, with a grey trim the colour of a blade left out in the rain. A man standing apart from the rest, not calling orders, not moving, and yet somehow the axis on which the whole hollow turned. Forty soldiers, trained and armed, and every one of them had kept a little of their attention pointed at him, as iron filings do toward a lodestone.
 
 He hadn't cast anything. Aldric had watched for it. He'd stood there with a plain sword on his hip, wearing an authority that needed no spell to hold it up.
 
@@ -55,7 +55,7 @@ The second piece was a number.
 
 Pull, step. The rake caught on a buried scrap of old chalk-board and he freed it, and found, absurdly, a coin, with a hole in its middle, that somebody's frightened first-year pocket had lost to the sand some decades before.
 
-Two Greybacks. One in the market at Ashford, a summer ago, walking past chickens. One at the carters' camp, walking past an ox. Both of them a very long way from the trees they should have been sleeping in. Both of them on feet that had split to the bone. And the second one, he knew, because he had felt it on a thread in his own chest, had been *pulled.*
+Two Greybacks. One in the market at Ashford, a summer ago, walking past chickens. One at the carters' camp, walking past an ox. Both of them a very long way from the trees they should have been sleeping in. Both of them walking. And the second one, he knew, because he had felt it on a thread in his own chest, had been *pulled.*
 
 He set the two pieces side by side, as Maret would have. He waited, with the patience of a person who has been told the answer will come eventually and suspects it will arrive at the worst moment.
 
@@ -129,17 +129,15 @@ He stopped raking.
 
 It was very quiet in the yard. Somewhere behind the stable wall a bell was ringing the hour.
 
-There was a man on the end of a rope. A man in boots, walking behind a Greyback for days on a road, in a dry ditch in the dark, with a thread of someone else's will running through his breastbone. A man who could not warn anyone about anything. And he had pulled the beast at the camp away mid-kill, with the same cold hand that had held it there.
+There was a man on the end of a rope. A man in cracked boots, kneeling in a hollow beyond a dry ditch, with a thread of someone else's will running into his back. A man who could not warn anyone about anything. And he had pulled the beast at the camp away mid-kill, with the same cold hand that had held it there.
 
 *And the first one?*
 
 *Ashford?*
 
-He had never once asked it, because he hadn't wanted the answer. A Greyback in a village market in the summer. A stray. *Beast felled.* Wyla had said *not for nothing.* Doven had said *pulled.* Dross had said *another beast,* and a boy in a Records passage had been failed for noticing.
+He had been walking round that question for weeks, because he was afraid of the answer. A Greyback in a village market in the summer. A stray. *Beast felled.* Wyla had said *not for nothing.* Doven had said *pulled.* Dross had said *another beast,* and a boy in a Records passage had been failed for noticing.
 
-And at the camp, through a Greyback's eyes, someone had watched him with a pen in his hand.
-
-*He wanted to see what I'd do.*
+And at the camp, something had looked at him through a Greyback's eyes, and he didn't know what it had wanted.
 
 The rake slid out of his fingers and lay across the sand.
 
@@ -147,7 +145,7 @@ The rake slid out of his fingers and lay across the sand.
 
 It was so simple that he almost laughed. He'd been looking for a reason a Greyback came to Ashford, and the reason had been standing on the hill the whole time, in a boy's coat, with his hand out.
 
-He had been fifteen. He'd been in the market for an errand about root oil. He'd had a pamphlet and a wrist that asked permission and a pressure behind his sternum that he'd told nobody about, and somebody, a long way off, had known. Had known there was a boy in a village with no crystal. Had walked a creature four days on ruined feet to the one place it could be sure of an audience. And had watched, through a window that wasn't theirs, to see what the boy would do when his father fell.
+He had been a boy. He'd been in the market for an errand about root oil. He'd had a pamphlet and a wrist that asked permission and a pressure behind his sternum that he'd told nobody about, and somebody, a long way off, had known. Had known there was a boy in a village with no crystal. Had walked a creature four days on ruined feet to the one place it could be sure of an audience. And had watched, through a window that wasn't theirs, to see what the boy would do when his father fell.
 
 *Josse was in the market.*
 
@@ -161,9 +159,9 @@ He couldn't prove it. He had a pile of closure slips and a map and a ranger's no
 
 But he knew. He knew it the way he'd known, before it finished falling, that a Greyback was dead.
 
-*Bring me the end of it,* Solm had said, on nineteen steps, with his back to them. *Not the middle.* This was still the middle. He had a pile of slips and a map and a rope in his chest, and no idea at all who stood at the other end of it, or what they wanted a boy from Ashford *for.* An end needed a name, and he hadn't one yet. But he was nearly certain, now, whose village they'd started with, and that they had known exactly whose it was.
+*Bring me the end of it,* Solm had said, on nineteen steps, with his back to them. *Not the middle.* This was still the middle. He had a pile of slips and a map and a rope in his chest, and no idea at all who stood at the other end of it, or what they wanted a boy from Ashford *for.* An end needed a name, and he hadn't one yet. But he was afraid, now, that Ashford had been where they started, and that whoever sent it might have known whose village it was.
 
-*Ashford was sent.*
+*I think Ashford was sent.*
 
 And Ashford, he thought, with a stillness that went down through him like cold water, had *still* no crystal. Two hundred people and a fence. Wyla had said there was talk. *There's always talk.*
 

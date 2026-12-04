@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2026
+word_count: 2025
 ---
 
 # Chapter 34: The Bracket
@@ -211,7 +211,7 @@ About how anyone watching him for long enough would know when.
 
 *Anyone watching you for two nights would know,* Lirien had said. *I've watched you for two nights.*
 
-Corwin Bale had watched him for a year.
+Corwin Bale had watched him all year.
 
 ---
 

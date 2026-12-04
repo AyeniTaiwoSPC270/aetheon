@@ -8,7 +8,7 @@ characters: [Aldric Vane, Daran]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2162
+word_count: 2200
 ---
 
 # Chapter 6: The Name Not Called
@@ -171,13 +171,13 @@ Daran didn't ask where he'd been. Aldric didn't tell him.
 
 The lead examiner came in with a single sheet of paper. The hall went quiet as if somebody had shut a lid on it.
 
-He read alphabetically, by family name. The noble houses came first, as they always seemed to in Valdenmere, and with each name a figure rose from the middle benches and went forward, and the middle thinned. A commoner name. Another. The hall emptied from the centre outward, like ice melting from a pond.
+He read the noble houses first, as they always seemed to in Valdenmere, and then the rest in the order the clerks had written them down. With each name a figure rose from the middle benches and went forward, and the middle thinned. A commoner name. Another. The hall emptied from the centre outward, like ice melting from a pond.
 
-Aldric kept his eyes on the sheet. He could see the examiner's thumb moving down it. He was counting letters in his head, he realised, working out where in the alphabet Daran's family would fall, and where it had already fallen, and how far the thumb had gone past it.
+Aldric kept his eyes on the sheet. He could see the examiner's thumb moving down it. He was counting names in his head, he realised, working out how many were left, and where two boys who had registered at the same desk would fall, and whether a thumb that had passed one of them could come back up the page for the other.
 
 He stopped doing that.
 
-He stopped, and he sat with his hands locked together between his knees, and he waited for the thumb to come back up the page, which it wasn't going to do.
+He sat with his hands locked together between his knees, and he waited for the thumb to come back up the page, which it wasn't going to do.
 
 "Vane."
 
@@ -185,19 +185,15 @@ He stood up.
 
 He turned.
 
-Daran was still sitting on the bench.
+Daran was standing too.
 
-One second. Two. Aldric looked down at his profile — the set jaw, the very straight back, the eyes fixed on some point in the middle distance where there was nothing at all. Someone pushed past Aldric's shoulder on their way to the front. The examiner kept reading.
+He had risen as the name was read, as if the name were a signal and not a verdict. One second. Two. Aldric looked at his profile, the set jaw, the very straight back, the eyes fixed on some point in the middle distance where there was nothing at all. Someone pushed past Aldric's shoulder on their way to the front. The examiner read the next name, and it was not Daran's.
 
 Daran didn't look at him.
 
+He walked down the length of the back bench and across the end of the hall at the unhurried pace of someone who'd decided where he was going before he stood up, and he didn't look back. He went through the street door and the door swung behind him and then there was only the door.
+
 The last names went by. The sheet was folded. Around Aldric the successful candidates started moving and talking, relief finding its voice all at once, the noise of people who had got what they came for. Somebody to his left laughed at something. The sound was very loud.
-
-He looked back at the bench.
-
-Daran was gone.
-
-Not gone. Walking. Already at the far end of the hall, moving toward the street door at the unhurried pace of someone who'd decided where he was going before he stood up. He didn't look back. He went through the door and the door swung behind him and then there was only the door.
 
 Aldric stood in the space where they had both been sitting.
 
@@ -213,11 +209,11 @@ Then the yard. He'd known there too, and done it anyway, because he wasn't going
 
 It changed nothing. The world had a door, and the door wanted something he didn't have and couldn't train into existence and had never had.
 
-He'd stood up before his name wasn't called. He wasn't going to sit and listen to the end of a list he wasn't on.
+He'd stood up on *Vane,* before his own name could fail to be called. He wasn't going to sit and listen to the end of a list he wasn't on.
 
 Outside, the afternoon sat heavy and hot on the stone steps. The Mage Quarter went about its business — people who already were whatever they were going to be, moving through a city built to fit them.
 
-The promise had been real. He needed to be clear about that, to himself, now, before anything else got to it. He wasn't going to decide afterwards that it had been stupid, or childish, or that he'd always known. They had stood at a fence and watched a mage walk down the south road and said *we'll both get in*, and they had both believed it completely.
+The promise had been real. He needed to be clear about that, to himself, now, before anything else got to it. He wasn't going to decide afterwards that it had been stupid, or childish, or that he'd always known. They had stood at a fence and watched a mage walk down the north road and said *we'll both get in*, and they had both believed it completely.
 
 That was the part that couldn't be undone.
 

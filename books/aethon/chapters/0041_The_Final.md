@@ -146,7 +146,7 @@ The air round him had begun to bend. Faint. The faintest silvering of the light 
 
 *Six. Seven.*
 
-He held. He didn't drop the shell. He didn't turn from it, either. He stood at the centre of three things at once: the thin crooked shell, the dark room, and the count. And somewhere behind him, too far to hear, he knew a girl in a grey coat was saying the same numbers under her breath.
+He held. He didn't drop the shell. He didn't turn from it, either. He stood at the centre of three things at once: the thin crooked shell, the dark room, and the count. And somewhere behind him, too far to hear, he knew a girl in pale blue was saying the same numbers under her breath.
 
 *Eight.*
 
@@ -156,9 +156,9 @@ Where he had always dropped the shell and waited for it to settle, he did nothin
 
 *Ten.*
 
-*Between the tenth second and the next,* Lirien had said. *I don't think it's random. I think it's a threshold.*
+*About ten, give or take one,* Lirien had said. *The number moves. The threshold doesn't.*
 
-It wasn't random. He could feel that. He had felt it a dozen times in a dozen nights. One breath past ten, the latch lifted by itself, and the door swung, and there was nothing he could do but be in the room when it did.
+It wasn't random. He could feel that. He had felt it a dozen times in a dozen nights. Around ten, or one breath past it, the latch lifted by itself, and the door swung, and there was nothing he could do but be in the room when it did.
 
 *Not eleven,* thought Aldric.
 

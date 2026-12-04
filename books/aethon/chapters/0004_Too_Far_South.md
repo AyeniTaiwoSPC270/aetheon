@@ -188,13 +188,15 @@ Josse put one hand on his shoulder. The weight of it was exact.
 
 "You'll hear people talk," Josse said. "On the road. In the city. Let them. What happened in that market is ours."
 
+"A man hit a beast with an axe," he added, quieter. "That's the story the whole market tells. It ends there, and nobody comes asking for the rest of it. Let it end."
+
 Then he stepped aside and let him through.
 
 ---
 
 They walked.
 
-The south road was pale in the early light, the treelines on either side still holding the night's shadow. Daran set the pace, half a step ahead, as he always had.
+The north road was pale in the early light, the treelines on either side still holding the night's shadow. Daran set the pace, half a step ahead, as he always had.
 
 The silence between them had edges. Not hostile; nothing between them had ever been hostile. But chosen. They were both choosing it, and they both knew the other one was choosing it, and neither of them said so.
 
@@ -210,7 +212,7 @@ By midday the edges had worn down a little, the way edges do when you walk on th
 
 "Josse."
 
-"Josse made you boots in a week, and slept in a chair with two broken ribs, and walked to the door to see you off." Daran shook his head at the road. "My father gave me a coin and told me not to embarrass him."
+"Josse made you boots in secret, and slept in a chair with two broken ribs, and walked to the door to see you off." Daran shook his head at the road. "My father gave me five coins and told me not to embarrass him."
 
 "Did you?"
 
@@ -230,7 +232,7 @@ It hung there. One breath. Two.
 
 It sank.
 
-Daran was still laughing, a few steps ahead, looking at the road. He hadn't seen. He was saying something about his father and the coin and how he planned to spend it on a better pamphlet.
+Daran was still laughing, a few steps ahead, looking at the road. He hadn't seen. He was saying something about his father and the coins and how he planned to spend them on a better pamphlet.
 
 Aldric unclenched his hands. His palms had four small red crescents in each of them.
 

@@ -132,15 +132,13 @@ They had been blank. They'd been blank in the market and blank in the camp and b
 
 They weren't blank now.
 
-They'd *sharpened.* That was the only word. Something had looked into them from a long way off and found a window. They fixed on Aldric with a cold, attentive, perfectly steady regard, and it was not the regard of an animal. It was the regard of someone sitting very still at the far end of a long room, watching through a pane of glass.
+They'd *sharpened.* That was the only word. Something had looked into them from a long way off and found a window. They fixed on Aldric with a cold, attentive, perfectly steady regard, and it was not the regard of an animal. It was the regard of something sitting very still at the far end of a long room, watching through a pane of glass.
 
-*Oh,* thought Aldric. *It's not the Greyback that's looking. It's the one on the other end of the rope.*
+*That isn't an animal's look,* thought Aldric. *Is something else looking?*
 
-The look went through him like cold water. Patient. Without hatred. The look of a man at a high window, with a pen in his hand and a ledger open on his knee, watching a bird at the feeder.
+The look went through him like cold water. Patient. Without hatred. He didn't know what it was, only that it was in no hurry, and that he didn't like it.
 
-*Measuring,* he thought. *That's what all of it was. The market, the road, the camp. He didn't want the children. He didn't want an ox.*
-
-*He wanted to see what I'd do.*
+*I don't like this,* he thought. *I don't like this at all.*
 
 The Greyback crouched, every great muscle drawn tight. Behind it the weeping man flung one hand out toward Aldric, palm open, the one gesture the door had never thought to stop, and his whole face said, as plainly as any word, *run.*
 
@@ -156,7 +154,7 @@ It was thirty yards. It covered them in a heartbeat and a half, with a speed no 
 
 *Two.* He felt his teeth go. *Three.* The second blow came down like the end of the world, and he went onto one knee in the grass with his arms over his head.
 
-*Four. Five.* The watcher was looking through the Greyback's eyes. He could feel it even through the blows: that calm, pen-in-hand regard, taking down every flinch.
+*Four. Five.* Something was looking through the Greyback's eyes. He could feel it even through the blows: a calm, patient regard that seemed to notice every flinch.
 
 *Six.*
 
@@ -202,9 +200,9 @@ Behind it the man had gone down on his knees. Not hurt. The wave had struck him 
 
 The thread in his chest *snapped.*
 
-He felt it go, a thin cold line taut for a quarter of an hour, parting in the dark like a harp string. And along it, going out, he felt the watcher *flinch.* Just for an instant. A hair's breadth of startled attention, quite unguarded, quite human.
+He felt it go, a thin cold line taut for a quarter of an hour, parting in the dark like a harp string. And along it, going out, he felt whatever it was *flinch.* Just for an instant. A hair's breadth of startled attention, quite unguarded, quite human.
 
-*He didn't expect that.*
+*Did it not expect that?*
 
 *Four. Five. Six.* The Greyback sank. Its forelegs folded, and it lay down in the flattened grass with a long exhalation and put its great head on the earth, and its eyes went slowly dull.
 
@@ -258,7 +256,7 @@ He laughed, once, horribly, and wiped his eyes with the back of a cracked wrist.
 
 The soldiers came through the hawthorn a moment after.
 
-There were twenty of them, quick and quiet, spread in a loose arc, in plain brown under steel. At their head walked a young woman with a captain's knot on her shoulder and a face that gave away nothing, and behind her, a little apart, with one hand resting on the hilt of a plain sword in a plain scabbard, came a man in white armour trimmed with dark iron-grey. The trim caught no light at all, as though the metal had decided not to be noticed.
+There were forty of them, quick and quiet, spread in a loose arc, in plain brown under steel. At their head walked a young woman with a captain's knot on her shoulder and a face that gave away nothing, and behind her, a little apart, with one hand resting on the hilt of a plain sword in a plain scabbard, came a man in white armour trimmed with dark iron-grey. The trim caught no light at all, as though the metal had decided not to be noticed.
 
 The man in white walked to the edge of the hollow, and stopped.
 
@@ -270,7 +268,7 @@ Then he said, quite quietly, in a voice with no hurry in it at all:
 
 "Is that him, Aris?"
 
-"It is, Paladin."
+"It is, sir."
 
 "Take him. Gently."
 
@@ -290,13 +288,9 @@ Aldric looked up.
 
 "The boy. On your feet." It wasn't harsh. "You've no business in this hollow, and the Crown has none with you." The patient eyes rested on his face. "Captain Aris. See this young man to the gate. Quickly, and without conversation."
 
-"Sir, I—" Aldric's voice cracked. "I was — he's not — there was a *man* behind it, there was someone looking through the—"
+Aldric opened his mouth. *There was something behind it. Something looking through its eyes.* He could hear how that would sound: a boy with a bloody nose and a torn sleeve, in a hollow full of soldiers. He shut his mouth and nodded.
 
-"Boy."
-
-Just that, in the same level voice, and Aldric stopped as if he'd walked into a wall.
-
-"Whatever you've seen," said the man in white, "you'll have a fair hearing. It won't be here, and it won't be today." His eyes didn't leave his face. "Go home."
+"Whatever you've seen," said the man in white, as though the nod had been an answer, "you'll have a fair hearing. It won't be here, and it won't be today." His eyes didn't leave his face. "Go home."
 
 He turned away. He walked across the flattened grass to where the Greyback lay, and knelt beside it, and put his hand, quite gently, on the great grey neck.
 

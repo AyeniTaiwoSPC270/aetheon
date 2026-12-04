@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2220
+word_count: 2118
 ---
 
 # Chapter 44: The Look
@@ -77,7 +77,7 @@ He turned, then. He looked at Aldric for exactly as long as it took to look prop
 
 Nessa Croft found him by the overturned tables.
 
-She was still in her placement sash from the ceremony, arms folded, watching the faculty work with the flat assessing look she gave everything that wasn't a spell diagram. She didn't say hello. She never did.
+She stood with her arms folded, watching the faculty work with the flat assessing look she gave everything that wasn't a spell diagram. She didn't say hello. She never did.
 
 "My mother's sent a runner," she said, to nobody. She was looking at Aldric. "She wants to know whether the Council was the target or the Principal specifically. Nobody's told her either, which she's taking personally, because people generally do tell her things."
 
@@ -137,21 +137,9 @@ Recognition.
 
 The look of someone who had come to this place already knowing a face, and had found it in the crowd, exactly where he'd been told it would be.
 
-The man lifted one hand.
+Aldric's breath stopped. No stranger had ever looked at him like that: as though the question the man had come to answer had just been answered.
 
-Not a wave. Not a threat. Slowly, with an odd, almost courteous deliberation, he laid two fingers flat against the centre of his own chest. Just below the collar. Over the breastbone.
-
-Twice.
-
-Aldric's breath stopped.
-
-That was where it lived. The place behind the sternum where the pressure had always begun: the coal in the banked fire, the silver, the door. A place he had never named aloud to anyone. Not to Maren. Not to Daran. Not to Rynn, or Solen, or Lirien, who knew nearly everything and had never once been told where to look.
-
-He hadn't said it. He hadn't ever said it.
-
-*He knows where it is.*
-
-The man lowered his hand. For a moment longer he went on looking, and there was something in his face, now that Aldric could bear to look at it, that wasn't triumph either. It was nearer to wonder. Or to pity.
+For a moment longer the man went on looking, and there was something in his face, now that Aldric could bear to look at it, that wasn't triumph either. It was nearer to wonder. Or to pity.
 
 Then he turned and walked, quite unhurriedly, back into the trees, and the dark closed over him like water.
 
@@ -181,7 +169,7 @@ He came up the grass slowly, a tall thin shape against the lanterns, with his ha
 
 The words were in his mouth. He could feel them there, exactly shaped. For a year he'd told Solen things, a little at a time, sideways, at the speed Solen's patience could bear. He'd told him about Records and Dross and the Greyback's torn feet. He had never told him about a door.
 
-If he told him now, Solen would work it out. He would do it before the sentence was finished, in that flat patient way, and he'd say *breastbone,* and he'd say *how does a stranger know,* and then the two of them would stand at a wall at the edge of the world with the sum on the grass between them and no way at all to make it come out kind.
+If he told him now, Solen would work it out. He would do it before the sentence was finished, in that flat patient way, and he'd say *a stranger looked at me like he knew me,* and he'd say *how does a stranger know,* and then the two of them would stand at a wall at the edge of the world with the sum on the grass between them and no way at all to make it come out kind.
 
 "Nothing," said Aldric.
 
@@ -221,11 +209,11 @@ He went on up the lawn toward the long tent, with the lanterns making a thin gol
 
 Aldric stood at the wall alone.
 
-The trees were very dark now. The torches had gone deep into them, small as sparks. Somewhere in there a man in a catering apron was walking away through the wood, and he knew exactly where to put two fingers on a boy who had never said it to a soul.
+The trees were very dark now. The torches had gone deep into them, small as sparks. Somewhere in there a man in a catering apron was walking away through the wood, and he had known Aldric's face across forty strides of dusk.
 
 It hadn't been a threat, or a signal, or a warning.
 
-It had been a greeting.
+It had been recognition.
 
 ---
 

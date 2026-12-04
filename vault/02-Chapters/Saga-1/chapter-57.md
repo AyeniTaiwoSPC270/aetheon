@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2098
+word_count: 2131
 ---
 
 # Chapter 57: The Last Ordinary Week
@@ -40,6 +40,8 @@ Rynn looked between the two of them like a man watching a match he'd bet on and 
 It was the last week of term, and the whole of Greyveil had gone soft at the edges.
 
 The signs were everywhere, if you knew where to look. Trunks stood open in the dormitory corridors, half-packed and mostly abandoned, as though their owners had wandered off to reconsider. Second-years crossed the courtyard in loose clumps, carrying things they had no business carrying: a lamp, a chair, one enormous potted fern that two boys were moving between them with the terrible solemnity of a coffin. The lists for next year's sections went up on the east board on Friday. Everyone pretended not to be waiting for them. The pretence had lasted, at last count, about six hours.
+
+Doven, who had been handed a pot of Ashford root oil and a stern message from Wyla, had received both with such grave delight that Aldric had been obliged to study the ceiling.
 
 And nobody, Aldric noticed, knew what to do with the year.
 
@@ -181,7 +183,7 @@ The trunk lay open on the floor where he'd left it that morning, empty except fo
 
 And somewhere in a building he'd walked past a thousand times, in the dead of a night with no clerk in it, someone had opened a locked back room and lifted two slips of grey paper from behind the last page of a boy's file. The one that said *variance.* The one that said *stray.* The only written proof, anywhere in the kingdom, that the Bureau had closed Ashford in six days.
 
-*The Crown has filed it,* he thought.
+*The Crown has closed it,* he thought.
 
 *And now somebody's taking the file away.*
 

@@ -32,11 +32,7 @@ For a while neither of them spoke. The courtyard was black and cold. The window 
 
 "I said it on a lawn," said Solen, "while a boy lied to me. I thought it was the sort of remark that ought to be made once, and then not referred to again, out of consideration."
 
-"The man in the trees," said Aldric. "The night of the attack. He stopped. He looked at me. And he put two fingers on his chest. Here." He pressed them to his breastbone, and felt it, the old banked place under the bone, quiet. "Twice. Like he was greeting me."
-
-Solen said nothing.
-
-"That's where it lives. The thing. It starts there. It always has. I've never told anyone, not even you, not Lirien. And a stranger in a catering apron knew."
+"The camp," said Aldric. "The man at the south gate, and what I think it was for. I haven't told you all of it. I'd like to."
 
 He had expected a long silence. He'd expected Solen's eyes going over him like a ledger, looking for the line that didn't add.
 
@@ -48,7 +44,7 @@ It was a very small thing to say. It was said with no weight at all. But there w
 
 "It's late," said Aldric.
 
-"It is." Solen's hands, which had never once in a year been anything but exact, lay open on his knees. "I'd like it noted that I've worked out most of it. The door. The camp. I haven't the shape, but I've the edge of it. I knew when you lied, on the lawn, that it wasn't a small thing you were keeping. I didn't know how large."
+"It is." Solen's hands, which had never once in a year been anything but exact, lay open on his knees. "I'd like it noted that I've worked out some of it. The map. The camp. I haven't the shape, but I've the edge of it. I knew when you lied, on the lawn, that it wasn't a small thing you were keeping. I didn't know how large."
 
 "I'm sorry."
 
@@ -56,9 +52,9 @@ It was a very small thing to say. It was said with no weight at all. But there w
 
 Aldric told him the rest.
 
-He told him about the camp, and the thread, and the man at the end of it, and the watcher in a Greyback's eyes. About a window, and a pen, and *measuring.* About Ashford. He told him what he thought a Greyback in a market had been for. He said it plainly, as he'd have said a sum, and it came out of him without any of the shaking he'd braced for.
+He told him about the camp, and the man who couldn't say a true word, and the Greyback that had been called off in the middle of a kill. He told him about the two Greybacks, and the east road, and the pattern on Solen's own map. Then he told him what he was afraid a Greyback in a market had been for. He said it plainly, as he'd have said a sum, and it came out of him without any of the shaking he'd braced for.
 
-*Ashford wasn't an accident. It was sent. And I was what it was sent for.*
+"I think Ashford wasn't an accident," he said. "I think it was sent, and I think I was what it was sent for."
 
 Solen listened to the whole of it without interrupting. When it was done, he sat very still for a long moment.
 
@@ -100,7 +96,7 @@ It took until the lamp was nearly dry. He crossed out the first line four times.
 
 *The Greyback at Ashford was not a stray. I think somebody sent it. I think they walked it four days from the forest on a road it should never have crossed, and put it in the market on the one day I'd be there. I think it was a test, and I think the test was me.*
 
-*I can't prove it. I have a ranger's note and a map and a man's face. A week ago I stood in a ditch and watched another one being steered by someone I couldn't see. The man at the end of the rope has been caught. His name is Drel Voss. He couldn't say a true word to me, and he cried the whole time. The Crown has written a notice that says Ashford was his. It says it very quietly. Nobody has told you.*
+*I can't prove it. I have a ranger's note and a map and a man's face. A week ago I stood in a ditch and watched another one being steered by someone I couldn't see. The man at the end of the rope has been caught. His name is Drel Voss. He couldn't say a true word to me, and he cried the whole time. The Crown has posted a notice that calls him a beast-handler and says the matter is closed. It doesn't mention Ashford. Nobody has told you anything.*
 
 *The thing that happened in the market was not the only time. It's been happening all year. It's something I carry, and I'm learning how to hold it, and I'm not frightened of it now. I thought you should know that, in case you were frightened for me. Maren, you said "Good." I've thought about that more than anything anyone's said to me. I think I understand it better now.*
 
@@ -120,15 +116,15 @@ It felt like putting down a very heavy sack. It felt like a thing that couldn't 
 
 ---
 
-The Crown's fast post left the lower gate at first light, and the clerk in the little stone office took his letter, and his nine silver, without a flicker.
+The Crown's fast post left the lower gate at first light, and the clerk in the little stone office took his letter, and the post-chit the Academy issued for such things, without a flicker.
 
-"Ashford," he said. "South road. Two days to the district, a day to the village, if the relay's kind. You'll not have an answer for a week."
+"Ashford," he said. "South road. Four days by road, and the same back, if the relay's kind. You'll not have an answer for eight or nine days."
 
 "I'll wait."
 
 "They all say that." He stamped it, and dropped it into a leather bag. "Most don't."
 
-The academy emptied over the next four days.
+The academy emptied over the next week.
 
 It went the way a tide goes out, slowly and then all at once. The carriages first, with their crests, rolling down the hill in a line. Then the carts, the tall ones with the families' painted names. Rynn went on the second morning, arm and all, with his sister, who turned out to be a tall serious girl of twelve who looked at Aldric as if she'd heard a great deal and meant to check. Rynn hugged him very hard with one arm and said, *I'm not saying goodbye, it's a rude word,* and left at a dead run to catch the cart, and could be heard for a quarter of a mile.
 
@@ -138,7 +134,7 @@ It said, in his small flat print: *A dozen things I have counted that have no ex
 
 Aldric put it in his pocket with his mother's letter.
 
-On the fifth day, the south carts went last.
+On the ninth day, the south carts went last.
 
 ---
 
@@ -162,7 +158,7 @@ He took it. He stood in the road, with a cart waiting and a carter shouting some
 
 *Josse read it twice. He then went out to the workshop and did not plane anything for an hour. I have not known him do that.*
 
-*A man came from the Crown on Tuesday with a cart and a ward crystal wrapped in sacking. They set it on a post by the well on Thursday, with a great deal of ceremony and a clerk. Wyla wept. Tam Orvish says it is the ugliest thing in the district. It is the first thing the Crown has ever sent us that was not a tax. I have said I will believe in it when it has been here a winter.*
+*A man came from the Crown last week with a cart and a ward crystal wrapped in sacking. They set it on a post by the well on Monday, with a great deal of ceremony and a clerk, three days before your letter came. The clerk said it was ordered when the Crown posted its notice about the beast-handler, and not before. Wyla wept. Tam Orvish says it is the ugliest thing in the district. It is the first thing the Crown has ever sent us that was not a tax. I have said I will believe in it when it has been here a winter.*
 
 *Josse asks me to tell you this, and I'll put it down as he said it.*
 
@@ -194,7 +190,7 @@ He folded the letter along its creases and put it in his pocket over his heart.
 
 "Yes," said Aldric.
 
-He picked up his trunk, and found it was easier to carry than it had been. He climbed up onto the tailboard of the last cart on the south road, with his coat in his lap and his back to the mountain, and looked down the long pale road toward a village he had been running from and toward for sixteen years.
+He picked up his trunk, and found it was easier to carry than it had been. He climbed up onto the tailboard of the last cart on the south road, with his coat in his lap and his back to the mountain, and looked down the long pale road toward a village he had been running from and toward all his life.
 
 The cart began to move.
 

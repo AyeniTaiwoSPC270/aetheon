@@ -147,7 +147,7 @@ It did not.
 
 He considered — again — taking it to Bavel formally. The two of them together, two instructors, three observations, a written request sent upstairs. He had considered it twice already and talked himself out of it both times, and he turned the reason over once more to make sure it still held.
 
-It held. A single anomalous reading, closed once, could be put down to a nervous examiner. A joint report from two faculty members could not. Whoever had folded the first flag would have to either let the second stand — which meant an investigation, with a fifteen-year-old's name at the centre of it — or fold it too, with a signature bold enough to bury two instructors at once. And if they buried it, Maret and Bavel would no longer be two quiet men watching. They would be two men on record as having asked the wrong question of the wrong office.
+It held. A single anomalous reading, closed once, could be put down to a nervous examiner. A joint report from two faculty members could not. Whoever had folded the first flag would have to either let the second stand — which meant an investigation, with a first-year's name at the centre of it — or fold it too, with a signature bold enough to bury two instructors at once. And if they buried it, Maret and Bavel would no longer be two quiet men watching. They would be two men on record as having asked the wrong question of the wrong office.
 
 A door closed once could be reopened, by someone with better proof and better timing. A door closed twice tended to stay shut.
 
@@ -159,7 +159,7 @@ He picked up the pen. The notebook was not for conclusions; he had never once wr
 
 Then he sat with the pen still touching the page, because the honest problem was not that he didn't know what he had seen. It was that he didn't know what to compare it *to*.
 
-A boy did not arrive at an entrance hall out of nowhere. He arrived from somewhere. And whatever was in him had been in him there too, for fifteen years, in a village Maret had never thought about once in his life.
+A boy did not arrive at an entrance hall out of nowhere. He arrived from somewhere. And whatever was in him had been in him there too, all his life, in a village Maret had never thought about once in his life.
 
 He looked at the word for a long moment.
 

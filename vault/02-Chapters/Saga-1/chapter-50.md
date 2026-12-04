@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2458
+word_count: 2499
 ---
 
 # Chapter 50: The South Gate
@@ -40,6 +40,8 @@ The Greyback had halved the distance. It came on at its steady, even walk, with 
 Seventy yards.
 
 *Fifty.*
+
+He glanced back once at the gate, half a mile off. A sentry stood on the arch with a spear, small as a pin, looking the other way up the road. Nobody on that wall had been told it was real.
 
 "*Aldric,*" said Rynn.
 

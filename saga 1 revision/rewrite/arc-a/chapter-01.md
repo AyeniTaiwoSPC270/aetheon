@@ -218,7 +218,7 @@ Daran had already pulled the pamphlet out of his jacket and was cross-referencin
 
 They ended up in the field.
 
-They didn't decide to. It was where they went when a day was over and neither of them wanted to say so. Aldric sat on the fence. Daran leaned on the top rail beside him, forearms crossed, looking south.
+They didn't decide to. It was where they went when a day was over and neither of them wanted to say so. Aldric sat on the fence. Daran leaned on the top rail beside him, forearms crossed, looking north.
 
 The light had gone long and gold. The grass was taller than it had been six weeks ago and had stopped being polite about it.
 
@@ -236,7 +236,7 @@ Daran didn't look back. "I'm faster on the written. You read people better. It's
 
 "I've always kept score," Daran agreed. "Now I'm telling you the score. It's more efficient."
 
-Something moved on the south road.
+Something moved on the north road.
 
 A figure between the treeline and the first bend, walking with a staff. Robes the colour of road dust, a long unhurried stride, the ease of a person who had walked a great distance and intended to walk further. The staff caught the last of the sun once, twice — a short white glint, there and gone — and then the road bent and the trees took him.
 

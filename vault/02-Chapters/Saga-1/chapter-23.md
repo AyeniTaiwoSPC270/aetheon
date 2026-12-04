@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2010
+word_count: 2011
 ---
 
 # Chapter 23: The Fix
@@ -29,7 +29,7 @@ They were in the corner of the library nobody used for studying, where dust hung
 
 "That's bleak."
 
-"That's a Tuesday," said Nessa, "in my family."
+"That's an ordinary morning," said Nessa, "in my family."
 
 It took him a moment to realise it had been a joke. She delivered them flat enough to miss, which he suspected was how she liked them to land.
 

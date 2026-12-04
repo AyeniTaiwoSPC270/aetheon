@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2065
+word_count: 2190
 ---
 
 # Chapter 21: The Quiet
@@ -23,13 +23,13 @@ word_count: 2065
 
 "It's the correct word."
 
-"There are *nine pairs*. I'm *ninth*. Ninth is a position. Ninth is a place on a board. People have *heard* of ninth."
+"There are *ten posts*. I'm *tenth*. Tenth is a position. Tenth is a place on a board. People have *heard* of tenth."
 
-"Ninth of nine is last," said Aldric. "You're describing last in a nicer coat."
+"Tenth of ten is last," said Aldric. "You're describing last in a nicer coat."
 
 Rynn looked at Bavel's board with the face of a man who believed that if he stared at bad news long enough it would apologise. The morning drill had left a fine grey dust over everything, including his opinion of himself.
 
-"You were ninth," said Solen, not looking up, "because on the walk back you tried to shoulder Halvon's post over, missed, and lost your last cast."
+"You were tenth," said Solen, not looking up, "because on the walk back you tried to shoulder Halvon's post over, missed, and lost your last cast."
 
 "That's not relevant."
 
@@ -111,7 +111,7 @@ Aldric followed the line of Solen's eyes without moving his head. Across the cou
 
 "Probably reading," said Rynn. "People read near windows. It's a whole thing."
 
-"He was watching Rynn for the first four minutes," said Solen. "While you were shouting about ninth. He's been watching Vane since."
+"He was watching Rynn for the first four minutes," said Solen. "While you were shouting about tenth. He's been watching Vane since."
 
 Rynn stopped being unbothered.
 
@@ -151,7 +151,15 @@ Solen hadn't moved.
 
 Solen looked at him with his level grey eyes, for a long moment, the way he looked at a sum that hadn't come out even. Then he looked away.
 
-"Perhaps," he said.
+"Perhaps," he said. Then, to Rynn: "You ought to ask the duty clerk whether your last night went into the book. Logs get closed at the end of the cycle."
+
+"It did," said Rynn. "Forty-three brackets. I was *there.*"
+
+"Then it costs you nothing to check."
+
+"It costs him a walk to the one window in the building where Crest might still be looking," said Aldric. "Leave it. He's done. Don't go poking at a clerk when nobody's asking."
+
+Rynn shrugged, visibly relieved, and let it go.
 
 Aldric let it go. Solen hedged everything; it was what Solen did. Aldric had built the case. He'd checked every joint.
 
@@ -173,7 +181,7 @@ Aldric's feet slowed before he told them to.
 
 A rustle of paper. A murmur Aldric couldn't make out. The duty clerk.
 
-"The last night in particular," Crest said. "If you wouldn't mind checking. He was in rather a hurry to be finished, I gather. People in a hurry miss things."
+"A friend tells me he left in rather a hurry on the last evening," Crest said, "and wasn't seen at your window at the bell. I expect she's mistaken. If you wouldn't mind checking. People in a hurry miss things."
 
 More rustling. Longer this time.
 
@@ -182,6 +190,8 @@ Then the clerk's voice, closer, puzzled: "…That's odd."
 "Is it?" said Crest, with no surprise in his voice at all.
 
 Aldric stood in the corridor with his satchel strap in his fist.
+
+*A friend. She.* Seya had spent half of lunch frowning at Rynn, and he had put it down to the stew.
 
 *The last night.*
 
@@ -205,7 +215,7 @@ Because Crest had been busy, looking somewhere else.
 
 *It was never for you,* Aldric thought. *You just happened to be standing where it used to point.*
 
-And last night, on a staircase, he had told Rynn he could stop bracing.
+And last night, on a staircase, he had told Rynn he could stop bracing. He had told him not to check the book.
 
 From the alcove, Crest's voice came again, warm now, gracious, the voice of a boy doing a small civic favour.
 

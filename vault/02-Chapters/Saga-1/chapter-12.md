@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2015
+word_count: 2075
 ---
 
 # Chapter 12: Circuit Fundamentals
@@ -209,6 +209,8 @@ Maret didn't say anything.
 *Two.*
 
 Aldric's thread didn't waver. He had the strangest feeling he was being read.
+
+He hadn't done anything to make it hold. That was the odd part. Down the bench, every other thread in the room frayed at the edges like wet rope, and his simply stayed, a hair thinner than it had any right to be and a shade too pale, as if something under it were holding it still without being asked.
 
 He'd had it once before. In the Ashford guild hall, when the assessor had checked his result twice and said nothing at all. It was the same pause. It even had the same shape.
 

@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2220
+word_count: 2236
 ---
 
 # Chapter 26: Sharp
@@ -112,7 +112,7 @@ He let her get three steps before he found the only honest thing left to say.
 
 She stopped. Didn't turn round. For a moment he thought that was going to be the whole of her answer — silence, the gate, the usual exit — and he was already composing the version of this conversation he'd tell no one, when she spoke again, quieter, to the gate rather than to him.
 
-"You held the stone for eleven seconds before it went," she said. "Everyone else in that room was looking at the crack in the ceiling. I was counting." A pause, brief, deliberate. "You should ask yourself what changes, between the tenth second and the next one, that you can't feel happening. I don't think it's random. I think it's a threshold, and I think you're the only person in this academy who's had three separate chances to notice that and hasn't."
+"You held the stone for eleven seconds before it went," she said. "Everyone else in that room was looking at the crack in the ceiling. I was counting." A pause, brief, deliberate. "You should ask yourself what changes, between the tenth second and the next one, that you can't feel happening. I don't think it's random. I think it's a threshold: about ten seconds, give or take one, after you stop holding it down, the lid lifts. And I think you're the only person in this academy who's had three separate chances to notice that and hasn't."
 
 She left before he could answer that either — out through the gate at her own unhurried pace, the gap the yard always made for her closing up behind her the moment she was gone, and Aldric stood alone by post seven with a rag still balled in one hand, turning over the fact that she hadn't just watched the burst.
 

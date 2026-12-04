@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2641
+word_count: 2628
 ---
 
 # Chapter 36: Lirien's Match
@@ -228,8 +228,6 @@ For a long time, Lirien didn't say anything at all.
 Under her palm, the frost had stopped growing.
 
 "She wrote that she would be in the box," she said at last, in a voice so quiet he almost didn't catch it. "And that I wasn't to look for her." She stopped. "So I didn't. For three weeks I told myself I wouldn't. And then I knelt down and put my hand on the sand, and I looked."
-
-*Win,* her mother had written. He hadn't read it. He didn't have to.
 
 "She didn't come," said Aldric.
 

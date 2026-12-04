@@ -116,7 +116,7 @@ Aldric said nothing.
 
 "I don't need—" She did turn then. Her face was very composed and very pale, and her eyes, which she'd kept on a book for a year, were quite bright. "I don't need three. That's absurd. I don't know four people."
 
-"Then give two to Rynn. He's got a sister." He held out his hand. "And one to anyone who won't expect you to be grateful."
+"Then give two to people you like." He held out his hand. "And one to anyone who won't expect you to be grateful."
 
 She looked at the wax-sealed form on the wall beside him. She hadn't seen him pick it up. He'd taken it from the boy's hand without thinking, and the boy had let him, out of sheer shock.
 

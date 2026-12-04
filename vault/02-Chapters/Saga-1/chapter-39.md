@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2850
+word_count: 2853
 ---
 
 # Chapter 39: The Semifinal
@@ -35,7 +35,7 @@ Behind him, in the high tiers, four thousand people had gone quiet in the partic
 
 "Crest lost," Solen had said at breakfast.
 
-He'd said it the way he said everything. Flat, final, setting a page beside Aldric's cup. "His semifinal. An hour ago. Ardell, in four exchanges." A pause, the smallest concession to something that might, on a different boy, have been regret. "Cleanly. Without any shame in it. I don't recommend asking him about it today."
+He'd said it the way he said everything. Flat, final, setting a page beside Aldric's cup. "His semifinal. An hour ago. Ardell. Nine minutes, and then one bolt." A pause, the smallest concession to something that might, on a different boy, have been regret. "Cleanly. Without any shame in it. I don't recommend asking him about it today."
 
 Aldric had thought about a boy at the foot of a stair, with sand on his cheek and his hands folded, and a lean grey man saying *mercy is a tax.* He'd waited for the old flat coldness, the satisfaction of a ledger balancing. It didn't come. What came instead was something awkward and unfamiliar, like putting on a coat that fitted someone else better.
 
@@ -161,7 +161,7 @@ It was quiet there. He'd expected a storm, and it was only a room. A dim, close,
 
 He watched it.
 
-He didn't push. He didn't clamp. He didn't do any of the things that had put crescents in his palms on a south road or made his hands shake in a common room. He only *looked*, with the patience of a boy who'd once waited three hours at a window for a letter, and who knew that waiting is a way of paying attention.
+He didn't push. He didn't clamp. He didn't do any of the things that had put crescents in his palms on the north road or made his hands shake in a common room. He only *looked*, with the patience of a boy who'd once waited three hours at a window for a letter, and who knew that waiting is a way of paying attention.
 
 *Seven.*
 

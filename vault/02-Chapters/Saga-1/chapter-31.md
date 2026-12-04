@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2015
+word_count: 2046
 ---
 
 # Chapter 31: The Notice Board
@@ -44,6 +44,8 @@ Somewhere in there was a beast.
 "Spring," said Solen. "Last year."
 
 He said it the way he said everything: flat, final, already arranged. He'd worked it out on the way over, on the back of a folded page.
+
+Aldric had told him everything Dross said, the night before, on the east stair, in the order Dross had said it. Solen had made him repeat the dates twice.
 
 "Dross was held back at the year-end review. He said they took him off the shelves the week after he asked, and failed him three months after that. Count back three months, then a week. He saw the report in late spring." Solen pulled a volume from the shelf and set it on the reading table with a soft, heavy thump. "Last spring's notices. Three volumes. Perhaps four hundred pages. We'll be done by curfew."
 
@@ -143,7 +145,7 @@ He said it in exactly the voice he used for everything. Flat. Exact. A measureme
 
 "Say that again," said Rynn, delighted.
 
-"I was wrong. I built three nights of reading on a count from the wrong day." Solen refolded the page along a new crease. "Dross told me himself, in his own words, that the notice was posted first. I heard it. I didn't hold it against my own number." A pause. "That's careless."
+"I was wrong. I built three nights of reading on a count from the wrong day." Solen refolded the page along a new crease. "Dross told you, in his own words, that the notice was posted first. You told me. I heard it. I didn't hold it against my own number." A pause. "That's careless."
 
 "It's *human*," said Rynn. "It's the most human thing you've ever done. I want to frame it."
 

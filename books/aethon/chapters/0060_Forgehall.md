@@ -84,9 +84,9 @@ Instead, from the keystone of the arch, on a chain as thick as a man's wrist, hu
 
 A plain bar. It swung a little in the wind and didn't make a sound.
 
-At the end of the table, with his arms folded and his scarred face expressionless, stood a lean, grey-stubbled man in the tabard of the King's sword. He didn't look at Daran. He didn't look at anyone. He was, Daran understood, standing exactly where he'd said he'd be, which was in the one place on the whole border where a man who had been told *under* could watch other men be told something else.
+At the end of the table, with his arms folded and his scarred face expressionless, stood a lean, grey-stubbled man in plain grey leather, with a scar that ran up into his collar. He didn't look at Daran. He didn't look at anyone. He was, Daran understood, standing exactly where he'd said he'd be, which was in the one place on the whole border where a man who had been told *under* could watch other men be told something else.
 
-*You turn up anyway,* the captain had said, in an inn, over a cup, *if you're waiting to feel ready, lad, you'll be waiting at the gate when they shut it.*
+*You turn up anyway,* the man had said, in an inn, over a cup, *if you're waiting to feel ready, lad, you'll be waiting at the gate when they shut it.*
 
 Daran found he didn't feel ready. It didn't seem to matter.
 
@@ -164,7 +164,7 @@ That time, it hadn't counted.
 
 This time it did.
 
-At the end of the table, the grey-stubbled captain in the King's tabard had not moved. But the very corner of his mouth, the left, where the scar ran up into his collar, had moved a fraction of an inch.
+At the end of the table, the grey-stubbled examiner with the scar had not moved. But the very corner of his mouth, the left, where the scar ran up into his collar, had moved a fraction of an inch.
 
 "Again," said the woman.
 

@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2024
+word_count: 2026
 ---
 
 # Chapter 29: Varen
@@ -29,7 +29,7 @@ Aldric went very still.
 
 "*Solen.*"
 
-"Varen." Solen didn't look up. He kept sorting. "Second-year. The one at the window. House unremarkable enough that I hadn't bothered learning it until this week, which I suspect was rather the point."
+"Varen." Solen didn't look up. He kept sorting. "Second-year. The one at the window. House old and quiet enough that I hadn't bothered learning it until this week, which I suspect was rather the point."
 
 "You just said it like it was the seating chart."
 

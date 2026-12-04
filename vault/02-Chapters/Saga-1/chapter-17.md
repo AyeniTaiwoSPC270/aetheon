@@ -21,7 +21,7 @@ word_count: 2002
 
 The trick to breaking curfew was to walk like you had every right to be doing it.
 
-Aldric had been walking like that since he was nine and stealing apples from Presswick's tree, so the first two corridors were almost boring. It was the yard gate that worried him. Not because it was guarded — it was always guarded, that was the point of a gate — but because he had no idea what happened to a first-year caught on the wrong side of it after block curfew, and he would have preferred to find out some other night.
+Aldric had been walking like that since he was small and stealing apples from Presswick's tree, so the first two corridors were almost boring. It was the yard gate that worried him. Not because it was guarded — it was always guarded, that was the point of a gate — but because he had no idea what happened to a first-year caught on the wrong side of it after block curfew, and he would have preferred to find out some other night.
 
 Tonight he had a question that wouldn't wait.
 

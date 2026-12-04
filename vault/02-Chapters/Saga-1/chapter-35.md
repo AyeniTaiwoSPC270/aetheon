@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2311
+word_count: 2321
 ---
 
 # Chapter 35: Bale
@@ -93,11 +93,11 @@ He understood.
 
 It was not a fight. Not yet. It was a recital.
 
-Bale was playing back a year of notes, bolt by bolt, aimed at the boy those notes described — a boy who stood half a step off-centre when he tired, who reset his stance after every cast with the same foot on the same beat, who favoured his right. That boy had been real, once. In autumn. A boy who had learned to be small in a village and then in a yard and had never once thought about where his own feet were.
+Bale was playing back months of notes, bolt by bolt, aimed at the boy those notes described — a boy who stood half a step off-centre when he tired, who reset his stance after every cast with the same foot on the same beat, who favoured his right. That boy had been real, once. In autumn. A boy who had learned to be small in a village and then in a yard and had never once thought about where his own feet were.
 
 But three weeks of nights in the dark, being hit in the stomach by a girl who didn't go easy, had taught Aldric exactly where his feet were, and Lirien's fourth night had taught him to keep his weight on the balls of them, dead centre, and not move until it mattered.
 
-Bale was firing at a ghost. A very good ghost. A ghost with a year of loving detail in it.
+Bale was firing at a ghost. A very good ghost. A ghost with months of loving detail in it.
 
 *He doesn't see me,* Aldric thought. *He sees the notebook.*
 
@@ -113,13 +113,13 @@ Bale fired. Bale reset: his left foot lifted, slid back a hand's width, settled.
 
 *Same foot. Same beat.*
 
-Bale's own tell. A year of notes on Aldric, and not one line about himself.
+Bale's own tell. Months of notes on Aldric, and not one line about himself.
 
 ---
 
 He didn't use it. Not then.
 
-Anyone with a year of preparation would have a second act, and Aldric was not going to be taken by one while he was busy being pleased with himself. He waited. He raised his shell and let Bale spend three more bolts testing it, each at the same seam, each on the twelfth or later. Never early. Twice Bale simply let the clock run past the twelfth and stood there in the quiet, letting the silence ask its own questions. Aldric held the shell without letting his attention drift to the other side.
+Anyone with months of preparation would have a second act, and Aldric was not going to be taken by one while he was busy being pleased with himself. He waited. He raised his shell and let Bale spend three more bolts testing it, each at the same seam, each on the twelfth or later. Never early. Twice Bale simply let the clock run past the twelfth and stood there in the quiet, letting the silence ask its own questions. Aldric held the shell without letting his attention drift to the other side.
 
 *You stop watching one side the instant you decide the other is interesting,* Lirien had said. So he watched both. He felt the shell leak at the edges, felt it creak, and held it anyway. Bale tried a fourth bolt, and a fifth, and a sixth.
 
@@ -137,7 +137,7 @@ The pressure shifted.
 
 It happened at the fourth minute, just as the crowd noise had begun to press behind his ears. A hair's weight in the dark at the back of him. Someone standing very still, moving a little on one foot.
 
-*Seven,* he thought. *Early. It's early.*
+*That's the stir,* he thought, the one that usually came around the seventh or eighth second. *Early. The number moves.*
 
 He'd learned what to do. It was the only thing he'd learned. You couldn't close a door you didn't know was opening, and you couldn't hold a shell and hold the door at once; the shell had to go, and then you had to be still, and then it settled.
 

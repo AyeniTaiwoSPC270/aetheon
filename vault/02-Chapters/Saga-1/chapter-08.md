@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2289
+word_count: 2291
 ---
 
 # Chapter 8: Greyveil
@@ -37,7 +37,7 @@ Aldric stood in the doorway and breathed.
 
 Aldric came back down the stairs slowly.
 
-Daran had three coins from his father and nothing else in the world. He had spent one of them so that Aldric wouldn't owe a stranger money. And then he'd walked out into a city of four hundred thousand people without telling anyone where.
+Daran had had a few coins from his father and nothing else in the world. He had spent some of them so that Aldric wouldn't owe a stranger money. And then he'd walked out into a city of four hundred thousand people without telling anyone where.
 
 That was Daran all over. He'd keep the score even if it ruined him.
 

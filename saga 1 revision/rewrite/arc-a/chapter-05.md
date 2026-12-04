@@ -28,7 +28,7 @@ Aldric looked at the drawing for longer than he needed to. He was thinking about
 
 Valdris Prime had been visible for an hour before they reached it, and for most of that hour Aldric had thought it was a ridge.
 
-Then it went on not getting smaller, and he understood. It was a wall. A pale stone line across the whole width of the world, with a city behind it that didn't bother to show itself over the top. You could see all of Ashford from its own south road, every roof, which chimney was Wyla's. Valdris Prime showed you a wall and let you work out the rest.
+Then it went on not getting smaller, and he understood. It was a wall. A pale stone line across the whole width of the world, with a city behind it that didn't bother to show itself over the top. You could see all of Ashford from its own north road, every roof, which chimney was Wyla's. Valdris Prime showed you a wall and let you work out the rest.
 
 The south gate was a queue, and the queue was a lesson in how many people there were in the world. Carts. Traders. A woman arguing with a gate guard about a basket and then, quite suddenly, not arguing. Two guards checked documents with the expression of men who had checked a thousand documents and expected the next thousand to be the same.
 
@@ -185,6 +185,8 @@ Six.
 Six was below the line.
 
 He read it again. The chalk didn't change.
+
+In the Ashford guild hall, on the plain village plate, Daran had come out with his face closed and said *Fine.* That plate had passed him. This instrument, the one that counted, hadn't.
 
 Seven, above. Eight. Nine. Ten. The numbers went on climbing over the line in a tidy column, and under the line, small and alone except for four, sat the number of the boy who had held the third diagram's position for a full minute, run the field forty times, read the appeals process just in case.
 

@@ -68,7 +68,7 @@ She didn't answer, which he decided, after some thought, was the answer.
 
 The second night he tried to be clever.
 
-He'd lain awake working it out. If the lean came around nine or ten, and clamping it wrecked the shell, then the answer was obvious: drop the shell *first*. Get ahead of it. Drop it at eight, before anything had a chance to lean, and nothing would come through.
+He'd lain awake working it out. If the lid lifted around ten, give or take one, and clamping it wrecked the shell, then the answer was obvious: drop the shell *first*. Get ahead of it. Drop it at eight, before anything had a chance to lean, and nothing would come through.
 
 He explained this to her. She listened to the whole thing.
 
@@ -96,7 +96,7 @@ He sat down in the sand again, hard.
 
 He lay in the sand and looked up at the stars over the yard wall and decided she was the most irritating person he had met in his life, and found that he didn't mind nearly as much as he should have.
 
-"It's not a number," she said, above him. "If it were a number, it would be the same every time. It isn't. In the yard with Halvon it took longer. With the stone it was shorter. The number moves. Something underneath it doesn't." She held a hand out. He looked at it. She didn't lower it. He took it, and her fingers were cold — properly cold, like a stone from a river — and she pulled him up without effort and let go at once.
+"It's not a number," she said, above him. "If it were a number, it would be the same every time. It isn't. In the yard with Halvon it took longer. With the stone it was shorter. The number moves, somewhere around ten or eleven. What's underneath it doesn't." She held a hand out. He looked at it. She didn't lower it. He took it, and her fingers were cold — properly cold, like a stone from a river — and she pulled him up without effort and let go at once.
 
 "Feel the thing underneath," she said. "Not the clock."
 

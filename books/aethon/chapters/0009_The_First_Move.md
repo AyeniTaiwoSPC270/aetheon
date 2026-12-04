@@ -56,6 +56,8 @@ The silence tightened.
 
 Milo, at his side, straightened importantly, a dog bringing in a stick.
 
+He had asked the clerk who took the transfer papers, Aldric supposed, and a porter from the south carts, and very probably the staff member Aldric had questioned the day before about where beast reports go, who would only have said that a first-year from Ashford had been wondering. It had been a perfectly reasonable thing to say. It was exactly the wrong one.
+
 "Charming place," Crest said. "No ward crystal. Two hundred people and a fence. And I'm told a Greyback walked straight through it last week, which I'd imagine was exciting." He let a beat go by. "So what did *you* do, Vane? While the monster was in the market?" Another beat. "Hide in a barrel?"
 
 Aldric's chest locked before he told it to.

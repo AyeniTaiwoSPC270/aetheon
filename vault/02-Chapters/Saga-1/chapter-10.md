@@ -8,7 +8,7 @@ characters: [Aldric Vane, Rynn]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2082
+word_count: 2060
 ---
 
 # Chapter 10: The Punch
@@ -169,15 +169,7 @@ The white-haired boy looked back at him. His face was very pale. Paler than it h
 
 Rynn thought about it. It had, actually, worked. He wasn't sure that made it less weird.
 
-"You're the one from Ashford," he said. "With the hair. And the axe."
-
-"Still yes to all three."
-
-"I'm Rynn."
-
-"I know. You sing through my wall."
-
-Rynn felt his face go hot. "That's — I didn't know anyone was on the other side of—"
+He opened his mouth to say thank you, or something near it, and found he didn't have the shape of it yet.
 
 "*Now,*" said the staff member.
 

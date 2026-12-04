@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2007
+word_count: 2006
 ---
 
 # Chapter 30: Dross
@@ -199,7 +199,7 @@ Behind him, Dross said, very quietly, as the door began to close:
 
 The door shut. The key turned.
 
-Aldric stood alone in the Records corridor, where a month ago a warden had caught him with an unlit lantern, and understood three things at once.
+Aldric stood alone in the Records corridor, where, last autumn, a warden had caught him with an unlit lantern, and understood three things at once.
 
 That there had been another beast. Before Ashford.
 

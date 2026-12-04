@@ -50,7 +50,7 @@ The room went on around them. Aldric did not hear it.
 
 He had given those words to Nessa Croft for free. He had not thought about who else was sitting in the room.
 
-"Bavel does shells on Thursday," said Crest, in the same gentle voice. "Do try to hold."
+"Bavel does shells next session," said Crest, in the same gentle voice. "Do try to hold."
 
 "Time," said Doven, and turned his book the right way up with a flourish. "A draw. You both lost to the clock. Beautifully, though."
 
