@@ -191,7 +191,7 @@ Then his eyes drifted down the far row, and the grin slipped.
 
 At the end of the far row, one shot at a time, a girl was firing.
 
-She stood a little apart from the rest. The yard had arranged itself around her without anyone quite deciding to. There was a gap on either side of her post, the sort of gap that opens when people know who's standing there.
+She stood a little apart from the rest. The yard had arranged itself around her without anyone deciding to. There was a gap on either side of her post, the sort of gap that opens when people know who's standing there.
 
 She raised a hand. A pale flash, a flat crack.
 

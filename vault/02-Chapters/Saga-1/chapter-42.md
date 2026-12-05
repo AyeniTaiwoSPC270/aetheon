@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2186
+word_count: 2182
 ---
 
 # Chapter 42: The Names
@@ -61,7 +61,7 @@ It was something Aldric hadn't heard it do all week. Not a hush. A complete, sud
 
 It lasted perhaps two seconds. Then it broke into a low fast murmur that ran backward through the boxes like something spilled.
 
-"*Ashwynne,*" said somebody, quite clearly. "They're *extinct.*"
+"*Ashwynne,*" said somebody, clearly. "They're *extinct.*"
 
 "They withdrew. They didn't die."
 
@@ -77,7 +77,7 @@ Torval, three places down, didn't move. He stood with the same unhurried stillne
 
 Aldric understood something he hadn't pieced together before. Whatever Torval's circuits had hidden from a reading, his name had been doing much the same thing for two generations. Quietly. On purpose. And a boy that unreadable might have had a great deal of practice.
 
-Torval turned his head. He looked along the line, at Aldric, at Rynn, and for a moment the broad slow face was entirely without guard.
+Torval turned his head. He looked along the line, at Aldric, at Rynn, and for a moment the broad slow face was without guard.
 
 *I'd rather they hadn't read it,* it said.
 
@@ -161,7 +161,7 @@ He was not tall. He wore the plain uniform of a Crown clerk, with a narrow sash 
 
 The arena was very quiet.
 
-"In accordance with Statute, the Bureau requires that the whole of the victor's assessment record be re-read, and his capacities reviewed under supervision, in the presence of an envoy of the Crown." He lifted his eyes from the page for the first time, and they were small and pale and quite without expression. "The Bureau proposes five days from now. At the Bureau's chambers. The Principal's attendance is requested."
+"In accordance with Statute, the Bureau requires that the whole of the victor's assessment record be re-read, and his capacities reviewed under supervision, in the presence of an envoy of the Crown." He lifted his eyes from the page for the first time, and they were small and pale and without expression. "The Bureau proposes five days from now. At the Bureau's chambers. The Principal's attendance is requested."
 
 Nobody in the arena moved.
 
@@ -189,7 +189,7 @@ From somewhere to his left, very quietly, a boy with a folded page said:
 
 "Five days."
 
-Solen's face was entirely without expression. But his hand, round the page, had closed so hard that the paper creased along every fold.
+Solen's face was without expression. But his hand, round the page, had closed so hard that the paper creased along every fold.
 
 ---
 

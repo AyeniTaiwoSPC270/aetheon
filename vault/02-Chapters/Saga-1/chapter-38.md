@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2491
+word_count: 2489
 ---
 
 # Chapter 38: Crest's Match
@@ -57,7 +57,7 @@ Rynn dropped onto the bench behind them without being asked. His right hand was 
 
 "When *you* say it, it sounds like an insult wearing a compliment's coat."
 
-"That's because I'm not being kind," said Seya, entirely unbothered. "I'm being accurate. It's more useful."
+"That's because I'm not being kind," said Seya, unbothered. "I'm being accurate. It's more useful."
 
 ---
 
@@ -117,7 +117,7 @@ Aldric stopped.
 
 He knew who it was before the man reached the bottom. He didn't need the steward walking two steps in front of him, bearing a staff with the Halvon colours on it, or the pair of men in dark coats a pace behind. He knew by the way the passage rearranged itself. The loiterers by the wall found something to look at. A boy with a bucket put it down and stood to attention, as if on a signal he'd been born knowing.
 
-The man was tall and spare, in his fifties, with the same dark, close-cut hair as his son going iron at the temples. He wore a plain grey coat of excellent cloth, with no jewel and no chain, and moved with a slow, unhurried economy that said he had never in his life had to raise his voice in a room. His face was lean and handsome and entirely without warmth. And his eyes, a pale, cool grey, went over the passage and its contents in one pass, like a man glancing over a shelf of things he does not intend to buy.
+The man was tall and spare, in his fifties, with the same dark, close-cut hair as his son going iron at the temples. He wore a plain grey coat of excellent cloth, with no jewel and no chain, and moved with a slow, unhurried economy that said he had never in his life had to raise his voice in a room. His face was lean and handsome and without warmth. And his eyes, a pale, cool grey, went over the passage and its contents in one pass, like a man glancing over a shelf of things he does not intend to buy.
 
 *Lord Berrin Halvon,* thought Aldric. *Noble Council. Traditionalist.*
 

@@ -80,7 +80,7 @@ He ate. Under the table, where nobody could see, he put two fingers out and tuck
 
 His elbow had not been on the table. His hand had been *under* the table. This was a completely unjust correction, but he had fifteen years of evidence that pointing this out went nowhere, so he moved an elbow that had done nothing wrong.
 
-Josse came through from the workshop with sawdust on his forearms and a rag that was also entirely sawdust, which made the wiping a kind of ceremony. He wasn't a tall man, but he stood like one. He looked at Aldric's bowl. He looked at Aldric.
+Josse came through from the workshop with sawdust on his forearms and a rag that was also sawdust, which made the wiping a kind of ceremony. He wasn't a tall man, but he stood like one. He looked at Aldric's bowl. He looked at Aldric.
 
 "Guild hall tomorrow," Josse said.
 

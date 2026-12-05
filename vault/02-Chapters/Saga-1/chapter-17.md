@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2002
+word_count: 1994
 ---
 
 # Chapter 17: The Night Yard
@@ -65,7 +65,7 @@ He held that like he'd held the shell. He waited for it to answer.
 
 It didn't.
 
-It only made him feel sick, and cold, and fifteen, and a very long way from home.
+It only made him feel sick, and cold, and young, and a very long way from home.
 
 He tried the other times. The road, when Daran laughed. The common room, when Crest put his parents in his mouth. The pressure had come up both times like water up a well, all on its own, and both times he'd had to clamp down with everything he had to keep it in.
 
@@ -155,7 +155,7 @@ The morning clerk was a narrow young man with ink on his cuff who looked at Aldr
 
 "I haven't finished."
 
-"You'd finished at *first-year*." The clerk didn't say it unkindly. He said it the way you'd tell someone the river was cold. "Records is closed to first-years. Not with a reason, not with a chit, not with a nice face. Second-years with an instructor's signature. Third-years on their own."
+"You'd finished at *first-year*." The clerk didn't say it unkindly. He said it plainly. "Records is closed to first-years. Not with a reason, not with a chit, not with a nice face. Second-years with an instructor's signature. Third-years on their own."
 
 "It's my village."
 

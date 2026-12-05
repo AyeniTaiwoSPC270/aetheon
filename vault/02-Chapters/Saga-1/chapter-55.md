@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2001
+word_count: 1999
 ---
 
 # Chapter 55: The Seat With No Name
@@ -115,7 +115,7 @@ The man in the green coat had sat on bare stone, perfectly upright, for the leng
 
 "Something wrong?" said the clerk, without looking up.
 
-"I don't think so." He was pleased to find his voice entirely steady. "There's a chart in here that belongs to the Council tier. I don't think it's meant for me."
+"I don't think so." He was pleased to find his voice steady. "There's a chart in here that belongs to the Council tier. I don't think it's meant for me."
 
 "Ah." The clerk held out his hand for it, paused, squinted, and took the sheet back with a small sigh. "Yes, the printers do that. The Steward's office sends everything in one lump, and they feed it through as one lump, and I have been *telling* them." He glanced at the chart, without interest, as a man does who has seen a great many. "Seating's issued against slips. Every seat. No slip, no name, and if no name, the seat doesn't print. Steward's rule. Otherwise the cushions aren't paid for."
 
@@ -155,7 +155,7 @@ Aldric didn't jump. He'd been aware of him for several paces, as you're aware of
 
 Aldric watched him go. He would tell him. He was nearly certain he would. A lie had gone into the space between them at a wall at the edge of a lawn, small and neat, and it was still sitting there, and Solen, who had never once asked twice, had walked round it every day since with perfect courtesy. But not yet, not until it had a shape that would hold, and he had, at present, a dash in a square and a pile of cushions to go on.
 
-He thought, quite calmly, about the cushions.
+He thought, calmly, about the cushions.
 
 Somebody had sat in a seat the academy never issued. Somebody had watched him from a place that did not exist on paper, and the paper, when asked, had been very careful to say that nobody had.
 

@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2553
+word_count: 2551
 ---
 
 # Chapter 48: The Pattern
@@ -137,7 +137,7 @@ Solm looked at the map for a long time. He looked at the straight black lines. A
 
 He didn't say anything about it.
 
-"I have always understood," said Solm, in a pleasant, dry, entirely level voice, "that this staircase belonged to the third-years. It has a certain tradition. They use it to avoid the faculty." He took one step up. "I'm told it was bricked up two hundred years ago by a principal with a headache."
+"I have always understood," said Solm, in a pleasant, dry, level voice, "that this staircase belonged to the third-years. It has a certain tradition. They use it to avoid the faculty." He took one step up. "I'm told it was bricked up two hundred years ago by a principal with a headache."
 
 "Sir—" said Aldric.
 
@@ -145,7 +145,7 @@ He didn't say anything about it.
 
 And Aldric thought: *he's very careful.*
 
-It was the same thing he'd felt in the corridor, some days ago, and had told himself he'd imagined. Solm was kind. He was entirely kind. He was exactly as warm as he had been all year. And at every beat of the conversation, there was a small, deliberate evenness in it, the evenness of a man carrying something full to the brim across a room, and keeping his eyes on the surface, so as not to spill.
+It was the same thing he'd felt in the corridor, some days ago, and had told himself he'd imagined. Solm was kind. He was kind all the way down. He was exactly as warm as he had been all year. And at every beat of the conversation, there was a small, deliberate evenness in it, the evenness of a man carrying something full to the brim across a room, and keeping his eyes on the surface, so as not to spill.
 
 "Doven tells me," said Solm, at last, to nobody in particular, "that he mislaid two field texts at the start of term. A pair of old volumes on the beasts of the northern range." The dry mouth moved. "He's convinced they're up here. He's very attached to them. They smell of pipe smoke."
 
@@ -193,9 +193,9 @@ Doven looked at them. His face did something gentle. "You've had them a month," 
 
 "I'm so glad." He put down the glue. "Sit. I'd like to say I knew you'd be back. I suppose I hoped."
 
-They sat. Aldric told him the map. He didn't tell him all of it. He told him *a Feral on the east road, last winter, walking west. A report closed in nine days.* He told him that the Ashford one had been closed in six. He did not tell him about a man in the trees who had looked at him as if he knew him, or an empty chair, or a girl who had said *ten.* It was the true part, and the part that could safely be said to a teacher, and he watched Doven's face as he said it.
+They sat. Aldric told him the map. He didn't tell him all of it. He told him *a Feral on the east road, last winter, walking west. A report closed in nine days.* He told him that the Ashford one had been closed in six. He did not tell him about a man in the trees who had stopped to look at him, or an empty chair, or a girl who had said *ten.* It was the true part, and the part that could safely be said to a teacher, and he watched Doven's face as he said it.
 
-The cheerful man had gone quite still.
+The cheerful man had gone still.
 
 "Nine days," said Doven.
 

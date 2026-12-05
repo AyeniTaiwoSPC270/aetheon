@@ -44,7 +44,7 @@ It was a very small thing to say. It was said with no weight at all. But there w
 
 "It's late," said Aldric.
 
-"It is." Solen's hands, which had never once in a year been anything but exact, lay open on his knees. "I'd like it noted that I've worked out some of it. The map. The camp. I haven't the shape, but I've the edge of it. I knew when you lied, on the lawn, that it wasn't a small thing you were keeping. I didn't know how large."
+"It is." Solen's hands, which had never once in a year been anything but exact, lay open on his knees. "Shall I tell you how much I've worked out? Some of it. The map. The camp. I haven't the shape, but I've the edge of it. I knew when you lied, on the lawn, that it wasn't a small thing you were keeping. I didn't know how large."
 
 "I'm sorry."
 
@@ -66,7 +66,7 @@ Solen listened to the whole of it without interrupting. When it was done, he sat
 
 "You couldn't have—"
 
-"I could. It's the one thing I'm for." He picked up the page again and folded it along a crease it already had. "I've no map any more. I gave it away. There is a very large man with a plain sword who is currently holding my handwriting and who, I think, can read." A faint, dry, entirely unexpected sound. "I find that I'm glad."
+"I could. It's the one thing I'm for." He picked up the page again and folded it along a crease it already had. "I've no map any more. I gave it away. There is a very large man with a plain sword who is currently holding my handwriting and who, I think, can read." A faint, dry, unexpected sound. "I find that I'm glad."
 
 "Solen."
 
@@ -148,17 +148,17 @@ He'd stopped expecting it. He was standing in the dust with his trunk at his fee
 
 "Fast post." The man held out a small, battered packet, wrapped in oiled cloth and tied with a knot you couldn't undo without a knife. "The woman who gave it me wouldn't let go till I'd sworn on my horse. She said you'd know."
 
-Aldric's hands were not quite steady.
+Aldric's hands were not steady.
 
 He took it. He stood in the road, with a cart waiting and a carter shouting something about the light, and worked the knot open with his thumbnail, and found a single sheet, in a small upright hand, quite as economical as a label on a jar.
 
 *Aldric,*
 
-*Your letter came on Thursday. The rider would not take a glass of water. I took that as a bad sign, and I was right.*
+*Your letter came on the fourth day. The rider would not take a glass of water. I took that as a bad sign, and I was right.*
 
 *Josse read it twice. He then went out to the workshop and did not plane anything for an hour. I have not known him do that.*
 
-*A man came from the Crown last week with a cart and a ward crystal wrapped in sacking. They set it on a post by the well on Monday, with a great deal of ceremony and a clerk, three days before your letter came. The clerk said it was ordered when the Crown posted its notice about the beast-handler, and not before. Wyla wept. Tam Orvish says it is the ugliest thing in the district. It is the first thing the Crown has ever sent us that was not a tax. I have said I will believe in it when it has been here a winter.*
+*A man came from the Crown last week with a cart and a ward crystal wrapped in sacking. They set it on a post by the well the morning after, with a great deal of ceremony and a clerk, three days before your letter came. The clerk said it was ordered when the Crown posted its notice about the beast-handler, and not before. Wyla wept. Tam Orvish says it is the ugliest thing in the district. It is the first thing the Crown has ever sent us that was not a tax. I have said I will believe in it when it has been here a winter.*
 
 *Josse asks me to tell you this, and I'll put it down as he said it.*
 

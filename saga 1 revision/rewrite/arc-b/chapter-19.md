@@ -92,7 +92,7 @@ The clerk looked up, spoon halfway to his mouth, with the face of a man watching
 
 "That goes to the admin office."
 
-"They said it goes to *Records*," said Rynn, who had been told nothing of the kind by anyone. He slapped the chit down on the counter. "Forty-three brackets. I'd like it noted. I'd like it noted *in the ledger*. Is that the ledger? Can I see where it goes? Can you *spell* Rynn? Most people get it wrong, it's got two—"
+"They said it goes to *Records*," said Rynn, who had been told nothing of the kind by anyone. He slapped the chit down on the counter. "Forty-three brackets. I'd like that recorded. I'd like it recorded *in the ledger*. Is that the ledger? Can I see where it goes? Can you *spell* Rynn? Most people get it wrong, it's got two—"
 
 The clerk put the spoon down. He stood. He leaned across the counter to take the chit, and to explain, at length, that it did not go here — and Rynn leaned to meet him, asking questions faster than they could be answered, louder and louder, until the man's whole attention was pinned to the front of the counter like a moth to a board.
 

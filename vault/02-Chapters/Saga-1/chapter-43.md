@@ -8,7 +8,7 @@ characters: [Aldric Vane, Edrath Solm]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2343
+word_count: 2340
 ---
 
 # Chapter 43: The Attack
@@ -79,7 +79,7 @@ Toward Principal Solm.
 
 — Edrath Solm —
 
-Edrath had spent more than two decades learning to read a room the way other men read a book, and the instant the first table went over he understood two things at once.
+Edrath had spent more than two decades learning to read a room like a book, and the instant the first table went over he understood two things at once.
 
 The first was that this was not chaos. Chaos did not move in formation. Chaos did not wear five identically tailored uniforms and cut through a panicking crowd without touching anyone in it.
 
@@ -131,7 +131,7 @@ Solm was unhurt. Aldric confirmed it the only way that mattered: a glance across
 
 "You shouldn't have been here," Edrath said.
 
-Not unkindly. Almost gently, in a voice that had none of the authority it had carried thirty seconds before. The boy was sitting on the dais steps with his coat slashed and his hands shaking. He looked fifteen.
+Not unkindly. Almost gently, in a voice that had none of the authority it had carried thirty seconds before. The boy was sitting on the dais steps with his coat slashed and his hands shaking. He looked very young.
 
 "I wasn't planning to be," said the boy. "It happened faster than planning."
 
@@ -183,9 +183,9 @@ For a moment they didn't find him. Then they did, and a strange crooked grin cam
 
 "He's all right."
 
-"Good. That's good." He shut his eyes again. "I'd like it noted, for the record, that I did *not* stay with Solen."
+"Good. That's good." He shut his eyes again. "I'd like it on the record that I did *not* stay with Solen."
 
-"It's noted."
+"It's on the record."
 
 "I'd like it on *page one.*" His breath caught and he went white and quiet for a long moment, with Solen's hands pressed to his arm. Then, very faintly: "That's twice. Twice this *year.* I swore I'd stopped doing this."
 
@@ -219,7 +219,7 @@ He didn't say it unkindly. He never said anything unkindly. He simply laid it on
 
 Aldric sat in the broken courtyard under the lanterns, in a coat with a knife-slit in it, with a medal in the pocket.
 
-He'd gone to save a man who was, in the end, entirely unhurt.
+He'd gone to save a man who was, in the end, unhurt.
 
 And he'd looked at the wrong friend.
 

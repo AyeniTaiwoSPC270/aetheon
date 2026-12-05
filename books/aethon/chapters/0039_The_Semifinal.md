@@ -274,7 +274,7 @@ It was near the middle, three rows back from the envoy's box. A pole at its end 
 
 Not the yard. Not the next match. Him.
 
-Aldric didn't know him. He was fairly sure he'd have remembered. He was lean and clean-shaven and perhaps fifty, in a coat of a dark green so deep it passed for black, and he wore black gloves, which no one else in the tier did. He sat quite still, with his hands in his lap. There was no hostility in his face at all. There was no warmth either. There was the look of a man opening a book he'd been looking forward to for a very long time, and finding that it began on a good page.
+Aldric didn't know him. He was fairly sure he'd have remembered. He was lean and clean-shaven and perhaps fifty, in a coat of a dark green so deep it passed for black, and he wore black gloves, which no one else in the tier did. He sat still, with his hands in his lap. There was no hostility in his face at all. There was no warmth either. There was the look of a man opening a book he'd been looking forward to for a very long time, and finding that it began on a good page.
 
 Aldric held his gaze. The man did not look away first.
 

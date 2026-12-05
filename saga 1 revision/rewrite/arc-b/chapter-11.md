@@ -103,11 +103,11 @@ Aldric went back through the common space in his head. The south window was in i
 
 A hole in the catalogue, the shape of a person.
 
-"You timed it," Solen said, as if returning something Aldric had dropped. "Nine seconds from the end of Halvon's remark to the strike. Roughly ninety from the strike to the administrator. Your comment took up most of them."
+"You were quick," Solen said, as if returning something Aldric had dropped. "Your comment filled most of the time between the strike and the administrator. It was the only useful thing anyone said."
 
-"You *counted*?"
+"You were watching that closely?"
 
-"It's a habit. Not a talent." Corner, square. "Halvon built the second remark from the same frame as the first, with the padding off. The first failed quietly. He could survive that. The second failed loudly."
+"I was watching all of it. It isn't a talent." Corner, square. "Halvon built the second remark from the same frame as the first, with the padding off. The first failed quietly. He could survive that. The second failed loudly."
 
 It was accurate. It was more accurate than anything Aldric had worked out himself, and he hated how much he wanted to say so.
 
@@ -167,7 +167,7 @@ When Aldric finished, the stylus had stopped moving.
 
 "Then it's a coincidence of good memory," he said.
 
-The administrator glanced at the ledger. "Two consistent accounts, given separately. A strike against a noble goes to a conduct hearing as a matter of course. On these facts, this one won't." He looked up. "Written reprimand, on record, with the circumstances noted beside it. You and the earlier witness are the reason."
+The administrator glanced at the ledger. "Two consistent accounts, given separately. A strike against a noble goes to a conduct hearing as a matter of course. On these facts, this one won't." He looked up. "Written reprimand, on record, with the circumstances written beside it. You and the earlier witness are the reason."
 
 Aldric let out a breath he hadn't known he was holding. Rynn was staying.
 

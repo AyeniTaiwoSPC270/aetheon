@@ -14,7 +14,7 @@ By the fence, a tethered goat had gone rigid, ears forward, staring three fields
 
 Six weeks ago he'd learned to trust a goat over his own ears, every single time.
 
-He finished the birth, slowly, savouring it. That part was still entirely his: the hands, the breath, the patience it took to turn a stuck kid without breaking its neck or the ewe's. Nobody had ever had to make him good at it. He'd been good at it before he had a word for what he was, back when he was a boy in a village who could calm a kicking mule with a look, and the village had called it luck, and then a gift, and then, once the wrong people noticed, an asset.
+He finished the birth, slowly, savouring it. That part was still his: the hands, the breath, the patience it took to turn a stuck kid without breaking its neck or the ewe's. Nobody had ever had to make him good at it. He'd been good at it before he had a word for what he was, back when he was a boy in a village who could calm a kicking mule with a look, and the village had called it luck, and then a gift, and then, once the wrong people noticed, an asset.
 
 Two riders were on the far road, small as toys, in the dull blue of Crown couriers. They weren't looking at him. They were looking at the field, at the fence, at the goat, at the way the sheep in the next pen had all turned their heads one way, like a congregation. He had learned that too: the animals told on him, always, without ever meaning to.
 
@@ -46,7 +46,7 @@ He stood at the top of the rise, and, testing it as a man tests a loose tooth wi
 
 *I should walk down there and tell them a search party is three fields behind me. So they lock their doors and keep the children in tonight. Because whatever comes to collect me mayn't be gentle.*
 
-A good thought. Decent, practical. Entirely his own, he was almost sure.
+A good thought. Decent, practical. His own, he was almost sure.
 
 His feet did not move. His mouth did not open. Something in his chest closed instead, smooth and total and without malice, the way a door shuts when a draught finds it rather than when a hand pushes, and the thought simply stopped being a thing he was doing anything about.
 
@@ -54,7 +54,7 @@ He stood there a while, testing the door as he tested it most days, out of somet
 
 He had felt every step of the Greyback's walk south. That was the part nobody would ever know. Four days of open road under feet made for moss and leaf-litter, the pads splitting by the second morning, and the great old animal had borne it without a sound because the voice behind his breastbone had told it, kindly, that there was nowhere else to be. It had walked past chickens. He had felt its hunger go by them like a stranger in a street. And he had walked a mile behind it on every one of those days, with his own feet bleeding in sympathy, unable to so much as slow it.
 
-The innkeeper had been the closest. A woman outside Corvane with flour on her forearms and a ladle in her fist, who had fed him for nothing at the back step and asked nothing in return. He had stood in her kitchen with the search a day behind him, and he had said, quite clearly in his head, *you must shut the shutters tonight and not open to anyone.* And had heard his own mouth say, warmly, in a voice he barely knew, *That's the best soup I've had in a year, mistress.*
+The innkeeper had been the closest. A woman outside Corvane with flour on her forearms and a ladle in her fist, who had fed him for nothing at the back step and asked nothing in return. He had stood in her kitchen with the search a day behind him, and he had said, clearly in his head, *you must shut the shutters tonight and not open to anyone.* And had heard his own mouth say, warmly, in a voice he barely knew, *That's the best soup I've had in a year, mistress.*
 
 She'd flushed with pleasure. She had pressed a heel of bread on him for the road.
 
@@ -84,7 +84,7 @@ And, a long way north of him, something answered it.
 
 ---
 
-It didn't come as a sound. It came as a pressure, behind the breastbone, somewhere under the hum of the nearer fields: very large, very old, and entirely uninterested in him. An animal waking. Not frightened. Not hungry. *Summoned,* with that clean, appalling gentleness he knew from the inside.
+It didn't come as a sound. It came as a pressure, behind the breastbone, somewhere under the hum of the nearer fields: very large, very old, and uninterested in him. An animal waking. Not frightened. Not hungry. *Summoned,* with that clean, appalling gentleness he knew from the inside.
 
 A Greyback. A long way off, in a forest he'd walked through once in a summer when he was young and nobody wanted anything from him.
 
@@ -98,7 +98,7 @@ It was a very good *no.* The best he'd made in a year. It rose up through him al
 
 The door stood.
 
-It stood quite politely. It gave no more than a wall gives to a shoulder. And behind it, in the voice that wasn't a voice, in the courteous, patient tone of someone asking a servant to carry a tray, the cold thing said:
+It stood politely. It gave no more than a wall gives to a shoulder. And behind it, in the voice that wasn't a voice, in the courteous, patient tone of someone asking a servant to carry a tray, the cold thing said:
 
 *North.*
 

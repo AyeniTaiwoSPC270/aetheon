@@ -8,7 +8,7 @@ characters: [Aldric Vane, Rynn]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2060
+word_count: 2054
 ---
 
 # Chapter 10: The Punch
@@ -157,7 +157,7 @@ The common space emptied like a bath with the plug pulled.
 
 In the half-minute between *you, now* and the room clearing, the white-haired boy was standing two feet to his left.
 
-Rynn was still coming down. Not off the punch — that was already fading — but off the heat of the deciding, which took longer to cool. He was aware of several things at once. The administrative office was going to be a conversation he didn't enjoy. His hand hurt in the way hands hurt when they've hit something harder than they were told it would be. And the boy beside him had just said the strangest sentence he'd ever heard anybody say in the middle of a brawl.
+Rynn was still coming down. Not off the punch — that was already fading — but off the heat of the deciding, which took longer to cool. He was aware of several things at once. The administrative office was going to be a conversation he didn't enjoy. His hand hurt: it had hit something harder than it was told to expect. And the boy beside him had just said the strangest sentence he'd ever heard anybody say in the middle of a brawl.
 
 He looked at him.
 

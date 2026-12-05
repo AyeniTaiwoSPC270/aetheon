@@ -10,7 +10,7 @@
 
 "I'm going."
 
-"You are *bleeding.* You are shaking so hard I can hear your teeth." Solen stood between Aldric and the ridge with his arms at his sides, quite white and quite calm, and it was the first time Aldric had ever seen him put his body in the way of anything. "I'm not asking you to be sensible. I'm asking you to *wait.* There are soldiers in that gate, half a mile back. I'll run now, and I'll have them here in—"
+"You are *bleeding.* You are shaking so hard I can hear your teeth." Solen stood between Aldric and the ridge with his arms at his sides, white and calm, and it was the first time Aldric had ever seen him put his body in the way of anything. "I'm not asking you to be sensible. I'm asking you to *wait.* There are soldiers in that gate, half a mile back. I'll run now, and I'll have them here in—"
 
 "It'll be gone."
 
@@ -20,9 +20,9 @@
 
 Solen looked at him for a long moment.
 
-"Then I'll go to the gate," he said, "and tell them where you went. In exact terms. With a map. I'd like it noted that I disapprove."
+"Then I'll go to the gate," he said, "and tell them where you went. In exact terms. With a map. You do understand that I disapprove?"
 
-"It's noted."
+"I understand."
 
 "And that if you die, I shall be extremely put out." His voice cracked, very slightly, down the middle. "I've only just got used to you."
 
@@ -48,7 +48,7 @@ There was no track. The thread ran out of him ahead, thin and bright and cold, t
 
 *A Mana Bolt. A shell. That's all I've got.*
 
-It wasn't quite true. It lay in the back of him quite quiet, behind its door, with its hand on the latch. Waiting.
+It wasn't the whole truth. It lay in the back of him, quiet, behind its door, with its hand on the latch. Waiting.
 
 *Not unless I choose it. Not a hair before.*
 
@@ -64,7 +64,7 @@ The Greyback stood with its great head low, utterly still, like a thing carved f
 
 He was weeping.
 
-Aldric could see that even from behind. The thin shoulders were heaving, quite silently. He stood with his face lifted toward the empty sky and wept like a man who has been weeping a long time and has stopped noticing.
+Aldric could see that even from behind. The thin shoulders were heaving, silently. He stood with his face lifted toward the empty sky and wept like a man who has been weeping a long time and has stopped noticing.
 
 And Aldric knew.
 
@@ -76,7 +76,7 @@ He stepped out of the hedge.
 
 The man turned his head.
 
-Slowly. As though the movement hurt. He had a lean, ordinary face, forty-odd, the kind you'd pass on a market day and not remember. His eyes were red-rimmed and very tired and quite clear. They found Aldric.
+Slowly. As though the movement hurt. He had a lean, ordinary face, forty-odd, the kind you'd pass on a market day and not remember. His eyes were red-rimmed and very tired and clear. They found Aldric.
 
 And something happened in them that Aldric would never forget.
 
@@ -86,7 +86,7 @@ It was fear. But it wasn't fear for himself. It was a kind of terrible, helpless
 
 And stopped.
 
-Aldric saw it stop. He saw the exact instant. The word stood in the man's mouth like a stone in a doorway, and then something closed behind it, smooth and total and entirely without malice, and his lips shaped, quite warmly, in a pleasant, ordinary, unremarkable voice:
+Aldric saw it stop. He saw the exact instant. The word stood in the man's mouth like a stone in a doorway, and then something closed behind it, smooth and total and without malice, and his lips shaped, warmly, in a pleasant, ordinary, unremarkable voice:
 
 "Lovely weather for it."
 
@@ -112,13 +112,13 @@ The man's eyes opened.
 
 The man stared at him.
 
-For one long, trembling instant, something moved across his face that was entirely his own: the naked, stunned look of someone who has been alone a very long time and has just heard a single person say *I know.*
+For one long, trembling instant, something moved across his face that was his own: the naked, stunned look of someone who has been alone a very long time and has just heard a single person say *I know.*
 
 His lips parted.
 
 "*Thank*—"
 
-And the door slammed, and it came out, quite brightly, "—you for the lovely weather."
+And the door slammed, and it came out, brightly, "—you for the lovely weather."
 
 He doubled over. He put both hands on his knees and breathed in great shuddering gasps. And at his shoulder, in the hard shaft of sun, the Greyback, which had not moved in all that time, lifted its head.
 
@@ -176,7 +176,7 @@ The latch lifted in the dark.
 
 *Eight.*
 
-He didn't turn his attention on the dark. He didn't hold the lid. He stood, in the middle of a Greyback's blows with his shell in splinters round him, and for the first time since the Final, he reached into the dark, quite deliberately, and laid his hand on the handle.
+He didn't turn his attention on the dark. He didn't hold the lid. He stood, in the middle of a Greyback's blows with his shell in splinters round him, and for the first time since the Final, he reached into the dark, deliberately, and laid his hand on the handle.
 
 *Nine.*
 
@@ -190,7 +190,7 @@ It rolled out of him like a held breath let go.
 
 Not aimed. Never aimed. A tide, silver-white and edgeless, going out in every direction at once, with a sound too deep to hear. The hawthorn laid itself flat. And the Greyback, a yard from his face with its jaws open and its forearm raised, stopped.
 
-It didn't fall at once. It stood quite rigid, and the sharpness drained out of its eyes, the window clouding over like breath on glass, until they were only an animal's eyes, wide and dark and bewildered.
+It didn't fall at once. It stood rigid, and the sharpness drained out of its eyes, the window clouding over like breath on glass, until they were only an animal's eyes, wide and dark and bewildered.
 
 *One.*
 
@@ -200,7 +200,7 @@ Behind it the man had gone down on his knees. Not hurt. The wave had struck him 
 
 The thread in his chest *snapped.*
 
-He felt it go, a thin cold line taut for a quarter of an hour, parting in the dark like a harp string. And along it, going out, he felt whatever it was *flinch.* Just for an instant. A hair's breadth of startled attention, quite unguarded, quite human.
+He felt it go, a thin cold line taut for a quarter of an hour, parting in the dark like a harp string. And along it, going out, he felt whatever it was *flinch.* Just for an instant. A hair's breadth of startled attention, unguarded, human.
 
 *Did it not expect that?*
 
@@ -222,11 +222,11 @@ It was quiet in the hollow.
 
 A bird had begun to sing in the hawthorn. A thin, small, silvery song, the first Aldric had heard all day. The sun lay in its shaft on the flattened grass. He was kneeling in the middle of it, with his hands pressed to the ground and blood dripping off his chin.
 
-The man was a few paces off, on his knees, quite still.
+The man was a few paces off, on his knees, still.
 
 "It's gone," said the man.
 
-His voice was hoarse and cracked and entirely his own. He said it in wonder, as if testing a word he hadn't used in years. "It's *gone.* It went — it let — I can feel my own—" He lifted his hands in front of his face and looked at them. They were shaking. They were his. "I can *say* things."
+His voice was hoarse and cracked and his own. He said it in wonder, as if testing a word he hadn't used in years. "It's *gone.* It went — it let — I can feel my own—" He lifted his hands in front of his face and looked at them. They were shaking. They were his. "I can *say* things."
 
 "Can you?"
 
@@ -264,7 +264,7 @@ He took it in with one slow sweep: the flattened hawthorn, the dead Greyback, a 
 
 He was forty or so, with a square, weathered, patient face and eyes that had seen a great deal and decided long ago not to look surprised. They rested on the weeping man. On the Greyback. And, for one long second, on Aldric.
 
-Then he said, quite quietly, in a voice with no hurry in it at all:
+Then he said, quietly, in a voice with no hurry in it at all:
 
 "Is that him, Aris?"
 
@@ -278,7 +278,7 @@ It was relief.
 
 "I'm glad it's over," said the man.
 
-"We know," said the captain, quite kindly, and put a hand under his elbow.
+"We know," said the captain, kindly, and put a hand under his elbow.
 
 ---
 
@@ -292,9 +292,9 @@ Aldric opened his mouth. *There was something behind it. Something looking throu
 
 "Whatever you've seen," said the man in white, as though the nod had been an answer, "you'll have a fair hearing. It won't be here, and it won't be today." His eyes didn't leave his face. "Go home."
 
-He turned away. He walked across the flattened grass to where the Greyback lay, and knelt beside it, and put his hand, quite gently, on the great grey neck.
+He turned away. He walked across the flattened grass to where the Greyback lay, and knelt beside it, and put his hand, gently, on the great grey neck.
 
-Aldric was on his feet. He hadn't decided to be. A young soldier had his arm and was walking him toward the hedge, and behind him two others were taking the man out between them, quite slowly, with their hands under his elbows, as one leads someone very old.
+Aldric was on his feet. He hadn't decided to be. A young soldier had his arm and was walking him toward the hedge, and behind him two others were taking the man out between them, slowly, with their hands under his elbows, as one leads someone very old.
 
 The man looked back.
 

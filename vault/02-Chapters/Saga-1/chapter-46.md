@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2577
+word_count: 2571
 ---
 
 # Chapter 46: The Inquiry
@@ -27,7 +27,7 @@ On his left, two men in Crown blue sat very still with writing slates on their k
 
 On the right, two chairs, side by side, were occupied by people Aldric had last seen in a hall in the capital, on the worst day of his friend's life.
 
-The big lead examiner, in faculty grey, with the silver clasp at his collar, sat upright and expressionless as a statue, and did not look at him. And beside him, small and neat and quite composed, with a leather kit on her knee, sat the woman who had checked her instrument twice.
+The big lead examiner, in faculty grey, with the silver clasp at his collar, sat upright and expressionless as a statue, and did not look at him. And beside him, small and neat and composed, with a leather kit on her knee, sat the woman who had checked her instrument twice.
 
 She looked at Aldric as he came in. For one instant, no longer, her face did what it had done in a plate room: something that wasn't professional crossed it and was gone.
 
@@ -165,7 +165,7 @@ One of the two clerks in blue leaned over and said something low, and slid acros
 
 The clerk said nothing.
 
-"The Bureau is the proper authority for the examination of applicants. Once the applicant is enrolled, it is not." The envoy's voice was mild and dry and entirely indifferent. "It is a matter on which the Crown has been quite clear for two hundred years. I'm a little surprised it has been put to me."
+"The Bureau is the proper authority for the examination of applicants. Once the applicant is enrolled, it is not." The envoy's voice was mild and dry and indifferent. "It is a matter on which the Crown has been clear for two hundred years. I'm a little surprised it has been put to me."
 
 "The Bureau," said the clerk, with very great care, "has an interest in the incident of the Final—"
 
@@ -173,7 +173,7 @@ The clerk said nothing.
 
 A very long silence.
 
-Then the clerk bowed. It was exactly low enough. His small pale face had gone quite white about the mouth.
+Then the clerk bowed. It was exactly low enough. His small pale face had gone white about the mouth.
 
 "The Bureau notes," he said, "that the matter is closed."
 
@@ -197,7 +197,7 @@ It was a bright, ordinary, noisy afternoon. Carts clattered along the notaries' 
 
 Aldric looked at him.
 
-"I did not know it existed." The Principal's voice was quite level. "The Faculty did not consult me. Nobody consulted me. Whoever composed it understood the Statute to a degree I should have been proud of, and chose the single point in this entire matter on which the Bureau could not answer." He walked on a few paces. "And they timed it. The third bell. *Before any examination begins.*" A dry pause. "A page was told *exactly.*"
+"I did not know it existed." The Principal's voice was level. "The Faculty did not consult me. Nobody consulted me. Whoever composed it understood the Statute to a degree I should have been proud of, and chose the single point in this entire matter on which the Bureau could not answer." He walked on a few paces. "And they timed it. The third bell. *Before any examination begins.*" A dry pause. "A page was told *exactly.*"
 
 "Who?"
 
@@ -205,7 +205,7 @@ Aldric looked at him.
 
 "Do you have a guess?"
 
-"I have several." Something moved at the corner of the Principal's mouth, not quite a smile. "None of which I intend to say aloud in a public street."
+"I have several." Something moved at the corner of the Principal's mouth, not a smile. "None of which I intend to say aloud in a public street."
 
 They walked on. At the corner of the notaries' row the pie-seller was shouting something about quinces.
 

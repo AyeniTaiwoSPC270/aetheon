@@ -17,7 +17,7 @@ That was the trap. He could feel it, like a step that isn't where your foot expe
 
 Mana Theory ran on a different rotation from Combat, which meant this was the first time since he'd arrived that someone had put Aldric in a room and expected him to *know things*. The room itself was a steep half-bowl of benches, worn smooth by decades of students trying not to be called on.
 
-"Answers are given aloud, in seating order, starting at the front," Maret said, without looking up. "Each answer is recorded. Nothing is corrected today. At the year-end review, your answers are compared."
+"Answers are given aloud, in seating order, starting at the front," Maret said, without looking up. "Each answer is recorded. Nothing is corrected today. At the midwinter review, your answers are compared."
 
 Nobody breathed.
 
@@ -25,7 +25,7 @@ Nobody breathed.
 
 He looked as though he'd been hit by a cart and then asked to recite poetry. He had slid onto the bench four seconds before Maret started talking, and his hair still stuck out on one side.
 
-"Forty-one brackets," he muttered. "On the east stair. I counted them."
+"Forty-one brackets," he muttered. "On the east stair. I polished every one."
 
 "Forty-three," said Solen.
 
@@ -37,9 +37,9 @@ Aldric turned his head. Solen sat on his other side, neat as ever, a folded page
 
 "I walked past them yesterday."
 
-"You *counted lamp brackets*?"
+"You *looked at lamp brackets*?"
 
-"It took nine seconds."
+"On the way to breakfast."
 
 Aldric decided he was going to enjoy this friendship, or whatever it was going to turn out to be. Provided he survived the morning.
 
@@ -145,7 +145,7 @@ There was a beat.
 
 Then Rynn snorted so violently that he had to bury his face in his sleeve, and the laughter that followed wasn't the same laughter. Even Pell, the lupine boy by the window, huffed through his nose. Crest sat down more slowly than he'd stood up.
 
-Aldric sat too. His knees weren't quite steady.
+Aldric sat too. His knees weren't steady.
 
 "That," Solen murmured beside him, without moving his lips, "was not what I expected."
 

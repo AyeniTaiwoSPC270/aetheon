@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2077
+word_count: 2076
 ---
 
 # Chapter 58: What the Year Made of Him
@@ -111,7 +111,7 @@ Peace wasn't the word, exactly. It was nearer to what you feel when a tooth that
 
 He laughed, once, out loud, in the empty arena, and the echo came back from the stone with a slight delay, as though the building were checking his reaction.
 
-*The boy who left Ashford,* he thought, quite calmly, *is gone.*
+*The boy who left Ashford,* he thought, calmly, *is gone.*
 
 It wasn't dramatic. It didn't hurt. It was a fact, as a bridge you've already crossed is a fact. He'd come to this place in a borrowed coat with a plan to be unnoticeable, and that boy, with his careful diagrams and his careful tidying and his careful, cowardly *fine,* hadn't survived the year. Nothing had killed him. He had simply turned into somebody else a little at a time, as a coastline turns into a different coast. It would have been rude to mourn him. He had done his job.
 

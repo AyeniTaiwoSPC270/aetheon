@@ -8,7 +8,7 @@ characters: [Maren Vane, Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2092
+word_count: 2081
 ---
 
 # Chapter 4: Too Far South
@@ -215,7 +215,7 @@ The silence between them had edges. Not hostile; nothing between them had ever b
 
 They passed the place where the mare had gone lame. Daran glanced at it and kept walking. They passed the first wayfarer's marker. The second.
 
-By midday the edges had worn down a little, the way edges do when you walk on them long enough.
+By midday the edges had worn down a little.
 
 "Your boots," Daran said.
 

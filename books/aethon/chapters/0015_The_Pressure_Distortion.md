@@ -147,7 +147,7 @@ Crest's boots went out from under him. He sat in the sand with his mouth slightl
 
 Four seconds. Perhaps five.
 
-Then it stopped, the way a hand lets go.
+Then it stopped.
 
 The shimmer was gone. So was the shell. The yard was silent. Aldric stood in the centre of a perfect ring, and his hands were shaking so badly he put them behind his back.
 
@@ -215,7 +215,7 @@ Crest was getting up. He did it alone, because Milo had held out a hand and Cres
 
 He wasn't smiling. Aldric almost wished he were.
 
-Seya wasn't looking at Aldric at all. She was looking at the ring, and her eyes went across it edge to edge, measuring.
+Seya was looking at the ring, not at Aldric, her eyes going across it edge to edge, measuring.
 
 At post eight, Nessa Croft had lowered her hand mid-cast and not raised it again. She studied the ring the way she had studied the diagram: as a mildly inconvenient fence.
 

@@ -202,7 +202,7 @@ The silence between them had edges. Not hostile; nothing between them had ever b
 
 They passed the place where the mare had gone lame. Daran glanced at it and kept walking. They passed the first wayfarer's marker. The second.
 
-By midday the edges had worn down a little, the way edges do when you walk on them long enough.
+By midday the edges had worn down a little.
 
 "Your boots," Daran said.
 

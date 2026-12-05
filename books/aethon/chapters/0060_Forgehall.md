@@ -10,7 +10,7 @@ Hask said a full sentence.
 
 It happened a little after the sun cleared the stable roof, in the ordinary middle of an ordinary morning, with the slops bucket in one hand and two fingers half-lifted for the usual greeting. Daran had already begun the second form. He had his back to the yard and his weight on the wrong foot, and for a moment he honestly believed he had misheard.
 
-"Cousin's cart goes east Thursday," said Hask.
+"Cousin's cart goes east in two days," said Hask.
 
 The two fingers came down. The bucket swung. Hask, having discharged the whole of his correspondence for the year, went on across the yard toward the hogs at the same pace, without a glance back, and Daran stood with the blade still extended, completing a turn that had gone entirely out of his head.
 
@@ -28,9 +28,9 @@ That was the odd part. Every morning for a year, in the grey before the light wa
 
 *Ah,* he'd thought.
 
-That was all. The count had run out sometime in the night. He'd been braced for a bell. There was no bell. There was a yard, and cold hands, and a cheap sword, and a Wednesday.
+That was all. The count had run out sometime in the night. He'd been braced for a bell. There was no bell. There was a yard, and cold hands, and a cheap sword, and an ordinary morning.
 
-He took stock, before going down, the way a man does before a journey. A sword with a hilt wrapped twice more than it needed. A coat with a repair he'd done himself, badly, and a second he'd had done better. The last of his coin in a tin under the tack-room board. A cot he'd been given for nothing and never been asked to explain. It was not a great deal. It was, by his own careful accounting, exactly enough.
+He took stock, before going down. A sword with a hilt wrapped twice more than it needed. A coat with a repair he'd done himself, badly, and a second he'd had done better. The last of his coin in a tin under the tack-room board. A cot he'd been given for nothing and never been asked to explain. It was not a great deal. It was, by his own careful accounting, exactly enough.
 
 And a right wrist that ached in the wet.
 
@@ -52,7 +52,7 @@ It was still a good joke. He had nobody to tell it to, but it kept well, like a 
 
 ---
 
-They left on Thursday, as promised.
+They left in two days, as promised.
 
 The cousin was a younger Hask: shorter, broader, with the same face, shaved, and a cart with two oxen and a load of tallow. He asked nothing. He moved over on the bench, and Daran climbed up beside him with his pack on his knees, and the cart rolled out of the south gate's lane and turned, at the first fork, east.
 
@@ -74,7 +74,7 @@ He knew it before anyone told him. It had a gate: a plain stone arch, neither ta
 
 There were perhaps three hundred of them.
 
-They stood in the broad flagged space before the arch in loose, uneasy clumps. Boys of his age and older. A few men. A girl or two, grim and square-shouldered. Sons of smiths in good boots, and boys with no boots, and one very large young man in a farmer's smock, weeping quietly into his sleeve for reasons nobody asked. They had that look of people who've walked a very long way toward something and are now, at the end of the road, quite sure it was a mistake.
+They stood in the broad flagged space before the arch in loose, uneasy clumps. Boys of his age and older. A few men. A girl or two, grim and square-shouldered. Sons of smiths in good boots, and boys with no boots, and one very large young man in a farmer's smock, weeping quietly into his sleeve for reasons nobody asked. They had that look of people who've walked a very long way toward something and are now, at the end of the road, sure it was a mistake.
 
 Daran stood at the back, with his pack, and looked at the arch.
 
@@ -108,7 +108,7 @@ Daran heard it from fifty yards back. One note, low, round, and clear, like a be
 
 The three in grey did not look surprised.
 
-"Stay," said the woman, to the weeping boy, quite gently. "Stand to the left."
+"Stay," said the woman, to the weeping boy, gently. "Stand to the left."
 
 He stood to the left. He was still weeping. He looked bewildered.
 
@@ -140,17 +140,17 @@ It didn't make a sound.
 
 He stood there. The bar swung, a little, on its chain. He waited for the dull clunk: the flat, heavy, final sound of a thing that isn't there. He had waited for it all year.
 
-*Of course,* he thought, quite calmly. *Of course. It's the glass again. I knew it would be.*
+*Of course,* he thought, calmly. *Of course. It's the glass again. I knew it would be.*
 
 And then it came.
 
 Not from the bar. From him.
 
-It rose up his arm like warmth into cold hands: a slow, enormous, unfamiliar thing, from somewhere under the breastbone, and ran down through the wrist that ached in the rain, and through the hilt, and into the iron. For one long second he felt the whole of it: the blade and the bar and the chain and the arch, all of it humming at one pitch, a single stretched chord.
+It was nothing he had been taught. It was only that everything he had was suddenly in one place: the hips he'd learned in the hayloft, the breath he'd held through a thousand mornings, the wrist that ached in the rain, all of it arriving at the iron in the same instant, as if the blow had been carrying more than his arm had given it.
 
 And the bar rang.
 
-Not the farmer's note. Lower. Two tones, one under the other, like a bell with a second bell inside it. It went out under the arch and across the yard and down the hill, and somewhere in the smoke of Ironmark a dog started barking at it.
+Not the farmer's note, and not the dull sound of the rest. Longer. Cleaner. It went out under the arch and across the yard and down the hill, and somewhere in the smoke of Ironmark a dog started barking at it.
 
 It rang for a very long time.
 

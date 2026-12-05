@@ -142,7 +142,7 @@ Then he crossed the ring to Rynn in three unhurried strides and took him by the 
 
 He didn't throw him. He held him, at arm's length, off-balance and unable to do anything about it, and looked down at him with an expression Aldric couldn't place. Not triumph. Not anger.
 
-"You lead with your weight before your feet are set," said Torval. It was the first full sentence Aldric had ever heard him say: low, slow, entirely without malice. "You did it with the bolt. You did it with the fire. You'll do it again in four seconds if I let go."
+"You lead with your weight before your feet are set," said Torval. It was the first full sentence Aldric had ever heard him say: low, slow, without malice. "You did it with the bolt. You did it with the fire. You'll do it again in four seconds if I let go."
 
 He let go.
 

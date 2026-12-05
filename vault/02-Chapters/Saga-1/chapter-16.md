@@ -8,7 +8,7 @@ characters: [Instructor Maret]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2455
+word_count: 2440
 ---
 
 # Chapter 16: What Maret Writes
@@ -29,7 +29,7 @@ An instrument that lied once was a maintenance requisition. An instrument that l
 
 He closed the ledger before he let himself think that in words.
 
-There was a clock on this, and it was not a subtle one. At the year-end review, every recorded answer in his ledger would be compared against every other, mechanically, without opinion, exactly as Maret himself had designed it. Someone who was not him would read the result. By then, whatever lived in the small notebook would need to be either an explanation or a decision. At present it was neither. It was two lines, a ring of sand, and a boy who did not know he was being counted.
+There was a clock on this, and it was not a subtle one. At the midwinter review, every recorded answer in his ledger would be compared against every other, mechanically, without opinion, exactly as Maret himself had designed it. Someone who was not him would read the result. By then, whatever lived in the small notebook would need to be either an explanation or a decision. At present it was neither. It was two lines, a ring of sand, and a boy who did not know he was being counted.
 
 He went to Records in the morning, before his first class, because the morning clerk was the one who didn't ask why.
 
@@ -121,7 +121,7 @@ It was the most either of them had said to the other, about anything that wasn't
 
 Two men running the identical filing system without ever having discussed it.
 
-He did not find that reassuring. He found it, if he was honest with the notebook and nobody else, faintly funny, in the way a joke is funny at the end of a very long shift.
+He did not find that reassuring. He found it, if he was honest with the notebook and nobody else, faintly funny.
 
 ---
 
@@ -137,7 +137,7 @@ That was rather the point. A boy who was never looked at could not learn that he
 
 That afternoon, Vane gave an answer in seating order about closed-loop resonance that was more careful than usual. More textbook. Exactly the shape a first-year ought to produce, and nothing more. Maret recorded it without comment, as he recorded everything.
 
-He noted, separately, in the other book, that carefulness was itself a kind of data. A boy who didn't know he was being watched didn't usually work so hard to sound unremarkable.
+He wrote, separately, in the other book, that carefulness was itself a kind of data. A boy who didn't know he was being watched didn't usually work so hard to sound unremarkable.
 
 ---
 

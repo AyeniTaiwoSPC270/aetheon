@@ -22,7 +22,7 @@ Three small shapes did not run.
 
 The boy on the wagon shaft was still standing on it, with his arm half-raised, in his patched smock. Beside him, two smaller children, a girl and another boy, had been left by a mother who'd run the wrong way, and the girl had her thumb in her mouth and was staring at the grey thing in the stubble with an expression of deep, unfrightened wonder.
 
-The Greyback had halved the distance. It came on at its steady, even walk, with its great head low and its eyes quite blank.
+The Greyback had halved the distance. It came on at its steady, even walk, with its great head low and its eyes blank.
 
 Seventy yards.
 
@@ -60,7 +60,7 @@ He took his hand out of Rynn's grip.
 
 "It's the only one I've got."
 
-"I know it is." Solen's face had gone completely white and entirely composed. "I'm going to count. I'll tell you when it moves. That's the only thing I'm for."
+"I know it is." Solen's face had gone completely white and composed. "I'm going to count. I'll tell you when it moves. That's the only thing I'm for."
 
 ---
 
@@ -86,7 +86,7 @@ It went up thin and glassy and a little crooked, as it always did, a skin round 
 
 *Hold,* he told it.
 
-And he turned his attention, quite deliberately, inward.
+And he turned his attention, deliberately, inward.
 
 *One.*
 
@@ -148,7 +148,7 @@ There was a bellow somewhere to his left, very loud and cracked and hoarse, and 
 
 The Greyback didn't look.
 
-Its eyes were quite blank. They went over Rynn exactly as they had gone over Aldric, and the oxen, and the wagons. It had never once been interested in noise. It struck again.
+Its eyes were blank. They went over Rynn exactly as they had gone over Aldric, and the oxen, and the wagons. It had never once been interested in noise. It struck again.
 
 *Seven.*
 
@@ -166,7 +166,7 @@ She'd come up from behind, with her feet planted and the whole weight of her bro
 
 And then it struck her.
 
-It was almost a brush. A flick of the left foreleg, the way you'd move a fly. She went down on her side in the stubble with her breath gone out of her and the pole spinning away. She lay there, and she didn't move.
+It was almost a brush. A flick of the left foreleg, like moving a fly. She went down on her side in the stubble with her breath gone out of her and the pole spinning away. She lay there, and she didn't move.
 
 *Eight.*
 
@@ -184,7 +184,7 @@ It had found something. Not the children, or Aldric, or Wyla. Aldric saw it too 
 
 It put one foreleg on the ox's back. It opened its jaws.
 
-It was only an ox. Aldric thought that quite clearly. It was only an ox, and it would have been dead by morning on any ordinary day, in a carter's pot. And the creature was going to kill it in front of three children in a patched smock and a girl with her thumb in her mouth, and it would do it quite slowly, with a calm that wasn't cruelty, and he couldn't stop it, because the only thing he could do was stand here with his hands out and hold the door.
+It was only an ox. Aldric thought that clearly. It was only an ox, and it would have been dead by morning on any ordinary day, in a carter's pot. And the creature was going to kill it in front of three children in a patched smock and a girl with her thumb in her mouth, and it would do it slowly, with a calm that wasn't cruelty, and he couldn't stop it, because the only thing he could do was stand here with his hands out and hold the door.
 
 *Ten.*
 
@@ -194,7 +194,7 @@ The jaws closed, and stopped.
 
 It stopped.
 
-Mid-kill. Mid-breath. The foreleg was on the ox's back and the great head was lowered and the jaws were a hand's breadth from the animal's neck, and every muscle in the Greyback's body went rigid. It stood quite still.
+Mid-kill. Mid-breath. The foreleg was on the ox's back and the great head was lowered and the jaws were a hand's breadth from the animal's neck, and every muscle in the Greyback's body went rigid. It stood still.
 
 It lifted its head.
 
@@ -204,11 +204,11 @@ And in Aldric's chest, in the same instant, a thin hard tug went through him lik
 
 *Pulled.*
 
-He felt it from the inside. That was what no one else in the camp would ever know. He felt it as clearly as the lid and the latch and the foot that kept lifting in the dark: a distant cold hand, patient, entirely without malice, reaching into the creature as into a glove, and saying, quite gently, *enough. Come.*
+He felt it from the inside. That was what no one else in the camp would ever know. He felt it as clearly as the lid and the latch and the foot that kept lifting in the dark: a distant cold hand, patient, without malice, reaching into the creature as into a glove, and saying, gently, *enough. Come.*
 
 The Greyback took its foot off the ox.
 
-It turned. It walked, quite unhurried, with an even, blank, obedient stride, away across the stubble, past the wagons and the frozen carters and a hundred staring faces, toward the scrub. It didn't look back. The ox, left alone, lay quite still on its knees with its eyes rolling, and then slowly sank on its side.
+It turned. It walked, unhurried, with an even, blank, obedient stride, away across the stubble, past the wagons and the frozen carters and a hundred staring faces, toward the scrub. It didn't look back. The ox, left alone, lay still on its knees with its eyes rolling, and then slowly sank on its side.
 
 It was alive.
 
@@ -230,7 +230,7 @@ He was on his feet. He didn't remember getting there. He crossed the stubble in 
 
 "You're hurt—"
 
-"I'm *winded.* There's a difference. I've been winded by better." She pushed herself up on one elbow and looked at the ridge, and her broad face did something quite complicated. "That's two," she said. "That's the *second one.* In my life. And both in a year."
+"I'm *winded.* There's a difference. I've been winded by better." She pushed herself up on one elbow and looked at the ridge, and her broad face went through several things at once. "That's two," she said. "That's the *second one.* In my life. And both in a year."
 
 "Yes."
 

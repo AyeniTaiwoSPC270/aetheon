@@ -12,7 +12,7 @@ The blank incident report had been in front of him for the better part of an hou
 
 It was accurate. It was also the least useful sentence he had written in more than two decades of reports that mattered, and he crossed it out. Not because it was wrong. Because the moment he tried to write the second sentence, the one that would have to say *why*, his pen stopped, as a man's feet stop at the edge of a drop he hadn't known was there.
 
-He sat with the crossed-out line and listened to the quiet of his own office, at an hour when even the corridor lamps had been trimmed low. A man who could face five attackers without his pulse changing, he reflected, with the small tired humour he allowed himself only when entirely alone, was apparently no match for a sheet of official stationery.
+He sat with the crossed-out line and listened to the quiet of his own office, at an hour when even the corridor lamps had been trimmed low. A man who could face five attackers without his pulse changing, he reflected, with the small tired humour he allowed himself only when alone, was apparently no match for a sheet of official stationery.
 
 At his elbow, beside the report, lay a roll of heavy paper with a broken disc of grey wax on it.
 

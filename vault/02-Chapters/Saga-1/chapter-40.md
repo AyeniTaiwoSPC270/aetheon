@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2200
+word_count: 2181
 ---
 
 # Chapter 40: Essa
@@ -119,7 +119,7 @@ Aldric had expected her to keep going. She stood in the gap, with the noise of t
 
 Aldric said nothing.
 
-"She's walked three days. She got a lift on a hay cart for one of them." Essa's voice was flat and careful and entirely level, the voice of a girl who had rehearsed a sentence in a gap between buildings and was now delivering it to a wall. "She doesn't know about the diagram. I never told her. I've written home every week for a year and I've told her I'm doing well, and I am, and she's very proud. She wants to see the Final. She wants to see a Greyveil first-year, from a village, in front of a *king.*" A breath. "I can't afford a ticket. I've been working it out for a month. I haven't got there."
+"She's walked three days. She got a lift on a hay cart for one of them." Essa's voice was flat and careful and level, the voice of a girl who had rehearsed a sentence in a gap between buildings and was now delivering it to a wall. "She doesn't know about the diagram. I never told her. I've written home every week for a year and I've told her I'm doing well, and I am, and she's very proud. She wants to see the Final. She wants to see a Greyveil first-year, from a village, in front of a *king.*" A breath. "I can't afford a ticket. I've been working it out for a month. I haven't got there."
 
 "Take them."
 
@@ -127,7 +127,7 @@ Aldric said nothing.
 
 "Take all four."
 
-"I don't need—" She did turn then. Her face was very composed and very pale, and her eyes, which she'd kept on a book for a year, were quite bright. "I don't need three. That's absurd. I don't know four people."
+"I don't need—" She did turn then. Her face was very composed and very pale, and her eyes, which she'd kept on a book for a year, were bright. "I don't need three. That's absurd. I don't know four people."
 
 "Then give two to people you like." He held out his hand. "And one to anyone who won't expect you to be grateful."
 
@@ -155,7 +155,7 @@ She was gone before he could answer.
 
 ---
 
-Solen was waiting on the arena's outer stair, with a stack of folded pages and a lamp, the way a man waits in a doorway who has already been waiting a long time.
+Solen was waiting on the arena's outer stair, with a stack of folded pages and a lamp.
 
 "You've been giving away tickets," he said.
 
@@ -211,7 +211,7 @@ But Aldric could feel him not looking at them. As he'd felt, in the Records corr
 
 They sat on the cold stone as the last light went. The torches along the rim were lit, one after another, until the arena stood in the dark like a bowl of fire, and somewhere out of sight a woman in a green shawl was walking up a road toward it, with a banner folded under her arm.
 
-Aldric looked at his hands. They were quite still. They'd been still all day.
+Aldric looked at his hands. They were still. They'd been still all day.
 
 He hadn't told anyone what he'd done at eight seconds. He hadn't told anyone what he thought he might be able to do at ten.
 

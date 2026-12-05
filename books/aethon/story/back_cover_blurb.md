@@ -1,7 +1,7 @@
-Aldric Vane grew up ordinary — a healer's son in a village four days from anywhere that mattered, carrying a pressure under his skin he never let himself examine too closely. Then it surfaced: a shimmer between his fingers that his best friend couldn't look at without flinching.
+Aldric Vane grew up in Ashford, a village of two hundred with no ward crystal, until a Greyback walked into the market and something in him answered without his leave.
 
-Now Aldric has passed every exam Greyveil Academy could put in front of him. Daran, the friend who grew up beside him, did not — and has already vanished into the city rather than watch Aldric go on without him.
+At the capital, the glass that measures every candidate reads him twice. His best friend Daran, who trained for it every evening of his life, falls under the line and walks away.
 
-Greyveil doesn't reward the gifted. It sorts them — by bloodline, by output, by how well they perform the parts of themselves that can be measured. Aldric is walking in alone, carrying something the instructors don't have a name for yet, in a world that has never been kind to students who don't fit the frame.
+At Greyveil Academy, the records office is closed to first-years, a pressure behind Aldric's ribs will only stay down so long, and the people being kind to him keep notes. Daran, meanwhile, has a year, a borrowed hayloft, and a sword school at the edge of the kingdom that tests the body, not the glass.
 
-He's about to find out what the academy does with a pressure it can't explain.
+Greybacks don't come that far south. Somebody should have asked why.

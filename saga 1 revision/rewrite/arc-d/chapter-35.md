@@ -8,7 +8,7 @@
 
 Corwin Bale bowed to him.
 
-Nobody had ever bowed to Aldric. It was a short, correct, entirely sincere bow, the kind you give a fencing master or a rival you respect, and it happened in the middle of the arena sand in front of four thousand people, and Aldric's first thought was that it was an attack.
+Nobody had ever bowed to Aldric. It was a short, correct, sincere bow, the kind you give a fencing master or a rival you respect, and it happened in the middle of the arena sand in front of four thousand people, and Aldric's first thought was that it was an attack.
 
 "Vane," said Bale, straightening. "I'm glad it's you."
 
@@ -230,4 +230,4 @@ Aldric did not move. He found that he couldn't.
 
 He bowed again, short and correct.
 
-Then he walked off the sand, and left Aldric standing in the middle of the arena with four thousand people on their feet, and a very cold place beneath his ribs where, for the first time all day, the door at the back of him was quite certain it had been seen.
+Then he walked off the sand, and left Aldric standing in the middle of the arena with four thousand people on their feet, and a very cold place beneath his ribs where, for the first time all day, the door at the back of him was certain it had been seen.

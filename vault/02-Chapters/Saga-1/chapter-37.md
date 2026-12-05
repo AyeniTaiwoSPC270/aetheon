@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2408
+word_count: 2395
 ---
 
 # Chapter 37: Rynn and Torval
@@ -71,7 +71,7 @@ Rynn stared at him for a long moment. His face went through several things, red,
 
 "It doesn't have to be the match."
 
-"I know what it doesn't have to be," said Rynn. "But I'm a boy who got punched into this tournament by a stranger, and I'd like to *win something* before they stop letting me in." He grinned, wide and tremulous and entirely alive. "Wish me luck."
+"I know what it doesn't have to be," said Rynn. "But I'm a boy who got punched into this tournament by a stranger, and I'd like to *win something* before they stop letting me in." He grinned, wide and tremulous and alive. "Wish me luck."
 
 "I'd rather wish you good footing."
 
@@ -81,7 +81,7 @@ Rynn stared at him for a long moment. His face went through several things, red,
 
 Torval was already in the ring.
 
-He stood at the far end, hands loose at his sides, as unhurried as a hill, with his badge of faded thread at his collar and his shoulders squared against a morning that had decided to treat him like weather. He had not said a word to anyone. He never did. In the box above him, a dozen second-years who had come to see the quarter-final were making a noise that wasn't quite laughing.
+He stood at the far end, hands loose at his sides, as unhurried as a hill, with his badge of faded thread at his collar and his shoulders squared against a morning that had decided to treat him like weather. He had not said a word to anyone. He never did. In the box above him, a dozen second-years who had come to see the quarter-final were making a noise that was halfway to laughing.
 
 The judge raised her staff. "Curriculum spells. Mana Bolt, Mana Shell, Ignis Lance. First to yield, first out of the ring, or first I stop it."
 
@@ -165,7 +165,7 @@ He said it as one says a word that doesn't get used often, to see whether it sti
 
 He had one more lance in him. Aldric saw him reach for it.
 
-He saw Rynn's knees, which had stopped being entirely under his control. He saw the line of sweat down his spine and the way his breath had changed. He saw a boy who had spent everything he had on the best three seconds of his life, and was reaching for the bottom of a well that wasn't there.
+He saw Rynn's knees, which had stopped being under his control. He saw the line of sweat down his spine and the way his breath had changed. He saw a boy who had spent everything he had on the best three seconds of his life, and was reaching for the bottom of a well that wasn't there.
 
 *Don't,* he thought. *Don't. Don't.*
 
@@ -177,7 +177,7 @@ The flare-back came down the beam like a horse kicking a stall, a sheet of white
 
 And Torval crossed the ring.
 
-Three strides. Unhurried. He took Rynn by the collar, the way he'd done it once before in a practice yard, and for a moment the whole arena braced for the throw.
+Three strides. Unhurried. He took Rynn by the collar, and for a moment the whole arena braced for the throw.
 
 He didn't throw him.
 
@@ -225,7 +225,7 @@ Aldric waited outside it, on an upturned crate in the afternoon sun, while the a
 
 When Rynn came out, his right hand was wrapped to the elbow in white linen and he was holding it against his chest like something that might get away.
 
-"Three weeks," he said. "No casting. She said." He tried to grin and didn't entirely manage it. "She said *that's the burn of a boy who held a beam past what he should have.* I told her it was the best three seconds of my life. She said that was the problem."
+"Three weeks," he said. "No casting. She said." He tried to grin and didn't manage it. "She said *that's the burn of a boy who held a beam past what he should have.* I told her it was the best three seconds of my life. She said that was the problem."
 
 "It was."
 

@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2026
+word_count: 2024
 ---
 
 # Chapter 54: Two Things
@@ -165,9 +165,9 @@ But he knew. He knew it the way he'd known, before it finished falling, that a G
 
 And Ashford, he thought, with a stillness that went down through him like cold water, had *still* no crystal. Two hundred people and a fence. Wyla had said there was talk. *There's always talk.*
 
-At the gate, the crew's cart rattled into view, loud and cheerful and entirely unaware of him.
+At the gate, the crew's cart rattled into view, loud and cheerful and unaware of him.
 
-He picked up the rake. His hands, he noticed, were quite steady. He finished the last row.
+He picked up the rake. His hands, he noticed, were steady. He finished the last row.
 
 It was perfectly straight, and it didn't help at all.
 

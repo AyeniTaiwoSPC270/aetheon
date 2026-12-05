@@ -118,7 +118,7 @@ The sword fell in the dirt.
 
 Daran stood in the yard with his right hand held against his chest in his left, and looked at it.
 
-He did not make a sound. He was quite proud of that, later. Across the yard, one of Hask's horses put its head over the stall door to look at him, ears forward, with the frank interest of an animal watching another animal make a mistake it had made itself, once, and learned from. He stood very still and breathed through his nose and looked at the hand that would not close, and the wrist that was already swelling, fat and dark under the skin.
+He did not make a sound. He was proud of that, later. Across the yard, one of Hask's horses put its head over the stall door to look at him, ears forward, with the frank interest of an animal watching another animal make a mistake it had made itself, once, and learned from. He stood very still and breathed through his nose and looked at the hand that would not close, and the wrist that was already swelling, fat and dark under the skin.
 
 Hask came across the yard.
 

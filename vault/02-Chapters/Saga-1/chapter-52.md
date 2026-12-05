@@ -8,7 +8,7 @@ characters: [Orin Vael]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2272
+word_count: 2263
 ---
 
 # Chapter 52: Orin Vael
@@ -23,7 +23,7 @@ The prisoner didn't fight, which was, in Orin's considerable experience, the det
 
 He stood at the edge of the hollow while the road detachment finished securing the man. Competent work, economical, the kind of clean operation that would read in tomorrow's report as though it had never been in doubt. It had been in doubt. Orin had spent enough years learning the difference between an operation that had gone well and one that had simply avoided going badly to know which this was, and the man kneeling in the flattened grass, hands bound, shoulders loose with something much nearer to relief than defeat, was the reason it had landed on the better side of the line.
 
-"Secured, sir." Captain Aris, the young woman who led the detachment, competent and ambitious in the way that made her useful rather than tiresome, had come to his shoulder with the brisk energy of someone who'd done her job well and wished it noted. "No resistance. He knelt before we'd finished forming the ring."
+"Secured, sir." Captain Aris, the young woman who led the detachment, competent and ambitious in the way that made her useful rather than tiresome, had come to his shoulder with the brisk energy of someone who'd done her job well and wished it seen. "No resistance. He knelt before we'd finished forming the ring."
 
 "I saw."
 
@@ -37,13 +37,13 @@ He crossed the grass at his own pace and looked about him.
 
 It was the hollow that bothered him.
 
-They'd seen the start of it from the south road, a quarter-mile off: a hedgerow along the ridge going flat, quite suddenly, in a ring, like a hand pressing down on a cloth. And a light. Not fire, nor lightning. A shimmer in the air, silver and cold, like heat haze that had learned to run the wrong way. It had lasted perhaps ten breaths, and then it had stopped, and the whole detachment, forty hard men and women who'd seen worse than that, had gone quiet for an instant before the order to advance.
+They'd seen the start of it from the south road, a quarter-mile off: a hedgerow along the ridge going flat, suddenly, in a ring, like a hand pressing down on a cloth. And a light. Not fire, nor lightning. A shimmer in the air, silver and cold, like heat haze that had learned to run the wrong way. It had lasted perhaps ten breaths, and then it had stopped, and the whole detachment, forty hard men and women who'd seen worse than that, had gone quiet for an instant before the order to advance.
 
 He stood now in the middle of what it had left.
 
 The hawthorn lay flat in every direction from a point near the centre, as neatly as combed hair. The dry grass lay down in a ring. And at the ring's heart, on its side with its great head on the earth, was a Greyback.
 
-It was dead. He crouched to be sure. There wasn't a mark on it. No wound, no burn, no spent bolt, no blood. The heavy ribs were quite still. The pads of its feet, he saw, had split to the bone, crusted black with old blood, as if it had walked a very long way on a very hard road.
+It was dead. He crouched to be sure. There wasn't a mark on it. No wound, no burn, no spent bolt, no blood. The heavy ribs were still. The pads of its feet, he saw, had split to the bone, crusted black with old blood, as if it had walked a very long way on a very hard road.
 
 *Four days,* he thought. *Open country.*
 
@@ -57,7 +57,7 @@ It had not been killed. It had been *stopped.* The way you might stop a clock by
 
 She held out a folded sheet.
 
-It was a map. Four pasted sheets, drawn in ink, quite beautifully, from three atlases and a road-book, of all of Central Valdris. There was a neat black wheel at the northern edge and a tiny pin-prick at the south. Three thin lines ran across it, dead straight.
+It was a map. Four pasted sheets, drawn in ink, beautifully, from three atlases and a road-book, of all of Central Valdris. There was a neat black wheel at the northern edge and a tiny pin-prick at the south. Three thin lines ran across it, dead straight.
 
 "A boy brought it to the gate," said Aris. "At a dead run. He was out of breath, and he'd been sick on the way, and he gave it to the sergeant of the guard as if it were a summons." She hesitated. "He said: *There are three of them. Two have already walked. The third ends here.* And then he put his finger on the south road, just outside the ring of white stones, and said, *Please, there's another boy. He's gone up the ridge. He's going to be killed.*"
 
@@ -65,7 +65,7 @@ It was a map. Four pasted sheets, drawn in ink, quite beautifully, from three at
 
 "Tall. Thin. Very neat. Greyveil collar. He wouldn't give a name. He said, *it's in the margin.*"
 
-Orin looked at the margin. In a small, flat, careful hand, someone had written: *East road (last winter, closed in 9 days). Ashford (this summer, closed in 6). This week. Closures at 9 and 6 days: someone was WAITING.* And, underneath, in the same hand, quite unadorned: *I've only counted.*
+Orin looked at the margin. In a small, flat, careful hand, someone had written: *East road (last winter, closed in 9 days). Ashford (this summer, closed in 6). This week. Closures at 9 and 6 days: someone was WAITING.* And, underneath, in the same hand, unadorned: *I've only counted.*
 
 He read it twice.
 
@@ -163,7 +163,7 @@ He signed the closure himself that evening, in a garrison office too small for t
 
 *Investigation concluded. Subject in custody. No further threat identified at this time.*
 
-It was, every word, accurate. It was also, in the way only a soldier who'd spent a career reading between those lines could tell, not remotely the same thing as true.
+It was, every word, accurate. It was also, to a soldier who'd spent a career reading between those lines, not remotely the same thing as true.
 
 He folded the tall thin boy's map along its creases and did not put it in the file.
 

@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2020
+word_count: 2001
 ---
 
 # Chapter 20: The Frost Leak
@@ -55,7 +55,7 @@ Crest answered cleanly. Crest always answered cleanly. Halfway through a correct
 
 A small ripple of laughter. It cost Crest nothing and cost Aldric half a second of composure he'd rather have kept.
 
-Lirien didn't turn round. But her shoulders set a fraction straighter — the way a person's do when they've heard something and decided, deliberately, not to have heard it.
+Lirien didn't turn round. But her shoulders set a fraction straighter.
 
 "I was reading the diagram," said Aldric, just as mildly. "Which is more than you managed last time."
 
@@ -77,7 +77,7 @@ This was a mismatch bordering on comedy, because Rynn's idea of breaking someone
 
 "Swap," said Maret.
 
-The room reshuffled — benches scraping, partners crossing — and in the reshuffle Aldric's eyes went, entirely without permission, back to the one desk he'd told himself to stop watching.
+The room reshuffled — benches scraping, partners crossing — and in the reshuffle Aldric's eyes went, without permission, back to the one desk he'd told himself to stop watching.
 
 Lirien's partner was a nervous boy from the east dormitory, turned half away, murmuring something meant to be irritating. Lirien's hands were steady round her construct. Unhurried. The same economy she'd brought to three identical marks on a post.
 
@@ -189,7 +189,7 @@ Rynn looked at him with enormous, open pity, as one looks at a man insisting the
 
 Aldric said nothing.
 
-Later, lying in his room with the lamp out and Rynn's carters' song coming muffled through the wall, he realised that he hadn't mapped the exits in Maret's room that morning. Or the corridor. For the first time since the carriage brought him through Greyveil's gates, he'd walked into a room and sat down and thought about a girl instead, and the doors and windows and the distances to both had gone entirely unrecorded.
+Later, lying in his room with the lamp out and Rynn's carters' song coming muffled through the wall, he realised that he hadn't mapped the exits in Maret's room that morning. Or the corridor. For the first time since the carriage brought him through Greyveil's gates, he'd walked into a room and sat down and thought about a girl instead, and the doors and windows and the distances to both had gone unrecorded.
 
 He didn't know what to do with that, so he set it to one side and picked up the other thing instead. The one that had been sitting on his chest since the corridor.
 

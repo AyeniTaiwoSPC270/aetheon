@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2555
+word_count: 2554
 ---
 
 # Chapter 14: Nessa Croft's Question
@@ -186,7 +186,7 @@ Nessa repeated it under her breath, like a sum she was checking twice. "Push les
 
 "It isn't a secret," said Aldric. "It's just what I had."
 
-"Those are the best kind," said Nessa, and turned to the front as if the matter were closed. She had paid a Croft's price for a sentence, and she seemed entirely satisfied with the rate.
+"Those are the best kind," said Nessa, and turned to the front as if the matter were closed. She had paid a Croft's price for a sentence, and she seemed satisfied with the rate.
 
 Aldric became aware of the room.
 

@@ -148,7 +148,7 @@ Aldric looked up from the books.
 
 "Your father," said Doven. "With the axe. You tell him an instructor at Greyveil thinks he's a very brave man." A pause, and then, wryly: "And a very *lucky* one. He'll know what I mean."
 
-He went off down the stair, and from two landings below Aldric heard him say, quite cheerfully, "No — *wrong* way — " and then the sound of a door.
+He went off down the stair, and from two landings below Aldric heard him say, cheerfully, "No — *wrong* way — " and then the sound of a door.
 
 Aldric stayed on the step.
 

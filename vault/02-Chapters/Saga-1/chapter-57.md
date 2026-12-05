@@ -19,11 +19,11 @@ word_count: 2131
 
 — Aldric Vane —
 
-"It says *noted,*" said Rynn. "Not *fined.* Not *punished.* Noted. Do you know what that means?"
+"It says *recorded,*" said Rynn. "Not *fined.* Not *punished.* Recorded. Do you know what that means?"
 
 "It means they'll write it down," said Solen.
 
-"It means they'll write it down *forever.* In ink. In a drawer that outlives us all." Rynn tapped the refectory door, where a fresh notice had been pinned overnight in Bavel's handwriting: *ALL LIBRARY LOANS TO BE RETURNED BY FRIDAY. FAILURE WILL BE NOTED.* Somebody had drawn a small shocked face beside the last word. It was, Aldric was fairly sure, Rynn. "I've got a book on drainage I never finished. I'm going to be noted for *sluices.*"
+"It means they'll write it down *forever.* In ink. In a drawer that outlives us all." Rynn tapped the refectory door, where a fresh notice had been pinned overnight in Bavel's handwriting: *ALL LIBRARY LOANS TO BE RETURNED BY FRIDAY. FAILURE WILL BE RECORDED.* Somebody had drawn a small shocked face beside the last word. It was, Aldric was fairly sure, Rynn. "I've got a book on drainage I never finished. I'm going to be noted for *sluices.*"
 
 "Sluices are underrated," said Aldric, before he could stop himself.
 
@@ -39,7 +39,7 @@ Rynn looked between the two of them like a man watching a match he'd bet on and 
 
 It was the last week of term, and the whole of Greyveil had gone soft at the edges.
 
-The signs were everywhere, if you knew where to look. Trunks stood open in the dormitory corridors, half-packed and mostly abandoned, as though their owners had wandered off to reconsider. Second-years crossed the courtyard in loose clumps, carrying things they had no business carrying: a lamp, a chair, one enormous potted fern that two boys were moving between them with the terrible solemnity of a coffin. The lists for next year's sections went up on the east board on Friday. Everyone pretended not to be waiting for them. The pretence had lasted, at last count, about six hours.
+The signs were everywhere, if you knew where to look. Trunks stood open in the dormitory corridors, half-packed and mostly abandoned, as though their owners had wandered off to reconsider. Second-years crossed the courtyard in loose clumps, carrying things they had no business carrying: a lamp, a chair, one enormous potted fern that two boys were moving between them with the terrible solemnity of a coffin. The lists for next year's sections went up on the east board at the end of the week. Everyone pretended not to be waiting for them. The pretence had lasted, at last count, about six hours.
 
 Doven, who had been handed a pot of Ashford root oil and a stern message from Wyla, had received both with such grave delight that Aldric had been obliged to study the ceiling.
 
@@ -75,7 +75,7 @@ Aldric found that he was smiling. A real one, unguarded, the sort he hadn't caug
 
 They had the evening on the dormitory steps, because it was the only place any of them had ever chosen on purpose.
 
-The same flight, the same worn edge, the same view of the empty courtyard and the dark window across it that no longer had anyone in it. Aldric sat on the third step. Rynn took the second, sprawled, one boot on the stone and the other on Aldric's shin, entirely without apology, his arm in its board propped on his knee like a piece of cargo. Solen sat above them both, with the exact economy of a man who had decided where he would be and was now merely completing the paperwork.
+The same flight, the same worn edge, the same view of the empty courtyard and the dark window across it that no longer had anyone in it. Aldric sat on the third step. Rynn took the second, sprawled, one boot on the stone and the other on Aldric's shin, without apology, his arm in its board propped on his knee like a piece of cargo. Solen sat above them both, with the exact economy of a man who had decided where he would be and was now merely completing the paperwork.
 
 Rynn had brought a cake. It was a small, dense, slightly lopsided cake, and he refused to say where he'd found it. "It's a gift," he said, "from an anonymous friend. Or the kitchen. The distinction is legally murky."
 
@@ -127,7 +127,7 @@ He announced it sometime after the cake was gone. A *ceremony,* he said. A small
 
 The step went quiet.
 
-It wasn't a large quiet. It came in the space of a breath, as a shadow slides across a floor when a cloud passes the sun. Solen's hand, which had been half-raised in mock applause, stopped where it was. Rynn's grin stayed on his face for exactly one heartbeat longer than it should have, and then, quite slowly, ceased to be a grin at all.
+It wasn't a large quiet. It came in the space of a breath, as a shadow slides across a floor when a cloud passes the sun. Solen's hand, which had been half-raised in mock applause, stopped where it was. Rynn's grin stayed on his face for exactly one heartbeat longer than it should have, and then, slowly, ceased to be a grin at all.
 
 Nobody said the word. Nobody said *the attack,* or *the courtyard,* or *the camp,* or *a board and a sling.* But it was there in the air like a smell. A boy who had run at things, and a boy who had been told twice to stay, and a boy who had looked the wrong way. It had been building quietly in three people who had all been very careful not to mention it. It had found the shape of a joke to slip through, and was now standing on the step in front of them, waiting to be spoken to.
 
@@ -147,13 +147,13 @@ Aldric started laughing. He couldn't help it. It came up from his chest, from so
 
 Solen was laughing too, in his own way: a single dry helpless exhale through the nose, and then a long silence in which he looked at neither of them. "That was an extremely bad speech," he said finally.
 
-"I know," said Rynn, sitting, and Aldric saw that his good hand wasn't entirely steady. "I've been working on it for hours."
+"I know," said Rynn, sitting, and Aldric saw that his good hand wasn't steady. "I've been working on it for hours."
 
 Nobody said thank you. It didn't need to be said. It hung there on the step, exactly as heavy as it should be.
 
 ---
 
-It was quite late when they went in.
+It was late when they went in.
 
 Aldric stayed a minute after the others, as he always did, for no reason but that it seemed rude to leave a place without looking at it. The steps were cold. The courtyard was black and silent. The dark window across the way was still dark, and he didn't wait for anything to move in it.
 

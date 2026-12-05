@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2026
+word_count: 2007
 ---
 
 # Chapter 22: Rynn's Notice
@@ -53,7 +53,7 @@ He didn't have to. Aldric had been there. Aldric had *sent* him. Rynn had walked
 
 "Then we tell them," said Aldric.
 
-It came out of him fast and certain, the way the right answer comes when you've been looking at a problem for less than a minute.
+It came out of him fast and certain.
 
 "We tell the Board the truth. You finished the duty. You were at Records at the bell, returning the chit — the evening clerk saw you, he'll remember, nobody forgets you — and it was my idea, and I'll say so. It was my plan. You were there because I asked you to be."
 
@@ -157,7 +157,7 @@ The handhold went cold under Aldric's fingers.
 
 Rynn looked from one of them to the other. "So it saves me," he said slowly. "And it hangs you."
 
-"It could," said Solen. "Or it could do neither. It depends entirely on who reads it, and in what order, and what they already know." He looked at Aldric. "I'd want to know all three before I touched it."
+"It could," said Solen. "Or it could do neither. It depends on who reads it, and in what order, and what they already know." He looked at Aldric. "I'd want to know all three before I touched it."
 
 Aldric sat on the cold corridor floor beside the boy who'd taken a punch's worth of consequence for him twice now and never once asked to be thanked.
 

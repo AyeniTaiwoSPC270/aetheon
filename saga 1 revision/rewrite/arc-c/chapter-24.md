@@ -12,7 +12,7 @@ Crest was on the east stair landing at the half-bell, alone, exactly where Solen
 
 Aldric hadn't taken Rynn.
 
-He came up the last flight without hurrying. Crest heard him on the stone and turned from the window, and his face went through three things in under a second — surprise, suspicion, and then the slow settling into contempt that he wore the way other people wore a coat.
+He came up the last flight without hurrying. Crest heard him on the stone and turned from the window, and his face went through three things in under a second — surprise, suspicion, and then the slow settling into contempt that he wore like a coat.
 
 "Come to appeal, Vane?" he said. "I hear the steward's chit went over beautifully. Somebody must have been so proud of it."
 
@@ -82,7 +82,7 @@ His hands didn't start shaking until he was two flights down.
 
 He sat on a step in the dark until they stopped.
 
-It was the bravest thing he'd ever done, and he'd done it entirely by deciding he didn't mind losing everything, and he wasn't sure that counted as brave at all.
+It was the bravest thing he'd ever done, and he'd done it by deciding he didn't mind losing everything, and he wasn't sure that counted as brave at all.
 
 ---
 
@@ -112,7 +112,7 @@ Crest came down the corridor with Milo half a step behind him and Seya at his si
 
 The duty clerk looked up. So did everyone else.
 
-"The Rynn matter. The second charge. He was at the Records office at the bell on the last night of his duty." Crest sighed — a lovely, rueful, aristocratic sigh, a sigh with good tailoring. "Because I sent him there. I'd asked him to find out where a duty chit is filed, Admin or Records. I wanted to be quite sure his service was being recorded *properly*, and I had the wrong office." He spread his hands. "I'd no idea I was sending him somewhere restricted. Entirely my fault. And having now read the steward's statement, I'm quite satisfied the duty was served. I withdraw my complaint, with apologies to the Board for its time."
+"The Rynn matter. The second charge. He was at the Records office at the bell on the last night of his duty." Crest sighed — a lovely, rueful, aristocratic sigh, a sigh with good tailoring. "Because I sent him there. I'd asked him to find out where a duty chit is filed, Admin or Records. I wanted to be sure his service was being recorded *properly*, and I had the wrong office." He spread his hands. "I'd no idea I was sending him somewhere restricted. Entirely my fault. And having now read the steward's statement, I'm quite satisfied the duty was served. I withdraw my complaint, with apologies to the Board for its time."
 
 The evening clerk, who had been fetched down from Records to confirm the stamp, nodded from beside the duty window. "That's so," he said. "Loud lad. Wanted to know where his chit went. I told him it was Admin's business and stamped it so he'd stop asking."
 

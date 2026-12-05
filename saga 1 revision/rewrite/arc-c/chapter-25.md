@@ -104,7 +104,7 @@ Dust drifted down. A fine grey powder, falling through the window light.
 
 Above his desk, the plaster had cracked. A small starburst, four fingers wide, every line running out from one point in the middle.
 
-A gasp went round the room. Not a scream; nothing so dramatic. Just thirty people breathing in at once, the way people do when something has gone visibly and inexplicably wrong two feet from where they're sitting.
+A gasp went round the room. Not a scream; nothing so dramatic. Just thirty people breathing in at once.
 
 Aldric's ears were ringing. His hands, flat on the desk, were shaking, and he had no order he could give them that would make them stop.
 
@@ -118,7 +118,7 @@ No one had pushed. Nothing had threatened. He'd been sitting still and calm and 
 
 *If it doesn't need a reason,* he thought — and the thought arrived very clearly, as though somebody else were thinking it beside him — *then there's no amount of careful that keeps it from happening again.*
 
-Rynn's hand landed on his shoulder. Half a beat late. Entirely sincere.
+Rynn's hand landed on his shoulder. Half a beat late. Sincere.
 
 "You all right?"
 
@@ -142,7 +142,7 @@ He didn't cross the room. He didn't ask a question. He looked — once, unhurrie
 
 That was all.
 
-No *ambient discharge*. No *old sand*. Bavel, in the yard, had built a story to hide inside. A thin one, but a shelter. Maret hadn't bothered to build anything. He'd simply looked, noted, and moved on, as if what had just happened needed no explaining because he had already decided, privately, exactly what it was.
+No *ambient discharge*. No *old sand*. Bavel, in the yard, had built a story to hide inside. A thin one, but a shelter. Maret hadn't bothered to build anything. He'd simply looked, written it down, and moved on, as if what had just happened needed no explaining because he had already decided, privately, exactly what it was.
 
 The room went back to its stones with visible relief. Rynn's hovered, spun and clattered down twice more before the hour ended, and each time he swore under his breath in a way that Aldric found, despite everything, distantly funny.
 

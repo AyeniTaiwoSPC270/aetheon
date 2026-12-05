@@ -42,7 +42,7 @@ He said it at an ordinary volume. The staging area was quiet enough that ordinar
 
 The laugh that came this time was smaller than Crest's.
 
-But it came from a different place. It came from the middle of the crowd, scattered, unorganised, which meant nobody had arranged it in advance, which meant it was real. A sharp bark from somewhere on his left, hastily swallowed. A softer one on the right. Someone near the back, quite clearly, said "*goats*" to themselves in a tone of private delight.
+But it came from a different place. It came from the middle of the crowd, scattered, unorganised, which meant nobody had arranged it in advance, which meant it was real. A sharp bark from somewhere on his left, hastily swallowed. A softer one on the right. Someone near the back, clearly, said "*goats*" to themselves in a tone of private delight.
 
 And then the silence was a different silence.
 
@@ -154,7 +154,7 @@ When Bavel had moved on down the line, the boy leaned over two places, wincing, 
 
 "You," said Bavel, from the far end of the yard, without turning round.
 
-The boy shut his mouth so fast his teeth clicked. Then, after a moment, quite unable to help himself: "*Sorry.*"
+The boy shut his mouth so fast his teeth clicked. Then, after a moment, unable to help himself: "*Sorry.*"
 
 Bavel did turn round at that. He looked at the boy for a long, flat second, the look of a man adding a name to a list he kept in his head and had never once been seen to write down.
 

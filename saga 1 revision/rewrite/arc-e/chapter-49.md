@@ -8,7 +8,7 @@
 
 Wyla Ottery was shouting at a gate guard, and the gate guard was losing.
 
-Aldric heard it from two hundred yards off, across a field of stubble, over the clatter of wagons and the lowing of oxen and the general noise of a hundred carters settling in for a night outside the walls of the capital. A deep, carrying, entirely unhurried voice, saying: "—and I carried a *pole* at a Greyback, young man, with these *hands,* in front of my *neighbours,* and I'll not be told by a boy who's never been further than his own breakfast that a woman of my years may not walk forty yards in a straight line to see a child I have *known since he was a babe in arms*—"
+Aldric heard it from two hundred yards off, across a field of stubble, over the clatter of wagons and the lowing of oxen and the general noise of a hundred carters settling in for a night outside the walls of the capital. A deep, carrying, unhurried voice, saying: "—and I carried a *pole* at a Greyback, young man, with these *hands,* in front of my *neighbours,* and I'll not be told by a boy who's never been further than his own breakfast that a woman of my years may not walk forty yards in a straight line to see a child I have *known since he was a babe in arms*—"
 
 She stopped. She had seen him.
 
@@ -18,7 +18,7 @@ She stopped. She had seen him.
 
 It had taken most of a morning to get there.
 
-The note had come by courier two days before, in a hand like a row of fence posts: *Wyla Ottery, trader, arrives south gate Tuesday midday on the Ashford road with parcels. Would see the boy.* No more. It hadn't needed more. Aldric had read it three times at the common room table with his heart doing something odd and uneven, and then had taken it, still folded, to the administrative wing, where a leave slip for personal correspondence was normally a matter of forms and a modest fee and a half-day's wait.
+The note had come by courier two days before, in a hand like a row of fence posts: *Wyla Ottery, trader, arrives south gate midday in two days on the Ashford road with parcels. Would see the boy.* No more. It hadn't needed more. Aldric had read it three times at the common room table with his heart doing something odd and uneven, and then had taken it, still folded, to the administrative wing, where a leave slip for personal correspondence was normally a matter of forms and a modest fee and a half-day's wait.
 
 Solm had signed it in under a minute.
 
@@ -30,9 +30,9 @@ He'd looked up from his desk with his pen already moving. *Of course. Take the V
 
 "He once spent twenty minutes on a student's request for a second candle." Solen had folded the slip along its crease and handed it back. "It's very kind of him. I find it very strange."
 
-Aldric had thought about cancelling the whole visit, after Doven's folder. Solen had talked him out of it, on the grounds that an addendum was not an alarm, and had then, quite without being asked, carried a copy of it to the sergeant of the south gate that morning, in his flat exact hand, with the dates. The sergeant had thanked him gravely, in the tone of a man closing a drawer. Beasts were the Crown District's business, he'd said, and the Crown District had sent down no word of any beast. Until it did, he had a gate to keep.
+Aldric had thought about cancelling the whole visit, after Doven's folder. Solen had talked him out of it, on the grounds that an addendum was not an alarm, and had then, without being asked, carried a copy of it to the sergeant of the south gate that morning, in his flat exact hand, with the dates. The sergeant had thanked him gravely, in the tone of a man closing a drawer. Beasts were the Crown District's business, he'd said, and the Crown District had sent down no word of any beast. Until it did, he had a gate to keep.
 
-So here they were, the three of them, at the edge of the carters' camp outside the south gate of Valdris Prime, at noon on a hot and heavy Tuesday, with a woman in a leather apron bearing down on them like a ship.
+So here they were, the three of them, at the edge of the carters' camp outside the south gate of Valdris Prime, at noon on a hot and heavy day, with a woman in a leather apron bearing down on them like a ship.
 
 ---
 
@@ -64,7 +64,7 @@ She was a broad woman, with forearms like a smith's and a face that had decided 
 
 "A friend of mine's," said Rynn. "Not *his.* I'm not telling you which."
 
-Wyla looked at Aldric for a moment longer. Something in her broad, tired face did something quite complicated. Then she let go of his shoulders and stepped back, and slapped him once, quite hard, on the arm.
+Wyla looked at Aldric for a moment longer. Something in her broad, tired face did something complicated. Then she let go of his shoulders and stepped back, and slapped him once, hard, on the arm.
 
 "Well," she said. "You're alive. Your mother will want to hear it from me, so I'll say it twice."
 
@@ -146,7 +146,7 @@ The birds had gone. Aldric noticed it now. The sparrows, which had been squabbli
 
 And in his chest, very faintly, something stirred.
 
-It wasn't the lid. He knew the lid. He knew its habits as he knew his own hands. This was something else, further off and quite outside him, a faint thin tug, like a thread tied to a rib and drawn, very gently, from far away.
+It wasn't the lid. He knew the lid. He knew its habits as he knew his own hands. This was something else, further off and outside him, a faint thin tug, like a thread tied to a rib and drawn, very gently, from far away.
 
 *Pulled,* thought Aldric.
 
@@ -162,7 +162,7 @@ It was a carters' child, a small boy in a patched smock, standing on the shaft o
 
 The whole camp turned.
 
-It came out of the scrub at the ridge's foot, quite slowly, at an even, unhurried walk, across the broken ground between the hedgerow and the road. A low, broad shape, grey-black, with all its weight in its chest and shoulders and a back like a ploughed field. It didn't run. It didn't look about. It didn't look at the oxen or the mules or the hundred carters standing like statues among their wagons.
+It came out of the scrub at the ridge's foot, slowly, at an even, unhurried walk, across the broken ground between the hedgerow and the road. A low, broad shape, grey-black, with all its weight in its chest and shoulders and a back like a ploughed field. It didn't run. It didn't look about. It didn't look at the oxen or the mules or the hundred carters standing like statues among their wagons.
 
 It looked at nothing at all. It walked as though the world were a corridor it had been told to cross.
 
@@ -170,7 +170,7 @@ Aldric knew that walk.
 
 He had seen it once before, on a summer morning in a village market, going past chickens.
 
-Aldric looked back, once. The ward stones lay a long way behind them now, a pale arc across the stubble between the camp and the gate, and the crystal winked on its tower, a half-mile off, quite useless. It reached exactly as far as the white line, and not one yard further. The camp was on the wrong side of it. They all were. Nothing between the Greyback and a hundred carters' children but open ground, and three boys, and a woman with a cart pole.
+Aldric looked back, once. The ward stones lay a long way behind them now, a pale arc across the stubble between the camp and the gate, and the crystal winked on its tower, a half-mile off, useless. It reached exactly as far as the white line, and not one yard further. The camp was on the wrong side of it. They all were. Nothing between the Greyback and a hundred carters' children but open ground, and three boys, and a woman with a cart pole.
 
 "It doesn't even look at the line," said Solen, very softly. "It doesn't need to."
 
@@ -178,6 +178,6 @@ Aldric looked back, once. The ward stones lay a long way behind them now, a pale
 
 "I know."
 
-The boy on the wagon shaft had stopped pointing. He stood quite still, with his arm still half-raised, and the first thin sound of fear went round the camp like a wind.
+The boy on the wagon shaft had stopped pointing. He stood still, with his arm still half-raised, and the first thin sound of fear went round the camp like a wind.
 
 The Greyback walked on across the stubble toward the carters' children.

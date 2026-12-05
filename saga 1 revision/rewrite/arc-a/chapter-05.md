@@ -30,7 +30,7 @@ Valdris Prime had been visible for an hour before they reached it, and for most 
 
 Then it went on not getting smaller, and he understood. It was a wall. A pale stone line across the whole width of the world, with a city behind it that didn't bother to show itself over the top. You could see all of Ashford from its own north road, every roof, which chimney was Wyla's. Valdris Prime showed you a wall and let you work out the rest.
 
-The south gate was a queue, and the queue was a lesson in how many people there were in the world. Carts. Traders. A woman arguing with a gate guard about a basket and then, quite suddenly, not arguing. Two guards checked documents with the expression of men who had checked a thousand documents and expected the next thousand to be the same.
+The south gate was a queue, and the queue was a lesson in how many people there were in the world. Carts. Traders. A woman arguing with a gate guard about a basket and then, suddenly, not arguing. Two guards checked documents with the expression of men who had checked a thousand documents and expected the next thousand to be the same.
 
 Daran had the correspondence in his outer pocket. He'd put it there four days ago and checked it was still there at every milestone.
 

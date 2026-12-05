@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2982
+word_count: 2981
 ---
 
 # Chapter 41: The Final
@@ -49,7 +49,7 @@ Somewhere closer to the faculty tier, much quieter, Solen was almost certainly c
 
 Tavish Ardell was already in the ring.
 
-He stood with the same polite, entirely unbothered stillness he'd had in every match Aldric had watched him fight, and he inclined his head to Aldric, once, formally. The first direct acknowledgement they had ever exchanged.
+He stood with the same polite, unbothered stillness he'd had in every match Aldric had watched him fight, and he inclined his head to Aldric, once, formally. The first direct acknowledgement they had ever exchanged.
 
 "Vane."
 
@@ -93,7 +93,7 @@ Aldric moved. Not toward the ward. Sideways, low, taking a long slow curve acros
 
 Aldric kept walking. He watched Ardell's mouth. At the corner of it, very faintly, a line of concentration had appeared and was slowly deepening.
 
-*He doesn't like this.* He didn't think it as a victory. It was simply a fact, noted. *The ward holds itself, but it's held by a person, and a person tires of being looked at. He's used to a fight that feeds it.*
+*He doesn't like this.* He didn't think it as a victory. It was simply a fact, and he kept hold of it. *The ward holds itself, but it's held by a person, and a person tires of being looked at. He's used to a fight that feeds it.*
 
 *Seven.*
 
@@ -191,7 +191,7 @@ There was nothing aimed in it. He couldn't have aimed it if he'd tried. It came 
 
 It rolled past him and into the Tideguard.
 
-The ward did what a ward does. It took the force into itself. For one full second the water held, and Aldric saw, through a clarity that was cold, enormous, and entirely without fear, the cloudiness spring up inside it: faint at first, silt in a clear pool. Then a storm. Then something that was not a storm at all, a churn of grey and white and silver beating against the glass from the inside, the whole curved sheet straining under a weight it had no name for.
+The ward did what a ward does. It took the force into itself. For one full second the water held, and Aldric saw, through a clarity that was cold, enormous, and without fear, the cloudiness spring up inside it: faint at first, silt in a clear pool. Then a storm. Then something that was not a storm at all, a churn of grey and white and silver beating against the glass from the inside, the whole curved sheet straining under a weight it had no name for.
 
 *Two. Three.*
 
@@ -205,7 +205,7 @@ The ward didn't shatter. It didn't have the dignity. It simply stopped being wat
 
 On the far side of the sand, Tavish Ardell went down.
 
-He hadn't thrown a counter. He hadn't had time. He sat in the sand with his legs out in front of him, in the flattened ring, quite unhurt, and looked up with no expression on his face at all.
+He hadn't thrown a counter. He hadn't had time. He sat in the sand with his legs out in front of him, in the flattened ring, unhurt, and looked up with no expression on his face at all.
 
 *Six. Seven.*
 
@@ -223,7 +223,7 @@ He hadn't known. He hadn't *known.* He had spent a year leaning on a door from t
 
 *Ten.*
 
-He turned his attention on the thing that was pouring out of him, and *looked* at it, and said, quite gently:
+He turned his attention on the thing that was pouring out of him, and *looked* at it, and said, gently:
 
 *Enough.*
 
@@ -251,7 +251,7 @@ Then the arena remembered how to make noise.
 
 It came all at once, like a wall falling, tier on tier, from the cheap stone at the top to the noble boxes and back again, a roar that went on and on, and at the heart of it, thin and high and absolutely clear, a woman's voice cried *THAT'S HIM! THAT'S THE BOY! THAT'S THE ONE I MADE THE BANNER FOR!*
 
-Aldric looked up, and in the third tier he saw a green shawl flung back, and a long strip of painted cloth held aloft in both of a woman's hands, with a girl in a grey coat beside her, quite white, with both hands over her mouth.
+Aldric looked up, and in the third tier he saw a green shawl flung back, and a long strip of painted cloth held aloft in both of a woman's hands, with a girl in a grey coat beside her, white, with both hands over her mouth.
 
 *She waved,* he thought, and was astonished to find that he was laughing.
 
@@ -259,7 +259,7 @@ Aldric looked up, and in the third tier he saw a green shawl flung back, and a l
 
 Ardell had got to his feet.
 
-He came across the sand slowly, carefully, as though he weren't certain of the ground, and stopped three paces from where Aldric knelt. He looked, in the flat afternoon light, entirely unharmed and entirely changed.
+He came across the sand slowly, carefully, as though he weren't certain of the ground, and stopped three paces from where Aldric knelt. He looked, in the flat afternoon light, unharmed and entirely changed.
 
 "That wasn't a spell," said Ardell.
 

@@ -40,7 +40,7 @@ He hadn't heard the chair. That annoyed him more than anything.
 
 "You read the Greyback chapter three times," the boy said. "I've been watching you turn back to it. It's the one with the bad engraving of the teeth."
 
-He was older. Not by much — a year, the collar said — but he wore the year the way some people wore good boots, as if it had been made to fit him. Dark hair, carelessly cut. An easy, open face that seemed to be enjoying itself without being asked to. He sat with one arm along the back of the chair as though the library had been arranged around that arm.
+He was older. Not by much — a year, the collar said — but he wore the year like good boots, as if it had been made to fit him. Dark hair, carelessly cut. An easy, open face that seemed to be enjoying itself without being asked to. He sat with one arm along the back of the chair as though the library had been arranged around that arm.
 
 Aldric had met magnetic people before. Ashford had a farrier whose jokes made grown men forget to pay. This was something else. This was a boy who knew exactly what he did to rooms, and liked doing it, and liked that you could see him liking it.
 
@@ -144,7 +144,7 @@ Aldric heard another voice under hers — *nobody else in this building is inter
 
 "What happened?"
 
-Sable looked at him for a long moment, and he could see her deciding — weighing it, the way Torval weighed a sentence before spending it.
+Sable looked at him for a long moment, and he could see her deciding — weighing it, like Torval weighing a sentence before spending it.
 
 "Dross," she said.
 
@@ -174,7 +174,7 @@ He didn't decide to. It was the same habit that mapped every room. He looked up 
 
 Varen was at the window.
 
-Standing quite still, one arm along the frame, looking down into the cut-through. Down at him. At the place where Sable had just been standing, a moment ago.
+Standing still, one arm along the frame, looking down into the cut-through. Down at him. At the place where Sable had just been standing, a moment ago.
 
 He wasn't smiling.
 

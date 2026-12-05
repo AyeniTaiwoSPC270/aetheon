@@ -16,7 +16,7 @@ She said it without unkindness, the way you tell a man the river is cold. She wa
 
 Solen was sitting on an upturned crate at the head of the cot with his hands flat on his knees. He had not moved since they carried Rynn in. His trodden page was on the ground beside him, smoothed flat and dirty, and he wasn't looking at it.
 
-Rynn lay on his back with his arm bound to a board and his face turned a little to one side. The grey had gone out of it. He looked young, and quite peaceful, and extraordinarily quiet. Aldric had known him for a year and had never once seen him so.
+Rynn lay on his back with his arm bound to a board and his face turned a little to one side. The grey had gone out of it. He looked young, and peaceful, and extraordinarily quiet. Aldric had known him for a year and had never once seen him so.
 
 "I'll sit with him," said Solen, without looking round. "I told him twice. I'd rather be here when he wakes."
 
@@ -116,19 +116,19 @@ It shouldn't have. Every part of the night had been built around not stopping, n
 
 He was a stranger. Aldric would swear to that afterwards. Middle height, a lean face, hair cropped close. Nothing about him that he had ever seen. A face you'd pass on a market day and not remember.
 
-But he looked at Aldric as though he *knew* him.
+But the look wasn't an accident, and it wasn't passing over him on its way to something else.
 
 It wasn't hostility. Aldric had had a year of hostility and knew it intimately. It wasn't the idle curiosity of the man in expensive grey at the bracket board, nor the patient, open, unplaceable interest of the man in the bannerless seat. This was something else, and it took Aldric an appalled instant to name it.
 
-Recognition.
+Address.
 
-The look of someone who had come to this place already knowing a face, and had found it in the crowd, exactly where he'd been told it would be.
+The look of someone sending a message in the only way he had, to the one person it was for.
 
-Aldric's breath stopped. No stranger had ever looked at him like that: as though the question the man had come to answer had just been answered.
+Aldric's breath stopped. It had been meant for him. Nobody else was standing where it landed.
 
-For a moment longer the man went on looking, and there was something in his face, now that Aldric could bear to look at it, that wasn't triumph either. It was nearer to wonder. Or to pity.
+For a moment longer the man went on looking, and there was something in his face that wasn't triumph either. It was nearer to wonder. Or to pity.
 
-Then he turned and walked, quite unhurriedly, back into the trees, and the dark closed over him like water.
+Then he turned and walked, unhurriedly, back into the trees, and the dark closed over him like water.
 
 A shout went up, far away. Somebody on the search line had finally caught a movement at the treeline, too late to matter. Torches swung. Boots thudded. A whistle shrilled twice.
 
@@ -156,7 +156,7 @@ He came up the grass slowly, a tall thin shape against the lanterns, with his ha
 
 The words were in his mouth. He could feel them there, exactly shaped. For a year he'd told Solen things, a little at a time, sideways, at the speed Solen's patience could bear. He'd told him about Records and Dross and the Greyback's torn feet. He had never told him about a door.
 
-If he told him now, Solen would work it out. He would do it before the sentence was finished, in that flat patient way, and he'd say *a stranger looked at me like he knew me,* and he'd say *how does a stranger know,* and then the two of them would stand at a wall at the edge of the world with the sum on the grass between them and no way at all to make it come out kind.
+If he told him now, Solen would work it out. He would do it before the sentence was finished, in that flat patient way, and he'd say *a stranger looked straight at me,* and he'd say *why would a stranger stop,* and then the two of them would stand at a wall at the edge of the world with the sum on the grass between them and no way at all to make it come out kind.
 
 "Nothing," said Aldric.
 
@@ -196,11 +196,11 @@ He went on up the lawn toward the long tent, with the lanterns making a thin gol
 
 Aldric stood at the wall alone.
 
-The trees were very dark now. The torches had gone deep into them, small as sparks. Somewhere in there a man in a catering apron was walking away through the wood, and he had known Aldric's face across forty strides of dusk.
+The trees were very dark now. The torches had gone deep into them, small as sparks. Somewhere in there a man in a catering apron was walking away through the wood, and he had stopped, in the open, with a search party behind him, to look at one boy.
 
 It hadn't been a threat, or a signal, or a warning.
 
-It had been recognition.
+It had been meant for him.
 
 ---
 

@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2006
+word_count: 1990
 ---
 
 # Chapter 30: Dross
@@ -31,7 +31,7 @@ Maret's pen paused. One count, not two. Aldric noticed only because he'd spent a
 
 "There's a version students tell each other in corridors," said Maret. "I don't correct rumours. I correct diagrams." He tapped the board. "Continue."
 
-The room began to close over the gap, the way rooms do.
+The room began to close over the gap.
 
 Then somebody spoke from the back row.
 
@@ -39,7 +39,7 @@ Then somebody spoke from the back row.
 
 Every head turned. Not toward Maret. Toward the voice, because nobody in that room had heard it all term.
 
-The back row of Maret's half-bowl belonged to the repeaters. Four second-years sitting through the first-year modules a second time, alongside a cohort that had already passed them once. Nobody discussed it. You didn't ask why someone was in your class for the second time; you noted it and moved on, and so did the review.
+The back row of Maret's half-bowl belonged to the repeaters. Four second-years sitting through the first-year modules a second time, alongside a cohort that had already passed them once. Nobody discussed it. You didn't ask why someone was in your class for the second time; you registered it and moved on, and so did the review.
 
 The one who'd spoken was thin and dark-haired, with a jaw set permanently against something that had nothing to do with the lecture. Dross. Aldric had known his face since the first week and had never once heard his voice. Not a laugh, not a cough, not a muttered curse over a spilled inkwell, not so much as *here* at the roll.
 
@@ -79,7 +79,7 @@ Then he looked down at his desk and was finished with the room.
 
 "You don't sound like you believe it."
 
-"I don't. But I'd like it noted that I considered it." Solen glanced at Aldric, sidelong. "There's a third possibility."
+"I don't. But I considered it. Didn't you?" Solen glanced at Aldric, sidelong. "There's a third possibility."
 
 "Which is?"
 
@@ -119,7 +119,7 @@ Not all at once. He took two more steps and then stood on the landing with his b
 
 "What did you notice?"
 
-Dross looked at him for a long moment. Then he looked down the stair, and up it, the way a man checks a road before crossing. The stair was empty.
+Dross looked at him for a long moment. Then he looked down the stair, and up it. The stair was empty.
 
 "Not here," he said.
 

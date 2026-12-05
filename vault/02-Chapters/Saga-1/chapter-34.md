@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2025
+word_count: 1999
 ---
 
 # Chapter 34: The Bracket
@@ -69,7 +69,7 @@ If Lirien won her first bout, and Ardell won his, they met in the quarter-final.
 
 He looked round. He didn't decide to.
 
-Lirien was at the very edge of the crowd, at the distance she kept from all crowds. Her eyes were not on her own name but on the line that joined it to *T. Ardell*, and her face was entirely still, and her hands were folded in front of her.
+Lirien was at the very edge of the crowd, at the distance she kept from all crowds. Her eyes were not on her own name but on the line that joined it to *T. Ardell*, and her face was still, and her hands were folded in front of her.
 
 Her left hand was folded over her right. Tightly. As if she were keeping something in.
 
@@ -85,7 +85,7 @@ He was still looking at the space where she'd been when the voice arrived behind
 
 "*Fourth* seed."
 
-It was pitched to carry exactly as far as it needed to and no further. A man in expensive grey, older, the kind of well-dressed that assumed an audience by default. A minor noble, by the cut of him; somebody's uncle, somebody's patron, the sort who came to look at the bracket early so he could be the first to have an opinion about it. He wasn't speaking to Aldric. He was speaking to the woman beside him, who was nodding in the way people nod when they've agreed with something before it's finished being said.
+It was pitched to carry exactly as far as it needed to and no further. A man in expensive grey, older, the kind of well-dressed that assumed an audience by default. A minor noble, by the cut of him; somebody's uncle, somebody's patron, the sort who came to look at the bracket early so he could be the first to have an opinion about it. He wasn't speaking to Aldric. He was speaking to the woman beside him, who was nodding.
 
 "Somebody's idea of a story, I imagine," the man went on. "The commoner boy, the hair. Seeded above three real Houses." A small, dry laugh. "It would be charming if it weren't going to embarrass someone in three weeks."
 
@@ -121,7 +121,7 @@ His opponent was a broad-shouldered commoner named Jareth Combe, who fought like
 
 Aldric raised a shell.
 
-He let the count start in the back of his head, the way he'd learned in the yard, without meaning to. *One. Two.* He didn't need it. Combe's bolts were heavy and slow and splashed off the shell like rain off a roof. But he listened anyway, to the quiet room at the back of him.
+He let the count start in the back of his head, without meaning to. *One. Two.* He didn't need it. Combe's bolts were heavy and slow and splashed off the shell like rain off a roof. But he listened anyway, to the quiet room at the back of him.
 
 *Four.*
 
@@ -149,11 +149,11 @@ Aldric looked away first. He wasn't proud of it.
 
 ---
 
-He heard the other results in fragments, carried across the courtyard by people who'd seen them. Torval through in four moves nobody could quite describe afterwards. Crest, fast and clean and entirely without theatre. Lirien, over almost before the spectators had found their places. Ardell, who'd stood still and polite for a full minute and let his opponent empty himself out, and then — *something*, nobody was sure what, quick and small — and won.
+He heard the other results in fragments, carried across the courtyard by people who'd seen them. Torval through in four moves nobody could describe afterwards. Crest, fast and clean and without theatre. Lirien, over almost before the spectators had found their places. Ardell, who'd stood still and polite for a full minute and let his opponent empty himself out, and then — *something*, nobody was sure what, quick and small — and won.
 
 And Rynn.
 
-Rynn's name came across the courtyard at four o'clock, carried by Nessa Croft herself, who arrived at their wall looking faintly winded and entirely furious.
+Rynn's name came across the courtyard at four o'clock, carried by Nessa Croft herself, who arrived at their wall looking faintly winded and furious.
 
 "He beat me," she said.
 

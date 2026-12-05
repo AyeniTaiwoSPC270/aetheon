@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2011
+word_count: 2010
 ---
 
 # Chapter 23: The Fix
@@ -101,7 +101,7 @@ That should have been the first thing. Crest was never calm in the yard; Crest w
 
 "He's an honest one," said Aldric.
 
-"Oh, very." Crest smiled for the first time in days. It was a small, pleasant, entirely genuine smile. "Honest men never check the back of anything. It's their great charm."
+"Oh, very." Crest smiled for the first time in days. It was a small, pleasant, genuine smile. "Honest men never check the back of anything. It's their great charm."
 
 He went back to his post.
 

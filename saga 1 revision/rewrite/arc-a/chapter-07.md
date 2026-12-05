@@ -12,7 +12,7 @@ The eel man had been the most polite about it.
 
 "You're not built for eels, son," he'd said, which Daran had decided not to take personally, because he didn't know what being built for eels involved and didn't want to.
 
-He walked. The Common Ring got louder as the light went, the way a hive gets louder at dusk. He had three coins left of the five his father had given him (two had gone on the inn, both beds, both nights), the clothes he stood up in, a pack, a pamphlet on foundational positioning that had cost a week of lunches and was now worth precisely nothing, and a wooden tile with the number six burnt into it that he had not managed to make himself put down.
+He walked. The Common Ring got louder as the light went. He had three coins left of the five his father had given him (two had gone on the inn, both beds, both nights), the clothes he stood up in, a pack, a pamphlet on foundational positioning that had cost a week of lunches and was now worth precisely nothing, and a wooden tile with the number six burnt into it that he had not managed to make himself put down.
 
 Going home was the obvious answer. Four days south. His father's coins had been meant for the road back, if it came to that; his father had said so, in so many words, *in case*, and Daran had thought at the time that it was the most insulting thing anyone had ever handed him.
 

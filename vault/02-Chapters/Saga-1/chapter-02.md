@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2015
+word_count: 2005
 ---
 
 # Chapter 2: The Road Back
@@ -177,7 +177,7 @@ Not a killing blow. A direction. *Here. Me. Not them.*
 
 The Greyback looked at him.
 
-Then it swung one foreleg, almost lazily, as a big animal brushes off a fly, and caught Josse across the ribs. The sound was wrong. Josse left the ground and came down in a heap, the way legs only fold when they haven't chosen to.
+Then it swung one foreleg, almost lazily, as a big animal brushes off a fly, and caught Josse across the ribs. The sound was wrong. Josse left the ground and came down in a heap.
 
 Aldric was already running.
 
