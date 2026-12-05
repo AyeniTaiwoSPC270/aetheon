@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2131
+word_count: 2127
 ---
 
 # Chapter 57: The Last Ordinary Week
@@ -171,7 +171,7 @@ The slip was on the floor just inside his door.
 
 It had been pushed under, he supposed, an hour or so ago: a small square of cheap grey paper, folded twice, in a cramped, careful hand he knew. He'd seen it once, drawing a loop in the air in a dusty passage behind a hundred grey shelves.
 
-*Third row, fourth shelf,* it said. *I went to put your folder back this evening after the clerk's rounds. It isn't there. Nor is the sleeve behind the last page. Both slips. They didn't sign the movement book either. They didn't need to. Whoever took them has the key.*
+*Third row, fourth shelf,* it said. *I went to check your folder this evening after the clerk's rounds. The sleeve behind the last page is gone. Both slips. They didn't sign the movement book either. They didn't need to. Whoever took them has the key.*
 
 *Don't come down. I'll keep looking.*
 

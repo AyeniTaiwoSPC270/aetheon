@@ -218,7 +218,7 @@ He thought about that. It was, he suspected, the nicest thing anyone at Greyveil
 
 "For *practice*—"
 
-"I don't," said Lirien, "go easy." Something moved in her face then, very far down, like a fish under ice. Gone. "There's someone I'm going to have to cast it at, at full. And I need to know, before I do, what it looks like when someone stands up in it. Because he will."
+"I don't," said Lirien, "go easy." Something moved in her face then, very far down, like a fish under ice. Gone. "There's someone I'm going to have to cast it at, at full. And I need to know, before I do, what it looks like when someone stands up in it. Because they will."
 
 "Who?"
 

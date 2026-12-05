@@ -150,10 +150,6 @@ He came up the grass slowly, a tall thin shape against the lanterns, with his ha
 
 "You've been tired all day. This is different." Solen's flat grey eyes moved from the treeline to Aldric's face and stayed there, and Aldric felt them go over him the way they went over a ledger: carefully, completely, looking for the line that didn't add. "What did you see?"
 
-*A man touched his chest.*
-
-*He knows where it is.*
-
 The words were in his mouth. He could feel them there, exactly shaped. For a year he'd told Solen things, a little at a time, sideways, at the speed Solen's patience could bear. He'd told him about Records and Dross and the Greyback's torn feet. He had never told him about a door.
 
 If he told him now, Solen would work it out. He would do it before the sentence was finished, in that flat patient way, and he'd say *a stranger looked straight at me,* and he'd say *why would a stranger stop,* and then the two of them would stand at a wall at the edge of the world with the sum on the grass between them and no way at all to make it come out kind.

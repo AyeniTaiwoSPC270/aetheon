@@ -96,7 +96,7 @@ It took until the lamp was nearly dry. He crossed out the first line four times.
 
 *The Greyback at Ashford was not a stray. I think somebody sent it. I think they walked it four days from the forest on a road it should never have crossed, and put it in the market on the one day I'd be there. I think it was a test, and I think the test was me.*
 
-*I can't prove it. I have a ranger's note and a map and a man's face. A week ago I stood in a ditch and watched another one being steered by someone I couldn't see. The man at the end of the rope has been caught. His name is Drel Voss. He couldn't say a true word to me, and he cried the whole time. The Crown has posted a notice that calls him a beast-handler and says the matter is closed. It doesn't mention Ashford. Nobody has told you anything.*
+*I can't prove it. I have a ranger's note and a pattern and a man's face. Two weeks ago I stood in a ditch and watched another one being steered by someone I couldn't see. The man at the end of the rope has been caught. His name is Drel Voss. He couldn't say a true word to me, and he cried the whole time. The Crown has posted a notice that calls him a beast-handler and says the matter is closed. It doesn't mention Ashford. Nobody has told you anything.*
 
 *The thing that happened in the market was not the only time. It's been happening all year. It's something I carry, and I'm learning how to hold it, and I'm not frightened of it now. I thought you should know that, in case you were frightened for me. Maren, you said "Good." I've thought about that more than anything anyone's said to me. I think I understand it better now.*
 

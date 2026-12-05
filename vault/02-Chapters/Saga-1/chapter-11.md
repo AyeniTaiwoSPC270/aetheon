@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2008
+word_count: 2009
 ---
 
 # Chapter 11: Solen Was Already Watching
@@ -90,7 +90,7 @@ Aldric had looked at that bench when he turned the corner. He'd put it in the ca
 
 The catalogue did not get things wrong.
 
-The boy was *neat*, and that was nearly all there was to him. Average height. Sandy hair cut exactly. A collar in some minor house's colour. Everything sat so precisely in place that the eye had nothing to catch on and slid right off. He looked like someone who had been arranged not to be remembered.
+The boy was *neat*, and that was nearly all there was to him. Tall and thin. Sandy hair cut exactly. A collar in some minor house's colour. Everything sat so precisely in place that the eye had nothing to catch on and slid right off. He looked like someone who had been arranged not to be remembered.
 
 It was working. That bothered Aldric more than he'd have liked.
 

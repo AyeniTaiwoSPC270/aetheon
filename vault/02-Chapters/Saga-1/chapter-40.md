@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2181
+word_count: 2164
 ---
 
 # Chapter 40: Essa
@@ -181,7 +181,7 @@ Aldric thought of a quiet boy at the back of Doven's room with a perfect collar,
 
 "What are the numbers?" said Aldric.
 
-"Ardell is a C. Most likely. Water, with a ward he's been practising since he was six." Solen's voice was dry. "A D has about nine bolts in him on a good day. Six of them feed the ward. After six, if you've fed it that far, you're standing on an empty bucket, and he releases, and the match is over."
+"Ardell is water. Most likely. With a ward he's been practising since he was six." Solen's voice was dry. "It drinks whatever you feed it. Feed it far enough and you're standing on an empty bucket, and he releases, and the match is over."
 
 "So I don't feed it."
 

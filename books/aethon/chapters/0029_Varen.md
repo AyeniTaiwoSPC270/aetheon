@@ -122,7 +122,7 @@ Second-year, by the look of her. Plain clothes, mended rather than replaced. The
 
 "You have the advantage of me."
 
-"Sable." Nothing else. No House; she didn't have one, he guessed, and didn't seem to miss it. "Second-year. Commoner. I clawed my way in and made myself useful to people like him, and I don't apologise for it. You'll want to know that before you decide whether to believe me." "He found you. In the library."
+"Sable." Nothing else. No House; she didn't have one, he guessed, and didn't seem to miss it. "Second-year. Commoner. I clawed my way in and made myself useful to people like him, and I don't apologise for it. You'll want to know that before you decide whether to believe me. He found you. In the library."
 
 "How do you—"
 

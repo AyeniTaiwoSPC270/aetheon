@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2981
+word_count: 2980
 ---
 
 # Chapter 41: The Final
@@ -285,7 +285,7 @@ It was the old grammar, the thing that meant *it's over and we're both still her
 
 The King was on his feet. The whole of the royal box was on its feet, applauding with the slightly startled enthusiasm of men who had expected a good match and got something considerably stranger. The boy beside him was leaning over the rail. Below the box, in the faculty tier, Maret sat with his notebook open on his knee and his pen not moving. Instructor Bavel was standing with his arms crossed and his face carved from stone, and as Aldric looked he took out his rag and wiped his hands, once, then again.
 
-In the contestants' box, a little apart, a girl in a grey coat sat with her hands folded. She did not applaud. Her eyes were on Aldric, with an expression he couldn't read from this distance and doubted he could have read from any, and her lips were moving, very slightly.
+In the contestants' box, a little apart, a girl in pale blue sat with her hands folded. She did not applaud. Her eyes were on Aldric, with an expression he couldn't read from this distance and doubted he could have read from any, and her lips were moving, very slightly.
 
 *Ten,* she was saying.
 

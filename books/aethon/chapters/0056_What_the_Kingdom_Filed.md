@@ -58,7 +58,7 @@ The man had had a name for the whole of the time. It had been sitting on the oth
 
 Nobody answered that.
 
-"*Destroyed,*" Rynn muttered, barely moving his lips. "It was lying down. It was practically *asleep.* I sang to a child about ten feet from it."
+"*Destroyed,*" Rynn muttered, barely moving his lips. "It walked away. It was practically *asleep* on its feet. I sang forty verses to a child after it had gone."
 
 "Notice the passive voice," Solen murmured. "Nobody destroyed it. It *was* destroyed. The sentence is very careful about who."
 

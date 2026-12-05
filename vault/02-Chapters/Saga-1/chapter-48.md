@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2551
+word_count: 2542
 ---
 
 # Chapter 48: The Pattern
@@ -63,7 +63,7 @@ Solen knelt over it with a pen, and had said nothing for several minutes.
 
 "And now?"
 
-"Now I have something that isn't a point." He held up a folded sheet. It was another page of his notes, written in the flat hand he used when he'd counted something twice. "The Bureau's slips. Both of them. I've been through the dates. Ashford's report went out from the district post six days after the Greyback. It was closed by the Bureau within the week."
+"Now I have something that isn't a point." He held up a folded sheet. It was another page of his notes, written in the flat hand he used when he'd counted something twice. "The Bureau's slips. Both of them. I've been through the dates. Ashford's report went out from the district post the morning after the Greyback. It was closed by the Bureau within the week."
 
 "Within the week," said Rynn, through bread. "Is that fast?"
 
@@ -187,7 +187,7 @@ Doven was in the room with the brazier, among the benches and the stone trough a
 
 Aldric laid the two field texts on the table.
 
-Doven looked at them. His face did something gentle. "You've had them a month," he said. "I was beginning to think the Liar had eaten them. Did they help?"
+Doven looked at them. His face did something gentle. "You've had them the best part of a year," he said. "I was beginning to think the Liar had eaten them. Did they help?"
 
 "A great deal."
 
@@ -245,7 +245,7 @@ Nobody answered him. Doven looked at the leather folder. Solen looked at his fol
 
 Somewhere to the north, a creature the size of a cart was walking south.
 
-Aldric looked at the map. At the straight black lines. And at the biggest wheel on the page, a neat black circle at the northern edge, with a mountain at its shoulder and a school built into the mountain.
+Aldric looked at the map. At the straight black lines. And at the biggest wheel on the page, a neat black circle at the northern edge.
 
 *What's larger?*
 

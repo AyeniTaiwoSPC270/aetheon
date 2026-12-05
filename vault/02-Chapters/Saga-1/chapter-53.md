@@ -8,7 +8,7 @@ characters: [Aldric Vane]
 hooks_advanced: []
 hooks_resolved: []
 new_canon: []
-word_count: 2062
+word_count: 2059
 ---
 
 # Chapter 53: The Chair
@@ -77,7 +77,7 @@ He made it to the foot of the gallery stairs before Solen caught him up. Solen n
 
 "I'm not asking." He said it flatly, like a man reading a notice. "Is that clear? I've asked you a great many things this term and been told *fine* by a person who couldn't have been less fine. I've retired the question. I'm only saying that I noticed, and that if anything you saw today has a shape you can say aloud, I'll be somewhere with a door that closes."
 
-It was, Aldric thought, the kindest thing anyone had said to him in a week, delivered in the tone of a man reporting a broken hinge. And it landed on the place that still had a small cold lie in it, from a wall at the edge of a lawn, and a man in a catering apron touching his chest.
+It was, Aldric thought, the kindest thing anyone had said to him in a week, delivered in the tone of a man reporting a broken hinge. And it landed on the place that still had a small cold lie in it, from a wall at the edge of a lawn, and a man in a catering apron.
 
 "There isn't a shape yet," he said. "There's a face."
 
