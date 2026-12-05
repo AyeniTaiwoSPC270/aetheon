@@ -128,7 +128,7 @@ By the time Daran reappears as an antagonist he has genuinely convinced himself 
 
 ## **»» NEW (2026-09-26) — Rank Progression, Revised**
 
-Daran holds at **Silver** through the end of Act 1 (Saga 5) — the previously planned Gold rank and a draw with Aldric in Saga 5 are REMOVED from Saga 5 and deferred to Act 2+ (exact saga TBD). His Ki Blade Title progression: Steel by end of Saga 2, Iron by Saga 3, Silver by Saga 4, holding through Saga 5. Obsidian by Saga 7 — fastest progression in recorded history. »» CONFIRMED (Ch. 34, Saga 1 Arc 5): he remains below Steel at this point — pre-title, raw self-taught repetition only, no Ki vocabulary used or considered on the page.
+Daran holds at **Silver** through the end of Act 1 (Saga 5) — the previously planned Gold rank and a draw with Aldric in Saga 5 are REMOVED from Saga 5 and deferred to Act 2+ (exact saga TBD). His Ki Blade Title progression: Steel by end of Saga 2, Iron by Saga 3, Silver by Saga 4, holding through Saga 5. Obsidian deferred to Act 2+, exact saga TBD (was "Saga 7" under the old model) — still the fastest progression in recorded history. »» CONFIRMED (Ch. 60, Saga 1 Arc 5, final text): he remains below Steel at this point — pre-title, raw self-taught repetition only, no Ki vocabulary used or considered on the page.
 
 ## **»» NEW (2026-09-26) — The Killing of Grevan Tusk**
 

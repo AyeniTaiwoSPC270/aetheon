@@ -92,6 +92,8 @@ Fails the Greyveil exam, watches Aldric leave, arrives at Forgehall. Clears both
 
 ## Saga 5 (Gold rank)
 
+»» SUPERSEDED (2026-09-26 amendment, reconfirmed 2026-12-05): Daran holds **Silver** through the end of Saga 5. Gold rank, the draw with Aldric, and the Obsidian title are deferred to Act 2+ (exact saga TBD). The bullets below are the pre-amendment plan; do not treat them as canon.
+
 - Reaches Gold rank.
 
 - The draw with Aldric happens via open battlefield chaos during the inter-racial/inter-kingdom war — neither seeks the other out deliberately. War throws them together.

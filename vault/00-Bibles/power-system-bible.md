@@ -132,9 +132,9 @@ Sword users do not use the F-to-S mage classification. They have their own recog
 
 **Gold: **Master level. Rare. Can threaten A-rank mages in direct combat. National-level reputation.
 
-**Obsidian: **The apex title. Fewer than 10 confirmed at any time in history. Their blade Ki can sever mana circuits. Daran reaches this by Saga 7.
+**Obsidian: **The apex title. Fewer than 10 confirmed at any time in history. Their blade Ki can sever mana circuits. Daran's Obsidian timing is deferred to Act 2+ (»» AMENDED: was "Saga 7" under the old model; exact saga TBD).
 
-*Daran's progression: Steel by end of Saga 2. Iron by Saga 3. Silver by Saga 4, holding at Silver through the end of Saga 5 (»» AMENDED 2026-09-26: previously "Gold by Saga 5, with the draw against Aldric" — that draw and his Gold rank are now deferred to Act 2+, exact saga TBD). Obsidian by Saga 7. He is the fastest progression to Obsidian in recorded history.*
+*Daran's progression: Steel by end of Saga 2. Iron by Saga 3. Silver by Saga 4, holding at Silver through the end of Saga 5 (»» AMENDED 2026-09-26: previously "Gold by Saga 5, with the draw against Aldric" — that draw and his Gold rank are now deferred to Act 2+, exact saga TBD). Obsidian: deferred to Act 2+, exact saga TBD (was "Saga 7" under the old model). His eventual progression is still the fastest to Obsidian in recorded history.*
 
 ## **Mana vs Ki — Combat Interactions**
 

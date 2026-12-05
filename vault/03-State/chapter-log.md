@@ -197,7 +197,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 11**  |  **ARC 2**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Solen Was Already Watching  |  **Word count (measured): **2006  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **Solen Was Already Watching  |  **Word count (measured): **2007  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Rumour gives the punch a chair; Aldric's account and a witness, Solen, save Rynn from the worst. Solen counts everything and has been watching Aldric since the staging yard.
 
@@ -551,7 +551,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 40**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **Essa  |  **Word count (measured): **2200  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
+**Title: **Essa  |  **Word count (measured): **2183  |  **Ending hook type: **Threat  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Visitor tickets; Essa's mother walks three days with a banner. Aldric hasn't said what he did at eight, or what he thinks he might do at ten.
 
@@ -563,7 +563,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 41**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Final  |  **Word count (measured): **2982  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **The Final  |  **Word count (measured): **2981  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **The Final: a woman in a green shawl trying not to wave; Aldric holds to about ten, permits, and shuts it. Lirien (in pale blue) mouths the count.
 
@@ -599,7 +599,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 44**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Look  |  **Word count (measured): **2118  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
+**Title: **The Look  |  **Word count (measured): **2108  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **A fleeing attacker in a catering apron stops in the open grass and looks straight at Aldric across forty strides, then walks back into the trees; Aldric reads the look as addressed to him. Aldric lies to Solen.
 
@@ -650,7 +650,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 48**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Pattern  |  **Word count (measured): **2553  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **The Pattern  |  **Word count (measured): **2544  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
 **What happened: **The group lays out lines on a map; Doven's ranger tally shows two Greybacks missing, plus a third gone since yesterday, trail south. The east-road Feral came the winter before Ashford. Solm tells them to bring him the end of it.
 
@@ -710,7 +710,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 53**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Chair  |  **Word count (measured): **2065  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
+**Title: **The Chair  |  **Word count (measured): **2062  |  **Ending hook type: **Reversal  |  **Reader rating (1–5): **not yet given
 
 **What happened: **Aldric can't tell Rynn and Solen about the watcher; he finds Lirien in the library corner, who moves a chair four inches.
 
@@ -746,7 +746,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 56**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **What the Kingdom Filed  |  **Word count (measured): **1999  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
+**Title: **What the Kingdom Filed  |  **Word count (measured): **2002  |  **Ending hook type: **Setback  |  **Reader rating (1–5): **not yet given
 
 **What happened: **The Crown notice is thirty-five words: a stray Feral destroyed near the southern approaches, the handler Drel Voss in custody, the matter closed. Maret underlines a line twice.
 
@@ -758,7 +758,7 @@ When opening a new Claude session, just type:
 
 **CHAPTER 57**  |  **ARC 5**  |  **SAGA 1**  |  **POV: **Aldric Vane
 
-**Title: **The Last Ordinary Week  |  **Word count (measured): **2131  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
+**Title: **The Last Ordinary Week  |  **Word count (measured): **2127  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
 **What happened: **The last ordinary week: Doven gets his oil; the goat speech; Torval's wardrobe. Dross sends word that both Bureau slips have gone from the folder.
 
