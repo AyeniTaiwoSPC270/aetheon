@@ -106,25 +106,25 @@ The story opens in Ashford — a small agricultural village four days from Valdr
 
 ## SAGA 2 — THE WORLD BEYOND THE WALLS
 *(Working Title: "When Kingdoms Speak")*
-*Arcs: 4–5 · Estimated Chapters: 40–55*
-*Primary Setting: The Academy + The Wider Kingdom + The Sword School (Rival POV)*
-*Primary POV: Aldric (primary) + Daran (occasional) + political figures*
+*Arcs: 4 · Chapters: 60 (four arcs of 15)*
+*Primary Setting: The Academy + The Wider Kingdom + Forgehall (Daran's thread)*
+*Primary POV: Aldric (33) + Daran (12, three per arc) + political figures (Thess, Ysen, Kade) + one each for Pell, Solen, Lirien, Crest and two unnamed*
 
 ### Saga Summary
 
-The camera pulls back. A diplomatic summit between human kingdoms and a non-human race collapses — through betrayal, planted incidents, or corrupt noble interference — sparking a crisis that echoes to Saga 5. Meanwhile, Daran is at Ironmark sword school, suffering, grinding, becoming someone colder.
+*(Rebuilt 2026-12-06 from the approved Saga 2 final plan; see saga-2-bible-complete.md.)* The camera pulls back. The Silverwood Accord summit at Wrenhollow is sabotaged with a staged breach, and the official record blames demi-human agitators and discredits the avian envoy Kael Rowan. Aldric tries to warn of the breach and fails, then he and Solen build a proof chain the official record buries. Pell carries the evidence east. Daran grinds at Forgehall under Grevan Tusk, becoming someone colder, and reaches Steel without ceremony. Theme: standing, or who gets believed.
 
 ### Arc Breakdown
 
-**▸ Arc 1 — The Summit.** A long-standing peace treaty begins collapsing. A summit is convened. Heavy world-building on kingdom power structures and racial politics.
+**▸ Arc 1 — The Summit (Ch 1–15).** The Accord notice, the land clause that covers Pell's home, Kael denied a seat, Aldric's failed warning, the breach, Kael expelled. The reader learns at Ch 15 that "Veyra" is Kade; Aldric never does.
 
-**▸ Arc 2 — The Sabotage.** The summit fails deliberately — a corrupt noble/faction agent engineered its collapse. Border skirmishes start.
+**▸ Arc 2 — The Official Record (Ch 16–30).** His warning was never logged. Aldric and Solen trace the weapon's maker's mark to an armourer; Crest hurts Pell; Aldric trades silence about Crest without asking Pell. Daran's first one-on-one with Grevan.
 
-**▸ Arc 3 — Rival POV: The Sword School.** Daran at Ironmark under Grevan Tusk. No gift, just fury and will. Ends on a quiet, blank-faced beat about the academy.
+**▸ Arc 3 — The Proof (Ch 31–45).** Solm submits the case to Magistrate Fenn. Kade steers it to "inconclusive" and the agitator is found drowned. Solen kept a copy. The friends split; Pell decides to leave and take it.
 
-**▸ Arc 4 — Ripples.** The summit's failure ripples into academy life; students from other races face discrimination; early seeds of the goblin liberation thread.
+**▸ Arc 4 — Ripples (Ch 46–60).** Ironroot's break with the Council hardens, the academy fractures, the border ignites. Pell leaves with the copy and lets Aldric come east. Brask restores Kael among his own; the official record stands. Daran reaches Steel.
 
-**⚡ CLOSING HOOK:** The summit's failure ignites a border conflict, and a faction agent embedded in the kingdom's power structure quietly moves a piece on a much larger board.
+**⚡ CLOSING HOOK:** The summit's failure ignites a border conflict whose first strike came from neither side, Aldric ends on a decision rather than a speech, and Oren Vask's network quietly moves a child: an unseen piece on a much larger board.
 
 ---
 
@@ -233,7 +233,7 @@ Territory: the final war, every character's payoff, the boss defeated, the world
 | Lore & Glossary Bible | ✅ Merged (v1.2) | Founding Myth, First Age Societies, fuller Second–Fourth Age narrative, 7 Great Powers table, Series Timeline Anchor added |
 | Chapter Character Sheet Template | ⏳ Not yet started | Likely minimal changes; needs verification pass only |
 | Saga 1 Bible | ✅ Complete — Saga 1 fully written (Ch. 1–60, 2026-09-29) | Arc 7 written and approved |
-| Saga 2 Bible | ✅ Complete (pre-existing) | No changes needed |
+| Saga 2 Bible | ✅ Rebuilt 2026-12-06 | 60 chapters / 4 arcs per the approved final plan; Cael cut; still planned, none written |
 | Saga 3 Bible | ✅ Reworked (Ch. 74–75 hook) | Saved into the project as claude/SAGA_3_BIBLE.md |
 | Saga 4 Bible ("Mortar and Stone") | ✅ Complete | Saved into the project as claude/SAGA_4_BIBLE.md |
 | Saga 5 Bible ("When the Walls Fall") | ✅ Complete | Saved into the project as claude/SAGA_5_BIBLE.md |

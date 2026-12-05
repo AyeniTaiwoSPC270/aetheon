@@ -68,3 +68,27 @@ Rule (v5.4): rotate hook types, and never use the same type in two chapters in a
 | 60 | Forgehall (2499 words) | Question |
 
 *Rewritten 2026-12-04, refreshed 2026-12-05 after the fix pass (final word counts). Hook types are those recorded in the approved arc reviews. No type repeats back to back across all 60 chapters (checked).*
+
+
+## Saga 2 — planned hook rotation (final plan, 2026-12-05; none written)
+Ch 60 ends on Question, so Ch 1 opens on Reveal. R reveal, V reversal, S setback, T threat, Q question. Checked: no type repeats back to back, including across arc boundaries (15→16, 30→31, 45→46).
+
+| Ch | Type | Ch | Type | Ch | Type | Ch | Type |
+|---|---|---|---|---|---|---|---|
+| 1 | R | 16 | R | 31 | V | 46 | T |
+| 2 | V | 17 | S | 32 | Q | 47 | Q |
+| 3 | S | 18 | V | 33 | R | 48 | V |
+| 4 | T | 19 | R | 34 | V | 49 | S |
+| 5 | Q | 20 | V | 35 | S | 50 | Q |
+| 6 | R | 21 | Q | 36 | Q | 51 | T |
+| 7 | T | 22 | T | 37 | T | 52 | R |
+| 8 | Q | 23 | S | 38 | V | 53 | V |
+| 9 | V | 24 | Q | 39 | Q | 54 | Q |
+| 10 | T | 25 | V | 40 | S | 55 | T |
+| 11 | V | 26 | R | 41 | R | 56 | S |
+| 12 | T | 27 | S | 42 | V | 57 | R |
+| 13 | S | 28 | T | 43 | Q | 58 | V |
+| 14 | R | 29 | V | 44 | T | 59 | T |
+| 15 | T | 30 | T | 45 | S | 60 | Q |
+
+*Note (2026-12-06): an outside rebuild of this ledger assigned different Saga 1 types and found three back-to-back repeats (12–13, 33–34, 59–60). Against the approved arc reviews recorded above none occur (12 Q/13 Reveal, 33 Reveal/34 Threat, 59 Reveal/60 Q), so the table above stands.*

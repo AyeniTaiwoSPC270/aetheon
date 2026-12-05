@@ -52,7 +52,7 @@ It was a map. Four pasted sheets, drawn in ink, beautifully, from three atlases 
 
 "Tall. Thin. Very neat. Greyveil collar. He wouldn't give a name. He said, *it's in the margin.*"
 
-Orin looked at the margin. In a small, flat, careful hand, someone had written: *East road (last winter, closed in 9 days). Ashford (last summer, closed in 6). This week. Closures at 9 and 6 days: someone was WAITING.* And, underneath, in the same hand, unadorned: *I've only counted.*
+Orin looked at the margin. In a small, flat, careful hand, someone had written: *East road (the winter before Ashford, closed in 9 days). Ashford (last summer, closed in 6). This week. Closures at 9 and 6 days: someone was WAITING.* And, underneath, in the same hand, unadorned: *I've only counted.*
 
 He read it twice.
 

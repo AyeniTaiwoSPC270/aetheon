@@ -152,7 +152,7 @@ exchanged ten words (Ch. 13).
 
 **Relationships:** Aldric (first academy friend, instant and
 unplanned), Solen (opposite who needs him), Torval (Arc 5 fight ends in
-mutual respect), Davan (Arc 5 practical-session incident together).
+mutual respect).
 
 **Personal Goal:** To matter to the people he's chosen, loudly and
 without hedging.
@@ -289,9 +289,9 @@ when rattled privately.
 confirmed as Lord Berrin Halvon, a Noble Council seat and
 "traditionalist hawk" opposing elven/demi-human concessions (World
 Bible, new canon). Saga 2 puts real political stakes on his father's
-seat, which he can't fully articulate (Ch. 6, "What Crest Can't Say")
+seat, which he can't fully articulate (Ch. 5, "What Crest Can't Say")
 and which winds him tighter across Arc 2, escalating into deliberately
-starting a fight that hurts Pell (Ch. 18).
+hurting Pell (Ch. 23, while Aldric holds the burst down).
 
 **Relationships:** Aldric (primary antagonist, two failed opening
 social moves in Ch. 12–13), Milo Draft & Seya (his circle), Lord Berrin
@@ -1384,38 +1384,21 @@ Ch. 43 line remains your open decision, not mine to fill.
 
 **Age:** *Proposed — 15–16, Aldric's year.*
 
-**Classification:** Demi-human, lupine sub-race.
+**Classification:** Demi-human, lupine sub-race. **Male** (Saga 1 canon: a large lupine boy, grey-brown hair, sits by the window in Mana Theory, near silent, huffs through his nose; his Mana Bolt print came out "small and tidy").
 
-**Ability:** Earth magic.
+**Ability:** *Unset.* Saga 1 states no element. The earlier "Earth magic" entry is a proposal only and needs author approval before use (Saga 2 plan, 2026-12-05).
 
 **Combat Tier:** *Proposed — not yet established.*
 
-**Appearance:** *Proposed — not yet established.*
+**Appearance:** Large, lupine; grey-brown hair (Saga 1).
 
-**Personality:** Quietly excellent, quietly furious at being treated as
-a novelty.
+**Personality:** Quietly excellent, quietly furious at being treated as a novelty. Voice to be defined and approved before first use.
 
-**Backstory:** Becomes Solen's study partner before Arc 4 ends. Old
-family connection to Cael from eastern Valdris. Injured in Saga 2's
-Ch. 18 altercation Crest deliberately starts — gets her own Saga 2 POV
-chapter (Ch. 40, "From Inside") processing the Kael Rowan scapegoating
-from inside her community.
+**Backstory (Saga 2 plan, 2026-12-05):** From eastern Valdris, from the community Kael Rowan represents. His aunt travels with Kael to the summit and later becomes the witness whose letter contradicts the official weapon. Friendship with Aldric is built from Ch 1 (a practical letter that needs Aldric), 2, 5, 6; promise Ch 14; hurt by Crest Ch 23; Aldric trades silence about Crest for Lord Halvon's letter without asking him (Ch 27); he learns it Ch 38; decides to leave Ch 45; POV Ch 53 ("From Inside"), leaves with Solen's copy and lets Aldric come. Not shown in Saga 1: a study partnership with Solen. Family names need approval.
 
-**Relationships:** Solen (study partner), Cael (family connection),
-Kael Rowan (community elder-envoy, new canon — same eastern Valdris
-demi-human community).
+**Relationships:** Aldric (friend, built in Saga 2), Solen, Kael Rowan (community elder-envoy, same eastern Valdris community), his aunt.
 
-**Personal Goal:** To be seen as excellent, not as a novelty or a
-symbol.
-
-**Story Role / Arc:** Not Aldric's friend yet in Saga 1 — watching. Saga
-2 deepens her into a full POV character.
-
-**New in this profile:** Age and appearance (flagged). Note the new
-Kael Rowan family-connection link is existing canon (already in World
-Bible), just cross-referenced here.
-
----
+**Personal Goal:** To be seen as excellent, not as a novelty or a symbol.
 
 ## **LIRA QUILLANE**
 
@@ -1449,34 +1432,6 @@ respect for her.
 
 ---
 
-## **DAVAN**
-
-**Age:** *Proposed — 15–16, Aldric's year.*
-
-**Classification:** Commoner.
-
-**Ability:** Lightning affinity.
-
-**Combat Tier:** *Proposed — not yet established.*
-
-**Appearance:** *Proposed — not yet established.*
-
-**Personality:** Reckless with his output in ways that make instructors
-nervous.
-
-**Backstory:** Causes a practical-session incident with Rynn before Arc
-5 ends.
-
-**Relationships:** Rynn (co-conspirator in the incident).
-
-**Personal Goal:** *Proposed — not yet established.*
-
-**Story Role / Arc:** Lighter-register beat — genuine silliness before
-Arc 5's heavier turns.
-
-**New in this profile:** Age, appearance, personal goal (flagged).
-
----
 
 ## **NESSA CROFT**
 
@@ -1601,38 +1556,6 @@ than status she doesn't have.
 
 ---
 
-## **CAEL**
-
-**Age:** *Proposed — 16–17.*
-
-**Classification:** Demi-human, avian sub-race, second year.
-
-**Ability:** Wind magic.
-
-**Combat Tier:** *Proposed — not yet established.*
-
-**Appearance:** *Proposed — not yet established beyond avian
-demi-human features implied by sub-race.*
-
-**Personality:** Navigates the academy having accepted being slightly
-outside and made peace with it.
-
-**Backstory:** Old family connection to Pell from eastern Valdris — new
-canon deepens this: the same community Kael Rowan represents at
-Wrenhollow (World Bible).
-
-**Relationships:** Pell (family connection), Kael Rowan (community
-elder-envoy, new canon link).
-
-**Personal Goal:** *Proposed — not yet established.*
-
-**Story Role / Arc:** Background presence with a real-world political
-tie-in via the new Kael Rowan/Wrenhollow material.
-
-**New in this profile:** Age, combat tier, appearance, personal goal
-(flagged); the Kael Rowan link is existing canon, cross-referenced.
-
----
 
 ## **MIRETH**
 
@@ -1841,8 +1764,8 @@ B-rank — competent and trusted enough to teach, a step below Solm.
 **Personality:** Warm, engaged, genuinely good at teaching — the warmth
 is real, which is precisely what makes the planned Saga 3 betrayal land.
 
-**Backstory:** Aldric raises Crest's Saga 2 targeting of Pell with him
-(Ch. 20); genuinely sympathetic, institutionally powerless.
+**Backstory:** Aldric brings him the Greyback tracks (Ch. 20) and Doven
+sympathises but cannot help; genuinely sympathetic, institutionally powerless.
 
 **Relationships:** Aldric (trusted, liked).
 
@@ -2258,11 +2181,11 @@ combatant.
 
 **Backstory:** Represents the settlement whose land is reassigned in
 the Saga 2 sabotage; formally denied a Council seat (Ch. 4), publicly
-discredited and scapegoated after the staged breach (Ch. 7–9, 16).
-Community connected to Pell's and Cael's families.
+discredited and scapegoated after the staged breach (Ch. 11–14); his standing among his own is restored by Warden Brask in Ch 58, though the official record stands.
+Community connected to Pell's family (his aunt travels with Kael).
 
-**Relationships:** Warden Brask Emberclaw (answers to informally), Pell
-& Cael (community ties).
+**Relationships:** Warden Brask Emberclaw (answers to informally), Pell and
+his aunt (community ties).
 
 **Personal Goal:** Fair representation for his settlement — denied by
 the very summit meant to grant it.

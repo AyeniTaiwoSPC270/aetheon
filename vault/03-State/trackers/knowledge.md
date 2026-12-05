@@ -48,3 +48,13 @@ Purpose: enforce "never give a character information they do not have yet." Read
 ## Shared / open questions
 - The ninth-seat man and the Bureau initial may be the same hand (not stated on the page).
 - Who took the two slips; who sent the Greybacks; what the shed decision was; who closed the inquiry.
+
+## Saga 2 — PLANNED, not yet on the page; do not treat as known (added 2026-12-06)
+- Ch 1 carries the shed talk (Maren and Josse, summer before term). The canon answer above (found as an infant, parents know) is author-only until the Ch 1 /plan confirms what is said aloud.
+- Ch 14 Aldric reads the aunt's letter. Ch 15 the reader (not Aldric) learns Veyra is Kade. **Aldric never learns it.**
+- Ch 16 Aldric learns his warning was never logged.
+- Ch 27 Aldric makes the trade (silence about Crest for Lord Halvon's letter) without asking Pell; Pell does not know until Ch 38.
+- Ch 28 news of Aldric has reached Daran.
+- Ch 31 Aldric connects the search of Solen's notes to the two stolen slips.
+- Ch 41 Solen kept a copy; Pell carries it east (Ch 53).
+- Aldric still does not know the word "Phasite" or the name "Unbound". Orin stays off the page.

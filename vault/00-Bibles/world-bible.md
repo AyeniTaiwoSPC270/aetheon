@@ -219,7 +219,7 @@ The academy is state-funded, which means the Noble Council has budget oversight.
 
 **Commander Tavo's People: **The lupine demi-humans of central Serath (Kethrayn). A warrior culture with a strong oral tradition and a specific, long-standing grievance: for 200 years, lupine demi-human soldiers have served in Valdenmere's military and been systematically denied promotion above a certain rank. Tavo is the first lupine officer to reach a senior command position — and he got there by being so obviously the best option that denying him became politically costly.
 
-**Eastern Valdris demi-human leadership: **»» NEW: Kael Rowan, avian demi-human elder-envoy (community connected to students Pell and Cael), represents the settlement whose land is reassigned at the Saga 2 Wrenhollow summit. Warden Brask Emberclaw is the informal "strongest leads the pack" authority of the broader region — no formal government, but the one Kael answers to informally.
+**Eastern Valdris demi-human leadership: **»» NEW: Kael Rowan, avian demi-human elder-envoy (community connected to student Pell, whose aunt travels with Kael), represents the settlement whose land is reassigned at the Saga 2 Wrenhollow summit. Warden Brask Emberclaw is the informal "strongest leads the pack" authority of the broader region — no formal government, but the one Kael answers to informally.
 
 **Story Role: **The third power that formally declares its independence in Saga 6. Their entry into the coalition in Saga 7 is on their terms — they are not joining the human cause, they are fighting for what comes after.
 

@@ -51,7 +51,7 @@ Solen knelt over it with a pen, and had said nothing for several minutes.
 
 "It walked," said Aldric.
 
-"It walked." Solen drew a second mark. "The Feral on the east road. Last winter, the season before Ashford. Posted in the Crown's notices, at the second waystone west of the Ironmark fork." Another line, short and straight, coming in from the east and pointing west. "Walking westward. It stopped when a merchant's escort killed it."
+"It walked." Solen drew a second mark. "The Feral on the east road. The winter before Ashford. Posted in the Crown's notices, at the second waystone west of the Ironmark fork." Another line, short and straight, coming in from the east and pointing west. "Walking westward. It stopped when a merchant's escort killed it."
 
 "Pointing at what?"
 
@@ -73,7 +73,7 @@ Aldric didn't say anything.
 
 "And the east road notice?" said Rynn.
 
-"Nine days." Solen turned another sheet. "Posted, reviewed, closed. Nine. Both of them faster than anything else in the whole bound volume. I checked. I read two hundred other reports, in last winter's notices. The fastest closure on any of them was thirty-one days."
+"Nine days." Solen turned another sheet. "Posted, reviewed, closed. Nine. Both of them faster than anything else in the whole bound volume. I checked. I read two hundred other reports, in that winter's notices. The fastest closure on any of them was thirty-one days."
 
 "So somebody was reading them," said Aldric slowly.
 
@@ -193,7 +193,7 @@ Doven looked at them. His face did something gentle. "You've had them the best p
 
 "I'm so glad." He put down the glue. "Sit. I'd like to say I knew you'd be back. I suppose I hoped."
 
-They sat. Aldric told him the map. He didn't tell him all of it. He told him *a Feral on the east road, last winter, walking west. A report closed in nine days.* He told him that the Ashford one had been closed in six. He did not tell him about a man in the trees who had stopped to look at him, or an empty chair, or a girl who had said *ten.* It was the true part, and the part that could safely be said to a teacher, and he watched Doven's face as he said it.
+They sat. Aldric told him the map. He didn't tell him all of it. He told him *a Feral on the east road, the winter before Ashford, walking west. A report closed in nine days.* He told him that the Ashford one had been closed in six. He did not tell him about a man in the trees who had stopped to look at him, or an empty chair, or a girl who had said *ten.* It was the true part, and the part that could safely be said to a teacher, and he watched Doven's face as he said it.
 
 The cheerful man had gone still.
 
