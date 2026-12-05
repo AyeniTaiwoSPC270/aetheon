@@ -16,7 +16,7 @@ Reconstructed from a prior planning session's approved chapter-by-chapter outlin
 | 2 | Reports From the Frontier | Aldric/Ensemble | Monster sighting reports (seeded as background noise in Saga 2) are now frequent enough that even academy gossip carries them. |
 | 3 | Something Off | Aldric | First small, dismissible oddity in Doven's behavior — a missed appointment, evasiveness that doesn't fit his usual warmth. |
 | 4 | Tracks | Aldric | A supervised field exercise near the academy grounds turns up signs something's been through the area — not natural. |
-| 5 | Dismissed | Aldric/Rynn/Solen | Casual friend-group discussion; the group has been quietly carrying a Saga 1 suspicion about the Ashford Greyback and the Bureau's closures, so the new oddities are noted as possibly connected but can't be proven. (Reworded 2026-12-04 for the Saga 1 rewrite.) |
+| 5 | Dismissed | Aldric/Rynn/Solen | Casual friend-group discussion of the new oddities. Solen lists them; Rynn waves them off. Aldric, who ended Saga 1 suspecting (never proving) that Ashford was sent, stays quiet and watches the pattern assemble. |
 | 6 | What Came Through the Fence | Aldric | First real on-page monster encounter — Tier 2 (Marked). Moderate danger, handled, but leaves real unease. |
 | 7 | The Official Line | Aldric | Faculty discussion overheard; the incident is downplayed. Doven's behavior around it feels subtly wrong — too insistent on handling it himself. |
 | 8 | What Nessa Won't Say | Aldric | A quieter character beat — Nessa Croft's own unease (carried over from Saga 2) resurfaces, adding to the mounting sense that something institutional isn't right. |

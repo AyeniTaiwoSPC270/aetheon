@@ -43,15 +43,16 @@ Purpose: settle "have they met yet?" and "has this appeared before?" before plan
 | Corwin Bale | Ch. 34 | Ch. 42 | Beaten by Aldric in Ch. 35 |
 | Lord Berrin Halvon | Ch. 38 | Ch. 42 | Crest's father; "Mercy is a tax" |
 | Edrath Solm | Ch. 42 | Ch. 54 | POV in Ch. 45 |
-| Bryn Aldous | Ch. 38 | Ch. 38 | Noble; Crest's quarter-final opponent |
+| Bryn Aldous | Ch. 34 | Ch. 42 | Noble; Crest's quarter-final opponent (Ch. 38) |
 | Records evening clerk (unnamed) | Ch. 19 | Ch. 24 | Stamped Rynn's chit MISDIRECTED; confirms it in Ch. 24 |
 | Seya (role) | Ch. 10 | Ch. 38 | Crest's source for Rynn's missing signature (Ch. 21) |
 | Drel Voss | Ch. 47 | Ch. 59 | POV Ch. 47; never named to Aldric until the Crown notice (Ch. 56) |
 | Captain Aris | Ch. 51 | Ch. 52 | Leads the road detachment of forty |
 | Orin Vael | Ch. 51 | Ch. 52 | Title withheld on the page (bibles: Paladin III); POV Ch. 52 |
 | Bannerless-seat watcher (unnamed) | Ch. 39 | Ch. 58 | Never connected to Lord Veyra. Looks through the Greyback's eyes in Ch. 51. |
-| Attackers (disguised) | Ch. 43 | Ch. 44 | One presses two fingers to his breastbone |
-| Lord Veyra | Ch. 42 (name only) | Ch. 42 | Read from a list; no connection drawn |
+| Attackers (disguised) | Ch. 43 | Ch. 44 | One stops at the treeline and holds a look on Aldric |
+| Lord Cassian Veyra | Ch. 42 (name only) | Ch. 42 | "of House Veyra, southern river trade"; raises a hand an inch; no connection drawn to the ninth seat |
+| Lady Isolde Croft | Ch. 42 (name only) | Ch. 42 | Read from the herald's list; no scene |
 
 ## Places
 

@@ -60,7 +60,7 @@ Six formal tiers. Regular military and mage corps handle Tiers 1–4. **Sovereig
 
 ### The Monster Arc — threaded across the sagas
 
-- **Saga 1:** Tier 1 (Feral) — already happened, the Greyback.
+- **Saga 1:** Tier 1 (Feral) ×2 — the Ashford Greyback (Ch. 2) and the south-gate Greyback (Ch. 50–51). A forest-dwelling Feral on the east road, the winter before Ashford, is recorded in the Crown's notices (Ch. 31).
 - **Saga 2:** Tier 2 (Marked) appears only as background/political noise — rising sighting reports along the frontier, cited by both sides in the land dispute, discussed in dialogue rather than encountered on-page. Saga 2 is locked as a zero-combat saga, so this stays atmospheric, not an active encounter.
 - **Saga 3:** The first actual on-page monster encounter — Tier 2 (Marked) and Tier 3 (Warped) both surface here, with Warped plausibly tied to the compromised mentor's secret activity.
 - **Saga 4:** Tier 4 (Branded) revealed as deliberate Unbound experimentation — part of what makes "First Blood" more than just a political assassination.

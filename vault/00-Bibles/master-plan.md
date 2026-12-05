@@ -99,8 +99,8 @@ The story opens in Ashford — a small agricultural village four days from Valdr
 
 **▸ Arc 4 — The Grand Tournament (Ch. 35–46).** Bale; Lirien's quarter-final against Ardell (Tideguard); Rynn and Torval; Crest and his father; the semifinal and the bannerless seat; Essa's mother; the Final (Aldric holds to ten, permits, shuts it); the Bureau's writ; the attack and the breastbone gesture; Solm's unsent letter; the §41 inquiry.
 
-**▸ Arc 5 — The Tamer (Ch. 47–60).** Drel Voss, steered north; the pattern on the map; the south-gate Greyback and the pull; Orin Vael takes Drel; the Crown notice; the last ordinary week; the warm seat; Ashford and the shed; Daran at Forgehall.
-**⚡ CLOSING HOOK:** The tamer is taken and the investigation is declared closed, but the Bureau's slips are gone, the seat behind the whole year was warm, and Aldric is going home to ask what was decided in the shed. Daran, meanwhile, rings the bar at Forgehall. Saga 1 ends on an answer that opens a bigger question.
+**▸ Arc 5 — The Tamer (Ch. 47–60).** Drel Voss, steered north by a voice that rewrites his words; the pattern on the map; the south-gate Greyback and the pull; Drel taken alive, with no explanation of how he was controlled; the Crown's thirty-five-word notice; the last ordinary week; the warm seat; Ashford and the shed; Daran at the Forgehall trial.
+**⚡ CLOSING HOOK:** Drel Voss is taken alive and the Crown closes the matter in thirty-five words, but no one can say how he was controlled. Aldric ends the saga with a strong suspicion, never proof, that Ashford was sent, and goes home to ask what was decided in the shed. Daran strikes the iron bar at Forgehall's gate and it rings longer and cleaner than any that day; the examiners stop writing.
 
 ---
 

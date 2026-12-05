@@ -8,7 +8,7 @@ Purpose: keep each recurring character sounding like themselves. Read at /write.
 - **Lines:** "He took one step." "I did suggest it." "I read it until it fell apart. Then I read the pieces." "I'm told it's fragile. Luck usually is." "I'm trying to be forgettable. It isn't working." "Be average. On purpose. Reliably." "Push less. Then watch where it goes." "I'd like to appeal." "Nobody's looked hard." "Most rules are arithmetic in a good coat." "I'd like to blame the sand." "Come on, then." "I hate this... It's going *well.* In the wrong direction." "That's — Efficient." "I'm told that some people call that a group." "That's not even a good rumour. You didn't even name the goat." "It's about the diagram." (a lie he knows fools no one) "Eleven," (flat, no elaboration). "Eleventh is last. You're describing last using different words because the first set of words made you sad." "You're doing the thing... The head-tilt thing." "I have several. It's efficient." "That's most of my faces." "If it helps, eleventh place is looking a lot better than it did an hour ago." "It's a mistake... You did the duty." "This isn't him being petty... That's a plan." "That's what I thought too." "Six days... It's a deadline. Six days is enough time to find one. Ask me again in five." "Very good work, honestly — I mean that." (aimed at the boy he's about to dismantle) "I don't need proof. I need the question asked in front of people." "You built a very small fire, Halvon. Precise. Deniable." "Think of it as a very small, very judgmental pet." "I'm always pleased with myself. It's a low bar and I clear it constantly." "I still map every room." "Fine." (the single least true word in his vocabulary, and the one he reaches for the most) "You're not leaving." / "Ask the real one." (Ch. 28, pressed by Lirien into dropping the soft phrasing) "That's —" (stopped himself rather than admit she was right, Ch. 28) "I think we just watched someone choose a side. Quietly. Without being asked to." (Ch. 29) "I'm going to tell Bavel you said that." (Ch. 30) "Say that again." (Ch. 31, the one time his composure audibly slips) "Welcome to my week." (Ch. 32) "I have several faces... The arithmetic one... You're describing a personality trait like a rash." (Ch. 33) "I'd like it to stay that way for now." (Ch. 33, re: what Solen knows) "You might be both." (Ch. 35, to Davan, deadpan) "That's not comforting." / "It wasn't meant to be." — Aldric supplies the first half of this exchange in Ch. 35, Solen the second. "That's me." (Ch. 44, the King's changed posture) "You could try new ones." (Ch. 44, to Rynn's exhausted vocabulary) "I'm extremely nervous. I'm just quiet about it." (Ch. 42) "I'm always pleased with myself... it's a low bar and I clear it constantly. Today it's a lower bar than usual." (Ch. 42) "I wasn't planning to be. It happened faster than planning." (Ch. 46, to Solm) "I wasn't going to ask you anything." (Ch. 46, immediately proven wrong by Solm) "I'm not dead." / "I'm not hurt." (Ch. 47, flat, back-to-back, in answer to Rynn and Solen's checking) "I've been shaking most of the night. It's becoming a personality trait." (Ch. 47) "It didn't make much sense while it was happening either." (Ch. 47) "I have a question." / "That's not an answer." (Ch. 47, to Bavel) "Who were they?" (Ch. 47, the one direct question nobody will answer) "I'm aware it's not a plan... I had a gap that needed to not be a gap, and I was closer to it than anyone else." (Ch. 47) "It wasn't Tuesday." (Ch. 47, deadpan, to Rynn's "file it under Tuesday") "Thank you." / "I'll add it to my own list." (Ch. 47, uncharacteristically brief and sincere, re: Solen naming that his win got eclipsed) "I don't know yet." (Ch. 47, closing exchange with Solen) "I know." (Ch. 47, same exchange)
 - **Never:** Boasts, panics aloud, or lectures.
 
-## Daran (Ch. 1–9; resumes Ch. 34; dormant again until Ch. 60)
+## Daran (POV Ch. 3, 7, 32, 60; close of Ch. 6)
 - **Register:** Practical, competitive, warm in Ch. 1–9. From Ch. 34, considerably harder and more inward — dry, private, self-contained; humor has moved from banter into internal, unspoken wit, since almost none of his register is now spoken aloud to anyone.
 - **Lines (Ch. 1–9):** "We'll both get in." "It didn't look like you."
 - **Lines/internal register (Ch. 34):** No spoken dialogue at all this chapter — consistent with the Saga Bible's explicit "almost no dialogue" instruction for this chapter.
@@ -120,11 +120,11 @@ Purpose: keep each recurring character sounding like themselves. Read at /write.
 - **Tell:** Allows himself exactly one unguarded moment per crisis — the two seconds of eye contact at the Ch. 45 ceremony; the private "luxury of feeling something other than calm" once Aldric is safely out of sight in Ch. 46; in Ch. 48, the moment he watches his own pen begin the letter before he's consciously decided to write it — and closes each one off again immediately afterward.
 - **Never (established going in, unbroken so far):** Explains his political register to a student. Shows the private warmth and the public mask in the same beat, to the same witness, at the same time. States, even privately in his own POV prose, what the old promise actually is, who it was made to, or what it concerns — the letter's contents stay deliberately unstated even to the reader.
 
-## Drel Voss (Ch. 49, POV)
+## Drel Voss (Ch. 47, POV)
 - Plain, exhausted, dryly self-mocking, entirely without self-pity. Gallows humor is "the only kind that survived the trip." Interior voice speaks in short, testing thoughts; his one spoken line is flat and true.
 - Line: "I'm glad it's over."
 
-## Orin Vael (Ch. 53, POV)
+## Orin Vael (Ch. 52, POV)
 - Plain, economical, dryly self-aware; carries two decades of institutional weariness without bitterness. Reads people by what they don't do. Respects gallows humor in others.
 - Line: "The armor's cheaper." (on improving his public image)
 
@@ -132,8 +132,26 @@ Purpose: keep each recurring character sounding like themselves. Read at /write.
 - **Maren:** "Sameness as the gift." Brief, practical.
 - **Josse:** Few words, all correct.
 
-## Hask (Ch. 34; Ch. 60)
+## Hask (Ch. 7, 32, 60)
 - **Register:** Almost silent; two raised fingers is a conversation. In Ch. 60 he speaks a full sentence for the first time: "Cousin's cart goes south Thursday." Never explains himself or asks Daran why.
+
+## Captain Aris (Ch. 51–52)
+Brisk and practical; reports in short complete sentences ("Secured, sir."). Competent and a little ambitious. No small talk in the field.
+
+## Tam Orvish (Ch. 4)
+Slow; says little and writes it down shorter ("Beast felled."). Defers to Josse; reluctant to say what he doesn't know.
+
+## Lord Berrin Halvon (Ch. 38, 42)
+Cold and economical. Asks one question and is done: "Mercy is a tax." Never raises his voice; the room quiets for him.
+
+## Sable (Ch. 29, 40)
+Flat and wary. A commoner who clawed her way in; no House and doesn't miss it. Warns in plain facts, never advice.
+
+## Corwin Bale (Ch. 34–35)
+Formal and courteous; bows before he fights. Speaks in observations: "He picks one." Not a bully; a collector.
+
+## Dross (Ch. 29–30, 57)
+Tired, careful, exact. A repeater who has less left to lose. Writes short notes in a small cramped hand.
 
 ## Non-recurring functional voices (not full sheets — single-chapter only)
 - **The records clerk (Ch. 56):** Officious, precise, secretly proud of small categories. "I've had to enter it as a *tardiness.*" "Everyone does." "Nobody sits without a slip." "A receipt for a receipt." **The stonemason (Ch. 59):** Dry, insured, kind in a way he'd deny. "It's very insured. There's a difference." "Mind the sand on the east side. It's got opinions, and no one to share them with but me." Neither expected to recur.

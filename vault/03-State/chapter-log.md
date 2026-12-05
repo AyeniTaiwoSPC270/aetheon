@@ -76,7 +76,7 @@ When opening a new Claude session, just type:
 
 **Title: **We'll Both Get In  |  **Word count (measured): **2397  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Early summer in Ashford. Aldric and Daran practise a wand-less casting posture from a pamphlet in the field (Daran: "you have to mean it"); the travelling assessor's earlier visit left a long line in a ledger and a remark that "Ashford's never needed a crystal". That night Aldric's hand makes the pamphlet's third diagram on its own, and the pressure leaves him like a tide.
+**What happened: **Early summer in Ashford. Aldric and Daran practise a hand position from a pamphlet in the field (Daran: "you have to mean it"); the travelling assessor's earlier visit left a long line in a ledger and a remark that "Ashford's never needed a crystal". That night Aldric's hand makes the pamphlet's third diagram on its own, and the pressure leaves him like a tide.
 
 **Character states changed: **Aldric — hiding the pressure, unsure what the assessor wrote. Daran — certain, keeping score.
 
@@ -601,13 +601,13 @@ When opening a new Claude session, just type:
 
 **Title: **The Look  |  **Word count (measured): **2118  |  **Ending hook type: **Reveal  |  **Reader rating (1–5): **not yet given
 
-**What happened: **A fleeing attacker in a catering apron stops in the open grass and looks straight at Aldric across forty strides, as though he knew him, then walks back into the trees. Aldric lies to Solen.
+**What happened: **A fleeing attacker in a catering apron stops in the open grass and looks straight at Aldric across forty strides, then walks back into the trees; Aldric reads the look as addressed to him. Aldric lies to Solen.
 
 **Character states changed: **Aldric — first lie to Solen.
 
 **New canon introduced: **The look.
 
-**Closing beat / hook: **It had been recognition.
+**Closing beat / hook: **It had been meant for him.
 
 **CHAPTER 45**  |  **ARC 4**  |  **SAGA 1**  |  **POV: **Edrath Solm
 
@@ -796,7 +796,7 @@ When opening a new Claude session, just type:
 
 **Title: **Forgehall  |  **Word count (measured): **2499  |  **Ending hook type: **Question  |  **Reader rating (1–5): **not yet given
 
-**What happened: **Hask: "Cousin's cart goes east Thursday." At Forgehall's gate an unnamed examiner stands by; the iron bar rings two tones under Daran's blow.
+**What happened: **Hask: "Cousin's cart goes east in two days." At Forgehall's gate an unnamed examiner stands by; the iron bar rings two tones under Daran's blow.
 
 **Character states changed: **Daran — admitted to the trial.
 
