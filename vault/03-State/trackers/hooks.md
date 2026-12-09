@@ -92,3 +92,69 @@ Ch 60 ends on Question, so Ch 1 opens on Reveal. R reveal, V reversal, S setback
 | 15 | T | 30 | T | 45 | S | 60 | Q |
 
 *Note (2026-12-06): an outside rebuild of this ledger assigned different Saga 1 types and found three back-to-back repeats (12–13, 33–34, 59–60). Against the approved arc reviews recorded above none occur (12 Q/13 Reveal, 33 Reveal/34 Threat, 59 Reveal/60 Q), so the table above stands.*
+
+## Saga 2 — written (approved 2026-12-09)
+Saga-2-local chapter numbers. Planned rotation above was adjusted where the text ended differently (e.g. Ch 34, 39). Threat is the most-used type; Ch 53 and 58 could be recast as Reversal.
+
+| Ch | Title | Type |
+|---|---|---|
+| 1 | Second Year (2378) | Reveal |
+| 2 | The Clause (2016) | Reversal |
+| 3 | Fundamentals (2049) | Setback |
+| 4 | No Seat at the Table (2409) | Threat |
+| 5 | What Crest Can't Say (2011) | Question |
+| 6 | The Aunt (2199) | Threat |
+| 7 | Security (2020) | Reveal |
+| 8 | Corvin Aske (2005) | Threat |
+| 9 | The Eastern Road (2141) | Reveal |
+| 10 | Standing Orders (2055) | Threat |
+| 11 | The Breach (2206) | Setback |
+| 12 | Expelled (2125) | Threat |
+| 13 | Getting Up (2031) | Setback |
+| 14 | What the Aunt Saw (2258) | Reveal |
+| 15 | The Desk (2080) | Threat |
+| 16 | No Record (2,024) | Reveal |
+| 17 | Through the Door (2,322) | Setback |
+| 18 | The Intervention (2,023) | Question |
+| 19 | The Mark (2,009) | Reveal |
+| 20 | Doven's Answer (2,256) | Threat |
+| 21 | The Maker (2,091) | Reveal |
+| 22 | Wound Tighter (2,022) | Threat |
+| 23 | What Crest Started (2,222) | Reveal |
+| 24 | Correcting Form (2,167) | Question |
+| 25 | After (2,100) | Reveal |
+| 26 | The Armourer's Shop (2,248) | Threat |
+| 27 | Nothing That Sticks (2,289) | Setback |
+| 28 | What It's Doing To You (2,031) | Threat |
+| 29 | The Pieces (2,036) | Question |
+| 30 | The List (2,026) | Threat |
+| 31 | Nothing Missing (2026 words) | Reversal |
+| 32 | The Common Ring (2027 words) | Question |
+| 33 | First Blood (2027 words) | Reveal |
+| 34 | A Paladin's Questions (2067 words) | Threat |
+| 35 | The Agitator (2134 words) | Setback |
+| 36 | The Formal Channel (2092 words) | Question |
+| 37 | Inconclusive (2013 words) | Threat |
+| 38 | Cracks in the Circle (2012 words) | Reversal |
+| 39 | Alone by Choice (2040 words) | Threat |
+| 40 | The Answer (2249 words) | Setback |
+| 41 | What Solen Does With Anger (2137 words) | Reveal |
+| 42 | The Temptation (2067 words) | Reversal |
+| 43 | Formations (2008 words) | Question |
+| 44 | What Composure Costs (2034 words) | Threat |
+| 45 | The Cost (2080 words) | Setback |
+| 46 | The Hawk Rises (2042 words) | Reveal |
+| 47 | An Honest Question (2093 words) | Threat |
+| 48 | Term's End (2581 words) | Question |
+| 49 | Word From the Capital (2089 words) | Setback |
+| 50 | Nothing Cracked (2155 words) | Question |
+| 51 | Something in the Dark (2062 words) | Threat |
+| 52 | A Letter, A Breath (2077 words) | Reveal |
+| 53 | From Inside (2042 words) | Threat |
+| 54 | The East Road (2479 words) | Question |
+| 55 | The Border Ignites (2137 words) | Threat |
+| 56 | The First Strike (2490 words) | Setback |
+| 57 | Steel (2211 words) | Reveal |
+| 58 | Brask (2531 words) | Threat |
+| 59 | Somewhere Out There (2116 words) | Question |
+| 60 | An Unseen Piece (2111 words) | Threat |

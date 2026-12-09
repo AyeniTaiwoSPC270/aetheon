@@ -4,7 +4,7 @@
 
 60 Chapters | 4 Arcs of 15 | POV: Aldric (33), Daran (12, three per arc), Thess 3, Ysen 3, Kade 3, one each for Pell, Solen, Lirien, Crest, and two unnamed.
 
-*Rebuilt 2026-12-06 from the approved Saga 2 final plan and continuity bible (2026-12-05). Replaces the earlier 46-chapter draft (Cael, the Sword School arc, Ch 40 Pell POV, unseen piece at Ch 46). **Planned, not yet on the page.** Chapter titles are working titles; only the beats hold. Where Saga 1 text disagrees with this file, the Saga 1 text wins.*
+*Rebuilt 2026-12-06 from the approved Saga 2 final plan and continuity bible (2026-12-05). Replaces the earlier 46-chapter draft (Cael, the Sword School arc, Ch 40 Pell POV, unseen piece at Ch 46). **WRITTEN and approved 2026-12-09 (60 chapters in vault/02-Chapters/Saga-2/). Open canon points: vault/03-State/saga2-open-points.md.** Chapter titles are working titles; only the beats hold. Where Saga 1 text disagrees with this file, the Saga 1 text wins.*
 
 ---
 
